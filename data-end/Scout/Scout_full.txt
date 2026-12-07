@@ -1,0 +1,1563 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000054">
+    <AttackSkill>3</AttackSkill>
+    <DefenceSkill>3</DefenceSkill>
+    <Shots>5</Shots>
+    <MinDamage>2</MinDamage>
+    <MaxDamage>4</MaxDamage>
+    <Speed>5</Speed>
+    <Initiative>10</Initiative>
+    <Flying>false</Flying>
+    <Health>10</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>12</Exp>
+    <Power>180</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>1</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_ASSASSIN</PairCreature>
+    <CreatureTown>TOWN_DUNGEON</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_WATER</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>7</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>60</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000037">
+        <Model ObjectRecordID="7592">
+            <Materials>
+                <Material ObjectRecordID="1011995">
+                    <Texture ObjectRecordID="1008782">
+                        <SrcName href="/texture/Creatures/Dungeon/DarkWarrior_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/_(Model)/Creatures/Dungeon/DarkWarrior_LOD-DarkWarrior_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-79612630</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1011996">
+                    <Texture ObjectRecordID="1008783">
+                        <SrcName href="/texture/Creatures/Dungeon/DarkWarrior_add_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/_(Model)/Creatures/Dungeon/DarkWarrior_LOD-DarkWarrior_add_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>128</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-197512146</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_52894144-f820-43ba-b42a-dbbdf5956744">
+                <Skeleton ObjectRecordID="1522">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Skeletons/90E31A1C-EED7-45C6-8B6E-8961F1C8C48B.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_bf18e7b8-6e4c-47a7-83a9-d9a7e1df2bac">
+                <Geometry ObjectRecordID="6766">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/5578C124-E3C8-4749-BB8A-91F668C7EF9C"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.79814</x>
+                        <y>0.589618</y>
+                        <z>1.97032</z>
+                    </Size>
+                    <Center>
+                        <x>0.0727207</x>
+                        <y>0.00585502</y>
+                        <z>0.986237</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0.733775</x>
+                        <y>-0.0228832</y>
+                        <z>1.82321</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_89ecf246-c66f-456f-94c2-bc0d0b4ad580">
+                        <AIGeometry ObjectRecordID="385">
+                            <SrcName href="/models/Creatures/Dungeon/DarkAssassin_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>-0.00840211</x>
+                                <y>-0.0798034</y>
+                                <z>0.76412</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.387576</x>
+                                <y>0.271683</y>
+                                <z>0.762658</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/AIGeometries/39D49AD5-CDE5-4AA7-81C3-F1AD052E61A7"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>2</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="299">
+            <animations>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000354">
+                        <SrcName href="/models/Creatures/Dungeon/DarkAssassin_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/166993CD-847A-4358-9AE9-510B24EB6E57.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip_adventure/DarkWarrior.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Dungeon/DarkAssassin_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/DarkWarrior/Clip_adventure/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/Scout.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_SCOUT</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001158">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/Scout.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/ScoutAbilites.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/ScoutDescription.txt"/>
+        <Texture ObjectRecordID="1003070">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1388825811</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003195">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1388825811</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003193">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1388826067</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003192">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1372048851</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="203">
+            <Model ObjectRecordID="7553">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_8ed7e96d-e2b6-40d5-b48b-b5d48f0c721c">
+                        <Material ObjectRecordID="18560">
+                            <Texture ObjectRecordID="4439">
+                                <SrcName href="/texture/Creatures/Dungeon/DarkWarrior.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Creatures/Dungeon/DarkWarrior/DarkWarrior.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>4273450</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_1c453eaa-9155-4b07-9fd1-5d8b0d8ff9c4">
+                        <Material ObjectRecordID="18561">
+                            <Texture ObjectRecordID="4440">
+                                <SrcName href="/texture/Creatures/Dungeon/DarkWarrior_add.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Creatures/Dungeon/DarkWarrior/DarkWarrior_add.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>256</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>3814446</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_ef919d47-570a-4bca-89e1-6a19c7116faa">
+                    <Skeleton ObjectRecordID="1511">
+                        <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Skeletons/A0E2381F-1838-4F41-A96B-B3C63FC2176F.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_edb3c0c8-eac1-44bf-a295-5b285af7a880">
+                    <Geometry ObjectRecordID="6747">
+                        <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/0DA4A78A-E6D2-4FC9-AB29-CBFFB9DFDE8C"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>0.981366</x>
+                            <y>1.42843</y>
+                            <z>1.41552</z>
+                        </Size>
+                        <Center>
+                            <x>-0.0135481</x>
+                            <y>0.117104</y>
+                            <z>0.704609</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>0.0413176</x>
+                            <y>-0.0350975</y>
+                            <z>1.27135</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_5e78bed2-40b2-4f41-bb6a-14981267baa0">
+                            <AIGeometry ObjectRecordID="382">
+                                <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>-0.050055</x>
+                                    <y>0.0754468</y>
+                                    <z>0.704036</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.21199</x>
+                                    <y>0.617407</y>
+                                    <z>0.704036</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/AIGeometries/F9DD30D4-FA6F-4B91-8492-6615DF0CF2E0"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>2</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="296">
+                <animations>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="892">
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/E1ADDC94-0E4C-44AA-BCAE-39E143038459.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorIdle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/056B2D04-9D9A-4765-8B90-962A1613D215.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000349">
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/7622B6DC-1462-4127-97A1-D0E762980303.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000495">
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/2A24770B-8452-43BB-BEEF-6D5FEEA5246E.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000589">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000284">
+                                        <Model ObjectRecordID="1002788">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001017">
+                                                <SrcName href="/Effects/Characters/DUNGEON/DarkAssassin/AttackTrail/DarkAssassinAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Skeletons/4F6451CE-3F29-4846-825F-418DAEBBC402.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003247">
+                                                <SrcName href="/Effects/Characters/DUNGEON/DarkAssassin/DarkAssassinAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/6E07C9E5-CA5F-415F-89C7-1A5F03889EF9"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>1.89094</x>
+                                                    <y>1.70842</y>
+                                                    <z>1.39976</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.110967</x>
+                                                    <y>-1.33982</y>
+                                                    <z>1.15459</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.76314</x>
+                                                    <y>-1.26904</y>
+                                                    <z>1.74321</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>4</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail01Shape</Item>
+                                                    <Item>Trail04Shape</Item>
+                                                    <Item>Trail05Shape</Item>
+                                                    <Item>Trail06Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001030">
+                                            <SrcName href="/Effects/Characters/DUNGEON/DarkAssassin/DarkAssassinAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/F041ED09-AA8F-4C33-8DF9-3CAF1A97F121.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000350">
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/7422AB63-A64A-4D85-A7E9-D700A2B1E49D.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000496">
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/F9EC5A9E-66D6-4C16-9638-BB313E4DC3E7.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000351">
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/CD4FF281-3866-4D15-94D3-A20AC4D4CFBD.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000497">
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorHit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/BD1697AD-E188-4868-B2FB-5EA21016FCFA.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000352">
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/9E579152-C0F6-4722-A88F-29F68D2F707C.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>4.58786</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000498">
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorMove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/26A671E7-75CF-47C7-AF50-D318835AF0BB.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>rangeattack</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000353">
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/DED488B3-494F-4CAF-AF90-855F399AACBF.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.rangeattack.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000499">
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\Upgr\DarkWarrior_rangeattack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/74795694-2AFE-437B-8CCF-291E06421459.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/4AEBD356-C674-424C-B949-69F4447006C5.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorStir00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/6A0EA67B-6157-4914-B070-022E0FF84F7A.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/9FE06ACD-B838-49F8-A7F5-B04EFAE3F8AE.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <Shot ObjectRecordID="1000002">
+            <StartEffect/>
+            <RotateStartEffectToTarget>false</RotateStartEffectToTarget>
+            <MissileShot>
+                <Model ObjectRecordID="2903">
+                    <Materials>
+                        <Item href="#n:inline(Material)" id="item_50316c75-524b-49c5-bef7-0e348468e893">
+                            <Material ObjectRecordID="8815">
+                                <Texture ObjectRecordID="378">
+                                    <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_DXT1</Format>
+                                    <Width>512</Width>
+                                    <Height>512</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>-12632772</AverageColor>
+                                    <InstantLoad>false</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>false</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Bump/>
+                                <SpecFactor>0</SpecFactor>
+                                <SpecColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </SpecColor>
+                                <Gloss/>
+                                <MetalMirror>0</MetalMirror>
+                                <DielMirror>0</DielMirror>
+                                <Mirror/>
+                                <CastShadow>true</CastShadow>
+                                <ReceiveShadow>true</ReceiveShadow>
+                                <Priority>0</Priority>
+                                <TranslucentColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </TranslucentColor>
+                                <FloatParam>0</FloatParam>
+                                <DetailTexture/>
+                                <DetailScale>5</DetailScale>
+                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                <LightingMode>L_NORMAL</LightingMode>
+                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                <Is2Sided>false</Is2Sided>
+                                <Effect>M_GENERIC</Effect>
+                                <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                <AffectedByFog>true</AffectedByFog>
+                                <AddPlaced>false</AddPlaced>
+                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                            </Material>
+                        </Item>
+                    </Materials>
+                    <Skeleton/>
+                    <Geometry href="#n:inline(Geometry)" id="item_23b88f85-3721-43be-8dbe-7d0037fd47fb">
+                        <Geometry ObjectRecordID="2359">
+                            <SrcName href="/models/Creatures/Prodgy/Marksman_bolt.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/7347AC28-951B-4606-85C8-3FB690120FF1"</uid>
+                            <RootMesh>Marksman_bolt</RootMesh>
+                            <RootJoint/>
+                            <Size>
+                                <x>0.0358198</x>
+                                <y>0.615244</y>
+                                <z>0.0349413</z>
+                            </Size>
+                            <Center>
+                                <x>3.48315e-007</x>
+                                <y>-0.308203</y>
+                                <z>2.81259e-007</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>7.18104e-005</x>
+                                <y>-0.221103</y>
+                                <z>0.000812324</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry/>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>Marksman_boltShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <Effect/>
+                <Speed>0.03</Speed>
+                <Height>0.03</Height>
+                <ForwardOffset>0</ForwardOffset>
+                <StartZOffset>1</StartZOffset>
+                <RightOffset>0</RightOffset>
+            </MissileShot>
+            <LineShot>
+                <Effects/>
+                <SkipSegmentsNumber>1</SkipSegmentsNumber>
+                <SegmentLength>2</SegmentLength>
+                <StepDelay>0</StepDelay>
+                <EffectLifeTime>1000</EffectLifeTime>
+            </LineShot>
+            <StrikeDelay>0</StrikeDelay>
+            <StrikeEffectID>SPELL_NONE</StrikeEffectID>
+            <DelayBetweenChains>0</DelayBetweenChains>
+            <StrikeVisualEffect/>
+        </Shot>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>-0.0448848</x>
+            <y>0.212223</y>
+            <z>1.01897</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>-2</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades>
+        <Item>CREATURE_ASSASSIN</Item>
+        <Item>CREATURE_STALKER</Item>
+    </Upgrades>
+    <Abilities>
+        <Item>ABILITY_NO_MELEE_PENALTY</Item>
+        <Item>ABILITY_RANGE_PENALTY</Item>
+    </Abilities>
+</Creature>

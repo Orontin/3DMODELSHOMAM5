@@ -1,0 +1,1283 @@
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Textures/HornedLeaper.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Characters/Creatures/Inferno/AlternativeUpgrade/T2_Horned_Leaper-HornedLeaper.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Skeletons/0EDD997F-8EF0-4FC2-BD94-375675654C71.gr2"</uid>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Geometries/82EAC5D7-D1BA-441B-86BF-B4DDFD5D6709"</uid>
+    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/AIGeometries/210D8E92-5088-408C-A892-7E1591A79903"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/C454F242-27FE-41B3-B861-0AD12679F9EB.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/2A6FB4C5-5731-4457-92E6-0BCC889311B8.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Attack.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/0D25FABD-D27F-4C15-8C22-7C0C799D593B"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <ModelInstance ObjectRecordID="141">
+                    <Model ObjectRecordID="7481">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_2af30eee-926b-488d-b22e-d4f1605b0580">
+                            <Skeleton ObjectRecordID="1450">
+                                <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Skeletons/D59681A1-1EB8-48F8-B151-92FC046B2BBF.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_911049c8-91b3-4024-9608-20e8bddf1294">
+                            <Geometry ObjectRecordID="6679">
+                                <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Geometries/788FE544-5BC8-4CD7-8945-C979702FA54C"</uid>
+                    <BasicSkelAnim ObjectRecordID="869">
+                        <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/5615D5F3-EE52-43B8-AC5A-3F5EB6B5B375.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/6F83043C-7F5B-4E3B-BDB9-8D78BCCC85D2.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.attack01.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_attack01.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/65ECEA0B-B885-440C-840E-DB0872092485.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Attack01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/13CAA22C-C017-40A2-9B20-CBC3E2904A3C"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <ModelInstance ObjectRecordID="144">
+                    <Model ObjectRecordID="7485">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_9494a12e-52f7-4db9-8bd1-32188c1798cf">
+                            <Skeleton ObjectRecordID="1453">
+                                <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Skeletons/FFBE5460-F8F3-4C67-9B97-AD42AF8A3C1E.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_eb066668-84d6-4fdc-ba29-7b98c39400ad">
+                            <Geometry ObjectRecordID="6683">
+                                <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Geometries/C7E2E91D-D72A-4F36-B134-DA70CA56BAB1"</uid>
+                    <BasicSkelAnim ObjectRecordID="872">
+                        <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/73935909-09AE-42F3-B925-B01541CAF474.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/5D8B0BC4-0BC1-4D48-A4FA-615DBAD379C9.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/BA2C1131-CC87-4469-A78C-5E7B880DC270.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AB18289E-0197-4CF0-A00F-AC89571EB61E"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/34065D61-A5B2-4895-A678-AF9314394670.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/402B53FD-869E-4179-B93F-D2E35A048396.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/happy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/2E75753E-72DD-4FDE-8F65-D66AA45A5889"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/27C35DD4-6F28-4872-BB1A-239585B48292.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/AFA47AC1-176D-4980-A7CA-E7F4AC88067C.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Hit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/F06F931A-8C22-4659-A83C-AEEFC77B19E7"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/C850E510-2EA2-439C-9282-62716F5847F7.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/DCD4B73F-9058-4DA6-B992-551B5A89E1CF.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/66A7A0E5-8E84-4F8B-95C7-6DB841A166D8"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/7588F884-2446-4E1C-B7D9-55D25AE92ADE.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/5A8EAAE4-14B9-4A9D-ADB7-E5048EF68455.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Move.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/DDCC2E46-6186-43CB-A820-706729331A09"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Move.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/7E7D14E8-CF41-4734-A858-F9F185747080"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/78B3406D-18E0-44AE-B11B-37FCC8FD98C3.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability03_end.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability03_end.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/D1E72664-70EF-4D77-B2AF-452AF3BD0421.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability3_end.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/18875E16-4FE5-4D8D-8CEF-A5AF2D9693D0"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/BD6BB7AB-FEC1-4881-B333-3069C416F26C.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability03_start.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability2.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/3C3DD080-E337-4A3B-9F9E-FF2FCCE66642.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability3_start.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/F2817A23-C5CE-4B77-9606-87062761940B"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/7BA37B1D-5ACA-444E-B954-4FA8D59A40DC.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability1.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability1.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/F51E5576-B472-4286-9D98-ABD52DF5C354.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/05425024-16D3-469B-A25F-EC30F1309EA2"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability_start.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/0FF6F3D0-CDD3-442C-A04E-EBF9F28F8F59"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/359D51EC-2E62-47B9-8868-C962D0D4E0CF.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability2.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability2.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/3C3DD080-E337-4A3B-9F9E-FF2FCCE66642.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability_end.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/E8CD4B35-4CD0-4E61-B6B3-8641E12E76E0"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/54BB0F9E-3C5B-43CD-B529-3A7D032022D1.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/32AE5E53-000D-4EBD-B3D0-58905919B5E6.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Stir00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/F883B098-48DB-41A8-B337-CD1CB7F00EE5"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="2628">
+                    <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                <Texture ObjectRecordID="2629">
+                    <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/DAA03B59-4057-421C-B9D9-E7245F41389D.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specialmove.ma"/>
+        <ExpSettingsFile href=""/>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/idle.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/66A7A0E5-8E84-4F8B-95C7-6DB841A166D8"</uid>
+            <Texture ObjectRecordID="598">
+                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+            <Texture ObjectRecordID="599">
+                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+            <Texture ObjectRecordID="2427">
+                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+            <Texture ObjectRecordID="2428">
+                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+            <Texture ObjectRecordID="2628">
+                <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+            <Texture ObjectRecordID="2629">
+                <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+            <Texture ObjectRecordID="598">
+                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+            <Texture ObjectRecordID="599">
+                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+            <Texture ObjectRecordID="2427">
+                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+            <Texture ObjectRecordID="2428">
+                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+            <Texture ObjectRecordID="2628">
+                <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+            <Texture ObjectRecordID="2629">
+                <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+<ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Text/Game/Creatures/Inferno/3rd/HornedLeaper_Name.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="/Text/Game/Creatures/Inferno/Quasit.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Text/Game/Creatures/Inferno/3rd/HornedLeaper_Name.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Text/Game/Creatures/Inferno/3rd/HornedLeaper_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Text/Game/Creatures/Inferno/3rd/HornedLeaper_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Inferno_second_upd/Horned Leaper.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/UI/H5A2/Icons/Creatures/Inferno_second_upd/Horned_Leaper.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Textures/HornedLeaper.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Characters/Creatures/Inferno/AlternativeUpgrade/T2_Horned_Leaper-HornedLeaper.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Skeletons/0EDD997F-8EF0-4FC2-BD94-375675654C71.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Geometries/82EAC5D7-D1BA-441B-86BF-B4DDFD5D6709"</uid>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/AIGeometries/210D8E92-5088-408C-A892-7E1591A79903"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/C454F242-27FE-41B3-B861-0AD12679F9EB.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/2A6FB4C5-5731-4457-92E6-0BCC889311B8.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/0D25FABD-D27F-4C15-8C22-7C0C799D593B"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <ModelInstance ObjectRecordID="141">
+                            <Model ObjectRecordID="7481">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_2af30eee-926b-488d-b22e-d4f1605b0580">
+                                    <Skeleton ObjectRecordID="1450">
+                                        <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Skeletons/D59681A1-1EB8-48F8-B151-92FC046B2BBF.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_911049c8-91b3-4024-9608-20e8bddf1294">
+                                    <Geometry ObjectRecordID="6679">
+                                        <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Geometries/788FE544-5BC8-4CD7-8945-C979702FA54C"</uid>
+                            <BasicSkelAnim ObjectRecordID="869">
+                                <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/5615D5F3-EE52-43B8-AC5A-3F5EB6B5B375.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/6F83043C-7F5B-4E3B-BDB9-8D78BCCC85D2.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.attack01.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_attack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/65ECEA0B-B885-440C-840E-DB0872092485.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Attack01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/13CAA22C-C017-40A2-9B20-CBC3E2904A3C"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <ModelInstance ObjectRecordID="144">
+                            <Model ObjectRecordID="7485">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_9494a12e-52f7-4db9-8bd1-32188c1798cf">
+                                    <Skeleton ObjectRecordID="1453">
+                                        <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Skeletons/FFBE5460-F8F3-4C67-9B97-AD42AF8A3C1E.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_eb066668-84d6-4fdc-ba29-7b98c39400ad">
+                                    <Geometry ObjectRecordID="6683">
+                                        <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Geometries/C7E2E91D-D72A-4F36-B134-DA70CA56BAB1"</uid>
+                            <BasicSkelAnim ObjectRecordID="872">
+                                <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/73935909-09AE-42F3-B925-B01541CAF474.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/5D8B0BC4-0BC1-4D48-A4FA-615DBAD379C9.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/BA2C1131-CC87-4469-A78C-5E7B880DC270.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AB18289E-0197-4CF0-A00F-AC89571EB61E"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/34065D61-A5B2-4895-A678-AF9314394670.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/402B53FD-869E-4179-B93F-D2E35A048396.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/happy.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/2E75753E-72DD-4FDE-8F65-D66AA45A5889"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/27C35DD4-6F28-4872-BB1A-239585B48292.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/AFA47AC1-176D-4980-A7CA-E7F4AC88067C.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Hit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/F06F931A-8C22-4659-A83C-AEEFC77B19E7"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/C850E510-2EA2-439C-9282-62716F5847F7.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/DCD4B73F-9058-4DA6-B992-551B5A89E1CF.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/66A7A0E5-8E84-4F8B-95C7-6DB841A166D8"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/7588F884-2446-4E1C-B7D9-55D25AE92ADE.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/5A8EAAE4-14B9-4A9D-ADB7-E5048EF68455.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Move.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/DDCC2E46-6186-43CB-A820-706729331A09"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Move.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/7E7D14E8-CF41-4734-A858-F9F185747080"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/78B3406D-18E0-44AE-B11B-37FCC8FD98C3.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability03_end.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability03_end.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/D1E72664-70EF-4D77-B2AF-452AF3BD0421.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability3_end.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/18875E16-4FE5-4D8D-8CEF-A5AF2D9693D0"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/BD6BB7AB-FEC1-4881-B333-3069C416F26C.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability03_start.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability2.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/3C3DD080-E337-4A3B-9F9E-FF2FCCE66642.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability3_start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/F2817A23-C5CE-4B77-9606-87062761940B"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/7BA37B1D-5ACA-444E-B954-4FA8D59A40DC.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability1.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability1.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/F51E5576-B472-4286-9D98-ABD52DF5C354.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/05425024-16D3-469B-A25F-EC30F1309EA2"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability_start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/0FF6F3D0-CDD3-442C-A04E-EBF9F28F8F59"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/359D51EC-2E62-47B9-8868-C962D0D4E0CF.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specability2.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_specability2.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/3C3DD080-E337-4A3B-9F9E-FF2FCCE66642.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Specability_end.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/E8CD4B35-4CD0-4E61-B6B3-8641E12E76E0"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/54BB0F9E-3C5B-43CD-B529-3A7D032022D1.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Inferno\T2\Inferno_T2_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/Sounds/32AE5E53-000D-4EBD-B3D0-58905919B5E6.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/Stir00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/F883B098-48DB-41A8-B337-CD1CB7F00EE5"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="2628">
+                            <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                        <Texture ObjectRecordID="2629">
+                            <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/animations/DAA03B59-4057-421C-B9D9-E7245F41389D.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/Demon.specialmove.ma"/>
+                <ExpSettingsFile href=""/>
+                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Effects/idle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/66A7A0E5-8E84-4F8B-95C7-6DB841A166D8"</uid>
+                    <Texture ObjectRecordID="598">
+                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                    <Texture ObjectRecordID="599">
+                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                    <Texture ObjectRecordID="2427">
+                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Texture ObjectRecordID="2428">
+                        <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                    <Texture ObjectRecordID="2628">
+                        <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                    <Texture ObjectRecordID="2629">
+                        <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T1_Quasit/Effects/idle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/AD85F6C8-F153-4014-B782-8503E145930F"</uid>
+                    <Texture ObjectRecordID="598">
+                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke00.dds"/>
+                    <Texture ObjectRecordID="599">
+                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke01.dds"/>
+                    <Texture ObjectRecordID="2427">
+                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Texture ObjectRecordID="2428">
+                        <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke03.dds"/>
+                    <Texture ObjectRecordID="2628">
+                        <SrcName href="/Effects/Textures/Smoke04.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke04.dds"/>
+                    <Texture ObjectRecordID="2629">
+                        <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke05.dds"/>
+        <ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Models/HornedLeaper.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Inferno/T2_Horned_Leaper/Animations/Clip/"/>
+<CreatureDamage ObjectRecordID="1000001">
+    <Effect ObjectRecordID="1000120">
+        <ParticleInstance ObjectRecordID="768">
+            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                <Particle ObjectRecordID="413">
+                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                <Texture ObjectRecordID="697">
+                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Water/Water01.dds"/>
+                <Texture ObjectRecordID="698">
+                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Water/Water02.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="2355">
+                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Spells/WaveFire.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HornedLeaper/Textures/Effects/Spells/FlashGlow07.dds"/>

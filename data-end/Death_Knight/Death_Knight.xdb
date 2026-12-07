@@ -1,0 +1,399 @@
+<Creature ObjectRecordID="1000059">
+    <AdvMapMonsterShared ObjectRecordID="1000056">
+        <Model ObjectRecordID="5554">
+            <Material ObjectRecordID="1012059">
+                <Texture ObjectRecordID="1008824">
+                    <SrcName href="/texture/Creatures/Necropolis/DeathKnight_horse_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/_(Model)/Creatures/Necropolis/DeathKnight_LOD-DeathKnight_horse_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012060">
+                <Texture ObjectRecordID="1008825">
+                    <SrcName href="/texture/Creatures/Necropolis/DeathKnight_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/_(Model)/Creatures/Necropolis/DeathKnight_LOD-DeathKnight_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012061">
+                <Texture ObjectRecordID="1008826">
+                    <SrcName href="/texture/Creatures/Necropolis/DeathKnight_coat_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/_(Model)/Creatures/Necropolis/DeathKnight_LOD-DeathKnight_coat_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_53365f4f-a5d9-4f7e-90d4-c321a5d381a5">
+                <Skeleton ObjectRecordID="451">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/1CD40344-5951-4109-B667-84368E59C41B.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_6b9bee09-8849-4d2b-afc7-7414f4197d05">
+                <Geometry ObjectRecordID="4745">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/6F0B4EED-0A7F-4A2D-9AC1-03C263400F4A"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_520a44cf-3785-4e7b-8336-c550531effc8">
+                        <AIGeometry ObjectRecordID="137">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/AIGeometries/18BC7CAD-E5C8-41D7-A945-D26BF9ABEC8A"</uid>
+        <AnimSet ObjectRecordID="124">
+            <BasicSkelAnim ObjectRecordID="706">
+                <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4B318DD9-38DF-4B80-AB83-1B4D012C8129.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/14DAAFF0-D135-4738-999E-ED7535BB605A.wav"</uid>
+                <Effect ObjectRecordID="1000599">
+                    <ModelInstance ObjectRecordID="1000294">
+                        <Model ObjectRecordID="1002799">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001029">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/7FEED64B-8F7F-4EFD-B500-EA61FFF1DCE2.gr2"</uid>
+                            <Geometry ObjectRecordID="1003258">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/2E7F87C9-370C-493D-A62D-60B3A3BE75C8"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001042">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/D7C5B02C-22D6-463D-B5B9-E2F3F791492F.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="707">
+                <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/48200492-57D6-4877-8F31-DB8E3F64DFF2.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/D10E2812-9BF3-4CBC-AE7C-30E8A6D5E21F.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="708">
+                <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4F1EEB32-77C1-4895-AA35-800A87DFB08B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/DF6E0D93-5EC1-46A3-9E70-CC04F10D63EA.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="709">
+                <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/310841CD-B19F-41FA-A432-46DA21D4913B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\DeathKnight\BlackKnight_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/58FF413F-A2E5-47D2-8EEB-C5367DBABA3A.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="710">
+                <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/E3267A4D-3560-4D89-B40E-8D4B120E37E5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/1277EB36-E61C-4886-801E-9A93AC229767.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="711">
+                <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/6B20B735-EC85-48C6-84B9-E25B43BD0947.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.specability.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightSpecial.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/33FC5695-CB28-4212-A3F6-742DFB51B82B.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_Knight.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001258">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_Knight.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_KnightAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_KnightDescription.txt"/>
+        <Texture ObjectRecordID="1008199">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight.dds"/>
+        <Texture ObjectRecordID="1008200">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight_32.dds"/>
+        <Texture ObjectRecordID="1008201">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight_64.dds"/>
+        <Texture ObjectRecordID="1008202">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight_128.dds"/>
+        <Character ObjectRecordID="97">
+            <Model ObjectRecordID="5553">
+                <Item href="#n:inline(Material)" id="item_84e85133-d99f-44f9-af11-5905add60901">
+                    <Material ObjectRecordID="10252">
+                        <Texture ObjectRecordID="1935">
+                            <SrcName href="/texture/Creatures/Necropolis/DeathKnight_horse.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Creatures/Necropolis/BlackKnight/BlackKnight_horse.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_20d20d75-9a94-4468-afac-54e2871bb402">
+                    <Material ObjectRecordID="10253">
+                        <Texture ObjectRecordID="1936">
+                            <SrcName href="/texture/Creatures/Necropolis/DeathKnight.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Creatures/Necropolis/DeathKnight/DeathKnight.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_80929a79-034d-478a-b0cc-4e03eaed8a45">
+                    <Material ObjectRecordID="10254">
+                        <Texture ObjectRecordID="1937">
+                            <SrcName href="/texture/Creatures/Necropolis/DeathKnight_coat.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Creatures/Necropolis/DeathKnight/DeathKnight_coat.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_dc783731-aa6e-4310-a2cf-626b94a380ef">
+                    <Skeleton ObjectRecordID="450">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/D60985DE-64B6-4E9F-BB4D-002BAF1D7127.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ed3859ed-3499-46a5-bc1b-8ea42f062adf">
+                    <Geometry ObjectRecordID="4744">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/B74CAA66-E777-437D-908A-A19DCDE4BAAD"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_b3d2a82c-c884-4614-9817-fa0f713143b8">
+                            <AIGeometry ObjectRecordID="136">
+                                <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/AIGeometries/E2D17C80-7168-4EBD-82D8-E2DB579C61AA"</uid>
+            <AnimSet ObjectRecordID="124">
+                <BasicSkelAnim ObjectRecordID="706">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4B318DD9-38DF-4B80-AB83-1B4D012C8129.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/14DAAFF0-D135-4738-999E-ED7535BB605A.wav"</uid>
+                    <Effect ObjectRecordID="1000599">
+                        <ModelInstance ObjectRecordID="1000294">
+                            <Model ObjectRecordID="1002799">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001029">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/7FEED64B-8F7F-4EFD-B500-EA61FFF1DCE2.gr2"</uid>
+                                <Geometry ObjectRecordID="1003258">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/2E7F87C9-370C-493D-A62D-60B3A3BE75C8"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001042">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/D7C5B02C-22D6-463D-B5B9-E2F3F791492F.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="707">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/48200492-57D6-4877-8F31-DB8E3F64DFF2.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/D10E2812-9BF3-4CBC-AE7C-30E8A6D5E21F.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="708">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4F1EEB32-77C1-4895-AA35-800A87DFB08B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/DF6E0D93-5EC1-46A3-9E70-CC04F10D63EA.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="709">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/310841CD-B19F-41FA-A432-46DA21D4913B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\DeathKnight\BlackKnight_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/58FF413F-A2E5-47D2-8EEB-C5367DBABA3A.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="710">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/E3267A4D-3560-4D89-B40E-8D4B120E37E5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/1277EB36-E61C-4886-801E-9A93AC229767.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="711">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/6B20B735-EC85-48C6-84B9-E25B43BD0947.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightSpecial.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/33FC5695-CB28-4212-A3F6-742DFB51B82B.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_f1f5eb7b-b55e-47c5-a2fd-05b0a68b7d42">
+            <Win3DObj ObjectRecordID="1000018">
+                <Win3DObjSizeDesc ObjectRecordID="5">

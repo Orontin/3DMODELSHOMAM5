@@ -1,0 +1,813 @@
+<SrcName href="/H5A1/Textures/Creatures/Dwarves/T6_Dwarf/Thane_Metal.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Characters/Creatures/Dwarves/T6_Dwarf/Thane-Thane_Metal.(Texture).dds"/>
+<SrcName href="/H5A1/Textures/Creatures/Dwarves/T6_Dwarf/Thane_Body.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Characters/Creatures/Dwarves/T6_Dwarf/Thane-Thane_Body.(Texture).dds"/>
+<SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/FF74705E-EA3C-40E0-A410-0F3E19CD1699.gr2"</uid>
+<SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/5D27A4FD-A939-4149-AAAB-E354FC1E21EA"</uid>
+    <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane_LOD.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/AIGeometries/C8E7ED32-A743-4B7D-AF5D-42144F06CB4E"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/572E848E-EFE3-46BD-AA1B-C8E5A845C9F5.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.attack00.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/0EF7061B-7816-4C1B-BAC5-1754000512A7.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/D239189C-B311-4019-8EBA-27B7B64F2C8B.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/6F01F4B0-6B93-4FDE-84DF-F0BDEA7815E2.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/7F3F9F12-4FDB-419F-B8B4-99617F38E44F.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T6_DwarfThane_Idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/ED34C795-8BC0-42C8-90DF-79F8A805DBE0.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/BC668B87-4937-4862-81F8-2007B72D010F.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.death.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/01103E1F-9482-47A1-AEC4-4146E9E77083.wav"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dwarves/T6_ThunderThane/T6_Dwarf_Skin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/5B7B4C90-D37C-441B-BD6B-E1D3E1557F70.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dwarves/T6_ThunderThane/Animations/Clip/WarLord.cast.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_cast.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/5BD8E0E5-6417-4B13-B5A0-26C099887EBF.wav"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast_new.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/0E3E7D6B-AFF2-4A2B-95F2-10A36480D9E1"</uid>
+                <Texture ObjectRecordID="587">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                <Texture ObjectRecordID="588">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                <Texture ObjectRecordID="589">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                <Texture ObjectRecordID="590">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                <Texture ObjectRecordID="591">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                <Texture ObjectRecordID="592">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                <Texture ObjectRecordID="593">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                <Texture ObjectRecordID="594">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                <Texture ObjectRecordID="595">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                <Texture ObjectRecordID="596">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                <Texture ObjectRecordID="597">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                <Texture ObjectRecordID="3937">
+                    <SrcName href="/Effects/Textures/FireDot01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/FireDot01.dds"/>
+                <Texture ObjectRecordID="819">
+                    <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/GlowOrange02.dds"/>
+                <Texture ObjectRecordID="1001877">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01blue.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Cloud01blue.dds"/>
+                <Texture ObjectRecordID="1001878">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02blue.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Cloud02blue.dds"/>
+                <Texture ObjectRecordID="1001877">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01blue.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Cloud01blue.dds"/>
+                <Texture ObjectRecordID="819">
+                    <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/GlowOrange02.dds"/>
+                <Texture ObjectRecordID="1002964">
+                    <SrcName href="/Effects/Textures/Spells/Armageddon_Stone01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Armageddon_Stone01.dds"/>
+                <Texture ObjectRecordID="1002965">
+                    <SrcName href="/Effects/Textures/Spells/Armageddon_Stone02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Armageddon_Stone02.dds"/>
+                <Texture ObjectRecordID="1002966">
+                    <SrcName href="/Effects/Textures/Spells/Armageddon_Stone03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Armageddon_Stone03.dds"/>
+                <Texture ObjectRecordID="2398">
+                    <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparksRed.dds"/>
+                <Texture ObjectRecordID="3874">
+                    <SrcName href="/Effects/Textures/Arenas/SmallStones01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Arenas/SmallStones01.dds"/>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Lights/EBC36F51-9CEC-4821-93A2-B1BCE43D62CE"</uid>
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <SrcName href="/Effects/Textures/Spells/Armageddon_wave.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/ArmageddonWave.(Texture).dds"/>
+                        <SrcName href="/Effects/Textures/Spells/Flash04_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash03_NoADD.(Texture) (2).dds"/>
+                    <Texture ObjectRecordID="3784">
+                        <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow06.dds"/>
+                    <Material ObjectRecordID="18049">
+                        <Texture ObjectRecordID="4374">
+                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Texture ObjectRecordID="1767">
+                            <SrcName href="/Effects/Textures/Clouds/Lightning02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Lightning02.dds"/>
+                            <SrcName href="/Effects/Textures/MagmaSpot.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/MagmaSpot.(Texture).dds"/>
+                        <Texture ObjectRecordID="1001162">
+                            <SrcName href="/Effects/Textures/Glow11_Blue.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Glow11_Blue.dds"/>
+                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/00B401AB-9D6F-468F-84FF-8915A63E7C43.gr2"</uid>
+                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/08CF147D-6C00-4112-8BE8-05B2D2236E62"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/3816AD14-8894-4824-9C06-34DEEB862FF0.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/3986C116-8019-41F6-AE3F-5AEF053C1F77.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.moveEnd.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_moveend.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/52E01F9C-79EF-4098-9BD6-6FC1DF9EC821.wav"</uid>
+                <Particle ObjectRecordID="346">
+                    <SrcName href="/Effects/Characters/SummonBalor.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/3901A0D0-526D-4178-BFB9-B975A4A8F840"</uid>
+                    <Texture ObjectRecordID="587">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                    <Texture ObjectRecordID="588">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                    <Texture ObjectRecordID="589">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                    <Texture ObjectRecordID="590">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                    <Texture ObjectRecordID="591">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                    <Texture ObjectRecordID="592">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                    <Texture ObjectRecordID="593">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                    <Texture ObjectRecordID="594">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                    <Texture ObjectRecordID="595">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                    <Texture ObjectRecordID="596">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                    <Texture ObjectRecordID="597">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                    <Texture ObjectRecordID="2698">
+                        <SrcName href="/Effects/Textures/Spells/DevilTeleportHoleGlow.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/auto-imported_______320/Effects/Characters/DevilTeleport_crack/DevilTeleportHoleGlow.tga.dds"/>
+                    <Texture ObjectRecordID="695">
+                        <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/WindowGlow00.dds"/>
+                    <Texture ObjectRecordID="2398">
+                        <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparksRed.dds"/>
+                    <Texture ObjectRecordID="2427">
+                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Texture ObjectRecordID="2428">
+                        <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke03.dds"/>
+                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/42EA134A-5CD2-4915-9A82-E79316E24813"</uid>
+                    <Texture ObjectRecordID="599">
+                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke01.dds"/>
+                    <Texture ObjectRecordID="1001041">
+                        <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                            <SrcName href="/Effects/Textures/MagmaSpiral02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral02.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/MagmaSpiral01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral01.(Texture).dds"/>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/9FA2A76C-886D-46B2-AFE8-834813F830DF.gr2"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/67F0DA37-0E4A-4E6A-9F46-FBE1213BF9A1"</uid>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/3578967C-3384-432B-BF5A-BC9222814343.smd"</uid>
+                    <ExpSrcClip href=""/>
+                    <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/0E4CB6AD-D54B-48E7-9C76-16DF702C7E1B.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.moveStart.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_movestart.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/F8816305-A635-470C-A2E4-13B9A1F269C3.wav"</uid>
+                <Particle ObjectRecordID="346">
+                    <SrcName href="/Effects/Characters/SummonBalor.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/3901A0D0-526D-4178-BFB9-B975A4A8F840"</uid>
+                    <Texture ObjectRecordID="587">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                    <Texture ObjectRecordID="588">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                    <Texture ObjectRecordID="589">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                    <Texture ObjectRecordID="590">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                    <Texture ObjectRecordID="591">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                    <Texture ObjectRecordID="592">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                    <Texture ObjectRecordID="593">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                    <Texture ObjectRecordID="594">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                    <Texture ObjectRecordID="595">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                    <Texture ObjectRecordID="596">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                    <Texture ObjectRecordID="597">
+                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                    <Texture ObjectRecordID="2698">
+                        <SrcName href="/Effects/Textures/Spells/DevilTeleportHoleGlow.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/auto-imported_______320/Effects/Characters/DevilTeleport_crack/DevilTeleportHoleGlow.tga.dds"/>
+                    <Texture ObjectRecordID="695">
+                        <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/WindowGlow00.dds"/>
+                    <Texture ObjectRecordID="2398">
+                        <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparksRed.dds"/>
+                    <Texture ObjectRecordID="2427">
+                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Texture ObjectRecordID="2428">
+                        <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke03.dds"/>
+                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Lights/376E16E7-CD61-41EB-9461-D807A789E5E9"</uid>
+                        <SrcName href="/Effects/Textures/MagmaSpiral02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral02.(Texture).dds"/>
+                        <SrcName href="/Effects/Textures/MagmaSpiral01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral01.(Texture).dds"/>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/203AC1D7-68AF-44B1-AA08-786A5F05C57A.gr2"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/1F48A997-8467-4562-A095-C23642761F13"</uid>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/AIGeometries/B49D2F12-F98B-44DE-A131-EAC6069E11FC"</uid>
+                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/23C54E22-C8F6-492F-95AA-764157BC3E5F.smd"</uid>
+                    <ExpSrcClip href=""/>
+                    <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/9656F105-196E-4F8E-A246-65B5E2947FB7.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T6_DwarfThane_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/957A4853-D4D1-46DA-A448-F7DDF98BD3F4.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/6BE96AD7-C417-4A3B-B848-3E4A276C6FB4.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T6_DwarfThane_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/B5126980-FEB0-4ACC-A3F5-AC6719FF1339.wav"</uid>
+<ExpSrcScene href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+<ExpSrcClipFolder href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Text/Game/Creatures/Dwarf/Thane.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Text/Game/Creatures/Dwarf/Thane.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Text/Game/Creatures/Dwarf/ThaneAbilites.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Text/Game/Creatures/Dwarf/ThaneDiscription.txt"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Dwarven/64x64/Thane.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/UI/H5A1/Icons/Creatures/Dwarven/64x64/Thane.(Texture).dds"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Dwarven/128x128/Thane.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/UI/H5A1/Icons/Creatures/Dwarven/128x128/Thane.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Dwarves/T6_Dwarf/Thane_Body.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Characters/Creatures/Dwarves/T6_Dwarf/Thane-Thane_Body.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Dwarves/T6_Dwarf/Thane_Metal.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Characters/Creatures/Dwarves/T6_Dwarf/Thane-Thane_Metal.(Texture).dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/DFDF8224-C83D-489D-944B-6C48FBC1CC27.gr2"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/0D93C900-2C95-4B29-9CE0-D6D0A6F6F248"</uid>
+            <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/AIGeometries/7286D83D-297D-4822-8E56-CECE8F7D21DB"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/572E848E-EFE3-46BD-AA1B-C8E5A845C9F5.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/0EF7061B-7816-4C1B-BAC5-1754000512A7.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/D239189C-B311-4019-8EBA-27B7B64F2C8B.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/6F01F4B0-6B93-4FDE-84DF-F0BDEA7815E2.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/7F3F9F12-4FDB-419F-B8B4-99617F38E44F.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T6_DwarfThane_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/ED34C795-8BC0-42C8-90DF-79F8A805DBE0.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/BC668B87-4937-4862-81F8-2007B72D010F.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/01103E1F-9482-47A1-AEC4-4146E9E77083.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dwarves/T6_ThunderThane/T6_Dwarf_Skin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/5B7B4C90-D37C-441B-BD6B-E1D3E1557F70.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dwarves/T6_ThunderThane/Animations/Clip/WarLord.cast.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_cast.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/5BD8E0E5-6417-4B13-B5A0-26C099887EBF.wav"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast_new.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/0E3E7D6B-AFF2-4A2B-95F2-10A36480D9E1"</uid>
+                        <Texture ObjectRecordID="587">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                        <Texture ObjectRecordID="588">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                        <Texture ObjectRecordID="589">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                        <Texture ObjectRecordID="590">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                        <Texture ObjectRecordID="591">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                        <Texture ObjectRecordID="592">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                        <Texture ObjectRecordID="593">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                        <Texture ObjectRecordID="594">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                        <Texture ObjectRecordID="595">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                        <Texture ObjectRecordID="596">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                        <Texture ObjectRecordID="597">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                        <Texture ObjectRecordID="3937">
+                            <SrcName href="/Effects/Textures/FireDot01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/FireDot01.dds"/>
+                        <Texture ObjectRecordID="819">
+                            <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/GlowOrange02.dds"/>
+                        <Texture ObjectRecordID="1001877">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01blue.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Cloud01blue.dds"/>
+                        <Texture ObjectRecordID="1001878">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02blue.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Cloud02blue.dds"/>
+                        <Texture ObjectRecordID="1001877">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01blue.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Cloud01blue.dds"/>
+                        <Texture ObjectRecordID="819">
+                            <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/GlowOrange02.dds"/>
+                        <Texture ObjectRecordID="1002964">
+                            <SrcName href="/Effects/Textures/Spells/Armageddon_Stone01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Armageddon_Stone01.dds"/>
+                        <Texture ObjectRecordID="1002965">
+                            <SrcName href="/Effects/Textures/Spells/Armageddon_Stone02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Armageddon_Stone02.dds"/>
+                        <Texture ObjectRecordID="1002966">
+                            <SrcName href="/Effects/Textures/Spells/Armageddon_Stone03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Armageddon_Stone03.dds"/>
+                        <Texture ObjectRecordID="2398">
+                            <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparksRed.dds"/>
+                        <Texture ObjectRecordID="3874">
+                            <SrcName href="/Effects/Textures/Arenas/SmallStones01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Arenas/SmallStones01.dds"/>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Lights/EBC36F51-9CEC-4821-93A2-B1BCE43D62CE"</uid>
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                <SrcName href="/Effects/Textures/Spells/Armageddon_wave.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/ArmageddonWave.(Texture).dds"/>
+                                <SrcName href="/Effects/Textures/Spells/Flash04_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash03_NoADD.(Texture) (2).dds"/>
+                            <Texture ObjectRecordID="3784">
+                                <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow06.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Texture ObjectRecordID="1767">
+                                    <SrcName href="/Effects/Textures/Clouds/Lightning02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Clouds/Lightning02.dds"/>
+                                    <SrcName href="/Effects/Textures/MagmaSpot.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/MagmaSpot.(Texture).dds"/>
+                                <Texture ObjectRecordID="1001162">
+                                    <SrcName href="/Effects/Textures/Glow11_Blue.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Glow11_Blue.dds"/>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/00B401AB-9D6F-468F-84FF-8915A63E7C43.gr2"</uid>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/08CF147D-6C00-4112-8BE8-05B2D2236E62"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/cast.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/3816AD14-8894-4824-9C06-34DEEB862FF0.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/3986C116-8019-41F6-AE3F-5AEF053C1F77.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.moveEnd.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_moveend.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/52E01F9C-79EF-4098-9BD6-6FC1DF9EC821.wav"</uid>
+                        <Particle ObjectRecordID="346">
+                            <SrcName href="/Effects/Characters/SummonBalor.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/3901A0D0-526D-4178-BFB9-B975A4A8F840"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="2698">
+                                <SrcName href="/Effects/Textures/Spells/DevilTeleportHoleGlow.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/auto-imported_______320/Effects/Characters/DevilTeleport_crack/DevilTeleportHoleGlow.tga.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="2398">
+                                <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparksRed.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke03.dds"/>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/42EA134A-5CD2-4915-9A82-E79316E24813"</uid>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke01.dds"/>
+                            <Texture ObjectRecordID="1001041">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                                    <SrcName href="/Effects/Textures/MagmaSpiral02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral02.(Texture).dds"/>
+                                    <SrcName href="/Effects/Textures/MagmaSpiral01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral01.(Texture).dds"/>
+                                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/9FA2A76C-886D-46B2-AFE8-834813F830DF.gr2"</uid>
+                                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/67F0DA37-0E4A-4E6A-9F46-FBE1213BF9A1"</uid>
+                                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveEnd.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/3578967C-3384-432B-BF5A-BC9222814343.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/0E4CB6AD-D54B-48E7-9C76-16DF702C7E1B.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.moveStart.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t6_dwarfthane_movestart.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/F8816305-A635-470C-A2E4-13B9A1F269C3.wav"</uid>
+                        <Particle ObjectRecordID="346">
+                            <SrcName href="/Effects/Characters/SummonBalor.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/3901A0D0-526D-4178-BFB9-B975A4A8F840"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="2698">
+                                <SrcName href="/Effects/Textures/Spells/DevilTeleportHoleGlow.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/auto-imported_______320/Effects/Characters/DevilTeleport_crack/DevilTeleportHoleGlow.tga.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="2398">
+                                <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparksRed.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke03.dds"/>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Lights/376E16E7-CD61-41EB-9461-D807A789E5E9"</uid>
+                                <SrcName href="/Effects/Textures/MagmaSpiral02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral02.(Texture).dds"/>
+                                <SrcName href="/Effects/Textures/MagmaSpiral01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/_(Model)/Effects/Characters/Dwarves/WarLord/moveStart-MagmaSpiral01.(Texture).dds"/>
+                                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/203AC1D7-68AF-44B1-AA08-786A5F05C57A.gr2"</uid>
+                                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/1F48A997-8467-4562-A095-C23642761F13"</uid>
+                                    <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/AIGeometries/B49D2F12-F98B-44DE-A131-EAC6069E11FC"</uid>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/Warlord/moveStart.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/23C54E22-C8F6-492F-95AA-764157BC3E5F.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/9656F105-196E-4F8E-A246-65B5E2947FB7.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T6_DwarfThane_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/957A4853-D4D1-46DA-A448-F7DDF98BD3F4.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/6BE96AD7-C417-4A3B-B848-3E4A276C6FB4.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/Thane.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T6_DwarfThane_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Sounds/B5126980-FEB0-4ACC-A3F5-AC6719FF1339.wav"</uid>
+        <ExpSrcScene href="/H5A1/Models/Creatures/Dwarves/T6_Dwarf/Thane.mb"/>
+        <ExpSrcClipFolder href="/H5A1/Animations/Creatures/Dwarves/T6_Dwarf/Thane/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Thane/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Thane/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

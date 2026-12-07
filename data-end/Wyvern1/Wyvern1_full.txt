@@ -1,0 +1,2624 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature>
+    <AttackSkill>17</AttackSkill>
+    <DefenceSkill>17</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>15</MinDamage>
+    <MaxDamage>25</MaxDamage>
+    <Speed>6</Speed>
+    <Initiative>10</Initiative>
+    <Flying>true</Flying>
+    <Health>90</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>115</Exp>
+    <Power>2058</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>6</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_WYVERN_POISONOUS</PairCreature>
+    <CreatureTown>TOWN_STRONGHOLD</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>2</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>1250</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared>
+        <Model>
+            <Materials>
+                <Material>
+                    <Texture>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/wyvern.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Characters/Creatures/Orcs/T6_Orc/T6a_Wyvern-wyvern.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>1024</Width>
+                        <Height>1024</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-114812404</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>false</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                <RootJoint>Global</RootJoint>
+                <MSRFormat>true</MSRFormat>
+                <Animations/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Skeletons/6975C015-BADB-47EC-B9FB-EC8BCA8D8E5E.gr2"</uid>
+            </Skeleton>
+            <Geometry>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Geometries/A5B0F2CC-C8A6-4B91-9F5C-8CBBB7C8C0E7"</uid>
+                <RootMesh/>
+                <RootJoint>Global</RootJoint>
+                <Size>
+                    <x>7.33873</x>
+                    <y>2.49751</y>
+                    <z>5.48794</z>
+                </Size>
+                <Center>
+                    <x>-0.13932</x>
+                    <y>0.485982</y>
+                    <z>2.58611</z>
+                </Center>
+                <BestFitPoint>
+                    <x>0</x>
+                    <y>0</y>
+                    <z>0</z>
+                </BestFitPoint>
+                <Dir>
+                    <x>0</x>
+                    <y>0</y>
+                    <z>0</z>
+                    <w>0</w>
+                </Dir>
+                <AIGeometry>
+                    <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                    <RootMesh>AI</RootMesh>
+                    <RootJoint/>
+                    <Volume>0</Volume>
+                    <SolidPart>0</SolidPart>
+                    <AABBCenter>
+                        <x>-0.128845</x>
+                        <y>0</y>
+                        <z>2.75003</z>
+                    </AABBCenter>
+                    <AABBHalfSize>
+                        <x>3.43943</x>
+                        <y>1.35568</y>
+                        <z>2.74444</z>
+                    </AABBHalfSize>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/AIGeometries/C86EECAA-6419-4DB1-954B-7522F94D64BE"</uid>
+                </AIGeometry>
+                <NumMeshes>1</NumMeshes>
+                <MaterialQuantities>
+                    <Item>1</Item>
+                </MaterialQuantities>
+                <MeshNames>
+                    <Item>WyvernPoisonousShape</Item>
+                </MeshNames>
+                <MeshAnimated/>
+                <MeshWindAffected/>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet>
+            <animations>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/DAB373BA-B197-403A-946D-3771CC5FFEAF.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_death.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/34628C70-CE51-454B-A384-3490A3B9245E.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect>
+                            <Instances>
+                                <ParticleInstance>
+                                    <SrcName/>
+                                    <Light>L_NORMAL</Light>
+                                    <Particle>
+                                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Effect/FX_T6a_Wyvern_Death.mb"/>
+                                        <ExportPrefix>FX</ExportPrefix>
+                                        <WrapSize>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </WrapSize>
+                                        <Bound>507ecb3dc4df2a3fac92a23d26c57e40a2ae254019a7384021e2673f</Bound>
+                                        <PerParticleFog>false</PerParticleFog>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/CEDCCB98-2EC2-49E5-A259-3007A9099A0A"</uid>
+                                    </Particle>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1</Scale>
+                                    <Speed>1</Speed>
+                                    <Offset>-0.2</Offset>
+                                    <EndCycle>0</EndCycle>
+                                    <CycleCount>1</CycleCount>
+                                    <Pivot>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </Pivot>
+                                    <Textures>
+                                        <Texture ObjectRecordID="1748">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Clouds/Cloud01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1749">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Clouds/Cloud02.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1748">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Clouds/Cloud01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                    </Textures>
+                                    <IsCrown>false</IsCrown>
+                                    <Static>P_STATIC</Static>
+                                    <DoesCastShadow>false</DoesCastShadow>
+                                    <GlueToBone>0</GlueToBone>
+                                    <GlueToNamedBone/>
+                                    <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                    <Priority>0</Priority>
+                                </ParticleInstance>
+                            </Instances>
+                            <Lights/>
+                            <Models/>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/EA95F8D8-AAD4-43D0-B700-50E6290E20A8.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_happy.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/75CCB157-03E9-450E-81D5-E6FE671498EB.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/3817F19D-312B-4ECE-84A7-1B8FFDBDADCB.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_hit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/79B768D0-F4F8-4386-86A0-663AEC71192C.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/C273E72B-E182-4F0F-A1C7-43D7639A114D.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_idle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/29B56C35-CCE2-4508-B9A8-17099BCCA890.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/773FB781-6865-4D95-B2E6-F2B43FDCC3E6.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>14.5105</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_move.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/FBE3172B-CC01-4EC1-BBDC-BD56D80E209E.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>stir00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/3917233A-3F12-45C1-A87A-C9E431AD9B44.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.stir00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_stir00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/399C1EF1-196C-4FE6-8B63-3A0C855E1D5D.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/B1E2AA84-ECB1-4CDF-9398-10CC2367BEC1.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_attack00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/D916C016-357C-40A1-9D69-8D006FDC65FC.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>specability</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/6E5523FB-0421-4DD0-97EF-5B051422DA4D.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.specability.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_specability.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/E86F9145-8346-4449-84C5-B5A8EFCB6175.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+            <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Text/Game/Creatures/Orcs/Wyvern.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_WYVERN</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>2</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual>
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Text/Game/Creatures/Orcs/Wyvern1.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Text/Game/Creatures/Orcs/Wyvern1_Abils.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Text/Game/Creatures/Orcs/Wyvern1_Desc.txt"/>
+        <Icon/>
+        <Icon32/>
+        <Icon64/>
+        <Texture>
+            <SrcName href="/H5A2/UI/Icons/Creatures/Orc Creatures/Wyvern.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/UI/H5A2/Icons/Creatures/Orcs/Wyvern.(Texture).dds"/>
+            <Type>REGULAR</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1503966664</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character>
+            <Model>
+                <Materials>
+                    <Material>
+                        <Texture>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/wyvern.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Characters/Creatures/Orcs/T6_Orc/T6a_Wyvern-wyvern.(Texture).dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>1024</Width>
+                            <Height>1024</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-114812404</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>false</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton>
+                    <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Skeletons/6975C015-BADB-47EC-B9FB-EC8BCA8D8E5E.gr2"</uid>
+                </Skeleton>
+                <Geometry>
+                    <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Geometries/A5B0F2CC-C8A6-4B91-9F5C-8CBBB7C8C0E7"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>7.33873</x>
+                        <y>2.49751</y>
+                        <z>5.48794</z>
+                    </Size>
+                    <Center>
+                        <x>-0.13932</x>
+                        <y>0.485982</y>
+                        <z>2.58611</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                        <RootMesh>AI</RootMesh>
+                        <RootJoint/>
+                        <Volume>0</Volume>
+                        <SolidPart>0</SolidPart>
+                        <AABBCenter>
+                            <x>-0.128845</x>
+                            <y>0</y>
+                            <z>2.75003</z>
+                        </AABBCenter>
+                        <AABBHalfSize>
+                            <x>3.43943</x>
+                            <y>1.35568</y>
+                            <z>2.74444</z>
+                        </AABBHalfSize>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/AIGeometries/C86EECAA-6419-4DB1-954B-7522F94D64BE"</uid>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>WyvernPoisonousShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet>
+                <animations>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/DAB373BA-B197-403A-946D-3771CC5FFEAF.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/34628C70-CE51-454B-A384-3490A3B9245E.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect>
+                                <Instances>
+                                    <ParticleInstance>
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle>
+                                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Effect/FX_T6a_Wyvern_Death.mb"/>
+                                            <ExportPrefix>FX</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>507ecb3dc4df2a3fac92a23d26c57e40a2ae254019a7384021e2673f</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/CEDCCB98-2EC2-49E5-A259-3007A9099A0A"</uid>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>-0.2</Offset>
+                                        <EndCycle>0</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1749">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Clouds/Cloud02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/EA95F8D8-AAD4-43D0-B700-50E6290E20A8.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_happy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/75CCB157-03E9-450E-81D5-E6FE671498EB.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/3817F19D-312B-4ECE-84A7-1B8FFDBDADCB.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/79B768D0-F4F8-4386-86A0-663AEC71192C.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/C273E72B-E182-4F0F-A1C7-43D7639A114D.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/29B56C35-CCE2-4508-B9A8-17099BCCA890.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/773FB781-6865-4D95-B2E6-F2B43FDCC3E6.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>14.5105</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/FBE3172B-CC01-4EC1-BBDC-BD56D80E209E.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/3917233A-3F12-45C1-A87A-C9E431AD9B44.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_stir00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/399C1EF1-196C-4FE6-8B63-3A0C855E1D5D.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/B1E2AA84-ECB1-4CDF-9398-10CC2367BEC1.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_attack00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/D916C016-357C-40A1-9D69-8D006FDC65FC.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>specability</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/6E5523FB-0421-4DD0-97EF-5B051422DA4D.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/WivernChar.specability.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6a_specability.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Sounds/E86F9145-8346-4449-84C5-B5A8EFCB6175.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+                <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Animations/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effects>
+                <Effect ObjectRecordID="574">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="231">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="249">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                                <Particle ObjectRecordID="55">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>50040ebe060ca13f904f2f3e60c83841afe7c1407e81e3408d4dd940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1001218">
+                                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/SparkWhite.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>16</Width>
+                                    <Height>16</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1056964607</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="126">
+                            <Model ObjectRecordID="7429">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                                    <Skeleton ObjectRecordID="1422">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                                    <Geometry ObjectRecordID="6627">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>2.71523</x>
+                                            <y>0.141421</y>
+                                            <z>2.47113</z>
+                                        </Size>
+                                        <Center>
+                                            <x>-1.2869</x>
+                                            <y>0</y>
+                                            <z>1.35206</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>-2.60401</x>
+                                            <y>-0.014637</y>
+                                            <z>2.55155</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave01Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="854">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="1000119">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="127">
+                            <Model ObjectRecordID="7430">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                                    <Skeleton ObjectRecordID="1423">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                                    <Geometry ObjectRecordID="6628">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>4.31871</x>
+                                            <y>1.26612</y>
+                                            <z>2.82659</z>
+                                        </Size>
+                                        <Center>
+                                            <x>0.0590988</x>
+                                            <y>-0.562351</y>
+                                            <z>1.52979</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave04Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="855">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_5058e3ea-960e-4920-8f43-1b74fb82ccc5">
+            <Win3DObj ObjectRecordID="11">
+                <Model ObjectRecordID="3758">
+                    <Materials>
+                        <Material ObjectRecordID="5189">
+                            <Texture ObjectRecordID="1553">
+                                <SrcName href="/texture/Creatures/Castle/Griffin.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/Textures/Creatures/Haven/Griffin/Griffin.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>1024</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>6309941</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Materials>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_56b398de-c243-4d38-bfa9-503633876b3f">
+                        <Skeleton ObjectRecordID="236">
+                            <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                            <RootJoint>Global</RootJoint>
+                            <MSRFormat>true</MSRFormat>
+                            <Animations/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Skeletons/010BFD49-7AC0-4F99-8C0D-758D2BF6DD70.gr2"</uid>
+                        </Skeleton>
+                    </Skeleton>
+                    <Geometry href="#n:inline(Geometry)" id="item_bdfb8728-3385-436f-a56e-af9da0d7b507">
+                        <Geometry ObjectRecordID="3201">
+                            <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/Geometries/3AE1AF80-AA86-4988-9785-E1728E871E8B"</uid>
+                            <RootMesh/>
+                            <RootJoint>Global</RootJoint>
+                            <Size>
+                                <x>1.2042</x>
+                                <y>3.29919</y>
+                                <z>4.24336</z>
+                            </Size>
+                            <Center>
+                                <x>0</x>
+                                <y>0.287274</y>
+                                <z>2.12168</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>5.30505e-008</x>
+                                <y>0.594854</y>
+                                <z>4.21627</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_e70532d1-7791-4c18-9f50-397daf90128e">
+                                <AIGeometry ObjectRecordID="105">
+                                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                                    <RootMesh>AI</RootMesh>
+                                    <RootJoint/>
+                                    <Volume>0</Volume>
+                                    <SolidPart>0</SolidPart>
+                                    <AABBCenter>
+                                        <x>0</x>
+                                        <y>-0.164359</y>
+                                        <z>0.900441</z>
+                                    </AABBCenter>
+                                    <AABBHalfSize>
+                                        <x>0.801411</x>
+                                        <y>1.26436</y>
+                                        <z>0.900441</z>
+                                    </AABBHalfSize>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern1/bin/AIGeometries/D166629F-C75B-4027-A724-C522F1F05FC3"</uid>
+                                </AIGeometry>
+                            </AIGeometry>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>Griffin_meshShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <placements>
+                    <Item>
+                        <Win3DObjSizeDesc ObjectRecordID="5">
+                            <Width>103</Width>
+                            <Height>133</Height>
+                        </Win3DObjSizeDesc>
+                        <Matrix>abe3483fb86f993e00000000b6f3fd3df6ee25bd4c40d93def10553f273188bf2b07983e9d0b47bfed8de83d000000000000000000000000000000000000803f</Matrix>
+                        <Shift>
+                            <x>0.124</x>
+                            <y>-1.064</y>
+                        </Shift>
+                        <RollY>-0.3648</RollY>
+                        <RollX>-1.4352</RollX>
+                        <Scale>0.84</Scale>
+                    </Item>
+                </placements>
+            </Win3DObj>
+        </Win3DView>
+        <MountPoint>
+            <x>0.00841279</x>
+            <y>0.2819</y>
+            <z>1.54637</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades>
+        <Item>CREATURE_WYVERN_POISONOUS</Item>
+        <Item>CREATURE_WYVERN_PAOKAI</Item>
+    </Upgrades>
+    <Abilities>
+        <Item>ABILITY_REGENERATION</Item>
+    </Abilities>
+</Creature>

@@ -1,0 +1,428 @@
+<Creature ObjectRecordID="66">
+    <AdvMapMonsterShared ObjectRecordID="41">
+        <Model ObjectRecordID="3940">
+            <Material ObjectRecordID="1012076">
+                <Texture ObjectRecordID="1008841">
+                    <SrcName href="/texture/Creatures/Necropolis/WalkingDead_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/_(Model)/Creatures/Necropolis/WalkingDead_LOD-WalkingDead_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_b2d4cff5-04c0-48aa-bdf2-1cbea5230114">
+                <Skeleton ObjectRecordID="1316">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Skeletons/BD5B7F82-8DD8-452A-BF9B-0612DA16EB2C.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_e5de416b-b598-4fdd-85e0-cf45dd639761">
+                <Geometry ObjectRecordID="3380">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Geometries/D3810EC6-91AF-48E3-A549-DBD16E8C36D4"</uid>
+                    <AIGeometry ObjectRecordID="115">
+                        <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/AIGeometries/735537FC-7F64-4B5B-B20B-790331516718"</uid>
+        <AnimSet ObjectRecordID="79">
+            <BasicSkelAnim ObjectRecordID="338">
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/BDA31CF5-7239-45D5-A008-E8FE318B9BCC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="240">
+                    <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/25BBAC53-6F69-4891-8D58-9F06A5FFBD0B.wav"</uid>
+                <Effect ObjectRecordID="553">
+                    <Item href="#n:inline(ParticleInstance)" id="item_53539bee-45b4-4b6b-921a-ffb09040fbe7">
+                        <ParticleInstance ObjectRecordID="744">
+                            <Particle href="#n:inline(Particle)" id="item_c20640e2-3439-42d1-9eee-88cd828af61b">
+                                <Particle ObjectRecordID="390">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/7F77E8AC-6D59-4182-AE1A-80937A82F3D2"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="340">
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/EF312A4D-FC97-4C4C-9FEF-723C74A7DA7F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="241">
+                    <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/E1D55ABE-A169-4519-A939-D45597246562.wav"</uid>
+                <Effect ObjectRecordID="555">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_17243fe0-cc7c-4076-ba31-c12e23e092ae">
+                        <ParticleInstance ObjectRecordID="749">
+                            <Particle ObjectRecordID="394">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+            <BasicSkelAnim ObjectRecordID="341">
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/FEB94BB2-C513-4E90-BF58-80A65BBD8887.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/321ADBE8-D57D-48F4-AC8B-CFEE975A1ADF.wav"</uid>
+                <Effect ObjectRecordID="554">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                        <ParticleInstance ObjectRecordID="748">
+                            <Particle ObjectRecordID="394">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+            <BasicSkelAnim ObjectRecordID="573">
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/2CA8D258-7784-4C51-9D2D-B6DE865B72BB.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="238">
+                    <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/847B395E-1D57-4CF9-94FC-83ECC32F0CA3.wav"</uid>
+                <Effect ObjectRecordID="551">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_82e7b1b4-af67-4540-ac4b-94f6aacb625b">
+                        <ParticleInstance ObjectRecordID="742">
+                            <Particle href="#n:inline(Particle)" id="item_f8b4dd7d-6a60-4b59-bba8-9874b92dfc44">
+                                <Particle ObjectRecordID="388">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/37AD05C1-7076-4DE7-A2B0-72BD877592BC"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                    <ModelInstance ObjectRecordID="1000306">
+                        <Model ObjectRecordID="1002812">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="1011582">
+                                <Texture ObjectRecordID="1008613">
+                                    <SrcName href="/Effects/Textures/AttackTrail2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail2.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1001042">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Skeletons/55497849-FC5B-43FF-A18D-CBC17355F933.gr2"</uid>
+                            <Geometry ObjectRecordID="1003271">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Geometries/41C0A164-6338-4B74-9164-C541B495F567"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001056">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/3F44BC61-43CB-4604-B0B2-C2B784166897.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="579">
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/88EA09CF-0FBB-4C1F-A984-89BB268D0BC0.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="239">
+                    <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/2ECA9139-45B5-4333-A4DE-BFCEA679B30D.wav"</uid>
+                <Effect ObjectRecordID="552">
+                    <Item href="#n:inline(ParticleInstance)" id="item_d7429b2b-cad5-4393-a48d-29176170d2b3">
+                        <ParticleInstance ObjectRecordID="743">
+                            <Particle href="#n:inline(Particle)" id="item_d732ec1f-4c3d-478f-8059-8623dbf4ca90">
+                                <Particle ObjectRecordID="389">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/0071D156-FEF6-4190-BA28-EB17E17BA1D1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000797">
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/DCBC2657-AE94-4B67-9CC6-BFE5C3FE9350.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000558">
+                    <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/AC27FDD4-408C-4F2C-831A-E79AA61082CD.wav"</uid>
+                <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/Zombie/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Text/Game/Creatures/Necropolis/Walking_Dead.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001225">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Text/Game/Creatures/Necropolis/Walking_Dead.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Text/Game/Creatures/Necropolis/Walking_Dead_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Text/Game/Creatures/Necropolis/Walking_dead_desc.txt"/>
+        <Texture ObjectRecordID="4231">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/walkingdead_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Interface/CombatArena/Faces/Necropolis/ico_WalkingDead.dds"/>
+        <Texture ObjectRecordID="1003340">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/walkingdead_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Interface/CombatArena/Faces/Necropolis/ico_WalkingDead_32.dds"/>
+        <Texture ObjectRecordID="1003339">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/walkingdead_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Interface/CombatArena/Faces/Necropolis/ico_WalkingDead_64.dds"/>
+        <Texture ObjectRecordID="1003338">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/walkingdead_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Interface/CombatArena/Faces/Necropolis/ico_WalkingDead_128.dds"/>
+        <Character ObjectRecordID="78">
+            <Model ObjectRecordID="3939">
+                <Item href="#n:inline(Material)" id="item_afe5921f-3788-40a8-80e4-24dcb4703eed">
+                    <Material ObjectRecordID="5637">
+                        <Texture ObjectRecordID="1619">
+                            <SrcName href="/texture/Creatures/Necropolis/WalkingDead.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Creatures/Necropolis/WalkingDead/WalkingDead.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1217fee3-8f48-48d8-a23a-04e5a2611d7c">
+                    <Skeleton ObjectRecordID="276">
+                        <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Skeletons/7175FBCD-5A40-4417-A750-0D03ED47D24D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_b1d598d8-c7fa-42d7-a286-7e82aa1e5dd3">
+                    <Geometry ObjectRecordID="3379">
+                        <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Geometries/67B257F4-6E72-491E-945B-D36509D3C1BF"</uid>
+                        <AIGeometry ObjectRecordID="115">
+                            <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/AIGeometries/735537FC-7F64-4B5B-B20B-790331516718"</uid>
+            <AnimSet ObjectRecordID="79">
+                <BasicSkelAnim ObjectRecordID="338">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/BDA31CF5-7239-45D5-A008-E8FE318B9BCC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="240">
+                        <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/25BBAC53-6F69-4891-8D58-9F06A5FFBD0B.wav"</uid>
+                    <Effect ObjectRecordID="553">
+                        <Item href="#n:inline(ParticleInstance)" id="item_53539bee-45b4-4b6b-921a-ffb09040fbe7">
+                            <ParticleInstance ObjectRecordID="744">
+                                <Particle href="#n:inline(Particle)" id="item_c20640e2-3439-42d1-9eee-88cd828af61b">
+                                    <Particle ObjectRecordID="390">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/7F77E8AC-6D59-4182-AE1A-80937A82F3D2"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="4336">
+                                        <SrcName href="/Effects/Textures/Fly.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                        <ParticleInstance ObjectRecordID="1000584">
+                            <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                                <Particle ObjectRecordID="1000489">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="340">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/EF312A4D-FC97-4C4C-9FEF-723C74A7DA7F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="241">
+                        <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/E1D55ABE-A169-4519-A939-D45597246562.wav"</uid>
+                    <Effect ObjectRecordID="555">
+                        <ParticleInstance ObjectRecordID="1000584">
+                            <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                                <Particle ObjectRecordID="1000489">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_17243fe0-cc7c-4076-ba31-c12e23e092ae">
+                            <ParticleInstance ObjectRecordID="749">
+                                <Particle ObjectRecordID="394">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                    <Texture ObjectRecordID="4336">
+                                        <SrcName href="/Effects/Textures/Fly.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                <BasicSkelAnim ObjectRecordID="341">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/FEB94BB2-C513-4E90-BF58-80A65BBD8887.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/321ADBE8-D57D-48F4-AC8B-CFEE975A1ADF.wav"</uid>
+                    <Effect ObjectRecordID="554">
+                        <ParticleInstance ObjectRecordID="1000584">
+                            <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                                <Particle ObjectRecordID="1000489">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                            <ParticleInstance ObjectRecordID="748">
+                                <Particle ObjectRecordID="394">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                    <Texture ObjectRecordID="4336">
+                                        <SrcName href="/Effects/Textures/Fly.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                <BasicSkelAnim ObjectRecordID="573">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/2CA8D258-7784-4C51-9D2D-B6DE865B72BB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="238">
+                        <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/847B395E-1D57-4CF9-94FC-83ECC32F0CA3.wav"</uid>
+                    <Effect ObjectRecordID="551">
+                        <ParticleInstance ObjectRecordID="1000584">
+                            <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                                <Particle ObjectRecordID="1000489">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_82e7b1b4-af67-4540-ac4b-94f6aacb625b">
+                            <ParticleInstance ObjectRecordID="742">
+                                <Particle href="#n:inline(Particle)" id="item_f8b4dd7d-6a60-4b59-bba8-9874b92dfc44">
+                                    <Particle ObjectRecordID="388">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/37AD05C1-7076-4DE7-A2B0-72BD877592BC"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="4336">
+                                        <SrcName href="/Effects/Textures/Fly.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                        <ModelInstance ObjectRecordID="1000306">
+                            <Model ObjectRecordID="1002812">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="1011582">
+                                    <Texture ObjectRecordID="1008613">
+                                        <SrcName href="/Effects/Textures/AttackTrail2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail2.(Texture).dds"/>
+                                <Skeleton ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Skeletons/55497849-FC5B-43FF-A18D-CBC17355F933.gr2"</uid>
+                                <Geometry ObjectRecordID="1003271">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Geometries/41C0A164-6338-4B74-9164-C541B495F567"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001056">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/3F44BC61-43CB-4604-B0B2-C2B784166897.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="579">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/88EA09CF-0FBB-4C1F-A984-89BB268D0BC0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="239">
+                        <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/2ECA9139-45B5-4333-A4DE-BFCEA679B30D.wav"</uid>
+                    <Effect ObjectRecordID="552">
+                        <Item href="#n:inline(ParticleInstance)" id="item_d7429b2b-cad5-4393-a48d-29176170d2b3">
+                            <ParticleInstance ObjectRecordID="743">
+                                <Particle href="#n:inline(Particle)" id="item_d732ec1f-4c3d-478f-8059-8623dbf4ca90">
+                                    <Particle ObjectRecordID="389">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/0071D156-FEF6-4190-BA28-EB17E17BA1D1"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="4336">
+                                        <SrcName href="/Effects/Textures/Fly.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Fly.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000797">
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/animations/DCBC2657-AE94-4B67-9CC6-BFE5C3FE9350.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000558">
+                        <SrcName>"Sounds\Creatures\Necropolis\WalkingDead\WalkingDead_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/Sounds/AC27FDD4-408C-4F2C-831A-E79AA61082CD.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.spneutral.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/WalkingDead.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/Zombie/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Walking_Dead/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_8ae64c86-4982-41da-8701-36bb7accb3a5">
+            <Win3DObj ObjectRecordID="40">
+                <Win3DObjSizeDesc ObjectRecordID="5">

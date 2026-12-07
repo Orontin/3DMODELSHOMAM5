@@ -1,0 +1,227 @@
+<Creature ObjectRecordID="1000031">
+    <AdvMapMonsterShared ObjectRecordID="1000046">
+        <Model ObjectRecordID="1000937">
+            <Material ObjectRecordID="1011942">
+                <Texture ObjectRecordID="1008747">
+                    <SrcName href="/texture/Creatures/Dungeon/ChaosHydra_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra_LOD-ChaosHydra_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011943">
+                <Texture ObjectRecordID="1008748">
+                    <SrcName href="/texture/Creatures/Dungeon/ChaosHydra_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra_LOD-ChaosHydra_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_07bf1c27-f1e6-400e-b2c5-e6f03c1d584a">
+                <Skeleton ObjectRecordID="1000227">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Skeletons/C2664F19-CF31-4AF9-9AE7-4029D1E27442.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_cd812c0a-8bfa-444f-9956-e750b2bd4d52">
+                <Geometry ObjectRecordID="1000720">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Geometries/A502591D-4189-4E0C-8B07-65C785F73608"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_045162ed-e3e5-4904-8a0c-4c16f6a9b05a">
+                        <AIGeometry ObjectRecordID="1000472">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/AIGeometries/AB309D22-8F5E-4FB6-AF43-F1EEC7344A22"</uid>
+        <AnimSet ObjectRecordID="1000073">
+            <BasicSkelAnim ObjectRecordID="1000419">
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/FBE50FF5-26C1-4AE7-9902-B4C92718C1C9.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000616">
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/E99E42B4-DEBA-4AB5-AAE1-A48A682F84F1.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000420">
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3AADC7D1-4512-40F0-9F61-FF027682E6DE.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/5178260A-82C5-4367-A2B1-62BE74F8308D.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000421">
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/7D44C7AF-63F6-4888-B36E-943CAC0FAAE4.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000620">
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/3D302533-CDEB-4C51-9A09-591B400BE859.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000493">
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/D5AFFC56-C67C-442F-8C93-7F438B4C2324.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000615">
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraAttack02.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/ED500680-0C6B-4D4E-8E6B-E9B135E2A5DE.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000529">
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/C82EE010-A6E0-4F2A-BB47-A64E32861B95.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000618">
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/972CD815-5E81-4139-B940-887A321F8A6D.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000840">
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/09ACD545-1BFD-474B-83DB-6D5466B86A3D.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000617">
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHappy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/2D84CA37-753A-478C-AC2F-1E35AC485A45.wav"</uid>
+                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3CA98479-E73F-4857-9D86-E32A6C83A544.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraStir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/6670F464-F1F3-4F73-9225-24986D1A49CA.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_Hydra.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Visibility_Types/Units.txt"/>
+    <PatternAttack href="#n:inline(PatternAttack)" id="item_fb3fb69d-cb8f-4bec-afff-308e58dee81c">
+        <PatternAttack ObjectRecordID="1000013">
+    <CreatureVisual ObjectRecordID="1001161">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_Hydra.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_HydraAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_HydraDescription.txt"/>
+        <Texture ObjectRecordID="1003068">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra.dds"/>
+        <Texture ObjectRecordID="1003188">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra_32.dds"/>
+        <Texture ObjectRecordID="1003187">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra_64.dds"/>
+        <Texture ObjectRecordID="1003186">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra_128.dds"/>
+        <Character ObjectRecordID="1000111">
+            <Model ObjectRecordID="1000935">
+                <Item href="#n:inline(Material)" id="item_916e9a27-c6f2-4512-9479-a8aafcddbb17">
+                    <Material ObjectRecordID="1001552">
+                        <Texture ObjectRecordID="1001190">
+                            <SrcName href="/texture/Creatures/Dungeon/ChaosHydra_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra-ChaosHydra_add.(Texture).dds"/>
+                <Item href="#n:inline(Material)" id="item_dc99595f-402c-41bb-b35c-99136a10f591">
+                    <Material ObjectRecordID="1002209">
+                        <Texture ObjectRecordID="1001191">
+                            <SrcName href="/texture/Creatures/Dungeon/ChaosHydra.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra-ChaosHydra.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_b52bd64f-0302-417c-a62f-e64a297eca84">
+                    <Skeleton ObjectRecordID="1000225">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Skeletons/43FBD5DD-B8D7-49A3-9F87-94FA73569BD3.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_7b9b2080-df81-40a5-b1f9-754845c0bdce">
+                    <Geometry ObjectRecordID="1000718">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Geometries/236C7FC7-9AA8-4DA3-8123-6C955C0ECE01"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_6ca6ffc1-2e19-4ec1-aa67-803603e9cc92">
+                            <AIGeometry ObjectRecordID="1000477">
+                                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/AIGeometries/03867D52-C6FA-4351-8F57-58E834754A40"</uid>
+            <AnimSet ObjectRecordID="1000073">
+                <BasicSkelAnim ObjectRecordID="1000419">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/FBE50FF5-26C1-4AE7-9902-B4C92718C1C9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000616">
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/E99E42B4-DEBA-4AB5-AAE1-A48A682F84F1.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000420">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3AADC7D1-4512-40F0-9F61-FF027682E6DE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/5178260A-82C5-4367-A2B1-62BE74F8308D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000421">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/7D44C7AF-63F6-4888-B36E-943CAC0FAAE4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000620">
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/3D302533-CDEB-4C51-9A09-591B400BE859.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000493">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/D5AFFC56-C67C-442F-8C93-7F438B4C2324.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000615">
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraAttack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/ED500680-0C6B-4D4E-8E6B-E9B135E2A5DE.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000529">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/C82EE010-A6E0-4F2A-BB47-A64E32861B95.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000618">
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/972CD815-5E81-4139-B940-887A321F8A6D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000840">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/09ACD545-1BFD-474B-83DB-6D5466B86A3D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000617">
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/2D84CA37-753A-478C-AC2F-1E35AC485A45.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3CA98479-E73F-4857-9D86-E32A6C83A544.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/6670F464-F1F3-4F73-9225-24986D1A49CA.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/FlashGlow07.dds"/>

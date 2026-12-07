@@ -1,0 +1,598 @@
+<Creature ObjectRecordID="47">
+    <AdvMapMonsterShared ObjectRecordID="38">
+        <Model ObjectRecordID="5587">
+            <Material ObjectRecordID="1012038">
+                <Texture ObjectRecordID="1008813">
+                    <SrcName href="/texture/Creatures/Inferno/Devil_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil_LOD-Devil_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012039">
+                <Texture ObjectRecordID="1008814">
+                    <SrcName href="/texture/Creatures/Inferno/Devil_axe_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil_LOD-Devil_axe_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012039">
+                <Texture ObjectRecordID="1008814">
+                    <SrcName href="/texture/Creatures/Inferno/Devil_axe_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil_LOD-Devil_axe_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_59910cc3-a540-4ecc-80a9-889934c9903b">
+                <Skeleton ObjectRecordID="460">
+                    <SrcName href="/models/Creatures/Inferno/Devil_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/D822B7D1-D215-4E82-8922-F8ED7681748E.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_6e119c76-5b25-4c80-8f73-a7f7c9b61efb">
+                <Geometry ObjectRecordID="4778">
+                    <SrcName href="/models/Creatures/Inferno/Devil_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/3CC1FFD8-B0CB-4F83-963A-AA5B1F6CD94C"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_61c51bd6-b1f3-41c3-afdb-68b2c89d24a5">
+                        <AIGeometry ObjectRecordID="147">
+                            <SrcName href="/models/Creatures/Inferno/Devil_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/AIGeometries/1CFF1B4D-7D26-4035-99C7-356A4A417755"</uid>
+        <AnimSet ObjectRecordID="134">
+            <BasicSkelAnim ObjectRecordID="439">
+                <SrcName href="/models/Creatures/Inferno/Devil_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/432E4F22-C2EF-49DB-ADA0-50BDBE4D1553.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip_adventure/Devil.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Inferno/Devil_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Devil/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Text/Game/Creatures/Inferno/Devil.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001262">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Text/Game/Creatures/Inferno/Devil.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Text/Game/Creatures/Inferno/DevilAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Text/Game/Creatures/Inferno/DevilDescription.txt"/>
+        <Texture ObjectRecordID="2089">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t7_devil_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Interface/CombatArena/Faces/Inferno/ico_Devil.dds"/>
+        <Texture ObjectRecordID="1003280">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t7_devil_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Interface/CombatArena/Faces/Inferno/ico_Devil_32.dds"/>
+        <Texture ObjectRecordID="1003279">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t7_devil_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Interface/CombatArena/Faces/Inferno/ico_Devil_64.dds"/>
+        <Texture ObjectRecordID="1003278">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t7_devil_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Interface/CombatArena/Faces/Inferno/ico_Devil_128.dds"/>
+        <Character ObjectRecordID="104">
+            <Model ObjectRecordID="5586">
+                <Texture ObjectRecordID="1008090">
+                    <SrcName href="/texture/Creatures/Inferno/Devil_Glow.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/ArchDevil-Devil_Glow.(Texture).dds"/>
+                <Texture ObjectRecordID="1952">
+                    <SrcName href="/texture/Creatures/Inferno/Devil.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Creatures/Inferno/Devil/Devil.tga.dds"/>
+                    <SrcName href="/texture/Creatures/Inferno/Devil_axe.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil-Devil_axe.(Texture).dds"/>
+                    <SrcName href="/texture/Creatures/Inferno/Devil_axe.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil-Devil_axe.(Texture).dds"/>
+                <Texture ObjectRecordID="1008095">
+                    <SrcName href="/texture/Creatures/Inferno/Devil_axeGlow.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil-Devil_axeGlow.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_0155edab-28bb-4155-a28c-d64a9b375872">
+                    <Skeleton ObjectRecordID="459">
+                        <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/89A75107-174A-445D-B6AB-71C07648B114.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_3b4f41fa-0ef9-4bd6-8c67-7dae8b3456e7">
+                    <Geometry ObjectRecordID="4777">
+                        <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/BD3DEEF3-1DD0-4C8A-9EEA-C644AB07E277"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_34c6426e-459a-4220-909b-88ca2bcd5127">
+                            <AIGeometry ObjectRecordID="146">
+                                <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/AIGeometries/605C8164-2915-4E08-BC8B-157D8BBA9C98"</uid>
+            <AnimSet ObjectRecordID="133">
+                <BasicSkelAnim ObjectRecordID="404">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/2DEA71C4-D71D-4645-8BB9-069E731E577B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001499">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/EC190B1B-39AE-4947-8147-41627E586BB6.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="405">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/A46609D0-E30B-4237-A769-38FFB990DF53.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="174">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/E4EFA7CA-D43C-4C77-AF45-4DBCFDDE3779.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="406">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/986BEA5A-553D-4B72-9231-CFE83AB59DBE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\Devil_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/F219B021-EDAB-4B97-847A-C20D2FCA17B0.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="407">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/628FF9AE-4531-4DD0-8367-9D25AAC24B93.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="173">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/F8D0134C-35B7-4BF5-A102-B477F7807C0E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="442">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/9AF9E13A-A5DD-44D6-BEA5-1F053CA37E48.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.moveStart.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="193">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilTeleportStart.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/538E420D-39FE-4A57-BB54-50827F79AD71.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="443">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/A9A92FAD-D76B-49A2-A3D9-BAE020F3A57C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.moveEnd.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="194">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilTeleportEnd.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/18CAB772-7DD0-46D9-AF6F-CE85EF7F198D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="462">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/CF3F26CA-6DC4-482C-A072-6300F2CA6473.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001500">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/547BA566-2147-4C6D-B40C-CADCDCC4EF27.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="532">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/86273279-C57A-43B4-BBE0-293A456DFC4C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+                    <Sound ObjectRecordID="1001497">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/57227916-D4BD-4B90-917F-8A8F34F537C0.wav"</uid>
+                    <Effect ObjectRecordID="580">
+                        <ModelInstance ObjectRecordID="133">
+                            <Model ObjectRecordID="7449">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_5641798c-a16d-4f5b-adde-cff9dfd63f78">
+                                    <Skeleton ObjectRecordID="1441">
+                                        <SrcName href="/Effects/Characters/Devil/AttackTrail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/8EFA0654-500F-43D5-8324-8187DF933CB6.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_dfc9fec1-619a-40fc-b64e-996ad1a88c17">
+                                    <Geometry ObjectRecordID="6647">
+                                        <SrcName href="/Effects/Characters/Devil/AttackTrail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/7B66FDA3-A72C-4EA6-88CC-03757283235B"</uid>
+                            <BasicSkelAnim ObjectRecordID="861">
+                                <SrcName href="/Effects/Characters/Devil/AttackTrail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/390B50E0-894E-4B6A-837A-AE45E53B8F49.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="533">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/EBF713D7-6542-4C55-AB94-4E9EA0F76453.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+                    <Sound ObjectRecordID="1001498">
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilAttack2.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/B8D74DB4-949B-49E8-98EC-756AF8E90714.wav"</uid>
+                    <Effect ObjectRecordID="594">
+                        <ModelInstance ObjectRecordID="146">
+                            <Model ObjectRecordID="7487">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_cd5b26df-a5fa-4f10-a0c5-72070512c835">
+                                    <Skeleton ObjectRecordID="1455">
+                                        <SrcName href="/Effects/Characters/Devil/Attack01Trail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/FD61364D-C701-49E8-869A-D14255A09215.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_5f601a66-6e6a-460d-838c-73a557014b48">
+                                    <Geometry ObjectRecordID="6685">
+                                        <SrcName href="/Effects/Characters/Devil/Attack01Trail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/C9FEBD19-204A-43E0-AE47-0815FA24B9FE"</uid>
+                            <BasicSkelAnim ObjectRecordID="874">
+                                <SrcName href="/Effects/Characters/Devil/Attack01Trail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/E16E1D94-DEC4-4C6A-B18B-ED43798D6775.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="534">
+                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/D845A476-0354-4C6B-9EE9-022E2BD0CF62.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Devil/Clip/Devil.stir00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Devil\DevilStir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Sounds/6D544EA3-5691-40EA-8D9D-AF00BD5F857A.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Inferno/Devil.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Devil/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="321">
+                <Item href="#n:inline(ParticleInstance)" id="item_33787792-8468-4be7-be45-3535e8ca5f77">
+                    <ParticleInstance ObjectRecordID="396">
+                        <Particle href="#n:inline(Particle)" id="item_c3a1df0d-6564-494b-9233-0c5015431e0e">
+                            <Particle ObjectRecordID="157">
+                                <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/effects/AFA46359-F2AD-4A2E-9DB5-F76162ECF633"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="2657">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                            <Texture ObjectRecordID="2658">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                            <Texture ObjectRecordID="2659">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                            <Texture ObjectRecordID="2649">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                            <Texture ObjectRecordID="2650">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                            <Texture ObjectRecordID="2652">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                            <Texture ObjectRecordID="2653">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                            <Texture ObjectRecordID="2654">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                            <Texture ObjectRecordID="2655">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                            <Texture ObjectRecordID="2656">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                            <Texture ObjectRecordID="2651">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                            <Texture ObjectRecordID="2661">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                            <Texture ObjectRecordID="2662">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                            <Texture ObjectRecordID="2663">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                            <Texture ObjectRecordID="2664">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                            <Texture ObjectRecordID="2660">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke03.dds"/>
+                            <Texture ObjectRecordID="3725">
+                                <SrcName href="/Effects/Textures/Arenas/Stone03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Arenas/Stone03.dds"/>
+                            <Texture ObjectRecordID="3726">
+                                <SrcName href="/Effects/Textures/Arenas/Stone04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Arenas/Stone04.dds"/>
+                            <Texture ObjectRecordID="3724">
+                                <SrcName href="/Effects/Textures/Arenas/Stone05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Arenas/Stone05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Glow05.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_303ce265-a011-4753-bf68-4a0e15dd0a8f">
+                    <ModelInstance ObjectRecordID="60">
+                        <Model ObjectRecordID="6362">
+                            <Item href="#n:inline(Material)" id="item_e57c2e0e-7528-4aba-a85c-5181374369e3">
+                                <Material ObjectRecordID="11299">
+                                    <Texture ObjectRecordID="2697">
+                                        <SrcName href="/Effects/Textures/Spells/DevilTeleportHole.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/TeleportHole.dds"/>
+                            <Item href="#n:inline(Material)" id="item_22b85856-e7f2-43b2-9aa7-ebd21ad90b9b">
+                                <Material ObjectRecordID="11300">
+                                    <Texture ObjectRecordID="3597">
+                                        <SrcName href="/Effects/Textures/Spells/DevilTeleportHoleGlowNoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Characters/DevilTeleport_crack/DevilTeleportHoleGlowNoADD.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Item href="#n:inline(Material)" id="item_9fdc1e3b-ea0e-4e0a-884c-c47ee4dd3cff">
+                                <Material ObjectRecordID="11307">
+                                    <Texture ObjectRecordID="3596">
+                                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_ef71b695-1366-479d-b70f-f3f8b6f51af3">
+                                <Skeleton ObjectRecordID="733">
+                                    <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/CEE5F877-AF29-4BB5-8DD7-2F169080D82C.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_875d9612-2328-4687-a8cb-373a51976bf9">
+                                <Geometry ObjectRecordID="5551">
+                                    <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/1F0B7200-92F2-4A31-9353-54C521D93A66"</uid>
+                        <BasicSkelAnim ObjectRecordID="424">
+                            <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/3F819A3D-6935-4491-BFAC-656D84634508.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="321">
+                <Item href="#n:inline(ParticleInstance)" id="item_33787792-8468-4be7-be45-3535e8ca5f77">
+                    <ParticleInstance ObjectRecordID="396">
+                        <Particle href="#n:inline(Particle)" id="item_c3a1df0d-6564-494b-9233-0c5015431e0e">
+                            <Particle ObjectRecordID="157">
+                                <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/effects/AFA46359-F2AD-4A2E-9DB5-F76162ECF633"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="2657">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                            <Texture ObjectRecordID="2658">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                            <Texture ObjectRecordID="2659">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                            <Texture ObjectRecordID="2649">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                            <Texture ObjectRecordID="2650">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                            <Texture ObjectRecordID="2652">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                            <Texture ObjectRecordID="2653">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                            <Texture ObjectRecordID="2654">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                            <Texture ObjectRecordID="2655">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                            <Texture ObjectRecordID="2656">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                            <Texture ObjectRecordID="2651">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                            <Texture ObjectRecordID="2661">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                            <Texture ObjectRecordID="2662">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                            <Texture ObjectRecordID="2663">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                            <Texture ObjectRecordID="2664">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                            <Texture ObjectRecordID="2660">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Smoke03.dds"/>
+                            <Texture ObjectRecordID="3725">
+                                <SrcName href="/Effects/Textures/Arenas/Stone03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Arenas/Stone03.dds"/>
+                            <Texture ObjectRecordID="3726">
+                                <SrcName href="/Effects/Textures/Arenas/Stone04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Arenas/Stone04.dds"/>
+                            <Texture ObjectRecordID="3724">
+                                <SrcName href="/Effects/Textures/Arenas/Stone05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Arenas/Stone05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/_Various/Glow05.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_303ce265-a011-4753-bf68-4a0e15dd0a8f">
+                    <ModelInstance ObjectRecordID="60">
+                        <Model ObjectRecordID="6362">
+                            <Item href="#n:inline(Material)" id="item_e57c2e0e-7528-4aba-a85c-5181374369e3">
+                                <Material ObjectRecordID="11299">
+                                    <Texture ObjectRecordID="2697">
+                                        <SrcName href="/Effects/Textures/Spells/DevilTeleportHole.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/TeleportHole.dds"/>
+                            <Item href="#n:inline(Material)" id="item_22b85856-e7f2-43b2-9aa7-ebd21ad90b9b">
+                                <Material ObjectRecordID="11300">
+                                    <Texture ObjectRecordID="3597">
+                                        <SrcName href="/Effects/Textures/Spells/DevilTeleportHoleGlowNoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Characters/DevilTeleport_crack/DevilTeleportHoleGlowNoADD.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Material ObjectRecordID="11301">
+                                <Texture ObjectRecordID="2430">
+                                    <SrcName href="/Effects/Textures/Spells/EarthquakeCrack.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/auto-imported_______320/Effects/Spells/Earthquake/EarthquakeCrack.tga.dds"/>
+                            <Item href="#n:inline(Material)" id="item_9fdc1e3b-ea0e-4e0a-884c-c47ee4dd3cff">
+                                <Material ObjectRecordID="11307">
+                                    <Texture ObjectRecordID="3596">
+                                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_ef71b695-1366-479d-b70f-f3f8b6f51af3">
+                                <Skeleton ObjectRecordID="733">
+                                    <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/CEE5F877-AF29-4BB5-8DD7-2F169080D82C.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_875d9612-2328-4687-a8cb-373a51976bf9">
+                                <Geometry ObjectRecordID="5551">
+                                    <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/1F0B7200-92F2-4A31-9353-54C521D93A66"</uid>
+                        <BasicSkelAnim ObjectRecordID="424">
+                            <SrcName href="/Effects/Characters/Devil/TeleportStart.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/animations/3F819A3D-6935-4491-BFAC-656D84634508.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_72092089-5af8-4060-90fc-fb7826b56d19">
+            <Win3DObj ObjectRecordID="23">
+                <Model ObjectRecordID="5586">
+                    <Texture ObjectRecordID="1008090">
+                        <SrcName href="/texture/Creatures/Inferno/Devil_Glow.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/ArchDevil-Devil_Glow.(Texture).dds"/>
+                    <Texture ObjectRecordID="1952">
+                        <SrcName href="/texture/Creatures/Inferno/Devil.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/Textures/Creatures/Inferno/Devil/Devil.tga.dds"/>
+                        <SrcName href="/texture/Creatures/Inferno/Devil_axe.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil-Devil_axe.(Texture).dds"/>
+                        <SrcName href="/texture/Creatures/Inferno/Devil_axe.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil-Devil_axe.(Texture).dds"/>
+                    <Texture ObjectRecordID="1008095">
+                        <SrcName href="/texture/Creatures/Inferno/Devil_axeGlow.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Devil/_(Model)/Creatures/Inferno/Devil-Devil_axeGlow.(Texture).dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_0155edab-28bb-4155-a28c-d64a9b375872">
+                        <Skeleton ObjectRecordID="459">
+                            <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Skeletons/89A75107-174A-445D-B6AB-71C07648B114.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_3b4f41fa-0ef9-4bd6-8c67-7dae8b3456e7">
+                        <Geometry ObjectRecordID="4777">
+                            <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/Geometries/BD3DEEF3-1DD0-4C8A-9EEA-C644AB07E277"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_34c6426e-459a-4220-909b-88ca2bcd5127">
+                                <AIGeometry ObjectRecordID="146">
+                                    <SrcName href="/models/Creatures/Inferno/Devil.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Devil/bin/AIGeometries/605C8164-2915-4E08-BC8B-157D8BBA9C98"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

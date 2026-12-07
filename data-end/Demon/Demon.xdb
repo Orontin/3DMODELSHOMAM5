@@ -1,0 +1,363 @@
+<Creature ObjectRecordID="37">
+    <AdvMapMonsterShared ObjectRecordID="27">
+        <Model ObjectRecordID="5642">
+            <Material ObjectRecordID="1012037">
+                <Texture ObjectRecordID="1008812">
+                    <SrcName href="/texture/Creatures/Inferno/Demon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/_(Model)/Creatures/Inferno/Demon_LOD-Demon_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_14d1fcad-2db1-4134-aa86-dc44154d6ee1">
+                <Skeleton ObjectRecordID="465">
+                    <SrcName href="/models/Creatures/Inferno/Demon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/A61581A4-FCEF-42EA-A159-8523D84634AD.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_605b6817-1a0c-4736-8483-86726019b123">
+                <Geometry ObjectRecordID="4833">
+                    <SrcName href="/models/Creatures/Inferno/Demon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/C2AFA39D-85E0-473E-B1EC-ECA27929B659"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_6429afb4-3aec-41d0-95fd-53a98e8ca260">
+                        <AIGeometry ObjectRecordID="187">
+                            <SrcName href="/models/Creatures/Inferno/Demon_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/AIGeometries/36A33BF8-BFCA-49D8-BC50-C859941C8132"</uid>
+        <AnimSet ObjectRecordID="141">
+            <BasicSkelAnim ObjectRecordID="307">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/0CFDB647-6996-493C-BC50-C89BF09A25CE.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="101">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/FCE02676-254D-418B-8CCB-B1E469D71C18.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="308">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/70B922CA-1C06-44E9-A6A3-2E9D5FDAE009.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="102">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/FF4E91C7-CB0E-4A93-B31E-FAF23817FEC5.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="309">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/62B1CAFF-9174-4204-B65C-94A7789A909C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\Demon_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/58C9C5FF-B40C-4B0B-94CA-B44EE1129684.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="310">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/53697F25-9FDC-46D2-8F50-A5C812FA9DA5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="100">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/7DE210A4-C1D6-4C54-9742-DAEDEDD1A0ED.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="497">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/A125FD99-7F20-40FC-B202-8D55471FEC5F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.specability2.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000555">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonSpecEnd.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/80047145-A9FD-47F4-827D-1F7E14A9987B.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="531">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/974C07D3-1363-4DDE-B0DB-E8C06C75A806.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="99">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/9BE56263-5D2C-45E2-857F-B57E498442A0.wav"</uid>
+                <Effect ObjectRecordID="587">
+                    <ModelInstance ObjectRecordID="141">
+                        <Model ObjectRecordID="7481">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_2af30eee-926b-488d-b22e-d4f1605b0580">
+                                <Skeleton ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/D59681A1-1EB8-48F8-B151-92FC046B2BBF.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_911049c8-91b3-4024-9608-20e8bddf1294">
+                                <Geometry ObjectRecordID="6679">
+                                    <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/788FE544-5BC8-4CD7-8945-C979702FA54C"</uid>
+                        <BasicSkelAnim ObjectRecordID="869">
+                            <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/5615D5F3-EE52-43B8-AC5A-3F5EB6B5B375.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="716">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/14F041BD-5029-4F9C-80B8-38EC12F100F7.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="217">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonAttack02.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/8CE6BE0E-25E6-43BE-8861-E4752E6C1033.wav"</uid>
+                <Effect ObjectRecordID="592">
+                    <ModelInstance ObjectRecordID="144">
+                        <Model ObjectRecordID="7485">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_9494a12e-52f7-4db9-8bd1-32188c1798cf">
+                                <Skeleton ObjectRecordID="1453">
+                                    <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/FFBE5460-F8F3-4C67-9B97-AD42AF8A3C1E.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_eb066668-84d6-4fdc-ba29-7b98c39400ad">
+                                <Geometry ObjectRecordID="6683">
+                                    <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/C7E2E91D-D72A-4F36-B134-DA70CA56BAB1"</uid>
+                        <BasicSkelAnim ObjectRecordID="872">
+                            <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/73935909-09AE-42F3-B925-B01541CAF474.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="717">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/0B588B61-A9EB-4796-9EF0-09C1B1DF7FAC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="218">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonHappy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/125A9DE6-531D-4701-875F-22FF98B50022.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="718">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/8B62A38C-BDFF-4542-BF54-CD581AC0E9AC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.specability1.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000554">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonSpecStart.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/7F8F5F95-9959-45B7-B48F-7227001D80C1.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="719">
+                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/29E9954A-0EF9-4330-819A-FD8934B57C47.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="219">
+                    <SrcName>"Sounds\Creatures\Inferno\Demon\DemonStir.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/ED0DE4C3-A8B3-421B-B9D7-AD93F88C62D2.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Inferno/Demon.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Demon/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Text/Game/Creatures/Inferno/Demon.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001187">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Text/Game/Creatures/Inferno/Demon.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Text/Game/Creatures/Inferno/DemonAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Text/Game/Creatures/Inferno/DemonDescription.txt"/>
+        <Texture ObjectRecordID="2082">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t2_demon_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Interface/CombatArena/Faces/Inferno/ico_Demon.dds"/>
+        <Texture ObjectRecordID="1003277">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t2_demon_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Interface/CombatArena/Faces/Inferno/ico_Demon_32.dds"/>
+        <Texture ObjectRecordID="1003276">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t2_demon_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Interface/CombatArena/Faces/Inferno/ico_Demon_64.dds"/>
+        <Texture ObjectRecordID="1003275">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t2_demon_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Interface/CombatArena/Faces/Inferno/ico_Demon_128.dds"/>
+        <Character ObjectRecordID="108">
+            <Model ObjectRecordID="5641">
+                <Texture ObjectRecordID="1963">
+                    <SrcName href="/texture/Creatures/Inferno/Demon.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Creatures/Inferno/Demon/Demon.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_cfdce2cb-c3aa-421e-bd17-a566977fdc4c">
+                    <Skeleton ObjectRecordID="464">
+                        <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/AC095B4A-C6AF-420B-B7FA-745880FCBA7C.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_c57e002a-4b34-4a96-84ff-c79de60229e0">
+                    <Geometry ObjectRecordID="4832">
+                        <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/87F328A8-B79F-48F4-AB1B-ADD40263C049"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_ce7342e0-65ef-40f5-a1d3-9648db3ad5cf">
+                            <AIGeometry ObjectRecordID="186">
+                                <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/AIGeometries/C6F1F4C4-1AC3-44EF-9F38-18D8D01C322B"</uid>
+            <AnimSet ObjectRecordID="141">
+                <BasicSkelAnim ObjectRecordID="307">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/0CFDB647-6996-493C-BC50-C89BF09A25CE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="101">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/FCE02676-254D-418B-8CCB-B1E469D71C18.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="308">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/70B922CA-1C06-44E9-A6A3-2E9D5FDAE009.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="102">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/FF4E91C7-CB0E-4A93-B31E-FAF23817FEC5.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="309">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/62B1CAFF-9174-4204-B65C-94A7789A909C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\Demon_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/58C9C5FF-B40C-4B0B-94CA-B44EE1129684.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="310">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/53697F25-9FDC-46D2-8F50-A5C812FA9DA5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="100">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/7DE210A4-C1D6-4C54-9742-DAEDEDD1A0ED.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="497">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/A125FD99-7F20-40FC-B202-8D55471FEC5F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.specability2.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000555">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonSpecEnd.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/80047145-A9FD-47F4-827D-1F7E14A9987B.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="531">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/974C07D3-1363-4DDE-B0DB-E8C06C75A806.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="99">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/9BE56263-5D2C-45E2-857F-B57E498442A0.wav"</uid>
+                    <Effect ObjectRecordID="587">
+                        <ModelInstance ObjectRecordID="141">
+                            <Model ObjectRecordID="7481">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_2af30eee-926b-488d-b22e-d4f1605b0580">
+                                    <Skeleton ObjectRecordID="1450">
+                                        <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/D59681A1-1EB8-48F8-B151-92FC046B2BBF.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_911049c8-91b3-4024-9608-20e8bddf1294">
+                                    <Geometry ObjectRecordID="6679">
+                                        <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/788FE544-5BC8-4CD7-8945-C979702FA54C"</uid>
+                            <BasicSkelAnim ObjectRecordID="869">
+                                <SrcName href="/Effects/Characters/HornedDemon/AttackTrail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/5615D5F3-EE52-43B8-AC5A-3F5EB6B5B375.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="716">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/14F041BD-5029-4F9C-80B8-38EC12F100F7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="217">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonAttack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/8CE6BE0E-25E6-43BE-8861-E4752E6C1033.wav"</uid>
+                    <Effect ObjectRecordID="592">
+                        <ModelInstance ObjectRecordID="144">
+                            <Model ObjectRecordID="7485">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_9494a12e-52f7-4db9-8bd1-32188c1798cf">
+                                    <Skeleton ObjectRecordID="1453">
+                                        <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/FFBE5460-F8F3-4C67-9B97-AD42AF8A3C1E.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_eb066668-84d6-4fdc-ba29-7b98c39400ad">
+                                    <Geometry ObjectRecordID="6683">
+                                        <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/C7E2E91D-D72A-4F36-B134-DA70CA56BAB1"</uid>
+                            <BasicSkelAnim ObjectRecordID="872">
+                                <SrcName href="/Effects/Characters/HornedDemon/Attack01Trail.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/73935909-09AE-42F3-B925-B01541CAF474.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="717">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/0B588B61-A9EB-4796-9EF0-09C1B1DF7FAC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="218">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/125A9DE6-531D-4701-875F-22FF98B50022.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="718">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/8B62A38C-BDFF-4542-BF54-CD581AC0E9AC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.specability1.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000554">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonSpecStart.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/7F8F5F95-9959-45B7-B48F-7227001D80C1.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="719">
+                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/animations/29E9954A-0EF9-4330-819A-FD8934B57C47.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Demon/Clip/Demon.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="219">
+                        <SrcName>"Sounds\Creatures\Inferno\Demon\DemonStir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Sounds/ED0DE4C3-A8B3-421B-B9D7-AD93F88C62D2.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Inferno/Demon.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Demon/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_5d995db6-cbe7-494f-8513-167ceaecc610">
+            <Win3DObj ObjectRecordID="22">
+                <Model ObjectRecordID="5641">
+                    <Texture ObjectRecordID="1963">
+                        <SrcName href="/texture/Creatures/Inferno/Demon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demon/Textures/Creatures/Inferno/Demon/Demon.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_cfdce2cb-c3aa-421e-bd17-a566977fdc4c">
+                        <Skeleton ObjectRecordID="464">
+                            <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Skeletons/AC095B4A-C6AF-420B-B7FA-745880FCBA7C.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_c57e002a-4b34-4a96-84ff-c79de60229e0">
+                        <Geometry ObjectRecordID="4832">
+                            <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/Geometries/87F328A8-B79F-48F4-AB1B-ADD40263C049"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_ce7342e0-65ef-40f5-a1d3-9648db3ad5cf">
+                                <AIGeometry ObjectRecordID="186">
+                                    <SrcName href="/models/Creatures/Inferno/Demon.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demon/bin/AIGeometries/C6F1F4C4-1AC3-44EF-9F38-18D8D01C322B"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

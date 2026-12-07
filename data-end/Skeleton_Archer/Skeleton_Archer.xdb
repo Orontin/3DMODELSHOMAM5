@@ -1,0 +1,875 @@
+<Creature ObjectRecordID="65">
+    <AdvMapMonsterShared ObjectRecordID="48">
+        <Model ObjectRecordID="3938">
+            <Material ObjectRecordID="1012070">
+                <Texture ObjectRecordID="1008835">
+                    <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/_(Model)/Creatures/Necropolis/SkeletonArcher_LOD-SkeletonArcher_LOD.(Texture).dds"/>
+            <Skeleton ObjectRecordID="275">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Skeletons/9DBE3ABD-F77D-4658-9B49-5652D4B94824.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_4199b87c-ef82-4a41-8f36-f486e66cd960">
+                <Geometry ObjectRecordID="3378">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/4388E46A-AEFC-46CB-A4EC-C1FADD18CB51"</uid>
+                    <AIGeometry ObjectRecordID="114">
+                        <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/AIGeometries/8BC81C0D-D658-45AC-A169-A64B27A43D9E"</uid>
+        <AnimSet ObjectRecordID="77">
+            <BasicSkelAnim ObjectRecordID="562">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/4892D926-EFCE-4626-B2EA-5244EC77D09E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000767">
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherCloseAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/1D11D05B-C482-4579-8262-7462D308D655.wav"</uid>
+                <Effect ObjectRecordID="535">
+                    <Item href="#n:inline(ParticleInstance)" id="item_56c33290-5bcb-44f0-8b44-fb23925b5c7f">
+                        <ParticleInstance ObjectRecordID="721">
+                            <Particle href="#n:inline(Particle)" id="item_0d4bb241-8bc5-44cb-b555-2514b31c2f9f">
+                                <Particle ObjectRecordID="371">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/1CAB9904-6A4A-42F7-833E-60154042BB30"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <ParticleInstance ObjectRecordID="718">
+                        <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                            <Particle ObjectRecordID="369">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000558">
+                        <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                            <Particle ObjectRecordID="1000467">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ModelInstance ObjectRecordID="1000300">
+                        <Model ObjectRecordID="1002806">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001036">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/AttackTrail/SceletonArcherAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Skeletons/D2C55157-F6C9-453D-BC9F-56CBEC1A1DBD.gr2"</uid>
+                            <Geometry ObjectRecordID="1003265">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/AttackTrail/SceletonArcherAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/994C628B-9419-4297-97D2-C71572FE6D50"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001050">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/AttackTrail/SceletonArcherAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/09C3EF25-A8EA-440B-A5D3-2E066134E0D6.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="564">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/C199C1FE-D0BD-4742-A3F3-8A73D3E4E04F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000768">
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/11F7C96F-5AB6-4F49-912B-DB7B6D03E7B5.wav"</uid>
+                <Effect ObjectRecordID="537">
+                    <Item href="#n:inline(ParticleInstance)" id="item_4d2a370f-1761-4a34-9939-69a538e9500a">
+                        <ParticleInstance ObjectRecordID="723">
+                            <Particle href="#n:inline(Particle)" id="item_bd7ea17f-c79c-4583-9c2c-6b8f977d2376">
+                                <Particle ObjectRecordID="373">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/32601D4C-E72B-4556-B5F3-109D988CB303"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <ParticleInstance ObjectRecordID="718">
+                        <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                            <Particle ObjectRecordID="369">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000558">
+                        <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                            <Particle ObjectRecordID="1000467">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="565">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/51214FF9-A0B7-4494-80C4-1E679976CDFE.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkeletonArcher_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/809BF01F-9C2B-45A0-9535-3001C543B0FD.wav"</uid>
+                <Effect ObjectRecordID="538">
+                    <Item href="#n:inline(ParticleInstance)" id="item_7dcdb558-81c4-4033-aa6b-644ca112f42b">
+                        <ParticleInstance ObjectRecordID="724">
+                            <Particle href="#n:inline(Particle)" id="item_1b0e8dc1-0e40-4da7-b3c8-a23fbbd3d280">
+                                <Particle ObjectRecordID="374">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/E2B59315-3EC2-4898-9BE2-CA2411F1B92D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000558">
+                        <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                            <Particle ObjectRecordID="1000467">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="566">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/AA9178E8-0A57-45DB-9DC7-5C2C4E07EF19.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000769">
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/C32E0D3F-F6DA-4CD5-B011-401416A01580.wav"</uid>
+                <Effect ObjectRecordID="539">
+                    <ParticleInstance ObjectRecordID="717">
+                        <Particle href="#n:inline(Particle)" id="item_0905c269-0bcb-4f53-8627-fa8d87f991de">
+                            <Particle ObjectRecordID="368">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/move.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9FF8175A-6B22-4C85-B9F3-A9006D7FF511"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="718">
+                        <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                            <Particle ObjectRecordID="369">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000558">
+                        <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                            <Particle ObjectRecordID="1000467">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="567">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/F1962CC4-FA69-47AB-B923-CC317F965CE1.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.rangeattack.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000766">
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/C151574D-FFDE-4DC6-94E1-9BC579ED39C6.wav"</uid>
+                <Effect ObjectRecordID="540">
+                    <Item href="#n:inline(ParticleInstance)" id="item_8ec1a6ae-78c1-41df-a504-920e793e9661">
+                        <ParticleInstance ObjectRecordID="727">
+                            <Particle href="#n:inline(Particle)" id="item_a20e2e5c-11d3-427d-8587-b5698c4f5092">
+                                <Particle ObjectRecordID="377">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/rangeattack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/AF4EB0FA-9D49-442D-89BB-783EF6BCDAC8"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <ParticleInstance ObjectRecordID="718">
+                        <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                            <Particle ObjectRecordID="369">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000558">
+                        <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                            <Particle ObjectRecordID="1000467">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000831">
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/23004CD0-6F8E-4413-AD22-2CC7F3E94690.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000568">
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherHappy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/5A903082-E3E7-443B-81BE-1ABA1FB01EF4.wav"</uid>
+                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/A1D6B140-BFAF-4249-8600-4405024103CB.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000567">
+                    <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherIdle01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/764FB492-8CEE-4DD6-8187-35D777B13B05.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Text/Game/Creatures/Necropolis/Skeleton_Archer.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001214">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Text/Game/Creatures/Necropolis/Skeleton_Archer.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Text/Game/Creatures/Necropolis/Skeleton_Archer_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Text/Game/Creatures/Necropolis/Skeleton_archer_desc.txt"/>
+        <Texture ObjectRecordID="4230">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/skeletonarcher_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Interface/CombatArena/Faces/Necropolis/ico_SceletonArcher.dds"/>
+        <Texture ObjectRecordID="1003328">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/skeletonarcher_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Interface/CombatArena/Faces/Necropolis/ico_SceletonArcher_32.dds"/>
+        <Texture ObjectRecordID="1003327">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/skeletonarcher_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Interface/CombatArena/Faces/Necropolis/ico_SceletonArcher_64.dds"/>
+        <Texture ObjectRecordID="1003326">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/skeletonarcher128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Interface/CombatArena/Faces/Necropolis/ico_SceletonArcher_128.dds"/>
+        <Character ObjectRecordID="76">
+            <Model ObjectRecordID="3937">
+                <Item href="#n:inline(Material)" id="item_2bcf2709-e86a-492a-b0f5-281e4487bfb9">
+                    <Material ObjectRecordID="5635">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Skeleton ObjectRecordID="275">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Skeletons/9DBE3ABD-F77D-4658-9B49-5652D4B94824.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_7196fbbd-c7f0-4c1d-a404-3ccba07a8660">
+                    <Geometry ObjectRecordID="3377">
+                        <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/6BE772B1-DA8F-468E-80F6-200B0B42855D"</uid>
+                        <AIGeometry ObjectRecordID="114">
+                            <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/AIGeometries/8BC81C0D-D658-45AC-A169-A64B27A43D9E"</uid>
+            <AnimSet ObjectRecordID="77">
+                <BasicSkelAnim ObjectRecordID="562">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/4892D926-EFCE-4626-B2EA-5244EC77D09E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000767">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherCloseAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/1D11D05B-C482-4579-8262-7462D308D655.wav"</uid>
+                    <Effect ObjectRecordID="535">
+                        <Item href="#n:inline(ParticleInstance)" id="item_56c33290-5bcb-44f0-8b44-fb23925b5c7f">
+                            <ParticleInstance ObjectRecordID="721">
+                                <Particle href="#n:inline(Particle)" id="item_0d4bb241-8bc5-44cb-b555-2514b31c2f9f">
+                                    <Particle ObjectRecordID="371">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/1CAB9904-6A4A-42F7-833E-60154042BB30"</uid>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <ParticleInstance ObjectRecordID="718">
+                            <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                                <Particle ObjectRecordID="369">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000558">
+                            <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                                <Particle ObjectRecordID="1000467">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000300">
+                            <Model ObjectRecordID="1002806">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001036">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/AttackTrail/SceletonArcherAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Skeletons/D2C55157-F6C9-453D-BC9F-56CBEC1A1DBD.gr2"</uid>
+                                <Geometry ObjectRecordID="1003265">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/AttackTrail/SceletonArcherAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/994C628B-9419-4297-97D2-C71572FE6D50"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001050">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/AttackTrail/SceletonArcherAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/09C3EF25-A8EA-440B-A5D3-2E066134E0D6.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="564">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/C199C1FE-D0BD-4742-A3F3-8A73D3E4E04F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000768">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/11F7C96F-5AB6-4F49-912B-DB7B6D03E7B5.wav"</uid>
+                    <Effect ObjectRecordID="537">
+                        <Item href="#n:inline(ParticleInstance)" id="item_4d2a370f-1761-4a34-9939-69a538e9500a">
+                            <ParticleInstance ObjectRecordID="723">
+                                <Particle href="#n:inline(Particle)" id="item_bd7ea17f-c79c-4583-9c2c-6b8f977d2376">
+                                    <Particle ObjectRecordID="373">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/32601D4C-E72B-4556-B5F3-109D988CB303"</uid>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <ParticleInstance ObjectRecordID="718">
+                            <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                                <Particle ObjectRecordID="369">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000558">
+                            <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                                <Particle ObjectRecordID="1000467">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="565">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/51214FF9-A0B7-4494-80C4-1E679976CDFE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkeletonArcher_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/809BF01F-9C2B-45A0-9535-3001C543B0FD.wav"</uid>
+                    <Effect ObjectRecordID="538">
+                        <Item href="#n:inline(ParticleInstance)" id="item_7dcdb558-81c4-4033-aa6b-644ca112f42b">
+                            <ParticleInstance ObjectRecordID="724">
+                                <Particle href="#n:inline(Particle)" id="item_1b0e8dc1-0e40-4da7-b3c8-a23fbbd3d280">
+                                    <Particle ObjectRecordID="374">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/E2B59315-3EC2-4898-9BE2-CA2411F1B92D"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000558">
+                            <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                                <Particle ObjectRecordID="1000467">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="566">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/AA9178E8-0A57-45DB-9DC7-5C2C4E07EF19.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000769">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/C32E0D3F-F6DA-4CD5-B011-401416A01580.wav"</uid>
+                    <Effect ObjectRecordID="539">
+                        <ParticleInstance ObjectRecordID="717">
+                            <Particle href="#n:inline(Particle)" id="item_0905c269-0bcb-4f53-8627-fa8d87f991de">
+                                <Particle ObjectRecordID="368">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/move.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9FF8175A-6B22-4C85-B9F3-A9006D7FF511"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="718">
+                            <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                                <Particle ObjectRecordID="369">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000558">
+                            <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                                <Particle ObjectRecordID="1000467">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="567">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/F1962CC4-FA69-47AB-B923-CC317F965CE1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.rangeattack.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000766">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/C151574D-FFDE-4DC6-94E1-9BC579ED39C6.wav"</uid>
+                    <Effect ObjectRecordID="540">
+                        <Item href="#n:inline(ParticleInstance)" id="item_8ec1a6ae-78c1-41df-a504-920e793e9661">
+                            <ParticleInstance ObjectRecordID="727">
+                                <Particle href="#n:inline(Particle)" id="item_a20e2e5c-11d3-427d-8587-b5698c4f5092">
+                                    <Particle ObjectRecordID="377">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/rangeattack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/AF4EB0FA-9D49-442D-89BB-783EF6BCDAC8"</uid>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <ParticleInstance ObjectRecordID="718">
+                            <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                                <Particle ObjectRecordID="369">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000558">
+                            <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                                <Particle ObjectRecordID="1000467">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000831">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/23004CD0-6F8E-4413-AD22-2CC7F3E94690.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000568">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/5A903082-E3E7-443B-81BE-1ABA1FB01EF4.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/A1D6B140-BFAF-4249-8600-4405024103CB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000567">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherIdle01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/764FB492-8CEE-4DD6-8187-35D777B13B05.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/"/>
+            <AnimSet ObjectRecordID="76">
+                <BasicSkelAnim ObjectRecordID="565">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/51214FF9-A0B7-4494-80C4-1E679976CDFE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip/SkeletonArcher.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkeletonArcher_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/809BF01F-9C2B-45A0-9535-3001C543B0FD.wav"</uid>
+                    <Effect ObjectRecordID="538">
+                        <Item href="#n:inline(ParticleInstance)" id="item_7dcdb558-81c4-4033-aa6b-644ca112f42b">
+                            <ParticleInstance ObjectRecordID="724">
+                                <Particle href="#n:inline(Particle)" id="item_1b0e8dc1-0e40-4da7-b3c8-a23fbbd3d280">
+                                    <Particle ObjectRecordID="374">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/E2B59315-3EC2-4898-9BE2-CA2411F1B92D"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000558">
+                            <Particle href="#n:inline(Particle)" id="item_1613d405-96fa-4a9b-8f2b-07a3ad73e548">
+                                <Particle ObjectRecordID="1000467">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/9A0276AB-09A5-4ED4-970B-459683A24FD4"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/SkeletonArcher/Clip_adventure/"/>
+        <Character ObjectRecordID="181">
+            <Model ObjectRecordID="7277">
+                <Item href="#n:inline(Material)" id="item_ed5372ec-302e-4a0e-879f-c3803f5e11c9">
+                    <Material ObjectRecordID="16244">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_89d2c9c8-43d3-4739-adea-7e79fa256829">
+                    <Material ObjectRecordID="16245">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_7ef15a75-f688-4c59-b8a1-94910f175c8d">
+                    <Material ObjectRecordID="16246">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_4b6ad405-4822-4d11-8150-7cdb31cf0e4b">
+                    <Material ObjectRecordID="16247">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_930b6bea-49d5-4510-b7ca-590f93c511ac">
+                    <Material ObjectRecordID="16248">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_9032cb7d-a95f-420b-bed9-a5352f09651b">
+                    <Material ObjectRecordID="16249">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_4c671d2f-af4f-4b46-b57b-28e13e525096">
+                    <Material ObjectRecordID="16250">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_f99408f6-b3ce-468a-881e-f9acd592431e">
+                    <Material ObjectRecordID="16251">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_4fe3f75f-aa9b-41ff-9eab-be525a1e4a4f">
+                    <Material ObjectRecordID="16252">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_c2e3d78b-a042-4e0c-bdfa-3c1d8891f387">
+                    <Material ObjectRecordID="16253">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_e43cb12d-e3f8-4d82-8581-3ff25f921522">
+                    <Material ObjectRecordID="16254">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_0dfe2177-b09e-45a5-aba1-7ae8176523de">
+                    <Material ObjectRecordID="16255">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_87d9c341-3c41-4df0-8b01-282fec3e4e1d">
+                    <Material ObjectRecordID="16256">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_e98bdfab-a637-43e1-b193-999e94e48f9f">
+                    <Material ObjectRecordID="16257">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_6daac053-e933-44e1-95c2-5bd2d190a374">
+                    <Material ObjectRecordID="16258">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_5a42ab9e-18be-4faa-93af-5ddb90063272">
+                    <Material ObjectRecordID="16259">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_e5424ef4-cb0b-421d-93a7-6e36dc1e3011">
+                    <Material ObjectRecordID="16260">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_a7dc3c3b-4db9-4f66-b476-38b3a39ffd78">
+                    <Material ObjectRecordID="16261">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_c102da20-83dc-43d3-8b59-6e7871d9ec08">
+                    <Material ObjectRecordID="16262">
+                        <Texture ObjectRecordID="1618">
+                            <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_4338154e-720a-4fc6-94d3-c9ae2c2938de">
+                    <Skeleton ObjectRecordID="1309">
+                        <SrcName href="/models/Creatures/Necropolis/SkeletonArcher_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Skeletons/7634845F-A120-4C68-833F-AB1FC4361E15.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ffdd8982-d00b-4763-a465-92358674e8ec">
+                    <Geometry ObjectRecordID="6478">
+                        <SrcName href="/models/Creatures/Necropolis/SkeletonArcher_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/41FD6EDA-31CA-401C-8AED-22FB8593C899"</uid>
+            <AnimSet ObjectRecordID="268">
+                <BasicSkelAnim ObjectRecordID="812">
+                    <SrcName href="/models/Creatures/Necropolis/SkeletonArcher_Death.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/animations/8FE4A379-8E06-4AAE-A55F-89F94FFE2CE3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/SkeletonArcher/Clip_death/SkeletonArcher.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="236">
+                        <SrcName>"Sounds\Creatures\Necropolis\SkeletonArcher\SkelArcherDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Sounds/B28B8F1C-9915-4586-B636-E5D65D2C95B5.wav"</uid>
+                    <Effect ObjectRecordID="536">
+                        <Item href="#n:inline(ParticleInstance)" id="item_46356ce9-05eb-40ae-9bf3-4ade1321624d">
+                            <ParticleInstance ObjectRecordID="722">
+                                <Particle href="#n:inline(Particle)" id="item_19960d1c-1080-459b-8853-f230efccc6d8">
+                                    <Particle ObjectRecordID="372">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Archer/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/DF6CD81D-ED75-4AF8-A05A-3AE6FFF7DFF3"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="718">
+                            <Particle href="#n:inline(Particle)" id="item_a4bef53b-122a-4deb-be49-0980f4714b91">
+                                <Particle ObjectRecordID="369">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Skeleton_Warrior/idle.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/A88BEF6C-07EA-4D53-8ED2-AE806790A9AE"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Glow05.dds"/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/SkeletonArcher_Death.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/SkeletonArcher/Clip_death/"/>
+        <Shot ObjectRecordID="5">
+            <Model ObjectRecordID="2790">
+                <Item href="#n:inline(Material)" id="item_218ffbd3-cfcf-4d69-925b-50f303c78fb3">
+                    <Material ObjectRecordID="8814">
+                        <Texture ObjectRecordID="378">
+                            <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                <Geometry href="#n:inline(Geometry)" id="item_fe3f90f3-d62c-4a36-b60f-e8f1db5545c7">
+                    <Geometry ObjectRecordID="2246">
+                        <SrcName href="/models/Creatures/Prodgy/Archer_arrow.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/EDE50A09-C8A5-4707-9638-27D25F966614"</uid>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_08cdb3f2-40aa-4342-8ca1-6ac216b37afc">
+            <Win3DObj ObjectRecordID="37">
+                <Model ObjectRecordID="3937">
+                    <Item href="#n:inline(Material)" id="item_2bcf2709-e86a-492a-b0f5-281e4487bfb9">
+                        <Material ObjectRecordID="5635">
+                            <Texture ObjectRecordID="1618">
+                                <SrcName href="/texture/Creatures/Necropolis/SkeletonArcher.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/Textures/Creatures/Necropolis/SkeletonArcher/SkeletonArcher.tga.dds"/>
+                    <Skeleton ObjectRecordID="275">
+                        <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Skeletons/9DBE3ABD-F77D-4658-9B49-5652D4B94824.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_7196fbbd-c7f0-4c1d-a404-3ccba07a8660">
+                        <Geometry ObjectRecordID="3377">
+                            <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/Geometries/6BE772B1-DA8F-468E-80F6-200B0B42855D"</uid>
+                            <AIGeometry ObjectRecordID="114">
+                                <SrcName href="/models/Creatures/Necropolis/SkeletonArcher.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Skeleton_Archer/bin/AIGeometries/8BC81C0D-D658-45AC-A169-A64B27A43D9E"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

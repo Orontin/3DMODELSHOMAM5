@@ -1,0 +1,2343 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="68">
+    <AttackSkill>6</AttackSkill>
+    <DefenceSkill>6</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>6</MinDamage>
+    <MaxDamage>8</MaxDamage>
+    <Speed>6</Speed>
+    <Initiative>11</Initiative>
+    <Flying>false</Flying>
+    <Health>30</Health>
+    <KnownSpells/>
+    <SpellPoints/>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>38</Exp>
+    <Power>518</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>4</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_VAMPIRE_LORD</PairCreature>
+    <CreatureTown>TOWN_NECROMANCY</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_AIR</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>5</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>250</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="45">
+        <Model ObjectRecordID="7136">
+            <Materials>
+                <Material ObjectRecordID="1012072">
+                    <Texture ObjectRecordID="1008837">
+                        <SrcName href="/texture/Creatures/Necropolis/Vampire_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire_LOD-Vampire_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-182181342</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1012072">
+                    <Texture ObjectRecordID="1008837">
+                        <SrcName href="/texture/Creatures/Necropolis/Vampire_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire_LOD-Vampire_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-182181342</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1012073">
+                    <Texture ObjectRecordID="1008838">
+                        <SrcName href="/texture/Creatures/Necropolis/Vampire_add_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire_LOD-Vampire_add_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>128</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-451800300</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_22a84e44-1444-4a03-9ed7-69169787835b">
+                <Skeleton ObjectRecordID="1282">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/B8112061-10AA-43DE-A679-EDEAEBD36E1D.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_ab690975-7625-40f8-9995-876ed2700bae">
+                <Geometry ObjectRecordID="6338">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/C9AC6254-19AC-48E2-B812-1D040852C6DD"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>2.51304</x>
+                        <y>0.931013</y>
+                        <z>2.20156</z>
+                    </Size>
+                    <Center>
+                        <x>2.38419e-007</x>
+                        <y>0.204298</y>
+                        <z>1.04516</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0.0446771</x>
+                        <y>-0.0425816</y>
+                        <z>1.96284</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_98b42590-042e-49c3-a320-c7172c2e4563">
+                        <AIGeometry ObjectRecordID="340">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint>AI</RootJoint>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>-0.0415994</y>
+                                <z>1.00474</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.554772</x>
+                                <y>0.218742</y>
+                                <z>0.998299</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/AIGeometries/C69779F5-0607-4583-8DB1-8C790C04E86F"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>2</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                        <Item>2</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>SwordShape</Item>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="256">
+            <animations>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="784">
+                        <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/92AB5932-943F-47E3-B97A-ACC5FC6E44E3.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip_adventure/Vampire.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Vampire/Clip_adventure/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_VAMPIRE</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001207">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire_desc.txt"/>
+        <Texture ObjectRecordID="1002962">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1676011236</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003334">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1692788195</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003333">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1676011236</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003332">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1676011236</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="174">
+            <Model ObjectRecordID="7135">
+                <Materials>
+                    <Material ObjectRecordID="1007273">
+                        <Texture ObjectRecordID="3863">
+                            <SrcName href="/texture/Creatures/Necropolis/vampire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire/vampire.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>2368034</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                    <Material ObjectRecordID="1007273">
+                        <Texture ObjectRecordID="3863">
+                            <SrcName href="/texture/Creatures/Necropolis/vampire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire/vampire.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>2368034</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                    <Material ObjectRecordID="1007274">
+                        <Texture ObjectRecordID="3864">
+                            <SrcName href="/texture/Creatures/Necropolis/vampire_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire_LOD/vampire_add.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>256</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>1184532</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                    <Material ObjectRecordID="1007275">
+                        <Texture ObjectRecordID="1007901">
+                            <SrcName href="/texture/Creatures/Necropolis/Vampire_mouth.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire-Vampire_mouth.(Texture).dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>WRAP_X</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>64</Width>
+                            <Height>64</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>3152147</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>false</CastShadow>
+                        <ReceiveShadow>false</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_6fe2807e-edc6-4369-8155-cd8a617da454">
+                    <Skeleton ObjectRecordID="1281">
+                        <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/993A7C02-AC8D-4AB1-9386-69B508AC9BC4.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_004b7936-5a37-46a2-b796-b677d6f0296f">
+                    <Geometry ObjectRecordID="6337">
+                        <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/A7671A3C-E1A3-4A4D-B386-A07E7698BE00"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>2.51304</x>
+                            <y>0.931015</y>
+                            <z>2.20156</z>
+                        </Size>
+                        <Center>
+                            <x>3.57628e-007</x>
+                            <y>0.204299</y>
+                            <z>1.04516</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>0.0482945</x>
+                            <y>-0.00366492</y>
+                            <z>1.90751</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_fe071c67-029a-4662-b626-b18b400fbb54">
+                            <AIGeometry ObjectRecordID="339">
+                                <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>0.0434456</y>
+                                    <z>0.971465</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.535564</x>
+                                    <y>0.382976</y>
+                                    <z>0.971465</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/AIGeometries/26B068AC-1DE1-4D96-AC96-396EF5B9D136"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>2</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                            <Item>3</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>SwordShape</Item>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="255">
+                <animations>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="779">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/F51E4B61-C648-4EA5-A7AC-0CF369697D8F.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000144">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_attack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/10E495ED-1308-4CA2-8872-07486B009E14.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="780">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/7D0C487B-2E24-45FE-8458-3DBED9A71AA9.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000146">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/D9385F39-D53A-42BC-AAF5-4969A83C783D.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="781">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/0F76D34E-0A08-4CE5-9E81-43D82E2A8D18.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000147">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_Idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/DE6F9A64-D42C-40D2-A8DB-97A293DE3771.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="881">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/D8E23D06-725A-45B8-A7F9-F0A85ECD7754.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>6.2402</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000776">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/01CA59FC-9276-46A2-A502-968B94A5C87C.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000032">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/845E0FF6-9DD9-4D99-8021-A54C27BC3720.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000145">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/30CD9F92-BFED-4DCA-BBB2-8A6A49B59063.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000041">
+                                <Instances>
+                                    <ParticleInstance ObjectRecordID="1000046">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_983a0ce1-027f-4d2f-b4ad-603052657ce4">
+                                            <Particle ObjectRecordID="1000056">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_FX.mb"/>
+                                                <ExportPrefix>Ash</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>80d4e33da8db433fc8a4f23ed2c61440ef1c9f3f5c7dc23f805b9f3f</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/89017322-96B3-4042-9E39-66CD40F5B5B1"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>5.3</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1001048">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1160128038</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001049">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1109599011</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001050">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1059267363</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001040">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.03.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire03.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>941695265</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001041">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>807280158</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001043">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>571741204</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001044">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.06.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire06.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>504500754</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001045">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.07.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire07.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>571675411</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001046">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>470946322</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001047">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.09.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire09.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>269159179</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001042">
+                                                <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>134546693</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                    <ParticleInstance ObjectRecordID="1000045">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_7d806023-eba0-4471-a27f-996c93a878c6">
+                                            <Particle ObjectRecordID="1000055">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_FX.mb"/>
+                                                <ExportPrefix>Fire</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>40805c3c04e9833d57eb133f3fcc983f297e273ffe58173f84fb4d3f</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/DB769DE9-4A37-4DA1-8F11-A45238FDB32D"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>5.3</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="587">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="588">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="589">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="590">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="591">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="592">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="593">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="594">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="595">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="596">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="597">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models>
+                                    <Item href="#n:inline(ModelInstance)" id="item_b77322ad-0d19-46bc-b4fd-60f17cdf9459">
+                                        <ModelInstance ObjectRecordID="1000007">
+                                            <Model ObjectRecordID="1000747">
+                                                <Materials>
+                                                    <Item href="#n:inline(Material)" id="item_51771f57-7c6d-4fc3-ba65-5864b7a13697">
+                                                        <Material ObjectRecordID="1000910">
+                                                            <Texture ObjectRecordID="3863">
+                                                                <SrcName href="/texture/Creatures/Necropolis/vampire.tga"/>
+                                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire/vampire.tga.dds"/>
+                                                                <Type>REGULAR</Type>
+                                                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                                <AddrType>CLAMP</AddrType>
+                                                                <Format>TF_DXT3</Format>
+                                                                <Width>512</Width>
+                                                                <Height>512</Height>
+                                                                <MappingSize>0</MappingSize>
+                                                                <NMips>0</NMips>
+                                                                <Gain>0</Gain>
+                                                                <AverageColor>2368034</AverageColor>
+                                                                <InstantLoad>false</InstantLoad>
+                                                                <IsDXT>true</IsDXT>
+                                                                <FlipY>false</FlipY>
+                                                                <StandardExport>true</StandardExport>
+                                                                <UseS3TC>false</UseS3TC>
+                                                            </Texture>
+                                                            <Bump/>
+                                                            <SpecFactor>0</SpecFactor>
+                                                            <SpecColor>
+                                                                <x>0</x>
+                                                                <y>0</y>
+                                                                <z>0</z>
+                                                            </SpecColor>
+                                                            <Gloss/>
+                                                            <MetalMirror>0</MetalMirror>
+                                                            <DielMirror>0</DielMirror>
+                                                            <Mirror/>
+                                                            <CastShadow>true</CastShadow>
+                                                            <ReceiveShadow>true</ReceiveShadow>
+                                                            <Priority>0</Priority>
+                                                            <TranslucentColor>
+                                                                <x>0</x>
+                                                                <y>0</y>
+                                                                <z>0</z>
+                                                            </TranslucentColor>
+                                                            <FloatParam>0</FloatParam>
+                                                            <DetailTexture/>
+                                                            <DetailScale>5</DetailScale>
+                                                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                            <LightingMode>L_NORMAL</LightingMode>
+                                                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                            <Is2Sided>false</Is2Sided>
+                                                            <Effect>M_GENERIC</Effect>
+                                                            <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                            <AffectedByFog>true</AffectedByFog>
+                                                            <AddPlaced>false</AddPlaced>
+                                                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                        </Material>
+                                                    </Item>
+                                                    <Item href="#n:inline(Material)" id="item_406ca9dc-b322-435a-8251-578600536ce4">
+                                                        <Material ObjectRecordID="1000911">
+                                                            <Texture ObjectRecordID="3864">
+                                                                <SrcName href="/texture/Creatures/Necropolis/vampire_add.tga"/>
+                                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire_LOD/vampire_add.tga.dds"/>
+                                                                <Type>REGULAR</Type>
+                                                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                                <AddrType>CLAMP</AddrType>
+                                                                <Format>TF_DXT3</Format>
+                                                                <Width>256</Width>
+                                                                <Height>512</Height>
+                                                                <MappingSize>0</MappingSize>
+                                                                <NMips>0</NMips>
+                                                                <Gain>0</Gain>
+                                                                <AverageColor>1184532</AverageColor>
+                                                                <InstantLoad>false</InstantLoad>
+                                                                <IsDXT>true</IsDXT>
+                                                                <FlipY>false</FlipY>
+                                                                <StandardExport>true</StandardExport>
+                                                                <UseS3TC>false</UseS3TC>
+                                                            </Texture>
+                                                            <Bump/>
+                                                            <SpecFactor>0</SpecFactor>
+                                                            <SpecColor>
+                                                                <x>0</x>
+                                                                <y>0</y>
+                                                                <z>0</z>
+                                                            </SpecColor>
+                                                            <Gloss/>
+                                                            <MetalMirror>0</MetalMirror>
+                                                            <DielMirror>0</DielMirror>
+                                                            <Mirror/>
+                                                            <CastShadow>true</CastShadow>
+                                                            <ReceiveShadow>true</ReceiveShadow>
+                                                            <Priority>0</Priority>
+                                                            <TranslucentColor>
+                                                                <x>0</x>
+                                                                <y>0</y>
+                                                                <z>0</z>
+                                                            </TranslucentColor>
+                                                            <FloatParam>0</FloatParam>
+                                                            <DetailTexture/>
+                                                            <DetailScale>5</DetailScale>
+                                                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                            <LightingMode>L_NORMAL</LightingMode>
+                                                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                            <Is2Sided>false</Is2Sided>
+                                                            <Effect>M_GENERIC</Effect>
+                                                            <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                            <AffectedByFog>true</AffectedByFog>
+                                                            <AddPlaced>false</AddPlaced>
+                                                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                        </Material>
+                                                    </Item>
+                                                    <Material ObjectRecordID="1007275">
+                                                        <Texture ObjectRecordID="1007901">
+                                                            <SrcName href="/texture/Creatures/Necropolis/Vampire_mouth.tga"/>
+                                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire-Vampire_mouth.(Texture).dds"/>
+                                                            <Type>REGULAR</Type>
+                                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                            <AddrType>WRAP_X</AddrType>
+                                                            <Format>TF_DXT3</Format>
+                                                            <Width>64</Width>
+                                                            <Height>64</Height>
+                                                            <MappingSize>0</MappingSize>
+                                                            <NMips>0</NMips>
+                                                            <Gain>0</Gain>
+                                                            <AverageColor>3152147</AverageColor>
+                                                            <InstantLoad>false</InstantLoad>
+                                                            <IsDXT>true</IsDXT>
+                                                            <FlipY>false</FlipY>
+                                                            <StandardExport>true</StandardExport>
+                                                            <UseS3TC>false</UseS3TC>
+                                                        </Texture>
+                                                        <Bump/>
+                                                        <SpecFactor>0</SpecFactor>
+                                                        <SpecColor>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                        </SpecColor>
+                                                        <Gloss/>
+                                                        <MetalMirror>0</MetalMirror>
+                                                        <DielMirror>0</DielMirror>
+                                                        <Mirror/>
+                                                        <CastShadow>false</CastShadow>
+                                                        <ReceiveShadow>false</ReceiveShadow>
+                                                        <Priority>0</Priority>
+                                                        <TranslucentColor>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                        </TranslucentColor>
+                                                        <FloatParam>0</FloatParam>
+                                                        <DetailTexture/>
+                                                        <DetailScale>5</DetailScale>
+                                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                        <LightingMode>L_NORMAL</LightingMode>
+                                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                        <Is2Sided>false</Is2Sided>
+                                                        <Effect>M_GENERIC</Effect>
+                                                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                                        <AffectedByFog>true</AffectedByFog>
+                                                        <AddPlaced>false</AddPlaced>
+                                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                    </Material>
+                                                    <Item/>
+                                                </Materials>
+                                                <Skeleton ObjectRecordID="1000118">
+                                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_anim.mb"/>
+                                                    <RootJoint>Global</RootJoint>
+                                                    <MSRFormat>true</MSRFormat>
+                                                    <Animations/>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/6B901FC4-CD73-4823-B3DB-7A4A8675D2B7.gr2"</uid>
+                                                </Skeleton>
+                                                <Geometry ObjectRecordID="1000539">
+                                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_anim.mb"/>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/2F02B1E6-BD4B-4744-814D-73409D753116"</uid>
+                                                    <RootMesh/>
+                                                    <RootJoint>Global</RootJoint>
+                                                    <Size>
+                                                        <x>1.8416</x>
+                                                        <y>1.74477</y>
+                                                        <z>1.97538</z>
+                                                    </Size>
+                                                    <Center>
+                                                        <x>0.0195169</x>
+                                                        <y>0.257738</y>
+                                                        <z>0.987689</z>
+                                                    </Center>
+                                                    <BestFitPoint>
+                                                        <x>0.000528918</x>
+                                                        <y>0.0916216</y>
+                                                        <z>1.81638</z>
+                                                    </BestFitPoint>
+                                                    <Dir>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                        <w>0</w>
+                                                    </Dir>
+                                                    <AIGeometry/>
+                                                    <NumMeshes>1</NumMeshes>
+                                                    <MaterialQuantities>
+                                                        <Item>3</Item>
+                                                    </MaterialQuantities>
+                                                    <MeshNames>
+                                                        <Item>BodyShape</Item>
+                                                    </MeshNames>
+                                                    <MeshAnimated/>
+                                                    <MeshWindAffected/>
+                                                </Geometry>
+                                                <Animations/>
+                                                <WindPower>1</WindPower>
+                                            </Model>
+                                            <BasicSkelAnim ObjectRecordID="1000053">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_anim.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/CC5BCB68-2820-45F1-A943-165AF9BFD372.smd"</uid>
+                                                <ExpSrcClip href=""/>
+                                                <ExpRootTransform>Global</ExpRootTransform>
+                                                <ExpFrameFirst>0</ExpFrameFirst>
+                                                <ExpFrameLast>0</ExpFrameLast>
+                                                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                                                <MovementSpeed>0</MovementSpeed>
+                                                <SpeedFactor>1</SpeedFactor>
+                                                <Sound/>
+                                                <Effect/>
+                                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                                <SpeedLineMaterial/>
+                                            </BasicSkelAnim>
+                                            <Position>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                            </Position>
+                                            <Rotation>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>1</w>
+                                            </Rotation>
+                                            <Scale>1</Scale>
+                                            <Offset>0</Offset>
+                                            <CycleLength>0</CycleLength>
+                                            <CycleCount>1</CycleCount>
+                                            <GlueToBone>0</GlueToBone>
+                                        </ModelInstance>
+                                    </Item>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>5.3</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack01</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000542">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/79517A87-80F2-4B25-8EC4-4F7079867D86.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.attack01.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001114">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_attack02.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/7B676E60-BE4E-4278-BFDE-D496804972D5.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000608">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000304">
+                                        <Model ObjectRecordID="1002810">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001040">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/AttackTrail/VampireAttack01.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/4AB66CE1-920B-45BE-9EB0-BC96D32DB755.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003269">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/AttackTrail/VampireAttack01.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/C7E814D0-E564-48E1-82E6-779733AFEE46"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>2.99025</x>
+                                                    <y>3.13653</y>
+                                                    <z>0.598345</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.0758938</x>
+                                                    <y>-0.894226</y>
+                                                    <z>1.23158</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>0.808184</x>
+                                                    <y>-1.30813</y>
+                                                    <z>1.37127</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>2</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail01Shape</Item>
+                                                    <Item>Trail04Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001054">
+                                            <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/AttackTrail/VampireAttack01.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/B5903DBC-276B-4DB5-9A73-205667D837D4.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1.2</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000543">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/E14D3E15-B85E-4C24-B3BD-665E36FEEE92.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001115">
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_happy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/396D0576-8E29-4B07-BBC3-0A3FE8692D38.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/117BD190-9403-419C-AAED-A6D92AE09806.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_idle.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/6BD391A0-CC18-48C6-97B1-D1E35419F98B.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Vampire.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effects>
+                <Effect ObjectRecordID="1000684">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="1001093">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000814">
+                                <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                                <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>b02f953e7400153ff848cebefd882e41a1ddcb40a08bc1409ff3ce40</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3640">
+                                    <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Wave01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1092157521</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1001043">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>571741204</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Item/>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_0e026476-b182-457f-8b0b-fa38fbc7b00e">
+            <Win3DObj ObjectRecordID="38">
+                <Model/>
+                <placements>
+                    <Item>
+                        <Win3DObjSizeDesc ObjectRecordID="5">
+                            <Width>103</Width>
+                            <Height>133</Height>
+                        </Win3DObjSizeDesc>
+                        <Matrix>464b963fd98d923f000000001183403ef8f1c1befce4c63e3b19c63fdcf97ebf124d8a3f95d48dbf9be60a3f000000000000000000000000000000000000803f</Matrix>
+                        <Shift>
+                            <x>0.188</x>
+                            <y>-0.996</y>
+                        </Shift>
+                        <RollY>-0.7728</RollY>
+                        <RollX>-1.2336</RollX>
+                        <Scale>1.64</Scale>
+                    </Item>
+                </placements>
+            </Win3DObj>
+        </Win3DView>
+        <MountPoint>
+            <x>-0.0658888</x>
+            <y>-0.093502</y>
+            <z>1.18806</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades>
+        <Item>CREATURE_VAMPIRE_LORD</Item>
+        <Item>CREATURE_NOSFERATU</Item>
+    </Upgrades>
+    <Abilities>
+        <Item>ABILITY_NO_ENEMY_RETALIATION</Item>
+        <Item>ABILITY_UNDEAD</Item>
+        <Item>ABILITY_LIFE_DRAIN</Item>
+    </Abilities>
+</Creature>

@@ -1,0 +1,235 @@
+<Creature ObjectRecordID="1000039">
+    <AdvMapMonsterShared ObjectRecordID="1000024">
+        <Model ObjectRecordID="7596">
+            <Item href="#n:inline(Material)" id="item_21082b6e-3b08-4d17-b7fa-7e758fb63eaa">
+                <Material ObjectRecordID="18800">
+                    <Texture ObjectRecordID="4483">
+                        <SrcName href="/texture/Creatures/Academy/StoneGargoyle.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle.tga.dds"/>
+            <Item href="#n:inline(Material)" id="item_d8c0104a-dcfc-4181-94bd-8b9ab228f249">
+                <Material ObjectRecordID="18801">
+                    <Texture ObjectRecordID="4484">
+                        <SrcName href="/texture/Creatures/Academy/StoneGargoyle_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle_add.tga.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_afa988e8-3b14-4a9e-a338-d4605632a8fc">
+                <Skeleton ObjectRecordID="1526">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/4DFF2915-66A2-4E2E-BAB6-E847AEA87EAD.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_c1ecc370-2682-49bd-9062-5b92bb2d9fb1">
+                <Geometry ObjectRecordID="6770">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/42F470AA-F7C7-4486-8A90-8F5CD3665236"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_1d9d27f2-5f62-441b-9bdc-ab4f4312e3f3">
+                        <AIGeometry ObjectRecordID="387">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/AIGeometries/3A3AFFEE-4958-4403-83D2-1F72AD158A1D"</uid>
+        <AnimSet ObjectRecordID="301">
+            <BasicSkelAnim ObjectRecordID="1000281">
+                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/51C22473-9E7E-4955-BC8E-CC3E0CCC0DC8.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001345">
+                    <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/FE518031-BAD9-4F61-B9DB-F7D8B0FDD37D.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000282">
+                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/D85465EB-965D-4C8B-8367-348808B15F4F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001346">
+                    <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/D81CD70E-8709-42F4-A044-E0581AB36367.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000283">
+                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/1D9F05A9-CFED-481C-B66B-7DA3A9717D39.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <BasicSkelAnim ObjectRecordID="1000284">
+                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/44C5765B-048B-4749-8BCB-3027EE32D363.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001347">
+                    <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/544C5195-3BD9-4170-9294-12D189892943.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000828">
+                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/243BADB5-4E4D-49EE-8942-253F3EA263B1.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001344">
+                    <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/52595D22-A2D6-4551-BC1F-819161C81533.wav"</uid>
+                <Effect ObjectRecordID="1000586">
+                    <ModelInstance ObjectRecordID="1000281">
+                        <Model ObjectRecordID="1002785">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001014">
+                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                            <Geometry ObjectRecordID="1003244">
+                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001027">
+                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/99CAA48D-B1D1-4F19-901D-624C872A0E72.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.happy.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_Gargoyle.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001177">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_Gargoyle.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_GargoyleAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_GargoyleDescription.txt"/>
+        <Texture ObjectRecordID="1003051">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle.dds"/>
+        <Texture ObjectRecordID="1003176">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle_32.dds"/>
+        <Texture ObjectRecordID="1003175">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle_64.dds"/>
+        <Texture ObjectRecordID="1003174">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle_128.dds"/>
+        <Character ObjectRecordID="208">
+            <Model ObjectRecordID="7596">
+                <Item href="#n:inline(Material)" id="item_21082b6e-3b08-4d17-b7fa-7e758fb63eaa">
+                    <Material ObjectRecordID="18800">
+                        <Texture ObjectRecordID="4483">
+                            <SrcName href="/texture/Creatures/Academy/StoneGargoyle.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_d8c0104a-dcfc-4181-94bd-8b9ab228f249">
+                    <Material ObjectRecordID="18801">
+                        <Texture ObjectRecordID="4484">
+                            <SrcName href="/texture/Creatures/Academy/StoneGargoyle_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_afa988e8-3b14-4a9e-a338-d4605632a8fc">
+                    <Skeleton ObjectRecordID="1526">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/4DFF2915-66A2-4E2E-BAB6-E847AEA87EAD.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_c1ecc370-2682-49bd-9062-5b92bb2d9fb1">
+                    <Geometry ObjectRecordID="6770">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/42F470AA-F7C7-4486-8A90-8F5CD3665236"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_1d9d27f2-5f62-441b-9bdc-ab4f4312e3f3">
+                            <AIGeometry ObjectRecordID="387">
+                                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/AIGeometries/3A3AFFEE-4958-4403-83D2-1F72AD158A1D"</uid>
+            <AnimSet ObjectRecordID="301">
+                <BasicSkelAnim ObjectRecordID="1000281">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/51C22473-9E7E-4955-BC8E-CC3E0CCC0DC8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001345">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/FE518031-BAD9-4F61-B9DB-F7D8B0FDD37D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000282">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/D85465EB-965D-4C8B-8367-348808B15F4F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001346">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/D81CD70E-8709-42F4-A044-E0581AB36367.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000283">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/1D9F05A9-CFED-481C-B66B-7DA3A9717D39.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <BasicSkelAnim ObjectRecordID="1000284">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/44C5765B-048B-4749-8BCB-3027EE32D363.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001347">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/544C5195-3BD9-4170-9294-12D189892943.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000828">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/243BADB5-4E4D-49EE-8942-253F3EA263B1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001344">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/52595D22-A2D6-4551-BC1F-819161C81533.wav"</uid>
+                    <Effect ObjectRecordID="1000586">
+                        <ModelInstance ObjectRecordID="1000281">
+                            <Model ObjectRecordID="1002785">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001014">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                                <Geometry ObjectRecordID="1003244">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001027">
+                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/99CAA48D-B1D1-4F19-901D-624C872A0E72.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/FlashGlow07.dds"/>

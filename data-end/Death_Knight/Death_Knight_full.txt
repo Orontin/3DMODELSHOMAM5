@@ -1,0 +1,2838 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000059">
+    <AttackSkill>23</AttackSkill>
+    <DefenceSkill>23</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>25</MinDamage>
+    <MaxDamage>35</MaxDamage>
+    <Speed>7</Speed>
+    <Initiative>10</Initiative>
+    <Flying>false</Flying>
+    <Health>90</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>270</Exp>
+    <Power>2560</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>6</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_UNKNOWN</PairCreature>
+    <CreatureTown>TOWN_NO_TYPE</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>2</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>1200</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000056">
+        <Model ObjectRecordID="5554">
+            <Materials>
+                <Material ObjectRecordID="1012059">
+                    <Texture ObjectRecordID="1008824">
+                        <SrcName href="/texture/Creatures/Necropolis/DeathKnight_horse_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/_(Model)/Creatures/Necropolis/DeathKnight_LOD-DeathKnight_horse_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-383379945</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1012060">
+                    <Texture ObjectRecordID="1008825">
+                        <SrcName href="/texture/Creatures/Necropolis/DeathKnight_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/_(Model)/Creatures/Necropolis/DeathKnight_LOD-DeathKnight_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-48165104</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1012061">
+                    <Texture ObjectRecordID="1008826">
+                        <SrcName href="/texture/Creatures/Necropolis/DeathKnight_coat_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/_(Model)/Creatures/Necropolis/DeathKnight_LOD-DeathKnight_coat_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>128</Width>
+                        <Height>128</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-718272499</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_53365f4f-a5d9-4f7e-90d4-c321a5d381a5">
+                <Skeleton ObjectRecordID="451">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/1CD40344-5951-4109-B667-84368E59C41B.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_6b9bee09-8849-4d2b-afc7-7414f4197d05">
+                <Geometry ObjectRecordID="4745">
+                    <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/6F0B4EED-0A7F-4A2D-9AC1-03C263400F4A"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>4.27458</x>
+                        <y>4.64785</y>
+                        <z>4.57078</z>
+                    </Size>
+                    <Center>
+                        <x>0.171363</x>
+                        <y>0.28199</y>
+                        <z>2.28536</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0.00107311</x>
+                        <y>-0.290427</y>
+                        <z>4.51363</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_520a44cf-3785-4e7b-8336-c550531effc8">
+                        <AIGeometry ObjectRecordID="137">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>-0.134807</y>
+                                <z>1.76162</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.640667</x>
+                                <y>1.49762</y>
+                                <z>1.76162</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/AIGeometries/18BC7CAD-E5C8-41D7-A945-D26BF9ABEC8A"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>2</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                        <Item>2</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>Horse_meshShape</Item>
+                        <Item>Knight_meshShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="124">
+            <animations>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim ObjectRecordID="706">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4B318DD9-38DF-4B80-AB83-1B4D012C8129.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightAttack.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/14DAAFF0-D135-4738-999E-ED7535BB605A.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>20</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect ObjectRecordID="1000599">
+                            <Instances/>
+                            <Lights/>
+                            <Models>
+                                <ModelInstance ObjectRecordID="1000294">
+                                    <Model ObjectRecordID="1002799">
+                                        <Materials>
+                                            <Material ObjectRecordID="18049">
+                                                <Texture ObjectRecordID="4374">
+                                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                    <AddrType>WRAP_X</AddrType>
+                                                    <Format>TF_DXT3</Format>
+                                                    <Width>64</Width>
+                                                    <Height>128</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>733617156</AverageColor>
+                                                    <InstantLoad>false</InstantLoad>
+                                                    <IsDXT>true</IsDXT>
+                                                    <FlipY>false</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Bump/>
+                                                <SpecFactor>0</SpecFactor>
+                                                <SpecColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </SpecColor>
+                                                <Gloss/>
+                                                <MetalMirror>0</MetalMirror>
+                                                <DielMirror>0</DielMirror>
+                                                <Mirror/>
+                                                <CastShadow>false</CastShadow>
+                                                <ReceiveShadow>false</ReceiveShadow>
+                                                <Priority>0</Priority>
+                                                <TranslucentColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </TranslucentColor>
+                                                <FloatParam>0</FloatParam>
+                                                <DetailTexture/>
+                                                <DetailScale>5</DetailScale>
+                                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                <LightingMode>L_SELFILLUM</LightingMode>
+                                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                <Is2Sided>true</Is2Sided>
+                                                <Effect>M_GENERIC</Effect>
+                                                <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                <AffectedByFog>true</AffectedByFog>
+                                                <AddPlaced>true</AddPlaced>
+                                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                                            </Material>
+                                            <Material ObjectRecordID="18049">
+                                                <Texture ObjectRecordID="4374">
+                                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                    <AddrType>WRAP_X</AddrType>
+                                                    <Format>TF_DXT3</Format>
+                                                    <Width>64</Width>
+                                                    <Height>128</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>733617156</AverageColor>
+                                                    <InstantLoad>false</InstantLoad>
+                                                    <IsDXT>true</IsDXT>
+                                                    <FlipY>false</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Bump/>
+                                                <SpecFactor>0</SpecFactor>
+                                                <SpecColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </SpecColor>
+                                                <Gloss/>
+                                                <MetalMirror>0</MetalMirror>
+                                                <DielMirror>0</DielMirror>
+                                                <Mirror/>
+                                                <CastShadow>false</CastShadow>
+                                                <ReceiveShadow>false</ReceiveShadow>
+                                                <Priority>0</Priority>
+                                                <TranslucentColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </TranslucentColor>
+                                                <FloatParam>0</FloatParam>
+                                                <DetailTexture/>
+                                                <DetailScale>5</DetailScale>
+                                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                <LightingMode>L_SELFILLUM</LightingMode>
+                                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                <Is2Sided>true</Is2Sided>
+                                                <Effect>M_GENERIC</Effect>
+                                                <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                <AffectedByFog>true</AffectedByFog>
+                                                <AddPlaced>true</AddPlaced>
+                                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                                            </Material>
+                                        </Materials>
+                                        <Skeleton ObjectRecordID="1001029">
+                                            <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                            <RootJoint>Global</RootJoint>
+                                            <MSRFormat>true</MSRFormat>
+                                            <Animations/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/7FEED64B-8F7F-4EFD-B500-EA61FFF1DCE2.gr2"</uid>
+                                        </Skeleton>
+                                        <Geometry ObjectRecordID="1003258">
+                                            <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/2E7F87C9-370C-493D-A62D-60B3A3BE75C8"</uid>
+                                            <RootMesh>Global</RootMesh>
+                                            <RootJoint>Global</RootJoint>
+                                            <Size>
+                                                <x>0.766028</x>
+                                                <y>5.0954</y>
+                                                <z>5.9454</z>
+                                            </Size>
+                                            <Center>
+                                                <x>-0.113275</x>
+                                                <y>-1.05977</y>
+                                                <z>2.39925</z>
+                                            </Center>
+                                            <BestFitPoint>
+                                                <x>-0.351321</x>
+                                                <y>-0.483004</y>
+                                                <z>5.32545</z>
+                                            </BestFitPoint>
+                                            <Dir>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>0</w>
+                                            </Dir>
+                                            <AIGeometry/>
+                                            <NumMeshes>2</NumMeshes>
+                                            <MaterialQuantities>
+                                                <Item>1</Item>
+                                                <Item>1</Item>
+                                            </MaterialQuantities>
+                                            <MeshNames>
+                                                <Item>Trail01Shape</Item>
+                                                <Item>Trail04Shape</Item>
+                                            </MeshNames>
+                                            <MeshAnimated/>
+                                            <MeshWindAffected/>
+                                        </Geometry>
+                                        <Animations/>
+                                        <WindPower>1</WindPower>
+                                    </Model>
+                                    <BasicSkelAnim ObjectRecordID="1001042">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/D7C5B02C-22D6-463D-B5B9-E2F3F791492F.smd"</uid>
+                                        <ExpSrcClip href=""/>
+                                        <ExpRootTransform>Global</ExpRootTransform>
+                                        <ExpFrameFirst>0</ExpFrameFirst>
+                                        <ExpFrameLast>0</ExpFrameLast>
+                                        <ExpSettingsFile href=""/>
+                                        <MovementSpeed>0</MovementSpeed>
+                                        <SpeedFactor>1</SpeedFactor>
+                                        <Sound/>
+                                        <Effect/>
+                                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                                        <SpeedLineMaterial/>
+                                    </BasicSkelAnim>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1.1</Scale>
+                                    <Offset>0</Offset>
+                                    <CycleLength>0</CycleLength>
+                                    <CycleCount>1</CycleCount>
+                                    <GlueToBone>0</GlueToBone>
+                                </ModelInstance>
+                            </Models>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim ObjectRecordID="707">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/48200492-57D6-4877-8F31-DB8E3F64DFF2.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightDeath.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/D10E2812-9BF3-4CBC-AE7C-30E8A6D5E21F.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>20</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim ObjectRecordID="708">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4F1EEB32-77C1-4895-AA35-800A87DFB08B.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightHit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/DF6E0D93-5EC1-46A3-9E70-CC04F10D63EA.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>20</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="709">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/310841CD-B19F-41FA-A432-46DA21D4913B.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Neutral\DeathKnight\BlackKnight_Idle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/58FF413F-A2E5-47D2-8EEB-C5367DBABA3A.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim ObjectRecordID="710">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/E3267A4D-3560-4D89-B40E-8D4B120E37E5.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>6.73103</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightMove.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/1277EB36-E61C-4886-801E-9A93AC229767.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>20</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>specability</Kind>
+                    <BasicSkelAnim ObjectRecordID="711">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/6B20B735-EC85-48C6-84B9-E25B43BD0947.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.specability.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightSpecial.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/33FC5695-CB28-4212-A3F6-742DFB51B82B.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>20</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_Knight.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_DEATH_KNIGHT</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>2</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001258">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_Knight.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_KnightAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Text/Game/Creatures/Neutrals/Death_KnightDescription.txt"/>
+        <Texture ObjectRecordID="1008199">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1506334935</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1008200">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1523046358</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1008201">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1506334936</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1008202">
+            <SrcName href="/UI/Icons/Creatures/neutral/Death Knight_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Interface/CombatArena/Faces/Neutral/ico_Death_Knight_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1506400985</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="97">
+            <Model ObjectRecordID="5553">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_84e85133-d99f-44f9-af11-5905add60901">
+                        <Material ObjectRecordID="10252">
+                            <Texture ObjectRecordID="1935">
+                                <SrcName href="/texture/Creatures/Necropolis/DeathKnight_horse.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Creatures/Necropolis/BlackKnight/BlackKnight_horse.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>2430487</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_20d20d75-9a94-4468-afac-54e2871bb402">
+                        <Material ObjectRecordID="10253">
+                            <Texture ObjectRecordID="1936">
+                                <SrcName href="/texture/Creatures/Necropolis/DeathKnight.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Creatures/Necropolis/DeathKnight/DeathKnight.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>52498191</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_80929a79-034d-478a-b0cc-4e03eaed8a45">
+                        <Material ObjectRecordID="10254">
+                            <Texture ObjectRecordID="1937">
+                                <SrcName href="/texture/Creatures/Necropolis/DeathKnight_coat.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Creatures/Necropolis/DeathKnight/DeathKnight_coat.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>256</Width>
+                                <Height>256</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>456132621</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_dc783731-aa6e-4310-a2cf-626b94a380ef">
+                    <Skeleton ObjectRecordID="450">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/D60985DE-64B6-4E9F-BB4D-002BAF1D7127.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_ed3859ed-3499-46a5-bc1b-8ea42f062adf">
+                    <Geometry ObjectRecordID="4744">
+                        <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/B74CAA66-E777-437D-908A-A19DCDE4BAAD"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>4.27458</x>
+                            <y>4.66634</y>
+                            <z>4.57078</z>
+                        </Size>
+                        <Center>
+                            <x>0.171363</x>
+                            <y>0.27298</y>
+                            <z>2.28536</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>0.00172356</x>
+                            <y>-0.291144</y>
+                            <z>4.472</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_b3d2a82c-c884-4614-9817-fa0f713143b8">
+                            <AIGeometry ObjectRecordID="136">
+                                <SrcName href="/models/Creatures/Necropolis/DeathKnight_LOD.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>-0.134807</y>
+                                    <z>1.76162</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.640667</x>
+                                    <y>1.49762</y>
+                                    <z>1.76162</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/AIGeometries/E2D17C80-7168-4EBD-82D8-E2DB579C61AA"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>2</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                            <Item>2</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>Horse_meshShape</Item>
+                            <Item>Knight_meshShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="124">
+                <animations>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="706">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4B318DD9-38DF-4B80-AB83-1B4D012C8129.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/14DAAFF0-D135-4738-999E-ED7535BB605A.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>20</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000599">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000294">
+                                        <Model ObjectRecordID="1002799">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001029">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/7FEED64B-8F7F-4EFD-B500-EA61FFF1DCE2.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003258">
+                                                <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/2E7F87C9-370C-493D-A62D-60B3A3BE75C8"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>0.766028</x>
+                                                    <y>5.0954</y>
+                                                    <z>5.9454</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.113275</x>
+                                                    <y>-1.05977</y>
+                                                    <z>2.39925</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.351321</x>
+                                                    <y>-0.483004</y>
+                                                    <z>5.32545</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>2</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail01Shape</Item>
+                                                    <Item>Trail04Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001042">
+                                            <SrcName href="/Effects/Characters/NECROPOLIS/BlackKnight/BlackKnightAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/D7C5B02C-22D6-463D-B5B9-E2F3F791492F.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1.1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="707">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/48200492-57D6-4877-8F31-DB8E3F64DFF2.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/D10E2812-9BF3-4CBC-AE7C-30E8A6D5E21F.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>20</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="708">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/4F1EEB32-77C1-4895-AA35-800A87DFB08B.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightHit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/DF6E0D93-5EC1-46A3-9E70-CC04F10D63EA.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>20</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="709">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/310841CD-B19F-41FA-A432-46DA21D4913B.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Neutral\DeathKnight\BlackKnight_Idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/58FF413F-A2E5-47D2-8EEB-C5367DBABA3A.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="710">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/E3267A4D-3560-4D89-B40E-8D4B120E37E5.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>6.73103</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightMove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/1277EB36-E61C-4886-801E-9A93AC229767.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>20</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>specability</Kind>
+                        <BasicSkelAnim ObjectRecordID="711">
+                            <SrcName href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/6B20B735-EC85-48C6-84B9-E25B43BD0947.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/DeathKnight.specability.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Neutral\DeathKnight\DeathKnightSpecial.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Sounds/33FC5695-CB28-4212-A3F6-742DFB51B82B.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>20</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Necropolis/DeathKnight.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/DeathKnight/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effects>
+                <Effect ObjectRecordID="574">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="231">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="249">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                                <Particle ObjectRecordID="55">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>50040ebe060ca13f904f2f3e60c83841afe7c1407e81e3408d4dd940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1001218">
+                                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/SparkWhite.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>16</Width>
+                                    <Height>16</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1056964607</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="126">
+                            <Model ObjectRecordID="7429">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                                    <Skeleton ObjectRecordID="1422">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                                    <Geometry ObjectRecordID="6627">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>2.71523</x>
+                                            <y>0.141421</y>
+                                            <z>2.47113</z>
+                                        </Size>
+                                        <Center>
+                                            <x>-1.2869</x>
+                                            <y>0</y>
+                                            <z>1.35206</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>-2.60401</x>
+                                            <y>-0.014637</y>
+                                            <z>2.55155</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave01Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="854">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="1000119">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="127">
+                            <Model ObjectRecordID="7430">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                                    <Skeleton ObjectRecordID="1423">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                                    <Geometry ObjectRecordID="6628">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>4.31871</x>
+                                            <y>1.26612</y>
+                                            <z>2.82659</z>
+                                        </Size>
+                                        <Center>
+                                            <x>0.0590988</x>
+                                            <y>-0.562351</y>
+                                            <z>1.52979</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave04Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="855">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Death_Knight/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_f1f5eb7b-b55e-47c5-a2fd-05b0a68b7d42">
+            <Win3DObj ObjectRecordID="1000018">
+                <Model/>
+                <placements>
+                    <Item>
+                        <Win3DObjSizeDesc ObjectRecordID="5">
+                            <Width>103</Width>
+                            <Height>133</Height>
+                        </Win3DObjSizeDesc>
+                        <Matrix>00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</Matrix>
+                        <Shift>
+                            <x>0</x>
+                            <y>0</y>
+                        </Shift>
+                        <RollY>0</RollY>
+                        <RollX>0</RollX>
+                        <Scale>1</Scale>
+                    </Item>
+                </placements>
+            </Win3DObj>
+        </Win3DView>
+        <MountPoint>
+            <x>-0.00897602</x>
+            <y>-0.20711</y>
+            <z>2.13534</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_UNDEAD</Item>
+        <Item>ABILITY_CURSING_ATTACK</Item>
+        <Item>ABILITY_DEADLY_STRIKE</Item>
+    </Abilities>
+</Creature>

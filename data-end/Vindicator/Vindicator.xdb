@@ -1,0 +1,473 @@
+<SrcName href="/H5A1/Textures/Creatures/Renegates/Swordsman_weapon.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Characters/Creatures/Renegades/Swordsman-Swordsman_weapon.(Texture).dds"/>
+<SrcName href="/H5A1/Textures/Creatures/Renegates/Swordsman.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Characters/Creatures/Renegades/Swordsman-Swordsman.(Texture).dds"/>
+<SrcName href="/H5A1/Textures/Creatures/Renegates/Swordsman_weapon.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Characters/Creatures/Renegades/Swordsman-Swordsman_weapon.(Texture).dds"/>
+<SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/95F6EF49-C54C-477D-97A3-29DE4E3ABD8D.gr2"</uid>
+<SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/DC3D676E-0F38-4CFB-B3EA-B7C98D3ED2E8"</uid>
+    <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman_LOD.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/AIGeometries/77D55868-1B4E-48BA-B018-70EF7D1CECA7"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/76594E27-E7E4-4F3F-B517-8F4066C96585.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1001429">
+            <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/818DC2BC-583F-4AC3-B213-DCFCE8A55926.wav"</uid>
+        <Effect ObjectRecordID="573">
+            <Item href="#n:inline(ModelInstance)" id="item_0e16cbaa-d5f6-45d3-8441-74e994b764fe">
+                <ModelInstance ObjectRecordID="128">
+                    <Model ObjectRecordID="7431">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_6d25b36d-fff6-4f7b-b4d4-7035b69f28f5">
+                            <Skeleton ObjectRecordID="1424">
+                                <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/1BC05247-40D0-4BDB-B2F4-CA8BA53782DD.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_e9f2ae5c-6c5b-46cd-9d62-17415b48c555">
+                            <Geometry ObjectRecordID="6629">
+                                <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/88BA0262-8594-4390-B590-845923D6F91D"</uid>
+                    <BasicSkelAnim ObjectRecordID="856">
+                        <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/046B5162-1FB7-437F-A7BF-4CF3352F00E9.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/B2C850DF-75C7-45F7-A8F5-015D8CD89E0D.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.attack01.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1001430">
+            <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_attack01.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/206662E9-7885-4759-A213-E5DF7E22CF8D.wav"</uid>
+        <Effect ObjectRecordID="1000596">
+            <ModelInstance ObjectRecordID="1000291">
+                <Model ObjectRecordID="1002796">
+                    <Material ObjectRecordID="18049">
+                        <Texture ObjectRecordID="4374">
+                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                    <Material ObjectRecordID="18049">
+                        <Texture ObjectRecordID="4374">
+                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                    <Skeleton ObjectRecordID="1001026">
+                        <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/1369C33D-86D6-408D-9587-50638B64D54F.gr2"</uid>
+                    <Geometry ObjectRecordID="1003255">
+                        <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/20EE977F-CBB2-4AB4-907E-2573320D67C7"</uid>
+                <BasicSkelAnim ObjectRecordID="1001039">
+                    <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/6C368D1B-E0CB-4FF2-8C17-A5E887243FFC.smd"</uid>
+                    <ExpSrcClip href=""/>
+                    <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/9D1F2097-B2A4-4B3C-A892-ACF610081611.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1000684">
+            <SrcName>"Sounds\Creatures\Haven\Footman\Footman_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/7EF7D81F-823F-4BB5-83BD-1F53293CBD31.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/9E2DDF34-CB2C-466A-81EA-D206E8EBD87E.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1001431">
+            <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/88BDE4EE-1EB9-4D11-B0C2-D282F567EAF4.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/91B35851-902E-4F69-9F60-97EDAF1370C3.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1001432">
+            <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/1EC7050C-798C-4FEF-88E6-1DA4705AC531.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/9F41EB4B-5B0D-4B81-AAE6-54BF489F5F98.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="210">
+            <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_Idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/17A49921-4FDE-4542-8CAD-4B1036BCF185.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/2831BDB6-8151-470F-B4CF-2B636F764328.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1000686">
+            <SrcName>"Sounds\Creatures\Haven\Footman\Footman_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/3B3554E7-DDB6-47F3-B1DA-AF1892823786.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/4D81033C-BFC6-4A72-8241-67C5C1FF6962.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.specability.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1001433">
+            <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_specability.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/A9B4137B-AE47-4F7C-8890-D4A80506FE72.wav"</uid>
+        <Effect ObjectRecordID="586">
+            <Item href="#n:inline(ModelInstance)" id="item_a47dbafc-e80b-4c11-9636-a40e73fcf73e">
+                <ModelInstance ObjectRecordID="140">
+                    <Model ObjectRecordID="7479">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_a169ea5e-5356-4a63-8b90-73c304b3a448">
+                            <Skeleton ObjectRecordID="1449">
+                                <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/D0C934B4-CFE9-4C1C-BE89-C859479D1705.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_8631b3e4-897d-4937-a056-ca0c514b7dc9">
+                            <Geometry ObjectRecordID="6676">
+                                <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/0F1FDAEE-FF6F-455D-A95B-CA0E1EE6C203"</uid>
+                    <BasicSkelAnim ObjectRecordID="868">
+                        <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/1C8550B8-1C9D-44EC-9665-EC365C0A20A3.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/A7731043-4217-43EF-A2A9-184F95684E37.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"Sounds\Creatures\Haven\Footman\FootmanIdle01.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/AF9D5DB9-A639-49E2-A017-F34464A2DF51.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/71C52A08-C375-4D5A-A94F-64BDE2F59365.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.spneutral.ma"/>
+        <ExpSettingsFile href=""/>
+<ExpSrcScene href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+<ExpSrcClipFolder href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Text/Game/Creatures/Haven/Vindicator.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Text/Game/Creatures/Haven/Vindicator.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Text/Game/Creatures/Haven/VindicatorAbilites.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Text/Game/Creatures/Haven/VindicatorDescription.txt"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Regenerats/64x64/Vindicator.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/UI/H5A1/Icons/Creatures/Regenerats/64x64/Vindicator.(Texture).dds"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Regenerats/128x128/Vindicator.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/UI/H5A1/Icons/Creatures/Regenerats/128x128/Vindicator.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Renegates/Swordsman_weapon.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Characters/Creatures/Renegades/Swordsman-Swordsman_weapon.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Renegates/Swordsman.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Characters/Creatures/Renegades/Swordsman-Swordsman.(Texture).dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/6F3184EF-26AB-46CF-9DF1-36EFDA10C410.gr2"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/E5D588F1-4DF9-425B-95A2-63C0D61E04C0"</uid>
+            <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/AIGeometries/203E30F4-9C41-4031-BAF4-1D5657CB9A46"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/76594E27-E7E4-4F3F-B517-8F4066C96585.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001429">
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/818DC2BC-583F-4AC3-B213-DCFCE8A55926.wav"</uid>
+                <Effect ObjectRecordID="573">
+                    <Item href="#n:inline(ModelInstance)" id="item_0e16cbaa-d5f6-45d3-8441-74e994b764fe">
+                        <ModelInstance ObjectRecordID="128">
+                            <Model ObjectRecordID="7431">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_6d25b36d-fff6-4f7b-b4d4-7035b69f28f5">
+                                    <Skeleton ObjectRecordID="1424">
+                                        <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/1BC05247-40D0-4BDB-B2F4-CA8BA53782DD.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_e9f2ae5c-6c5b-46cd-9d62-17415b48c555">
+                                    <Geometry ObjectRecordID="6629">
+                                        <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/88BA0262-8594-4390-B590-845923D6F91D"</uid>
+                            <BasicSkelAnim ObjectRecordID="856">
+                                <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/046B5162-1FB7-437F-A7BF-4CF3352F00E9.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/B2C850DF-75C7-45F7-A8F5-015D8CD89E0D.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.attack01.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001430">
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_attack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/206662E9-7885-4759-A213-E5DF7E22CF8D.wav"</uid>
+                <Effect ObjectRecordID="1000596">
+                    <ModelInstance ObjectRecordID="1000291">
+                        <Model ObjectRecordID="1002796">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001026">
+                                <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/1369C33D-86D6-408D-9587-50638B64D54F.gr2"</uid>
+                            <Geometry ObjectRecordID="1003255">
+                                <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/20EE977F-CBB2-4AB4-907E-2573320D67C7"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001039">
+                            <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/6C368D1B-E0CB-4FF2-8C17-A5E887243FFC.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/9D1F2097-B2A4-4B3C-A892-ACF610081611.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000684">
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/7EF7D81F-823F-4BB5-83BD-1F53293CBD31.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/9E2DDF34-CB2C-466A-81EA-D206E8EBD87E.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001431">
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/88BDE4EE-1EB9-4D11-B0C2-D282F567EAF4.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/91B35851-902E-4F69-9F60-97EDAF1370C3.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001432">
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/1EC7050C-798C-4FEF-88E6-1DA4705AC531.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/9F41EB4B-5B0D-4B81-AAE6-54BF489F5F98.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="210">
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/17A49921-4FDE-4542-8CAD-4B1036BCF185.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/2831BDB6-8151-470F-B4CF-2B636F764328.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000686">
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/3B3554E7-DDB6-47F3-B1DA-AF1892823786.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/4D81033C-BFC6-4A72-8241-67C5C1FF6962.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.specability.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001433">
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_specability.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/A9B4137B-AE47-4F7C-8890-D4A80506FE72.wav"</uid>
+                <Effect ObjectRecordID="586">
+                    <Item href="#n:inline(ModelInstance)" id="item_a47dbafc-e80b-4c11-9636-a40e73fcf73e">
+                        <ModelInstance ObjectRecordID="140">
+                            <Model ObjectRecordID="7479">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_a169ea5e-5356-4a63-8b90-73c304b3a448">
+                                    <Skeleton ObjectRecordID="1449">
+                                        <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/D0C934B4-CFE9-4C1C-BE89-C859479D1705.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_8631b3e4-897d-4937-a056-ca0c514b7dc9">
+                                    <Geometry ObjectRecordID="6676">
+                                        <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/0F1FDAEE-FF6F-455D-A95B-CA0E1EE6C203"</uid>
+                            <BasicSkelAnim ObjectRecordID="868">
+                                <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/1C8550B8-1C9D-44EC-9665-EC365C0A20A3.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/A7731043-4217-43EF-A2A9-184F95684E37.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\FootmanIdle01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Sounds/AF9D5DB9-A639-49E2-A017-F34464A2DF51.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/71C52A08-C375-4D5A-A94F-64BDE2F59365.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/Footman.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+        <ExpSrcScene href="/H5A1/Models/Creatures/Renegates/Swordsman.mb"/>
+        <ExpSrcClipFolder href="/H5A1/Animations/Creatures/Renegades/Swordsman/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vindicator/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

@@ -1,0 +1,178 @@
+<Creature ObjectRecordID="1000018">
+    <AdvMapMonsterShared ObjectRecordID="1000043">
+        <Model ObjectRecordID="1000915">
+            <Texture ObjectRecordID="1008761">
+                <SrcName href="/texture/Creatures/Dungeon/Rider_add_01_LOD.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Characters/Creatures/Dungeon/Rider_LOD-Rider_add_01_LOD.(Texture).dds"/>
+            <Texture ObjectRecordID="1008760">
+                <SrcName href="/texture/Creatures/Dungeon/Rider_add_02_LOD.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Characters/Creatures/Dungeon/Rider_LOD-Rider_add_02_LOD.(Texture).dds"/>
+            <Texture ObjectRecordID="1008759">
+                <SrcName href="/texture/Creatures/Dungeon/Rider_LOD.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Characters/Creatures/Dungeon/Rider_LOD-Rider_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_e6c5e80f-a3f1-44ac-978e-8187aff60abe">
+                <Skeleton ObjectRecordID="1000206">
+                    <SrcName href="/models/Creatures/Dungeon/Rider_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Skeletons/1A878E05-04B0-48C0-B086-D6C62A092480.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_aecc2795-327b-46f8-a0e5-7c8ff55a2544">
+                <Geometry ObjectRecordID="1000699">
+                    <SrcName href="/models/Creatures/Dungeon/Rider_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Geometries/564E39B9-7C3A-43AA-9463-B30BE79DFFB2"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_c46a07f8-3165-4de9-829f-ae5bc18beab7">
+                        <AIGeometry ObjectRecordID="1000406">
+                            <SrcName href="/models/Creatures/Dungeon/Rider_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/AIGeometries/11A30CBE-960F-4D20-BE77-24A804A3B94A"</uid>
+        <AnimSet ObjectRecordID="1000047">
+            <BasicSkelAnim ObjectRecordID="1000210">
+                <SrcName href="/models/Creatures/Dungeon/Rider_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/17D3E3CF-F7AB-43AE-BBA4-F0D7DD8C81A0.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip_adventure/Rider.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Dungeon/Rider_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/Rider/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Text/Game/Creatures/Dungeon/Rider.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001189">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Text/Game/Creatures/Dungeon/Rider.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Text/Game/Creatures/Dungeon/RiderAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Text/Game/Creatures/Dungeon/RiderDescription.txt"/>
+        <Texture ObjectRecordID="1003078">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/rider_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Interface/CombatArena/Faces/Dungeon/ico_Rider.dds"/>
+        <Texture ObjectRecordID="1003219">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/rider_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Interface/CombatArena/Faces/Dungeon/ico_Rider_32.dds"/>
+        <Texture ObjectRecordID="1003218">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/rider_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Interface/CombatArena/Faces/Dungeon/ico_Rider_64.dds"/>
+        <Texture ObjectRecordID="1003217">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/rider_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Interface/CombatArena/Faces/Dungeon/ico_Rider_128.dds"/>
+        <Character ObjectRecordID="1000096">
+            <Model ObjectRecordID="1000914">
+                <Texture ObjectRecordID="1001154">
+                    <SrcName href="/texture/Creatures/Dungeon/Rider_add_02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Characters/Creatures/Dungeon/Rider-Rider_add_02.(Texture).dds"/>
+                <Texture ObjectRecordID="1001153">
+                    <SrcName href="/texture/Creatures/Dungeon/Rider.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Characters/Creatures/Dungeon/Rider-Rider.(Texture).dds"/>
+                <Texture ObjectRecordID="1001155">
+                    <SrcName href="/texture/Creatures/Dungeon/Rider_add_01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Characters/Creatures/Dungeon/Rider-Rider_add_01.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_b27e6705-367f-440c-bb87-9bc57f83de9a">
+                    <Skeleton ObjectRecordID="1000205">
+                        <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Skeletons/C3AB1416-05E5-49E4-9E26-D8E8B225621D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_f6769207-24fb-42ac-8162-029a1fad3107">
+                    <Geometry ObjectRecordID="1000698">
+                        <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Geometries/C086508C-2657-4412-93DC-D4C7E8C64B42"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_40385db4-aad7-44ad-898e-8943d791426a">
+                            <AIGeometry ObjectRecordID="1000405">
+                                <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/AIGeometries/940A289F-E329-4BD7-8D3B-227CA90155B1"</uid>
+            <AnimSet ObjectRecordID="1000046">
+                <BasicSkelAnim ObjectRecordID="1000204">
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/97694395-1C9E-4CC3-B02D-7D7802421E75.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderAttack00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/5A710833-6B76-440F-ACD2-05B4855DBF8E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000205">
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/CED15996-78A7-4CFC-9494-2BD284BA37DB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/A6B464B5-CD03-467D-8B3E-8D953854E8A4.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000206">
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/28832464-EF8F-4F87-8BFB-4CA98F48DE5C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/50B41E41-0251-49DD-9803-C26ECC26FE66.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000207">
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/17D3A051-2FC0-488C-87B2-71CD8C3D984E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/50CFA88F-EF60-498E-A822-99D9A37ECA13.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000208">
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/6AC3BA07-7F1F-47AF-AFDC-D0F875BF0EDC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/C7EDE7F7-076C-4D32-8D86-66061E134B2C.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/E79215C3-EF50-4504-930A-C480F485CF48.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderSpecability.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/DD4CFBF1-8CC0-4FA0-ABC9-2A064F45241A.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/82879243-B143-4197-9E68-BF956318E2EC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Rider\RiderStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/Sounds/072F40EA-A8AC-4623-9B03-52B123ED9EA2.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Rider.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/animations/F30213FA-5C1E-468D-B81C-CCC7D12A9DCF.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Rider/Clip/Rider.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Dungeon/Rider.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/Rider/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rider/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rider/Textures/Effects/Spells/FlashGlow07.dds"/>

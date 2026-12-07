@@ -1,0 +1,399 @@
+<Creature ObjectRecordID="1000015">
+    <AdvMapMonsterShared ObjectRecordID="1000014">
+        <Model ObjectRecordID="1001386">
+            <Material ObjectRecordID="1011972">
+                <Texture ObjectRecordID="1008776">
+                    <SrcName href="/texture/Creatures/Preserve/GreenDragon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Characters/Creatures/Rampart/GreenDragon_LOD-GreenDragon_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_66e923da-63ef-4a37-b26b-0880f4d507ca">
+                <Skeleton ObjectRecordID="1000321">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Skeletons/868141D4-7E50-429F-9E6C-ECA1DFC99E11.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_91205f6d-4aa7-45d5-9ef0-047c32ed4487">
+                <Geometry ObjectRecordID="1001167">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Geometries/62FA1148-4D2C-4E00-89AA-5ECAFD5E4450"</uid>
+                        <SrcName href="/models/Creatures/Preserve/GreenDragon_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/AIGeometries/B6EC07B2-22A6-4922-B251-8D1BD854D4A2"</uid>
+        <AnimSet ObjectRecordID="1000101">
+            <BasicSkelAnim ObjectRecordID="1000599">
+                <SrcName href="/models/Creatures/Preserve/GreenDragon_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/8D43A0F8-2AB9-4004-AF5B-9E92965108F6.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip_adventure/GreenDragon.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000417">
+                    <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/F714331F-C49E-44B0-BDCD-3139EA6B62D7.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Preserve/GreenDragon_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/GreenDragon/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Text/Game/Creatures/Preserve/Green_Dragon.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Text/Visibility_Types/Units.txt"/>
+    <PatternAttack href="#n:inline(PatternAttack)" id="item_320aeb3b-f5cb-4a21-a1aa-ebd1aa6fc7cd">
+        <PatternAttack ObjectRecordID="1000018">
+    <CreatureVisual ObjectRecordID="1001233">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Text/Game/Creatures/Preserve/Green_Dragon.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Text/Game/Creatures/Preserve/green_dragon_abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Text/Game/Creatures/Preserve/Green_Dragon_desc.txt"/>
+        <Texture ObjectRecordID="1003059">
+            <SrcName href="/UI/Icons/Creatures/Preseve/greendragon_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Interface/CombatArena/Faces/Preseve/ico_Greendragon.dds"/>
+        <Texture ObjectRecordID="1003371">
+            <SrcName href="/UI/Icons/Creatures/Preseve/greendragon_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Interface/CombatArena/Faces/Preseve/ico_Greendragon_32.dds"/>
+        <Texture ObjectRecordID="1003370">
+            <SrcName href="/UI/Icons/Creatures/Preseve/greendragon_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Interface/CombatArena/Faces/Preseve/ico_Greendragon_64.dds"/>
+        <Texture ObjectRecordID="1003369">
+            <SrcName href="/UI/Icons/Creatures/Preseve/greendragon_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Interface/CombatArena/Faces/Preseve/ico_Greendragon_128.dds"/>
+        <Character ObjectRecordID="1000120">
+            <Model ObjectRecordID="1001135">
+                <Material ObjectRecordID="1009357">
+                    <Texture ObjectRecordID="1001296">
+                        <SrcName href="/texture/Creatures/Preserve/GreenDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Characters/Creatures/Rampart/GreenDragon-GreenDragon.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_b239c887-0d0d-4076-bb5c-af32a3f3e087">
+                    <Skeleton ObjectRecordID="1000255">
+                        <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Skeletons/26995230-028A-4A86-969E-C39710F7A93B.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_79ecd49d-d403-4cfb-9689-ea26db88f7a1">
+                    <Geometry ObjectRecordID="1000918">
+                        <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Geometries/12ECCBE5-4D00-4C6D-8C28-04E1228E6111"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_bd66026f-5a3f-49d6-b4e1-b981df89388b">
+                            <AIGeometry ObjectRecordID="1000460">
+                                <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/AIGeometries/3A7A919B-C7B5-410C-8C84-94A602EB6FC5"</uid>
+            <AnimSet ObjectRecordID="1000083">
+                <BasicSkelAnim ObjectRecordID="1000594">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/46E4B9D5-CCC0-4C88-B50E-D7E66EF301C7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000416">
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/8F62C84A-368B-4F6B-85A6-5E911E9F7297.wav"</uid>
+                    <Effect ObjectRecordID="1000288">
+                        <Item href="#n:inline(ParticleInstance)" id="item_31cbb68c-834c-48b4-95fc-21ac91c9373b">
+                            <ParticleInstance ObjectRecordID="1000388">
+                                <Particle href="#n:inline(Particle)" id="item_e427d7a4-495e-4b70-8b2a-11db47164a1a">
+                                    <Particle ObjectRecordID="1000313">
+                                        <SrcName href="/Effects/Characters/PRESERVE/GreenDragon/attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/2FD49030-ACCB-4F75-94C3-8CAE244C7CDA"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="4534">
+                                        <SrcName href="/Effects/Textures/SparkGreen.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/SparkGreen00.dds"/>
+                                    <Texture ObjectRecordID="3816">
+                                        <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2428">
+                                        <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke03.dds"/>
+                        <ParticleInstance ObjectRecordID="1000619">
+                            <Particle href="#n:inline(Particle)" id="item_cedfb727-2ddf-4f4e-aba9-ba8324cb9024">
+                                <Particle ObjectRecordID="1000525">
+                                    <SrcName href="/Effects/Characters/PRESERVE/GreenDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/5033553B-CD78-430E-936B-ADE685B2A833"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000595">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/F11451F1-9746-4CB5-B7CF-F93B31BA2669.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000507">
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/67F69F5A-AB40-4E7B-B3BB-2FFE632B3DB0.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000596">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/AF4FAA0E-524B-42A2-8AE4-4316049EDAD8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/39E24F7E-C5D3-41D3-B174-649F0102DD6F.wav"</uid>
+                    <Effect ObjectRecordID="1000396">
+                        <ParticleInstance ObjectRecordID="1000619">
+                            <Particle href="#n:inline(Particle)" id="item_cedfb727-2ddf-4f4e-aba9-ba8324cb9024">
+                                <Particle ObjectRecordID="1000525">
+                                    <SrcName href="/Effects/Characters/PRESERVE/GreenDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/5033553B-CD78-430E-936B-ADE685B2A833"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000597">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/905EF62C-F73F-401E-8E76-8EE371127A85.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000417">
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/F714331F-C49E-44B0-BDCD-3139EA6B62D7.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000598">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/43AB67EA-DDD2-41C5-8A5A-DD53D62BBBA4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000418">
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/ACEA25D9-E6D7-46CA-A979-0A972AF814F3.wav"</uid>
+                    <Effect ObjectRecordID="1000397">
+                        <ParticleInstance ObjectRecordID="1000619">
+                            <Particle href="#n:inline(Particle)" id="item_cedfb727-2ddf-4f4e-aba9-ba8324cb9024">
+                                <Particle ObjectRecordID="1000525">
+                                    <SrcName href="/Effects/Characters/PRESERVE/GreenDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/5033553B-CD78-430E-936B-ADE685B2A833"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000805">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/AB2D625F-CF8B-4FE2-96D9-B816AB4B38F7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonAttack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/C89B6A22-1E7B-4C5F-AD3C-DCC39674F7BB.wav"</uid>
+                    <Effect ObjectRecordID="1000511">
+                        <ParticleInstance ObjectRecordID="1000813">
+                            <Particle ObjectRecordID="1000621">
+                                <SrcName href="/Effects/Characters/PRESERVE/GreenDragon/attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/72EB9FFE-E2D0-4B07-AC68-A73696D0759F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4534">
+                                    <SrcName href="/Effects/Textures/SparkGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/SparkGreen00.dds"/>
+                                <Texture ObjectRecordID="3816">
+                                    <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                                <Texture ObjectRecordID="599">
+                                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke01.dds"/>
+                                <Texture ObjectRecordID="2428">
+                                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke03.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000806">
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/8F4B6039-943E-46F6-BB3E-680474F0F01B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000508">
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/F6D1C08E-F6AE-4664-8ADF-C1D5732047E0.wav"</uid>
+                    <SrcName href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/4B147931-558C-402A-9B00-D2909B6E7470.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/GreenDragon.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000509">
+                        <SrcName>"Sounds\Creatures\Sylvan\GreenDragon\GreenDragonIdle01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Sounds/1009EFC9-B673-4682-869F-1E0502B63F90.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Preserve/GreenDragon.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/GreenDragon/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Material ObjectRecordID="4213">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Material ObjectRecordID="4214">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Green_Dragon/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                    <Win3DObjSizeDesc ObjectRecordID="5">

@@ -1,0 +1,339 @@
+<SrcName href="/H5A1/Textures/Creatures/Dwarves/T1_Dwarf/StDefender_Metall.TGA"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Characters/Creatures/Dwarves/T1_Dwarf/StoutDefender-StDefender_Metall.(Texture).dds"/>
+<SrcName href="/H5A1/Textures/Creatures/Dwarves/T1_Dwarf/StDefender_body.TGA"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Characters/Creatures/Dwarves/T1_Dwarf/StoutDefender-StDefender_body.(Texture).dds"/>
+<SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Skeletons/3BAC3432-EE71-4E88-BD3F-B395DB3E6AFF.gr2"</uid>
+<SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Geometries/DAE230A2-3BA3-4D11-8DDB-201683E1D3EA"</uid>
+    <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender_LOD.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/AIGeometries/7525C53C-2BB0-493C-8095-39504F8B7EC3"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/0DC18CE5-7D5E-4BE9-8A52-B37124D8CFBA.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/36BBEC52-9B6C-4036-B2EB-11D6747F6D65.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/994082DC-EA5A-4F52-A154-1F50C10177FF.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/3B7FCD24-C6D0-4555-87CC-594CE226D47E.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/EB7989D0-CE69-4676-ADD0-EA2AE24E159B.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T1_DwarfStoutDeffender_Idle.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/B395045D-7412-42DD-9869-9C85703AF695.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/3B3AD5DC-2112-494D-B94A-FAB017624933.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.move.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/8ED19EE4-AA8C-4CDA-BC66-2A8A5DB71A0A.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/87CA98C6-73E6-4BB1-9C77-3864A79C9B5F.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.attack00.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/11F564AA-11C0-489A-8C28-DC5465D8C686.wav"</uid>
+                <Material ObjectRecordID="18049">
+                    <Texture ObjectRecordID="4374">
+                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Deffender/attackTrail2.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Skeletons/4ADABCF8-F179-4F1A-A980-9BEE85EDC874.gr2"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Deffender/attackTrail2.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Geometries/155CA89D-8E9D-4104-B338-F63B87ED7A06"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Deffender/attackTrail.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/7E64D737-FB18-46DD-9732-D85E7EFD1D4A.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/D2C25168-6F58-40A6-B00C-13CD7DD3F931.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.spneutral.ma"/>
+        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/D1C4165E-BDDC-4FFB-BF6B-28425448097C.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T1_DwarfStoutDefender_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/39575E57-691D-4437-9FE9-EF6973CE9C6A.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/BCC88C27-2498-4972-A2A6-FD3D7D4C03BD.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T1_DwarfStoutDefender_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/95E9261F-2923-4A14-ACC3-3EF05BA70810.wav"</uid>
+<ExpSrcScene href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+<ExpSrcClipFolder href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Text/Game/Creatures/Dwarf/Stout_Defender.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Text/Game/Creatures/Dwarf/Stout_Defender.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Text/Game/Creatures/Dwarf/Stout_DefenderAbilites.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Text/Game/Creatures/Dwarf/Stout_DefenderDiscription.txt"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Dwarven/64x64/Stout_Defender.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/UI/H5A1/Icons/Creatures/Dwarven/64x64/StoutDefender.(Texture).dds"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Dwarven/128x128/Stout_Defender.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/UI/H5A1/Icons/Creatures/Dwarven/128x128/Stout_Defender.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Dwarves/T1_Dwarf/StDefender_body.TGA"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Characters/Creatures/Dwarves/T1_Dwarf/StoutDefender-StDefender_body.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Dwarves/T1_Dwarf/StDefender_Metall.TGA"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Characters/Creatures/Dwarves/T1_Dwarf/StoutDefender-StDefender_Metall.(Texture).dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Skeletons/E61D018A-47F3-4D60-876C-513E3FAF986C.gr2"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Geometries/AEF1F66D-336D-4363-82EA-38D52A7739A0"</uid>
+            <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/AIGeometries/FB006B21-0C1F-4914-AAA1-A8757159BB60"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/0DC18CE5-7D5E-4BE9-8A52-B37124D8CFBA.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/36BBEC52-9B6C-4036-B2EB-11D6747F6D65.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/994082DC-EA5A-4F52-A154-1F50C10177FF.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/3B7FCD24-C6D0-4555-87CC-594CE226D47E.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/EB7989D0-CE69-4676-ADD0-EA2AE24E159B.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T1_DwarfStoutDeffender_Idle.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/B395045D-7412-42DD-9869-9C85703AF695.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/3B3AD5DC-2112-494D-B94A-FAB017624933.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/8ED19EE4-AA8C-4CDA-BC66-2A8A5DB71A0A.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/87CA98C6-73E6-4BB1-9C77-3864A79C9B5F.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t1_dwarfstoutdeffender_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/11F564AA-11C0-489A-8C28-DC5465D8C686.wav"</uid>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Deffender/attackTrail2.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Skeletons/4ADABCF8-F179-4F1A-A980-9BEE85EDC874.gr2"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Deffender/attackTrail2.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Geometries/155CA89D-8E9D-4104-B338-F63B87ED7A06"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Deffender/attackTrail.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/7E64D737-FB18-46DD-9732-D85E7EFD1D4A.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/D2C25168-6F58-40A6-B00C-13CD7DD3F931.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/D1C4165E-BDDC-4FFB-BF6B-28425448097C.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T1_DwarfStoutDefender_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/39575E57-691D-4437-9FE9-EF6973CE9C6A.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/BCC88C27-2498-4972-A2A6-FD3D7D4C03BD.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/StoutDefender.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T1_DwarfStoutDefender_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Sounds/95E9261F-2923-4A14-ACC3-3EF05BA70810.wav"</uid>
+        <ExpSrcScene href="/H5A1/Models/Creatures/Dwarves/T1_Dwarf/Stout_Defender.mb"/>
+        <ExpSrcClipFolder href="/H5A1/Animations/Creatures/Dwarves/T1_Dwarf/StoutDefender/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stout_Defender/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

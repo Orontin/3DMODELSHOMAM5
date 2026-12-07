@@ -1,0 +1,257 @@
+<Creature ObjectRecordID="40">
+    <AdvMapMonsterShared ObjectRecordID="31">
+        <Model ObjectRecordID="5640">
+            <Material ObjectRecordID="1012036">
+                <Texture ObjectRecordID="1008811">
+                    <SrcName href="/texture/Creatures/Inferno/Cerberius_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/_(Model)/Creatures/Inferno/Cerberius_LOD-Cerberius_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_8408590b-0cee-4188-8bcd-934337c7dc44">
+                <Skeleton ObjectRecordID="463">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Skeletons/3B018F67-A791-4F0C-81A1-ABB1B265FADC.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_d8e717c4-6fc5-46f8-a945-633d16396d14">
+                <Geometry ObjectRecordID="4831">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Geometries/DC3BA721-0127-4442-AD8D-E26E3313FEF4"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_b5768468-6b7a-4bf9-87a4-fadccd82d742">
+                        <AIGeometry ObjectRecordID="185">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/AIGeometries/FE6D628D-B2F5-448A-87CA-F763C8F6B3D7"</uid>
+        <AnimSet ObjectRecordID="139">
+            <BasicSkelAnim ObjectRecordID="301">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/2E61B89D-B959-419A-8429-A2404FB89C5C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001494">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/A616CEF4-2F02-4ADC-B29D-490A82A87C08.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="302">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/903D01CD-C97D-4FF8-B5EB-97E9AE60BE5D.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001495">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/692FA1A9-1794-4DF1-9906-56E76DAAEC9C.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="303">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/B378BFE2-1116-4833-8888-4BABC61F53D5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberius_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/85A63AF2-AC8E-436E-9D71-7BC6F2018DD8.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="304">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/3AEFAD63-9863-4DA3-8279-595534B0DA23.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001496">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/74CD6CEE-2587-41DC-B5ED-FC4497DB38E8.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="530">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AADEBF36-E718-486B-90B4-C270738674B2.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001493">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/C14B2FCA-DD6E-4A46-848F-946B3F4551FF.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="713">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/C22265A1-B82F-4C91-962F-A59C9088A363.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="214">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack02.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/18915CBE-2A0F-423C-90C0-4D106CDC8B3E.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="714">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/A25DD436-4BAE-4160-91AA-B2A2A87DD224.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="215">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusHappy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/8F47C231-042C-48F3-824C-B190207C4FC2.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="715">
+                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AD21C9AE-4A17-4D1A-901B-1BC2382D5A91.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.stir01.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="216">
+                    <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusStir.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/BEF043FF-5C6E-4BBC-B61B-F71C03132A95.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Inferno/Cerberius.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Cerberius/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/Cerberi.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Visibility_Types/Units.txt"/>
+    <PatternAttack href="#n:inline(PatternAttack)" id="item_3e5e2c5b-3241-44bd-9310-cd2acaea5443">
+        <PatternAttack ObjectRecordID="1000015">
+    <CreatureVisual ObjectRecordID="1001244">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/Cerberi.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/CerberiAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/CerberiDescription.txt"/>
+        <Texture ObjectRecordID="2091">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi.dds"/>
+        <Texture ObjectRecordID="1003274">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi_32.dds"/>
+        <Texture ObjectRecordID="1003273">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi_64.dds"/>
+        <Texture ObjectRecordID="1003272">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi_128.dds"/>
+        <Character ObjectRecordID="106">
+            <Model ObjectRecordID="5639">
+                <Item href="#n:inline(Material)" id="item_b018e603-e71f-4b29-a2b2-b08563b7e8d5">
+                    <Material ObjectRecordID="8978">
+                        <Texture ObjectRecordID="1962">
+                            <SrcName href="/texture/Creatures/Inferno/Cerberius.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Creatures/Inferno/Cerberius/Cerberius.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_2c15d9bb-aff6-49de-b8da-d8136b96d4a6">
+                    <Skeleton ObjectRecordID="462">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Skeletons/05F439D7-6824-4236-A0D4-E497E3D98B75.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_a3c5ad1d-4ff0-427a-93a2-832b4af2d752">
+                    <Geometry ObjectRecordID="4830">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Geometries/EEF19070-5D3C-42BB-A00D-825B4900966F"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_3f23ffa3-76f2-42e5-9ea3-fde101e56f56">
+                            <AIGeometry ObjectRecordID="184">
+                                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/AIGeometries/CE1A98CD-F71C-47DE-B6E2-76B0F4478FD3"</uid>
+            <AnimSet ObjectRecordID="139">
+                <BasicSkelAnim ObjectRecordID="301">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/2E61B89D-B959-419A-8429-A2404FB89C5C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001494">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/A616CEF4-2F02-4ADC-B29D-490A82A87C08.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="302">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/903D01CD-C97D-4FF8-B5EB-97E9AE60BE5D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001495">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/692FA1A9-1794-4DF1-9906-56E76DAAEC9C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="303">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/B378BFE2-1116-4833-8888-4BABC61F53D5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberius_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/85A63AF2-AC8E-436E-9D71-7BC6F2018DD8.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="304">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/3AEFAD63-9863-4DA3-8279-595534B0DA23.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.move.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001496">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/74CD6CEE-2587-41DC-B5ED-FC4497DB38E8.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="530">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AADEBF36-E718-486B-90B4-C270738674B2.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001493">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/C14B2FCA-DD6E-4A46-848F-946B3F4551FF.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="713">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/C22265A1-B82F-4C91-962F-A59C9088A363.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="214">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/18915CBE-2A0F-423C-90C0-4D106CDC8B3E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="714">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/A25DD436-4BAE-4160-91AA-B2A2A87DD224.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="215">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/8F47C231-042C-48F3-824C-B190207C4FC2.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="715">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AD21C9AE-4A17-4D1A-901B-1BC2382D5A91.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.stir01.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="216">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusStir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/BEF043FF-5C6E-4BBC-B61B-F71C03132A95.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Cerberius/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_f2fa9288-cbb3-472c-b000-eed992184130">
+            <Win3DObj ObjectRecordID="21">
+                <Model ObjectRecordID="5639">
+                    <Item href="#n:inline(Material)" id="item_b018e603-e71f-4b29-a2b2-b08563b7e8d5">
+                        <Material ObjectRecordID="8978">
+                            <Texture ObjectRecordID="1962">
+                                <SrcName href="/texture/Creatures/Inferno/Cerberius.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Creatures/Inferno/Cerberius/Cerberius.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_2c15d9bb-aff6-49de-b8da-d8136b96d4a6">
+                        <Skeleton ObjectRecordID="462">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Skeletons/05F439D7-6824-4236-A0D4-E497E3D98B75.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_a3c5ad1d-4ff0-427a-93a2-832b4af2d752">
+                        <Geometry ObjectRecordID="4830">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Geometries/EEF19070-5D3C-42BB-A00D-825B4900966F"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_3f23ffa3-76f2-42e5-9ea3-fde101e56f56">
+                                <AIGeometry ObjectRecordID="184">
+                                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/AIGeometries/CE1A98CD-F71C-47DE-B6E2-76B0F4478FD3"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

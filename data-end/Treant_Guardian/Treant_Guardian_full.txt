@@ -1,0 +1,1738 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000014">
+    <AttackSkill>19</AttackSkill>
+    <DefenceSkill>29</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>10</MinDamage>
+    <MaxDamage>20</MaxDamage>
+    <Speed>6</Speed>
+    <Initiative>7</Initiative>
+    <Flying>false</Flying>
+    <Health>181</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>135</Exp>
+    <Power>1993</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>6</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_TREANT</PairCreature>
+    <CreatureTown>TOWN_PRESERVE</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_WATER</Second>
+    </MagicElement>
+    <WeeklyGrowth>2</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>1400</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000013">
+        <Model ObjectRecordID="7196">
+            <Materials>
+                <Material>
+                    <Texture>
+                        <SrcName href="/texture/Creatures/Preserve/TreantSoldier.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/_(Model)/Creatures/Preserve/DendroidSolder-TreantSoldier.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>512</Width>
+                        <Height>512</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-1321588717</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_d36f46ff-5bda-4d3c-b1a2-92e371e81f08">
+                <Skeleton ObjectRecordID="1298">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Skeletons/B58C8F3C-8642-45D8-8DD7-BF52A01A4431.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_c619638a-c07b-484b-95ec-16b65c9adb78">
+                <Geometry ObjectRecordID="6398">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Geometries/76213583-9B47-4E2D-935E-A7DFD5A15AE9"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>3.03135</x>
+                        <y>2.73224</y>
+                        <z>6.17855</z>
+                    </Size>
+                    <Center>
+                        <x>-0.00830346</x>
+                        <y>-0.826726</y>
+                        <z>2.65473</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>-0.117406</x>
+                        <y>0.655723</y>
+                        <z>4.27355</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_d524d342-e797-4d60-85c5-7a83e6fda0d2">
+                        <AIGeometry ObjectRecordID="349">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>-0.324645</y>
+                                <z>1.9563</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.699537</x>
+                                <y>0.699131</y>
+                                <z>1.94769</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/AIGeometries/7295D824-C161-4D64-8435-68ECE8B21F59"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>TreantLOD_SoldierShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="263">
+            <animations>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000175">
+                        <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/92730D76-518C-4274-A9D2-1DD0B71E3D52.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip_adventure/DendroidSoldier.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip_adventure/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_TREANT_GUARDIAN</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>2</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001198">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian_desc.txt"/>
+        <Texture ObjectRecordID="1003056">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-917425138</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003362">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-934136818</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003361">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-917490930</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003360">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-900713715</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="179">
+            <Model ObjectRecordID="7195">
+                <Materials>
+                    <Material>
+                        <Texture>
+                            <SrcName href="/texture/Creatures/Preserve/TreantSoldier.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/_(Model)/Creatures/Preserve/DendroidSolder-TreantSoldier.(Texture).dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-1321588717</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_9eb821d8-9287-4063-b3e0-455db60faaca">
+                    <Skeleton ObjectRecordID="1297">
+                        <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Skeletons/170A4A07-EB1B-4230-8916-AE08E6C6CAC5.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_5e0f0714-48b1-422c-8e1a-f7f045c72478">
+                    <Geometry ObjectRecordID="6397">
+                        <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Geometries/444E4A33-203C-4F6A-8069-8F7019921797"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>3.03135</x>
+                            <y>2.73699</y>
+                            <z>6.17855</z>
+                        </Size>
+                        <Center>
+                            <x>-0.00830364</x>
+                            <y>-0.824353</y>
+                            <z>2.65473</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.117046</x>
+                            <y>0.655493</y>
+                            <z>4.27299</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_8a808a20-fd56-49dc-9a6f-07124d3ed119">
+                            <AIGeometry ObjectRecordID="348">
+                                <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>-0.324645</y>
+                                    <z>1.9563</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.699537</x>
+                                    <y>0.699131</y>
+                                    <z>1.94769</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/AIGeometries/BDD6248B-D4E6-48AF-A637-98CC2F6AAAC6"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>Treant_SoldierShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="262">
+                <animations>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="998">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/6BB5D561-21F6-42A9-93A0-BBCE5FEFCD6F.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001410">
+                                <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Attack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/2BE9CB49-A03D-4ECB-92D6-DBADBE9B1C01.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1001">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/EDEA5851-1B6D-4078-98E3-847F712A6C8B.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001412">
+                                <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/2FDB57C6-2C2D-466C-A2BD-1A38498175B8.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1002">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/4ACB952D-1FB7-49D6-A080-63FBA9F9BFE6.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/C8AD2E4A-15FB-4490-ABFA-05452ABF7127.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1004">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/BF3D78D6-B18A-4FB4-A6C2-74DFE2C5234F.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>16.3614</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/8DF96B6D-55BF-4464-9C79-6F114247E07D.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>specability</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000154">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/2C6ED76E-0CE8-44C9-8906-EF319ABC4BB9.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.specability.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001413">
+                                <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Specability.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/B8AE3565-B673-4939-915F-364D888BAAAF.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/D928E936-A1B3-468C-B7BF-F3E1E4DBA7B5.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/D4AE0DDE-432F-4383-809B-517EDF00007A.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/9DF6EA1C-4A37-42FB-B2BD-B9550420C0E7.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <DamageEffect href="#n:inline(CreatureDamage)" id="item_23e51815-c33f-47a6-8fb2-442034924721">
+            <CreatureDamage ObjectRecordID="1000000">
+                <Effects>
+                    <Effect ObjectRecordID="1000122">
+                        <Instances>
+                            <ParticleInstance ObjectRecordID="768">
+                                <SrcName/>
+                                <Light>L_NORMAL</Light>
+                                <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                    <Particle ObjectRecordID="413">
+                                        <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                        <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                        <WrapSize>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </WrapSize>
+                                        <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                        <PerParticleFog>false</PerParticleFog>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                    </Particle>
+                                </Particle>
+                                <Position>
+                                    <x>0</x>
+                                    <y>-0.5</y>
+                                    <z>0</z>
+                                </Position>
+                                <Rotation>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                    <w>1</w>
+                                </Rotation>
+                                <Scale>1</Scale>
+                                <Speed>1</Speed>
+                                <Offset>0</Offset>
+                                <EndCycle>1.5</EndCycle>
+                                <CycleCount>1</CycleCount>
+                                <Pivot>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </Pivot>
+                                <Textures>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Water/Water01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1121968095</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Water/Water02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>502197998</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="3784">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>128</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>696556203</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="2355">
+                                        <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/WaveFire.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>128</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>970042731</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>0</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>0</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="813">
+                                        <SrcName href="/Effects/Textures/Rays.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Rays01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>128</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>704643071</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1451">
+                                        <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/Flash02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>904584191</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1450">
+                                        <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/Flash01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>128</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>432269311</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>0</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                </Textures>
+                                <IsCrown>false</IsCrown>
+                                <Static>P_STATIC</Static>
+                                <DoesCastShadow>false</DoesCastShadow>
+                                <GlueToBone>0</GlueToBone>
+                                <GlueToNamedBone/>
+                                <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                <Priority>0</Priority>
+                            </ParticleInstance>
+                            <ParticleInstance ObjectRecordID="769">
+                                <SrcName/>
+                                <Light>L_NORMAL</Light>
+                                <Particle ObjectRecordID="414">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>Wood</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>682e0dbeafaaa93f3024113e6be89b404e0b5240137f0c4098ad3640</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/DCEE8564-19E9-4CBC-81D2-1139B1F80A8E"</uid>
+                                </Particle>
+                                <Position>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0.3</z>
+                                </Position>
+                                <Rotation>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                    <w>1</w>
+                                </Rotation>
+                                <Scale>0.7</Scale>
+                                <Speed>1</Speed>
+                                <Offset>0</Offset>
+                                <EndCycle>3</EndCycle>
+                                <CycleCount>1</CycleCount>
+                                <Pivot>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </Pivot>
+                                <Textures>
+                                    <Texture ObjectRecordID="704">
+                                        <SrcName href="/Effects/Textures/Wood00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>513110088</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="705">
+                                        <SrcName href="/Effects/Textures/Wood01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>414287153</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="706">
+                                        <SrcName href="/Effects/Textures/Wood02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>447583053</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1989">
+                                        <SrcName href="/Effects/Textures/Arenas/Desk00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>909914152</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1990">
+                                        <SrcName href="/Effects/Textures/Arenas/Desk01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>877150267</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Item/>
+                                    <Texture ObjectRecordID="1992">
+                                        <SrcName href="/Effects/Textures/Arenas/Stone00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1396518696</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1993">
+                                        <SrcName href="/Effects/Textures/Arenas/Stone01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>-2110576349</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1994">
+                                        <SrcName href="/Effects/Textures/Arenas/Stone02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1698311459</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1991">
+                                        <SrcName href="/Effects/Textures/Arenas/SmallStones.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/SmallStones00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>375480158</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1233553030</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1266449532</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                </Textures>
+                                <IsCrown>false</IsCrown>
+                                <Static>P_STATIC</Static>
+                                <DoesCastShadow>false</DoesCastShadow>
+                                <GlueToBone>0</GlueToBone>
+                                <GlueToNamedBone/>
+                                <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                <Priority>0</Priority>
+                            </ParticleInstance>
+                            <ParticleInstance ObjectRecordID="770">
+                                <SrcName/>
+                                <Light>L_NORMAL</Light>
+                                <Particle ObjectRecordID="414">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>Wood</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>682e0dbeafaaa93f3024113e6be89b404e0b5240137f0c4098ad3640</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/DCEE8564-19E9-4CBC-81D2-1139B1F80A8E"</uid>
+                                </Particle>
+                                <Position>
+                                    <x>0</x>
+                                    <y>0.5</y>
+                                    <z>0</z>
+                                </Position>
+                                <Rotation>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>1</z>
+                                    <w>0</w>
+                                </Rotation>
+                                <Scale>0.55</Scale>
+                                <Speed>1.2</Speed>
+                                <Offset>0.2</Offset>
+                                <EndCycle>3</EndCycle>
+                                <CycleCount>1</CycleCount>
+                                <Pivot>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </Pivot>
+                                <Textures>
+                                    <Texture ObjectRecordID="704">
+                                        <SrcName href="/Effects/Textures/Wood00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>513110088</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="705">
+                                        <SrcName href="/Effects/Textures/Wood01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>414287153</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="706">
+                                        <SrcName href="/Effects/Textures/Wood02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>447583053</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1989">
+                                        <SrcName href="/Effects/Textures/Arenas/Desk00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>909914152</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1990">
+                                        <SrcName href="/Effects/Textures/Arenas/Desk01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>128</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>877150267</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Item/>
+                                    <Texture ObjectRecordID="1992">
+                                        <SrcName href="/Effects/Textures/Arenas/Stone00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1396518696</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1993">
+                                        <SrcName href="/Effects/Textures/Arenas/Stone01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>-2110576349</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1994">
+                                        <SrcName href="/Effects/Textures/Arenas/Stone02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone02.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1698311459</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1991">
+                                        <SrcName href="/Effects/Textures/Arenas/SmallStones.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/SmallStones00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>WRAP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>375480158</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1233553030</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>64</Width>
+                                        <Height>64</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1266449532</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                </Textures>
+                                <IsCrown>false</IsCrown>
+                                <Static>P_STATIC</Static>
+                                <DoesCastShadow>false</DoesCastShadow>
+                                <GlueToBone>0</GlueToBone>
+                                <GlueToNamedBone/>
+                                <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                <Priority>0</Priority>
+                            </ParticleInstance>
+                            <ParticleInstance ObjectRecordID="1000026">
+                                <SrcName/>
+                                <Light>L_NORMAL</Light>
+                                <Particle href="#n:inline(Particle)" id="item_2b35ec01-5198-4653-8276-d6015d80b359">
+                                    <Particle ObjectRecordID="1000036">
+                                        <SrcName href="/Effects/Characters/PRESERVE/DendroidSoldier/hit.mb"/>
+                                        <ExportPrefix>FX_leaf</ExportPrefix>
+                                        <WrapSize>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </WrapSize>
+                                        <Bound>c0bac4bc8e7d6a3f0a911140a2bdb940200036407ce48e40ce511840</Bound>
+                                        <PerParticleFog>false</PerParticleFog>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/63FB5564-8A44-40D9-9C12-98A2C05B8095"</uid>
+                                    </Particle>
+                                </Particle>
+                                <Position>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </Position>
+                                <Rotation>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                    <w>1</w>
+                                </Rotation>
+                                <Scale>1</Scale>
+                                <Speed>1</Speed>
+                                <Offset>0</Offset>
+                                <EndCycle>4</EndCycle>
+                                <CycleCount>1</CycleCount>
+                                <Pivot>
+                                    <x>0</x>
+                                    <y>1</y>
+                                </Pivot>
+                                <Textures>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Item/>
+                                    <Texture ObjectRecordID="1000921">
+                                        <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/leaf00.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>1165251853</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                    <Texture ObjectRecordID="1000923">
+                                        <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/leaf01.dds"/>
+                                        <Type>REGULAR</Type>
+                                        <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                        <AddrType>CLAMP</AddrType>
+                                        <Format>TF_8888</Format>
+                                        <Width>32</Width>
+                                        <Height>32</Height>
+                                        <MappingSize>0</MappingSize>
+                                        <NMips>0</NMips>
+                                        <Gain>0</Gain>
+                                        <AverageColor>997421576</AverageColor>
+                                        <InstantLoad>true</InstantLoad>
+                                        <IsDXT>false</IsDXT>
+                                        <FlipY>true</FlipY>
+                                        <StandardExport>true</StandardExport>
+                                        <UseS3TC>false</UseS3TC>
+                                    </Texture>
+                                </Textures>
+                                <IsCrown>false</IsCrown>
+                                <Static>P_STATIC</Static>
+                                <DoesCastShadow>false</DoesCastShadow>
+                                <GlueToBone>0</GlueToBone>
+                                <GlueToNamedBone/>
+                                <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                <Priority>0</Priority>
+                            </ParticleInstance>
+                        </Instances>
+                        <Lights/>
+                        <Models/>
+                        <WindAffected>false</WindAffected>
+                        <WindPower>1</WindPower>
+                        <Duration>2.5</Duration>
+                    </Effect>
+                </Effects>
+            </CreatureDamage>
+        </DamageEffect>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Materials>
+                    <Material ObjectRecordID="4213">
+                        <Texture ObjectRecordID="511">
+                            <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>WRAP</AddrType>
+                            <Format>TF_DXT1</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-13091522</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                    <Material ObjectRecordID="4214">
+                        <Texture ObjectRecordID="511">
+                            <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>WRAP</AddrType>
+                            <Format>TF_DXT1</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-13091522</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>1.8068</x>
+                            <y>2.09758</y>
+                            <z>1.6026</z>
+                        </Size>
+                        <Center>
+                            <x>-0.0203128</x>
+                            <y>0.124129</y>
+                            <z>0.801224</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.0161046</x>
+                            <y>-0.0341759</y>
+                            <z>1.42382</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>-0.0885088</y>
+                                    <z>0.803958</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.425881</x>
+                                    <y>0.334043</y>
+                                    <z>0.803958</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>2</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                            <Item>PitchForkShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <placements>
+                <Item>
+                    <Win3DObjSizeDesc ObjectRecordID="5">
+                        <Width>103</Width>
+                        <Height>133</Height>
+                    </Win3DObjSizeDesc>
+                    <Matrix>fdf2bc3fdf0bda3da370bd3100000000b58c6a3a19414bbcee6ebd3f8941a0bfe509da3d49f1bcbfc7c74bbc000000000000000000000000000000000000803f</Matrix>
+                    <Shift>
+                        <x>0</x>
+                        <y>-1.252</y>
+                    </Shift>
+                    <RollY>-0.072</RollY>
+                    <RollX>-1.5792</RollX>
+                    <Scale>1.48</Scale>
+                </Item>
+            </placements>
+        </Win3DObj>
+        <MountPoint>
+            <x>-0.0910861</x>
+            <y>0.594646</y>
+            <z>2.55769</z>
+        </MountPoint>
+        <MountBone>Spine</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_TREANT</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_ENRAGED</Item>
+        <Item>ABILITY_TAKE_ROOTS</Item>
+        <Item>ABILITY_ENTANGLING_ROOTS</Item>
+    </Abilities>
+</Creature>

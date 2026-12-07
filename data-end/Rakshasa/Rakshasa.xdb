@@ -1,0 +1,1108 @@
+<Creature ObjectRecordID="1000047">
+    <AdvMapMonsterShared ObjectRecordID="1000032">
+        <Model ObjectRecordID="1000932">
+            <Material ObjectRecordID="1011935">
+                <Texture ObjectRecordID="1008740">
+                    <SrcName href="/texture/Creatures/Academy/Rakshasa_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Characters/Creatures/Academy/Rakshasa_LOD-Rakshasa_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_a36f81d6-9777-47a9-80d5-2cabcad6588a">
+                <Skeleton ObjectRecordID="1000222">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Skeletons/332CF003-65C7-4308-B904-E49F7AA30B44.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_814af0f0-7579-48a1-aea7-bd1e1bf26d81">
+                <Geometry ObjectRecordID="1000715">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Geometries/E6DB33DA-D0D8-42DA-A993-8D8CD6BA9E7C"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_8d06cef3-7e5d-4e9d-8ff1-83a628303500">
+                        <AIGeometry ObjectRecordID="1000416">
+                            <SrcName href="/models/Creatures/Academy/Rakshasa_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/AIGeometries/15053439-FD00-4D01-87B0-24CA2A6A3B6D"</uid>
+        <AnimSet ObjectRecordID="1000070">
+            <BasicSkelAnim ObjectRecordID="1000838">
+                <SrcName href="/models/Creatures/Academy/Rakshasa_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/8DC010CD-E623-4179-993E-5A0DF47B132C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip_adventure/Rakshasa.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Effect ObjectRecordID="1000260">
+                    <ParticleInstance ObjectRecordID="1000504">
+                        <Particle href="#n:inline(Particle)" id="item_19a3c8fd-8145-4906-b2da-5ab64f20a31c">
+                            <Particle ObjectRecordID="1000417">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/9C825132-B397-4263-AAB7-5A4F3518B64B"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000503">
+                        <Particle href="#n:inline(Particle)" id="item_7d6a28aa-02a9-4bb9-9e53-6219ef13aa9b">
+                            <Particle ObjectRecordID="1000418">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/116EF191-8F5E-4E83-BC9B-8126AC72C4C4"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000334">
+                        <Particle href="#n:inline(Particle)" id="item_64b1c270-1eb7-4934-a7da-50ea6c761267">
+                            <Particle ObjectRecordID="1000275">
+                                <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/1BCB5DF7-982E-457F-9507-68F8AD54048D"</uid>
+                            <Texture ObjectRecordID="1001059">
+                                <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                    <ParticleInstance ObjectRecordID="1000507">
+                        <Particle href="#n:inline(Particle)" id="item_cf144191-06a8-423f-8e8c-9e997a280f53">
+                            <Particle ObjectRecordID="1000421">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B36EF162-EC4E-4820-9D12-572A53D03407"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000506">
+                        <Particle href="#n:inline(Particle)" id="item_36b44483-0a31-4ade-b1fc-621756ae8afc">
+                            <Particle ObjectRecordID="1000420">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DB9976E5-7096-4513-A899-94D6A5DE4A58"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000509">
+                        <Particle href="#n:inline(Particle)" id="item_cbd478cd-8af1-49b3-bdae-26cebd79c88a">
+                            <Particle ObjectRecordID="1000422">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3AF55A1A-D318-43B8-9EB0-6292CF90B27D"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000508">
+                        <Particle href="#n:inline(Particle)" id="item_17b39212-2cf6-4e81-9531-80c1b2ecec99">
+                            <Particle ObjectRecordID="1000423">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3A399648-209D-4F52-8001-F25A5B964733"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000511">
+                        <Particle href="#n:inline(Particle)" id="item_ea2e8e8b-fd8d-42ba-98ae-5b93412ccb1f">
+                            <Particle ObjectRecordID="1000425">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0D6A2504-6411-4294-B599-4651396B7706"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000510">
+                        <Particle href="#n:inline(Particle)" id="item_8e89e148-7830-4107-a7df-ee8f56bef94f">
+                            <Particle ObjectRecordID="1000424">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/CFBEB3B8-70A9-40EC-8537-8790E7253859"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000513">
+                        <Particle href="#n:inline(Particle)" id="item_79fa7530-fb3e-4fa3-8abb-8c964d0fb8c5">
+                            <Particle ObjectRecordID="1000426">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/710CD1FF-A3D7-4577-817A-059F6368A07E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000512">
+                        <Particle href="#n:inline(Particle)" id="item_3edf9371-a6fb-4fd6-96d7-f8d3e0850d37">
+                            <Particle ObjectRecordID="1000427">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/F56CCF53-46A2-45BF-B5DA-085F2FE698EF"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000514">
+                        <Particle href="#n:inline(Particle)" id="item_30e245bd-ece3-4fb8-957e-557ec981ccf2">
+                            <Particle ObjectRecordID="1000428">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Foot_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/A0963A95-80E9-41BE-9066-715E11D08FB0"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000516">
+                        <Particle href="#n:inline(Particle)" id="item_2823a3d7-1090-418c-9470-7c4f5010abdb">
+                            <Particle ObjectRecordID="1000430">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7752CD17-B6E3-4C6F-8FBF-CF7BEF5111FD"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000515">
+                        <Particle href="#n:inline(Particle)" id="item_9d672957-2f07-4b4e-bd6f-569c8fe95cee">
+                            <Particle ObjectRecordID="1000429">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DFBA11EB-E555-41A6-A50C-9EFCE26389A4"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000518">
+                        <Particle href="#n:inline(Particle)" id="item_3539bfbd-df1f-4069-82e4-9c5d118875aa">
+                            <Particle ObjectRecordID="1000432">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/52EB18CF-DC99-40BF-92F2-BA02980372BA"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000517">
+                        <Particle href="#n:inline(Particle)" id="item_4e1e65ac-1bcd-44d1-a3b1-d9b8481d1dec">
+                            <Particle ObjectRecordID="1000431">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7FEE6736-5414-4413-8CE3-C5039CC88CAC"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000524">
+                        <Particle href="#n:inline(Particle)" id="item_518824e3-ff86-4dd2-b3bf-0c259a568a76">
+                            <Particle ObjectRecordID="1000435">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/27651908-BBB9-41ED-AF8A-B24E2EE79F60"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000523">
+                        <Particle href="#n:inline(Particle)" id="item_03e13c84-b5a6-4c32-a7f2-931298a5bbdf">
+                            <Particle ObjectRecordID="1000434">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/AD0C9D41-3BB4-4C67-9550-A3F4F55200D8"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000525">
+                        <Particle href="#n:inline(Particle)" id="item_3669ec5e-331b-464c-9606-678287303e69">
+                            <Particle ObjectRecordID="1000436">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/837F91F6-3B06-4C1D-B761-1ABAF3495990"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000526">
+                        <Particle href="#n:inline(Particle)" id="item_f2a08c3c-0b57-4d27-a2a5-2d0fbb0bdef5">
+                            <Particle ObjectRecordID="1000437">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B8C1E6AA-73CD-4C81-BEF3-5AFDDA7D71A4"</uid>
+                            <Texture ObjectRecordID="1001507">
+                                <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+            <ExpSrcScene href="/models/Creatures/Academy/Rakshasa_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/Rakshasa/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Text/Game/Creatures/Academy/Rakshasa.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001163">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Text/Game/Creatures/Academy/Rakshasa.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Text/Game/Creatures/Academy/RakshasaAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Text/Game/Creatures/Academy/RakshasaDescription.txt"/>
+        <Texture ObjectRecordID="1003048">
+            <SrcName href="/UI/Icons/Creatures/Academy/rakshasa_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Interface/CombatArena/Faces/Academy/ico_Rakshasa.dds"/>
+        <Texture ObjectRecordID="1003167">
+            <SrcName href="/UI/Icons/Creatures/Academy/rakshasa_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Interface/CombatArena/Faces/Academy/ico_rakshasa_32.dds"/>
+        <Texture ObjectRecordID="1003166">
+            <SrcName href="/UI/Icons/Creatures/Academy/rakshasa_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Interface/CombatArena/Faces/Academy/ico_rakshasa_64.dds"/>
+        <Texture ObjectRecordID="1003165">
+            <SrcName href="/UI/Icons/Creatures/Academy/rakshasa_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Interface/CombatArena/Faces/Academy/ico_rakshasa_128.dds"/>
+        <Character ObjectRecordID="1000107">
+            <Model ObjectRecordID="1000930">
+                <Item href="#n:inline(Material)" id="item_c1e456f7-3386-428c-bd07-61f5a8a13922">
+                    <Material ObjectRecordID="1002639">
+                        <Texture ObjectRecordID="1001410">
+                            <SrcName href="/texture/Creatures/Academy/Rakshasa_Glow.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Characters/Creatures/Academy/Rakshasa-Rakshasa_Glow.(Texture).dds"/>
+                <Item href="#n:inline(Material)" id="item_fc24d93b-53d2-44c4-8552-65d66bf8e128">
+                    <Material ObjectRecordID="1001532">
+                        <Texture ObjectRecordID="1001172">
+                            <SrcName href="/texture/Creatures/Academy/Rakshasa.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Characters/Creatures/Academy/Rakshasa-Rakshasa.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_821965db-bb82-48fc-a8a2-8859fc898f39">
+                    <Skeleton ObjectRecordID="1000220">
+                        <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Skeletons/6877A934-15BE-4C7F-BE44-373881662188.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_a04944a7-9b4d-4e9c-b7ce-e25a60bc1486">
+                    <Geometry ObjectRecordID="1000713">
+                        <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Geometries/3F230B42-3FB3-4224-B52F-F1C591338739"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_2b28394d-5ebc-4ffc-ac6c-402286c0305d">
+                            <AIGeometry ObjectRecordID="1000415">
+                                <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/AIGeometries/48C29CA0-2AE2-4CA8-A8F9-0EFDDB031E8D"</uid>
+            <AnimSet ObjectRecordID="1000069">
+                <BasicSkelAnim ObjectRecordID="1000465">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/7E77135F-D73D-407D-90C2-245E7F58C810.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000473">
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/6D1C97BB-B094-491B-A18E-8F4F315D88F9.wav"</uid>
+                    <Effect ObjectRecordID="1000262">
+                        <Item href="#n:inline(ParticleInstance)" id="item_203e78b5-e4f0-41d4-8951-2fdebadfd233">
+                            <ParticleInstance ObjectRecordID="1000336">
+                                <Particle href="#n:inline(Particle)" id="item_90d1fc5a-914c-4900-9986-a94b6b4e724f">
+                                    <Particle ObjectRecordID="1000277">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/886CC0AF-30B5-4E7B-955D-F49EF03A7C63"</uid>
+                                    <Texture ObjectRecordID="1001507">
+                                        <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_5fb47648-3d84-49dc-96d5-58df73f39783">
+                            <ParticleInstance ObjectRecordID="1000337">
+                                <Particle href="#n:inline(Particle)" id="item_14277e38-70a5-42dd-ae3e-43936c61ede3">
+                                    <Particle ObjectRecordID="1000278">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/D466CEEA-E285-4D5F-9677-4F966393F1C7"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_f8e327e1-5142-4a50-b076-25e0f5ccde6d">
+                            <ParticleInstance ObjectRecordID="1000338">
+                                <Particle href="#n:inline(Particle)" id="item_ba9d80ea-76b8-4117-8717-1e41810156d5">
+                                    <Particle ObjectRecordID="1000279">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/A28D339C-B696-4C2A-BA1F-0EC1B889FD8D"</uid>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                        <ModelInstance ObjectRecordID="1000282">
+                            <Model ObjectRecordID="1002786">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001015">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/AttackTrail/RakshasaAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Skeletons/CD44EE19-1E7E-4D7B-AA45-9DC0E148B665.gr2"</uid>
+                                <Geometry ObjectRecordID="1003245">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/AttackTrail/RakshasaAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Geometries/A9C98733-F128-4D1F-BFE2-30337ECDE64B"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001028">
+                                <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/AttackTrail/RakshasaAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/5ECC14B2-DDF9-40FB-969E-2C7E0EF6B5B4.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000466">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/62027F82-95BE-4D85-9F2C-C52F852A0803.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000476">
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/18294FD9-96BF-4B27-BB0A-379F7270D513.wav"</uid>
+                    <Effect ObjectRecordID="1000264">
+                        <Item href="#n:inline(ParticleInstance)" id="item_eb69d514-a6b3-4d60-88ae-41fe3dfcbcd6">
+                            <ParticleInstance ObjectRecordID="1000339">
+                                <Particle href="#n:inline(Particle)" id="item_d0cce3af-cc88-425b-968c-dbe6d19181f9">
+                                    <Particle ObjectRecordID="1000280">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B327F4D5-4505-48F9-8EC1-D4D83B7D3891"</uid>
+                                    <Texture ObjectRecordID="1001507">
+                                        <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_c79b9e34-09e6-42c7-9897-934412fd97af">
+                            <ParticleInstance ObjectRecordID="1000340">
+                                <Particle href="#n:inline(Particle)" id="item_c410a6ba-dfd7-4c3a-aa11-501f8d38536c">
+                                    <Particle ObjectRecordID="1000281">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0DC6B8DC-CD34-418C-8D6E-803DB0BD2925"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_09424027-64b4-4444-bf84-f9700ac0ff04">
+                            <ParticleInstance ObjectRecordID="1000341">
+                                <Particle href="#n:inline(Particle)" id="item_1c13a355-6792-43b8-a03f-64b49d22dae0">
+                                    <Particle ObjectRecordID="1000282">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/4B33FC4E-8EE6-4E9F-A6B2-33BF7C760E4B"</uid>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000468">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/5DC4CDC0-51EE-4DE2-B262-C905FF0E181F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000478">
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/FCC4E407-F22F-457A-9AD2-CB590B243871.wav"</uid>
+                    <Effect ObjectRecordID="1000265">
+                        <ParticleInstance ObjectRecordID="1000504">
+                            <Particle href="#n:inline(Particle)" id="item_19a3c8fd-8145-4906-b2da-5ab64f20a31c">
+                                <Particle ObjectRecordID="1000417">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/9C825132-B397-4263-AAB7-5A4F3518B64B"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000503">
+                            <Particle href="#n:inline(Particle)" id="item_7d6a28aa-02a9-4bb9-9e53-6219ef13aa9b">
+                                <Particle ObjectRecordID="1000418">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/116EF191-8F5E-4E83-BC9B-8126AC72C4C4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_20856385-b749-4686-8481-ed56ad03e5f4">
+                            <ParticleInstance ObjectRecordID="1000347">
+                                <Particle href="#n:inline(Particle)" id="item_3c229ba1-51fc-4c3c-b525-1ce9d79183fa">
+                                    <Particle ObjectRecordID="1000287">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_move.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0F1BE68F-124B-44E2-B0B2-A6EC17450FB0"</uid>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                        <ParticleInstance ObjectRecordID="1000507">
+                            <Particle href="#n:inline(Particle)" id="item_cf144191-06a8-423f-8e8c-9e997a280f53">
+                                <Particle ObjectRecordID="1000421">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B36EF162-EC4E-4820-9D12-572A53D03407"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000506">
+                            <Particle href="#n:inline(Particle)" id="item_36b44483-0a31-4ade-b1fc-621756ae8afc">
+                                <Particle ObjectRecordID="1000420">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DB9976E5-7096-4513-A899-94D6A5DE4A58"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000509">
+                            <Particle href="#n:inline(Particle)" id="item_cbd478cd-8af1-49b3-bdae-26cebd79c88a">
+                                <Particle ObjectRecordID="1000422">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3AF55A1A-D318-43B8-9EB0-6292CF90B27D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000508">
+                            <Particle href="#n:inline(Particle)" id="item_17b39212-2cf6-4e81-9531-80c1b2ecec99">
+                                <Particle ObjectRecordID="1000423">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3A399648-209D-4F52-8001-F25A5B964733"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000511">
+                            <Particle href="#n:inline(Particle)" id="item_ea2e8e8b-fd8d-42ba-98ae-5b93412ccb1f">
+                                <Particle ObjectRecordID="1000425">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0D6A2504-6411-4294-B599-4651396B7706"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000510">
+                            <Particle href="#n:inline(Particle)" id="item_8e89e148-7830-4107-a7df-ee8f56bef94f">
+                                <Particle ObjectRecordID="1000424">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/CFBEB3B8-70A9-40EC-8537-8790E7253859"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000513">
+                            <Particle href="#n:inline(Particle)" id="item_79fa7530-fb3e-4fa3-8abb-8c964d0fb8c5">
+                                <Particle ObjectRecordID="1000426">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/710CD1FF-A3D7-4577-817A-059F6368A07E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000512">
+                            <Particle href="#n:inline(Particle)" id="item_3edf9371-a6fb-4fd6-96d7-f8d3e0850d37">
+                                <Particle ObjectRecordID="1000427">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/F56CCF53-46A2-45BF-B5DA-085F2FE698EF"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000514">
+                            <Particle href="#n:inline(Particle)" id="item_30e245bd-ece3-4fb8-957e-557ec981ccf2">
+                                <Particle ObjectRecordID="1000428">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Foot_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/A0963A95-80E9-41BE-9066-715E11D08FB0"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000516">
+                            <Particle href="#n:inline(Particle)" id="item_2823a3d7-1090-418c-9470-7c4f5010abdb">
+                                <Particle ObjectRecordID="1000430">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7752CD17-B6E3-4C6F-8FBF-CF7BEF5111FD"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000515">
+                            <Particle href="#n:inline(Particle)" id="item_9d672957-2f07-4b4e-bd6f-569c8fe95cee">
+                                <Particle ObjectRecordID="1000429">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DFBA11EB-E555-41A6-A50C-9EFCE26389A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000518">
+                            <Particle href="#n:inline(Particle)" id="item_3539bfbd-df1f-4069-82e4-9c5d118875aa">
+                                <Particle ObjectRecordID="1000432">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/52EB18CF-DC99-40BF-92F2-BA02980372BA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000517">
+                            <Particle href="#n:inline(Particle)" id="item_4e1e65ac-1bcd-44d1-a3b1-d9b8481d1dec">
+                                <Particle ObjectRecordID="1000431">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7FEE6736-5414-4413-8CE3-C5039CC88CAC"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000524">
+                            <Particle href="#n:inline(Particle)" id="item_518824e3-ff86-4dd2-b3bf-0c259a568a76">
+                                <Particle ObjectRecordID="1000435">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/27651908-BBB9-41ED-AF8A-B24E2EE79F60"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000523">
+                            <Particle href="#n:inline(Particle)" id="item_03e13c84-b5a6-4c32-a7f2-931298a5bbdf">
+                                <Particle ObjectRecordID="1000434">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/AD0C9D41-3BB4-4C67-9550-A3F4F55200D8"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000525">
+                            <Particle href="#n:inline(Particle)" id="item_3669ec5e-331b-464c-9606-678287303e69">
+                                <Particle ObjectRecordID="1000436">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/837F91F6-3B06-4C1D-B761-1ABAF3495990"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000526">
+                            <Particle href="#n:inline(Particle)" id="item_f2a08c3c-0b57-4d27-a2a5-2d0fbb0bdef5">
+                                <Particle ObjectRecordID="1000437">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B8C1E6AA-73CD-4C81-BEF3-5AFDDA7D71A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000495">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/63943C02-559D-43D2-82C8-F5858CB86FCE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000474">
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/C2637022-9E37-41E5-B64D-CA06D6F9035C.wav"</uid>
+                    <Effect ObjectRecordID="1000266">
+                        <Item href="#n:inline(ParticleInstance)" id="item_d0267936-2f93-474c-9504-2ea7f63861fe">
+                            <ParticleInstance ObjectRecordID="1000348">
+                                <Particle href="#n:inline(Particle)" id="item_a624706d-3aa1-4cf1-a8d2-17d5bbe2e6ca">
+                                    <Particle ObjectRecordID="1000288">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/6C5267E3-C1DD-42A5-9695-44C46A1ADE81"</uid>
+                                    <Texture ObjectRecordID="1001507">
+                                        <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_b40aed96-0f85-4eb2-8c98-78ce7cc6d4e0">
+                            <ParticleInstance ObjectRecordID="1000349">
+                                <Particle href="#n:inline(Particle)" id="item_a93641f9-057e-4796-8cef-955dd73161c2">
+                                    <Particle ObjectRecordID="1000289">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/8474B3DA-DDA1-4991-A0F6-6AC5FBFB3021"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_e2186eed-a051-4c87-8fab-c140215bf796">
+                            <ParticleInstance ObjectRecordID="1000350">
+                                <Particle href="#n:inline(Particle)" id="item_03e7e721-d60a-4bee-a0ba-1f736a1077af">
+                                    <Particle ObjectRecordID="1000290">
+                                        <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/156D4027-4225-47F0-9721-2D4176622740"</uid>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000496">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/21A7CDDA-9284-49CD-A016-A25A0E950466.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000477">
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/C8E40111-5501-4042-B495-30FFFC317C68.wav"</uid>
+                    <Effect ObjectRecordID="1000260">
+                        <ParticleInstance ObjectRecordID="1000504">
+                            <Particle href="#n:inline(Particle)" id="item_19a3c8fd-8145-4906-b2da-5ab64f20a31c">
+                                <Particle ObjectRecordID="1000417">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/9C825132-B397-4263-AAB7-5A4F3518B64B"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000503">
+                            <Particle href="#n:inline(Particle)" id="item_7d6a28aa-02a9-4bb9-9e53-6219ef13aa9b">
+                                <Particle ObjectRecordID="1000418">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/116EF191-8F5E-4E83-BC9B-8126AC72C4C4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000334">
+                            <Particle href="#n:inline(Particle)" id="item_64b1c270-1eb7-4934-a7da-50ea6c761267">
+                                <Particle ObjectRecordID="1000275">
+                                    <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/1BCB5DF7-982E-457F-9507-68F8AD54048D"</uid>
+                                <Texture ObjectRecordID="1001059">
+                                    <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                        <ParticleInstance ObjectRecordID="1000507">
+                            <Particle href="#n:inline(Particle)" id="item_cf144191-06a8-423f-8e8c-9e997a280f53">
+                                <Particle ObjectRecordID="1000421">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B36EF162-EC4E-4820-9D12-572A53D03407"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000506">
+                            <Particle href="#n:inline(Particle)" id="item_36b44483-0a31-4ade-b1fc-621756ae8afc">
+                                <Particle ObjectRecordID="1000420">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DB9976E5-7096-4513-A899-94D6A5DE4A58"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000509">
+                            <Particle href="#n:inline(Particle)" id="item_cbd478cd-8af1-49b3-bdae-26cebd79c88a">
+                                <Particle ObjectRecordID="1000422">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3AF55A1A-D318-43B8-9EB0-6292CF90B27D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000508">
+                            <Particle href="#n:inline(Particle)" id="item_17b39212-2cf6-4e81-9531-80c1b2ecec99">
+                                <Particle ObjectRecordID="1000423">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3A399648-209D-4F52-8001-F25A5B964733"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000511">
+                            <Particle href="#n:inline(Particle)" id="item_ea2e8e8b-fd8d-42ba-98ae-5b93412ccb1f">
+                                <Particle ObjectRecordID="1000425">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0D6A2504-6411-4294-B599-4651396B7706"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000510">
+                            <Particle href="#n:inline(Particle)" id="item_8e89e148-7830-4107-a7df-ee8f56bef94f">
+                                <Particle ObjectRecordID="1000424">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/CFBEB3B8-70A9-40EC-8537-8790E7253859"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000513">
+                            <Particle href="#n:inline(Particle)" id="item_79fa7530-fb3e-4fa3-8abb-8c964d0fb8c5">
+                                <Particle ObjectRecordID="1000426">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/710CD1FF-A3D7-4577-817A-059F6368A07E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000512">
+                            <Particle href="#n:inline(Particle)" id="item_3edf9371-a6fb-4fd6-96d7-f8d3e0850d37">
+                                <Particle ObjectRecordID="1000427">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/F56CCF53-46A2-45BF-B5DA-085F2FE698EF"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000514">
+                            <Particle href="#n:inline(Particle)" id="item_30e245bd-ece3-4fb8-957e-557ec981ccf2">
+                                <Particle ObjectRecordID="1000428">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Foot_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/A0963A95-80E9-41BE-9066-715E11D08FB0"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000516">
+                            <Particle href="#n:inline(Particle)" id="item_2823a3d7-1090-418c-9470-7c4f5010abdb">
+                                <Particle ObjectRecordID="1000430">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7752CD17-B6E3-4C6F-8FBF-CF7BEF5111FD"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000515">
+                            <Particle href="#n:inline(Particle)" id="item_9d672957-2f07-4b4e-bd6f-569c8fe95cee">
+                                <Particle ObjectRecordID="1000429">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DFBA11EB-E555-41A6-A50C-9EFCE26389A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000518">
+                            <Particle href="#n:inline(Particle)" id="item_3539bfbd-df1f-4069-82e4-9c5d118875aa">
+                                <Particle ObjectRecordID="1000432">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/52EB18CF-DC99-40BF-92F2-BA02980372BA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000517">
+                            <Particle href="#n:inline(Particle)" id="item_4e1e65ac-1bcd-44d1-a3b1-d9b8481d1dec">
+                                <Particle ObjectRecordID="1000431">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7FEE6736-5414-4413-8CE3-C5039CC88CAC"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000524">
+                            <Particle href="#n:inline(Particle)" id="item_518824e3-ff86-4dd2-b3bf-0c259a568a76">
+                                <Particle ObjectRecordID="1000435">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/27651908-BBB9-41ED-AF8A-B24E2EE79F60"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000523">
+                            <Particle href="#n:inline(Particle)" id="item_03e13c84-b5a6-4c32-a7f2-931298a5bbdf">
+                                <Particle ObjectRecordID="1000434">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/AD0C9D41-3BB4-4C67-9550-A3F4F55200D8"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000525">
+                            <Particle href="#n:inline(Particle)" id="item_3669ec5e-331b-464c-9606-678287303e69">
+                                <Particle ObjectRecordID="1000436">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/837F91F6-3B06-4C1D-B761-1ABAF3495990"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000526">
+                            <Particle href="#n:inline(Particle)" id="item_f2a08c3c-0b57-4d27-a2a5-2d0fbb0bdef5">
+                                <Particle ObjectRecordID="1000437">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B8C1E6AA-73CD-4C81-BEF3-5AFDDA7D71A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000608">
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/E3E30517-4321-4F12-A62A-E0C9CB7CF2F7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000475">
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/6C3857C8-64AD-49E7-BA27-6CA4FFF0C419.wav"</uid>
+                    <Effect ObjectRecordID="1000372">
+                        <ParticleInstance ObjectRecordID="1000504">
+                            <Particle href="#n:inline(Particle)" id="item_19a3c8fd-8145-4906-b2da-5ab64f20a31c">
+                                <Particle ObjectRecordID="1000417">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/9C825132-B397-4263-AAB7-5A4F3518B64B"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000503">
+                            <Particle href="#n:inline(Particle)" id="item_7d6a28aa-02a9-4bb9-9e53-6219ef13aa9b">
+                                <Particle ObjectRecordID="1000418">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/116EF191-8F5E-4E83-BC9B-8126AC72C4C4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000334">
+                            <Particle href="#n:inline(Particle)" id="item_64b1c270-1eb7-4934-a7da-50ea6c761267">
+                                <Particle ObjectRecordID="1000275">
+                                    <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/1BCB5DF7-982E-457F-9507-68F8AD54048D"</uid>
+                                <Texture ObjectRecordID="1001059">
+                                    <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                        <ParticleInstance ObjectRecordID="1000507">
+                            <Particle href="#n:inline(Particle)" id="item_cf144191-06a8-423f-8e8c-9e997a280f53">
+                                <Particle ObjectRecordID="1000421">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B36EF162-EC4E-4820-9D12-572A53D03407"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000506">
+                            <Particle href="#n:inline(Particle)" id="item_36b44483-0a31-4ade-b1fc-621756ae8afc">
+                                <Particle ObjectRecordID="1000420">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DB9976E5-7096-4513-A899-94D6A5DE4A58"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000509">
+                            <Particle href="#n:inline(Particle)" id="item_cbd478cd-8af1-49b3-bdae-26cebd79c88a">
+                                <Particle ObjectRecordID="1000422">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3AF55A1A-D318-43B8-9EB0-6292CF90B27D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000508">
+                            <Particle href="#n:inline(Particle)" id="item_17b39212-2cf6-4e81-9531-80c1b2ecec99">
+                                <Particle ObjectRecordID="1000423">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3A399648-209D-4F52-8001-F25A5B964733"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000511">
+                            <Particle href="#n:inline(Particle)" id="item_ea2e8e8b-fd8d-42ba-98ae-5b93412ccb1f">
+                                <Particle ObjectRecordID="1000425">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0D6A2504-6411-4294-B599-4651396B7706"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000510">
+                            <Particle href="#n:inline(Particle)" id="item_8e89e148-7830-4107-a7df-ee8f56bef94f">
+                                <Particle ObjectRecordID="1000424">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/CFBEB3B8-70A9-40EC-8537-8790E7253859"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000513">
+                            <Particle href="#n:inline(Particle)" id="item_79fa7530-fb3e-4fa3-8abb-8c964d0fb8c5">
+                                <Particle ObjectRecordID="1000426">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/710CD1FF-A3D7-4577-817A-059F6368A07E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000512">
+                            <Particle href="#n:inline(Particle)" id="item_3edf9371-a6fb-4fd6-96d7-f8d3e0850d37">
+                                <Particle ObjectRecordID="1000427">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/F56CCF53-46A2-45BF-B5DA-085F2FE698EF"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000514">
+                            <Particle href="#n:inline(Particle)" id="item_30e245bd-ece3-4fb8-957e-557ec981ccf2">
+                                <Particle ObjectRecordID="1000428">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Foot_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/A0963A95-80E9-41BE-9066-715E11D08FB0"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000516">
+                            <Particle href="#n:inline(Particle)" id="item_2823a3d7-1090-418c-9470-7c4f5010abdb">
+                                <Particle ObjectRecordID="1000430">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7752CD17-B6E3-4C6F-8FBF-CF7BEF5111FD"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000515">
+                            <Particle href="#n:inline(Particle)" id="item_9d672957-2f07-4b4e-bd6f-569c8fe95cee">
+                                <Particle ObjectRecordID="1000429">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DFBA11EB-E555-41A6-A50C-9EFCE26389A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000518">
+                            <Particle href="#n:inline(Particle)" id="item_3539bfbd-df1f-4069-82e4-9c5d118875aa">
+                                <Particle ObjectRecordID="1000432">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/52EB18CF-DC99-40BF-92F2-BA02980372BA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000517">
+                            <Particle href="#n:inline(Particle)" id="item_4e1e65ac-1bcd-44d1-a3b1-d9b8481d1dec">
+                                <Particle ObjectRecordID="1000431">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7FEE6736-5414-4413-8CE3-C5039CC88CAC"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000524">
+                            <Particle href="#n:inline(Particle)" id="item_518824e3-ff86-4dd2-b3bf-0c259a568a76">
+                                <Particle ObjectRecordID="1000435">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/27651908-BBB9-41ED-AF8A-B24E2EE79F60"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000523">
+                            <Particle href="#n:inline(Particle)" id="item_03e13c84-b5a6-4c32-a7f2-931298a5bbdf">
+                                <Particle ObjectRecordID="1000434">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/AD0C9D41-3BB4-4C67-9550-A3F4F55200D8"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000525">
+                            <Particle href="#n:inline(Particle)" id="item_3669ec5e-331b-464c-9606-678287303e69">
+                                <Particle ObjectRecordID="1000436">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/837F91F6-3B06-4C1D-B761-1ABAF3495990"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000526">
+                            <Particle href="#n:inline(Particle)" id="item_f2a08c3c-0b57-4d27-a2a5-2d0fbb0bdef5">
+                                <Particle ObjectRecordID="1000437">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B8C1E6AA-73CD-4C81-BEF3-5AFDDA7D71A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                    <SrcName href="/models/Creatures/Academy/Rakshasa.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/animations/9C0B8457-140F-4498-B058-43D44156E14C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/Rakshasa.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\Rakshasa\RakshasaStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/Sounds/C1783614-075E-4AAA-AB02-B39C5D8172AE.wav"</uid>
+                    <Effect ObjectRecordID="1000260">
+                        <ParticleInstance ObjectRecordID="1000504">
+                            <Particle href="#n:inline(Particle)" id="item_19a3c8fd-8145-4906-b2da-5ab64f20a31c">
+                                <Particle ObjectRecordID="1000417">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/9C825132-B397-4263-AAB7-5A4F3518B64B"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000503">
+                            <Particle href="#n:inline(Particle)" id="item_7d6a28aa-02a9-4bb9-9e53-6219ef13aa9b">
+                                <Particle ObjectRecordID="1000418">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/116EF191-8F5E-4E83-BC9B-8126AC72C4C4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000334">
+                            <Particle href="#n:inline(Particle)" id="item_64b1c270-1eb7-4934-a7da-50ea6c761267">
+                                <Particle ObjectRecordID="1000275">
+                                    <SrcName href="/Effects/Characters/Rakshasa/Rakshasa_idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/1BCB5DF7-982E-457F-9507-68F8AD54048D"</uid>
+                                <Texture ObjectRecordID="1001059">
+                                    <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/IceFire.dds"/>
+                        <ParticleInstance ObjectRecordID="1000507">
+                            <Particle href="#n:inline(Particle)" id="item_cf144191-06a8-423f-8e8c-9e997a280f53">
+                                <Particle ObjectRecordID="1000421">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B36EF162-EC4E-4820-9D12-572A53D03407"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000506">
+                            <Particle href="#n:inline(Particle)" id="item_36b44483-0a31-4ade-b1fc-621756ae8afc">
+                                <Particle ObjectRecordID="1000420">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DB9976E5-7096-4513-A899-94D6A5DE4A58"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000509">
+                            <Particle href="#n:inline(Particle)" id="item_cbd478cd-8af1-49b3-bdae-26cebd79c88a">
+                                <Particle ObjectRecordID="1000422">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3AF55A1A-D318-43B8-9EB0-6292CF90B27D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000508">
+                            <Particle href="#n:inline(Particle)" id="item_17b39212-2cf6-4e81-9531-80c1b2ecec99">
+                                <Particle ObjectRecordID="1000423">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/L_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/3A399648-209D-4F52-8001-F25A5B964733"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000511">
+                            <Particle href="#n:inline(Particle)" id="item_ea2e8e8b-fd8d-42ba-98ae-5b93412ccb1f">
+                                <Particle ObjectRecordID="1000425">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/0D6A2504-6411-4294-B599-4651396B7706"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000510">
+                            <Particle href="#n:inline(Particle)" id="item_8e89e148-7830-4107-a7df-ee8f56bef94f">
+                                <Particle ObjectRecordID="1000424">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/CFBEB3B8-70A9-40EC-8537-8790E7253859"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000513">
+                            <Particle href="#n:inline(Particle)" id="item_79fa7530-fb3e-4fa3-8abb-8c964d0fb8c5">
+                                <Particle ObjectRecordID="1000426">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/710CD1FF-A3D7-4577-817A-059F6368A07E"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000512">
+                            <Particle href="#n:inline(Particle)" id="item_3edf9371-a6fb-4fd6-96d7-f8d3e0850d37">
+                                <Particle ObjectRecordID="1000427">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Toe2_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/F56CCF53-46A2-45BF-B5DA-085F2FE698EF"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000514">
+                            <Particle href="#n:inline(Particle)" id="item_30e245bd-ece3-4fb8-957e-557ec981ccf2">
+                                <Particle ObjectRecordID="1000428">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/R_Foot_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/A0963A95-80E9-41BE-9066-715E11D08FB0"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000516">
+                            <Particle href="#n:inline(Particle)" id="item_2823a3d7-1090-418c-9470-7c4f5010abdb">
+                                <Particle ObjectRecordID="1000430">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7752CD17-B6E3-4C6F-8FBF-CF7BEF5111FD"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000515">
+                            <Particle href="#n:inline(Particle)" id="item_9d672957-2f07-4b4e-bd6f-569c8fe95cee">
+                                <Particle ObjectRecordID="1000429">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DFBA11EB-E555-41A6-A50C-9EFCE26389A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000518">
+                            <Particle href="#n:inline(Particle)" id="item_3539bfbd-df1f-4069-82e4-9c5d118875aa">
+                                <Particle ObjectRecordID="1000432">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/52EB18CF-DC99-40BF-92F2-BA02980372BA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000517">
+                            <Particle href="#n:inline(Particle)" id="item_4e1e65ac-1bcd-44d1-a3b1-d9b8481d1dec">
+                                <Particle ObjectRecordID="1000431">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/LT_Hand.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/7FEE6736-5414-4413-8CE3-C5039CC88CAC"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000524">
+                            <Particle href="#n:inline(Particle)" id="item_518824e3-ff86-4dd2-b3bf-0c259a568a76">
+                                <Particle ObjectRecordID="1000435">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/27651908-BBB9-41ED-AF8A-B24E2EE79F60"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000523">
+                            <Particle href="#n:inline(Particle)" id="item_03e13c84-b5a6-4c32-a7f2-931298a5bbdf">
+                                <Particle ObjectRecordID="1000434">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/AD0C9D41-3BB4-4C67-9550-A3F4F55200D8"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000525">
+                            <Particle href="#n:inline(Particle)" id="item_3669ec5e-331b-464c-9606-678287303e69">
+                                <Particle ObjectRecordID="1000436">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/837F91F6-3B06-4C1D-B761-1ABAF3495990"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000526">
+                            <Particle href="#n:inline(Particle)" id="item_f2a08c3c-0b57-4d27-a2a5-2d0fbb0bdef5">
+                                <Particle ObjectRecordID="1000437">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Rakshasa/Bone/RT_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/B8C1E6AA-73CD-4C81-BEF3-5AFDDA7D71A4"</uid>
+                                <Texture ObjectRecordID="1001507">
+                                    <SrcName href="/Effects/Textures/RayBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/_(Model)/Effects/Characters/RakshasaRukh/RayBlue00.dds"/>
+                <ExpSrcScene href="/models/Creatures/Academy/Rakshasa.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/Rakshasa/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Rakshasa/Textures/Effects/Spells/FlashGlow07.dds"/>

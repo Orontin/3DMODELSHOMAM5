@@ -1,0 +1,2981 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000038">
+    <AttackSkill>2</AttackSkill>
+    <DefenceSkill>2</DefenceSkill>
+    <Shots>7</Shots>
+    <MinDamage>1</MinDamage>
+    <MaxDamage>2</MaxDamage>
+    <Speed>5</Speed>
+    <Initiative>11</Initiative>
+    <Flying>false</Flying>
+    <Health>6</Health>
+    <KnownSpells>
+        <Item>
+            <Spell>SPELL_ABILITY_REPAIR</Spell>
+            <Mastery>MASTERY_ADVANCED</Mastery>
+        </Item>
+    </KnownSpells>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>1</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>12</Exp>
+    <Power>105</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>1</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_GREMLIN</PairCreature>
+    <CreatureTown>TOWN_ACADEMY</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_AIR</First>
+        <Second>ELEMENT_WATER</Second>
+    </MagicElement>
+    <WeeklyGrowth>20</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>35</Gold>
+    </Cost>
+    <PresetPrice>0</PresetPrice>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000021">
+        <Model ObjectRecordID="7428">
+            <Materials>
+                <Material ObjectRecordID="1011986">
+                    <Texture ObjectRecordID="1008715">
+                        <SrcName href="/texture/Creatures/Academy/MsterGremlin_add_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/_(Model)/Creatures/Academy/MasterGremlin_LOD-MsterGremlin_add_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>128</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-397991142</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1011987">
+                    <Texture ObjectRecordID="1008716">
+                        <SrcName href="/texture/Creatures/Academy/MasterGremlin_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/_(Model)/Creatures/Academy/MasterGremlin_LOD-MasterGremlin_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-147247841</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1011988">
+                    <Texture ObjectRecordID="4373">
+                        <SrcName href="/texture/Creatures/Academy/MasterGremlin_glass.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/auto-imported_______320/Creatures/Academy/MasterGremlin_LOD/MasterGremlin_glass.tga.dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>32</Width>
+                        <Height>32</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-1570620128</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_cd5fa420-20bb-4c30-9f7d-d71fcb4ec01a">
+                <Skeleton ObjectRecordID="1421">
+                    <SrcName href="/models/Creatures/Academy/MasterGremlin_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Skeletons/B127C624-DA0C-4CCF-83A5-4A2D719A2172.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_69b4e14a-dc76-4a09-af3a-4b7d2fdd9085">
+                <Geometry ObjectRecordID="6626">
+                    <SrcName href="/models/Creatures/Academy/MasterGremlin_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/E17E55C4-5241-459E-8CF5-E7C1A3757F58"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.82461</x>
+                        <y>0.806872</y>
+                        <z>1.49957</z>
+                    </Size>
+                    <Center>
+                        <x>0.0218592</x>
+                        <y>-0.0227149</y>
+                        <z>0.749726</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0.00803857</x>
+                        <y>0.0303964</y>
+                        <z>1.37265</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry>
+                        <SrcName href="/models/Creatures/Academy/MasterGremlin_LOD.mb"/>
+                        <RootMesh>AI</RootMesh>
+                        <RootJoint/>
+                        <Volume>0</Volume>
+                        <SolidPart>0</SolidPart>
+                        <AABBCenter>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0.756106</z>
+                        </AABBCenter>
+                        <AABBHalfSize>
+                            <x>0.494193</x>
+                            <y>0.304167</y>
+                            <z>0.749224</z>
+                        </AABBHalfSize>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/AIGeometries/27D381B3-3A74-4FD3-BF31-41688C207544"</uid>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>3</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="292">
+            <animations>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000062">
+                        <SrcName href="/models/Creatures/Academy/MasterGremlin_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/D878CA58-8859-44AB-9C0D-72F65048B649.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip_adventure/Gremlin.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Academy/MasterGremlin_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip_adventure/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Text/Game/Creatures/Academy/Master_Gremlin.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_MASTER_GREMLIN</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001212">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Text/Game/Creatures/Academy/Master_Gremlin.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Text/Game/Creatures/Academy/Master_GremlinAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Text/Game/Creatures/Academy/Master_GremlinDescription.txt"/>
+        <Texture ObjectRecordID="1003046">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergremlin_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Interface/CombatArena/Faces/Academy/ico_Mastergremlin.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1455348192</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003161">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergremlin_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Interface/CombatArena/Faces/Academy/Ico_mastergremlin_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1472125151</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003160">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergremlin_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Interface/CombatArena/Faces/Academy/ico_mastergremlin_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1455413728</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003159">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergremlin_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Interface/CombatArena/Faces/Academy/ico_mastergremlin_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1455413728</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="1000009">
+            <Model ObjectRecordID="1000486">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_cb2e64b7-e319-48f1-aacf-1ff2956217d3">
+                        <Material ObjectRecordID="1000845">
+                            <Texture ObjectRecordID="4372">
+                                <SrcName href="/texture/Creatures/Academy/MasterGremlin.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/auto-imported_______320/Creatures/Academy/MasterGremlin_LOD/MasterGremlin.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>3747103</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_32a78ed0-0aed-461b-888c-b0ce2400ff22">
+                        <Material ObjectRecordID="1000846">
+                            <Texture ObjectRecordID="4371">
+                                <SrcName href="/texture/Creatures/Academy/MsterGremlin_add.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/auto-imported_______320/Creatures/Academy/MasterGremlin_LOD/MsterGremlin_add.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>256</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>4662042</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_fde5a606-cabd-4486-979c-d202cbbbb7a4">
+                        <Material ObjectRecordID="1000847">
+                            <Texture ObjectRecordID="4373">
+                                <SrcName href="/texture/Creatures/Academy/MasterGremlin_glass.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/auto-imported_______320/Creatures/Academy/MasterGremlin_LOD/MasterGremlin_glass.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>32</Width>
+                                <Height>32</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>-1570620128</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_faca762a-85c5-45d7-8909-91a6ac5be666">
+                    <Skeleton ObjectRecordID="1000099">
+                        <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Skeletons/B164774B-EDB5-4980-8CE5-377D3D016CBA.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_561b6642-0ba4-4fbb-af57-02d305ddd30c">
+                    <Geometry ObjectRecordID="1000277">
+                        <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/3FA4BA24-3C04-4507-AE44-67EFB6471590"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>1.83763</x>
+                            <y>0.807243</y>
+                            <z>1.50042</z>
+                        </Size>
+                        <Center>
+                            <x>0.0299025</x>
+                            <y>-0.0228826</y>
+                            <z>0.750102</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>0.0130888</x>
+                            <y>0.0348159</y>
+                            <z>1.36318</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_489fe953-af10-4c9d-9ba6-026aba5b5852">
+                            <AIGeometry ObjectRecordID="1000096">
+                                <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0.745043</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.707107</x>
+                                    <y>0.383902</y>
+                                    <z>0.75756</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/AIGeometries/9FEA443B-DC40-4409-A221-6C2951C1A048"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>3</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="1000008">
+                <animations>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000056">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/8560657C-2A33-481B-BB28-6F4666B512C2.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000213">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinAttack00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/F6970F4D-2752-4BB8-A4C4-62A6C327E145.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000584">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000278">
+                                        <Model ObjectRecordID="1002783">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001012">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Genie/AttackTrail/GenieAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Skeletons/FF44CE61-12C1-457E-A54E-743F69B2FAFF.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003242">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Genie/AttackTrail/GenieAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/FF15AA8A-9FC9-49A8-BF4D-F4CAC83FD8BA"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>0.665565</x>
+                                                    <y>2.5096</y>
+                                                    <z>1.99474</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>0.0192798</x>
+                                                    <y>-0.694512</y>
+                                                    <z>1.21238</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.258066</x>
+                                                    <y>0.0125544</y>
+                                                    <z>2.18307</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>1</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail01Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001024">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Genie/AttackTrail/GenieAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/314089B3-2419-42BB-AF3C-383ECBFDAA56.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>-0.45</x>
+                                            <y>-0.3</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>0.9</Scale>
+                                        <Offset>-0.5</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000057">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/5FEE8AC6-681F-4826-BF7B-37D19D490FB6.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000214">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/E33B758C-85A9-46FE-A367-5256DFE90945.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000058">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/FDBC9A3B-EE1F-4403-8738-C27B55096439.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000215">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinHit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/14B1BD65-3F5F-4C2D-941A-656C0303AA55.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000059">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/FDC10207-AD78-45C3-8EFD-AA61E54CAB8C.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000239">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinIdle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/A57D63DC-7064-4C39-92D5-9AEC2CC2813D.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000060">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/1DED2C59-9899-42D5-94BC-663FC1934C73.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>3.71436</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000216">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinmove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/45BE2AB4-6909-4069-ACC1-5F13A2466A73.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>rangeattack</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000061">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/76B7265B-8E12-4C89-A589-74DB6C8FF1B5.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.rangeattack.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000217">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinRangeAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/9D9154AD-56D4-4635-8C5E-16DEE1F99044.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000617">
+                                <Instances>
+                                    <ParticleInstance ObjectRecordID="1000963">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle ObjectRecordID="1000719">
+                                            <SrcName href="/Effects/Characters/ACADEMY/MasterGremlin/rangeattack.mb"/>
+                                            <ExportPrefix>FX</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>7093abbe2bc9f4bf51e100403f200e4100c48e4050b8b540ae83a540</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/effects/3308ADE6-8929-42A5-AAFC-8855709D74E9"</uid>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>0</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1002755">
+                                                <SrcName href="/Effects/Textures/Spells/FlashGlow09.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/FlashGlow09.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1065383597</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="2164">
+                                                <SrcName href="/Effects/Textures/SparkMagenta.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/SparkMagenta.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>32</Width>
+                                                <Height>32</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>865672191</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1749">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Clouds/Cloud02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1001192">
+                                                <SrcName href="/Effects/Textures/IceFire01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/IceFire01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>570436095</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights>
+                                    <LightInstance ObjectRecordID="1000107">
+                                        <AnimLight ObjectRecordID="1000104">
+                                            <SrcName href="/Effects/Characters/ACADEMY/MasterGremlin/rangeattack.mb"/>
+                                            <SelectNode>Light01</SelectNode>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Lights/2AF5DE48-4758-4983-97F3-96B5AE6944A9"</uid>
+                                        </AnimLight>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>0</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </LightInstance>
+                                </Lights>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000367">
+                                        <Model ObjectRecordID="1002878">
+                                            <Materials>
+                                                <Material ObjectRecordID="1011094">
+                                                    <Texture ObjectRecordID="3595">
+                                                        <SrcName href="/Effects/Textures/Spells/WaveNoADD.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Wave00NoADD.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>CLAMP</AddrType>
+                                                        <Format>TF_8888</Format>
+                                                        <Width>128</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>1230517130</AverageColor>
+                                                        <InstantLoad>true</InstantLoad>
+                                                        <IsDXT>false</IsDXT>
+                                                        <FlipY>true</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="1011094">
+                                                    <Texture ObjectRecordID="3595">
+                                                        <SrcName href="/Effects/Textures/Spells/WaveNoADD.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Wave00NoADD.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>CLAMP</AddrType>
+                                                        <Format>TF_8888</Format>
+                                                        <Width>128</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>1230517130</AverageColor>
+                                                        <InstantLoad>true</InstantLoad>
+                                                        <IsDXT>false</IsDXT>
+                                                        <FlipY>true</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001060">
+                                                <SrcName href="/Effects/Characters/ACADEMY/MasterGremlin/rangeattack.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Skeletons/4817C5B4-D0A3-47A0-9E5C-78F44F889993.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003291">
+                                                <SrcName href="/Effects/Characters/ACADEMY/MasterGremlin/rangeattack.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/CD9DE967-543D-45E8-ABC9-94103637EBAC"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>0.5</x>
+                                                    <y>0.322962</y>
+                                                    <z>0.435414</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.150668</x>
+                                                    <y>-0.524106</y>
+                                                    <z>1.25981</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.150668</x>
+                                                    <y>-0.38773</y>
+                                                    <z>1.45955</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>2</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Wave01Shape</Item>
+                                                    <Item>Wave02Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001070">
+                                            <SrcName href="/Effects/Characters/ACADEMY/MasterGremlin/rangeattack.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/1B68BD01-2AD9-470E-974E-1B46F236A3F5.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>specability</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000839">
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/CF91577A-AAF2-47A0-8546-CA285E4B9AC3.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.specability.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000608">
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinSpecability.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/FDE0BAE5-46AE-4E05-959E-74139819CFAB.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/8272FF47-B29A-4ABA-BA54-781B21AF9F48.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Academy\MasterGremlin\MasterGremlinStir00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Sounds/F6BE222C-94B3-4D54-B0B6-DDE7582CA464.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/E5844E26-9F00-4B40-901E-C39D6031AB00.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/Gremlin.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AnimSet ObjectRecordID="1000007">
+                <animations/>
+                <ExpSrcScene href="/models/Creatures/Academy/MasterGremlin.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/MasterGremlin/Clip_adventure/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <Shot ObjectRecordID="1000007">
+            <StartEffect/>
+            <RotateStartEffectToTarget>false</RotateStartEffectToTarget>
+            <MissileShot>
+                <Model ObjectRecordID="1001880">
+                    <Materials>
+                        <Item href="#n:inline(Material)" id="item_7132d6ac-7c36-4e89-84bc-4301a1290758">
+                            <Material ObjectRecordID="1004840">
+                                <Texture ObjectRecordID="4369">
+                                    <SrcName href="/texture/Creatures/Academy/Gremlin.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/auto-imported_______320/Creatures/Academy/Gremlin_LOD/Gremlin.tga.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_DXT3</Format>
+                                    <Width>512</Width>
+                                    <Height>512</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>-129748187</AverageColor>
+                                    <InstantLoad>false</InstantLoad>
+                                    <IsDXT>true</IsDXT>
+                                    <FlipY>false</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Bump/>
+                                <SpecFactor>0</SpecFactor>
+                                <SpecColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </SpecColor>
+                                <Gloss/>
+                                <MetalMirror>0</MetalMirror>
+                                <DielMirror>0</DielMirror>
+                                <Mirror/>
+                                <CastShadow>true</CastShadow>
+                                <ReceiveShadow>true</ReceiveShadow>
+                                <Priority>0</Priority>
+                                <TranslucentColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </TranslucentColor>
+                                <FloatParam>0</FloatParam>
+                                <DetailTexture/>
+                                <DetailScale>5</DetailScale>
+                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                <LightingMode>L_NORMAL</LightingMode>
+                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                <Is2Sided>false</Is2Sided>
+                                <Effect>M_GENERIC</Effect>
+                                <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                <AffectedByFog>true</AffectedByFog>
+                                <AddPlaced>false</AddPlaced>
+                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                            </Material>
+                        </Item>
+                    </Materials>
+                    <Skeleton/>
+                    <Geometry href="#n:inline(Geometry)" id="item_36b72d97-1439-4051-9e51-d8884a1ecce0">
+                        <Geometry ObjectRecordID="1001658">
+                            <SrcName href="/models/Creatures/Prodgy/Gremlin_CannonBall.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/E51FC31B-7E6D-403A-B7F3-C5B90437B4CE"</uid>
+                            <RootMesh>CannonBall</RootMesh>
+                            <RootJoint/>
+                            <Size>
+                                <x>0.112545</x>
+                                <y>0.112545</y>
+                                <z>0.112545</z>
+                            </Size>
+                            <Center>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>0.00818449</x>
+                                <y>-0.00523409</y>
+                                <z>0.0164428</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry/>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>CannonBallShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <Effect/>
+                <Speed>0.03</Speed>
+                <Height>0.05</Height>
+                <ForwardOffset>1.7</ForwardOffset>
+                <StartZOffset>1.75</StartZOffset>
+                <RightOffset>0</RightOffset>
+            </MissileShot>
+            <LineShot>
+                <Effects/>
+                <SkipSegmentsNumber>1</SkipSegmentsNumber>
+                <SegmentLength>2</SegmentLength>
+                <StepDelay>0</StepDelay>
+                <EffectLifeTime>1000</EffectLifeTime>
+            </LineShot>
+            <StrikeDelay>0</StrikeDelay>
+            <StrikeEffectID>SPELL_NONE</StrikeEffectID>
+            <DelayBetweenChains>0</DelayBetweenChains>
+            <StrikeVisualEffect/>
+        </Shot>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effects>
+                <Effect ObjectRecordID="574">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="231">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="249">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                                <Particle ObjectRecordID="55">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>50040ebe060ca13f904f2f3e60c83841afe7c1407e81e3408d4dd940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1001218">
+                                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/SparkWhite.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>16</Width>
+                                    <Height>16</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1056964607</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="126">
+                            <Model ObjectRecordID="7429">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                                    <Skeleton ObjectRecordID="1422">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                                    <Geometry ObjectRecordID="6627">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>2.71523</x>
+                                            <y>0.141421</y>
+                                            <z>2.47113</z>
+                                        </Size>
+                                        <Center>
+                                            <x>-1.2869</x>
+                                            <y>0</y>
+                                            <z>1.35206</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>-2.60401</x>
+                                            <y>-0.014637</y>
+                                            <z>2.55155</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave01Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="854">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="1000119">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="127">
+                            <Model ObjectRecordID="7430">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                                    <Skeleton ObjectRecordID="1423">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                                    <Geometry ObjectRecordID="6628">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>4.31871</x>
+                                            <y>1.26612</y>
+                                            <z>2.82659</z>
+                                        </Size>
+                                        <Center>
+                                            <x>0.0590988</x>
+                                            <y>-0.562351</y>
+                                            <z>1.52979</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave04Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="855">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Gremlin/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>-0.00177432</x>
+            <y>0.111489</y>
+            <z>0.945846</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>-2</Range>
+    <BaseCreature>CREATURE_GREMLIN</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_REPAIR</Item>
+    </Abilities>
+</Creature>

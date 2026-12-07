@@ -1,0 +1,405 @@
+<Creature ObjectRecordID="1000027">
+    <AdvMapMonsterShared ObjectRecordID="1000041">
+        <Model ObjectRecordID="7718">
+            <Material ObjectRecordID="1011997">
+                <Texture ObjectRecordID="4648">
+                    <SrcName href="/texture/Creatures/Dungeon/Minotaur.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported/Creatures/Dungeon/Minotaur/Minotaur.tga.dds"/>
+            <Material ObjectRecordID="1011998">
+                <Texture ObjectRecordID="4649">
+                    <SrcName href="/texture/Creatures/Dungeon/Minotaur_add.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported/Creatures/Dungeon/Minotaur/Minotaur_add.tga.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_d87fc6da-0870-4665-8212-9b69217931c7">
+                <Skeleton ObjectRecordID="1602">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/5609A4DE-D098-402B-90D0-D4791624BF01.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_ee7637da-d5bb-4b36-ba44-fde3f4843aa2">
+                <Geometry ObjectRecordID="6883">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/F1A90D7B-737F-4062-B49C-7ABB231C7257"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_e4bfdb4c-4715-4f23-8335-611050a9237a">
+                        <AIGeometry ObjectRecordID="455">
+                            <SrcName href="/models/Creatures/Dungeon/Minotaur_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/AIGeometries/FB59D734-BCC0-4C78-A313-E40133EFE71F"</uid>
+        <AnimSet ObjectRecordID="330">
+            <BasicSkelAnim ObjectRecordID="1000519">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/7E37FCA8-AB63-42A5-A6D1-DEE614F390C2.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001350">
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurKing_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/107C8554-1E40-487A-8A4A-E7226D37868D.wav"</uid>
+                <Effect ObjectRecordID="1000593">
+                    <ModelInstance ObjectRecordID="1000288">
+                        <Model ObjectRecordID="1002805">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001035">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/9A308984-C6AB-4C9D-99D3-339464871C99.gr2"</uid>
+                            <Geometry ObjectRecordID="1003264">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/FD35FC53-A9AC-4FD8-8DAA-FF13B1FDEFA4"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001036">
+                            <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/B03E2F41-2787-435A-8993-353D798FEB26.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000520">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/CF2F01B3-27A4-4597-AA9A-B8111EF3EC9C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurKing_Death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/BF9DFFB7-AFE2-4A05-8AC2-4AF74452D17A.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000521">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/956B04D4-2696-4C14-8528-77AC036A0830.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001351">
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/44918816-1EC7-4501-9127-1BC12148F546.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000522">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/C05B6DB7-E2BD-4689-A02B-5AB4E4F653EA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001417">
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/6A750D6A-5415-49A5-AFD0-DBBBE55A0BC1.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000523">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/AD920A7A-CCA5-45C9-AB4B-659504E61E05.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000231">
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurMove_cycle.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/BE4FA591-AF99-47D3-9638-C0DFC2747C01.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000518">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/2DD076B7-B82A-4001-B0E1-05F5D09762D4.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.specability.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001352">
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurKing_specability.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/507A5E36-4638-45EB-A8ED-7355695FCE94.wav"</uid>
+                <Effect ObjectRecordID="1000618">
+                    <ModelInstance ObjectRecordID="1000368">
+                        <Model ObjectRecordID="1002879">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001061">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurSpecability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/B1C8A38F-862C-442B-A424-4AD2FF037458.gr2"</uid>
+                            <Geometry ObjectRecordID="1003292">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurSpecability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/220EDEA3-9AA8-4FD4-A369-E3BA6790562F"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001071">
+                            <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurSpecability.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/CC9FEEA4-A2B6-4B83-930A-CD25E18B9F2A.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000823">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/11770E67-28DD-422F-9F48-A58FFACC4114.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001447">
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurKing_attack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/42B6CDF7-6290-42BD-A34F-54FF8DC797DA.wav"</uid>
+                <Effect ObjectRecordID="1000594">
+                    <ModelInstance ObjectRecordID="1000289">
+                        <Model ObjectRecordID="1002795">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001024">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/676A3085-B23A-4B4F-B5BA-59E053BDC067.gr2"</uid>
+                            <Geometry ObjectRecordID="1003254">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/6B1C2C89-EA55-4E49-BF08-040E957839E6"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001037">
+                            <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/B9B39B35-748F-46AE-B29C-3DDC7470B49F.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000824">
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/3D85EFDC-272F-40FC-B9EE-C127AC2379E3.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurKing_Happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/4915EFEE-2934-4E2D-B1F8-31EED6B837D1.wav"</uid>
+                <SrcName href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/345BAD57-E421-402D-AC61-61BFCDEEBD4E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/MinotaurKing.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurStir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/C3BDFA4F-4E6F-41BB-9037-E4488C4655D2.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Dungeon/MinotaurKing.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/MinotaurKing/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Text/Game/Creatures/Dungeon/Minotaur.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001218">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Text/Game/Creatures/Dungeon/Minotaur.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Text/Game/Creatures/Dungeon/MinotaurAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Text/Game/Creatures/Dungeon/MinotaurDescription.txt"/>
+        <Texture ObjectRecordID="1003075">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/minotaur_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Interface/CombatArena/Faces/Dungeon/ico_Minotaur.dds"/>
+        <Texture ObjectRecordID="1003210">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/minotaur_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Interface/CombatArena/Faces/Dungeon/ico_Minotaur_32.dds"/>
+        <Texture ObjectRecordID="1003209">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/minotaur_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Interface/CombatArena/Faces/Dungeon/ico_Minotaur_64.dds"/>
+        <Texture ObjectRecordID="1003208">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/minotaur_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Interface/CombatArena/Faces/Dungeon/ico_Minotaur_128.dds"/>
+        <Character ObjectRecordID="223">
+            <Model ObjectRecordID="7717">
+                <Item href="#n:inline(Material)" id="item_6af133aa-1003-4854-b559-193728f45b8f">
+                    <Material ObjectRecordID="19761">
+                        <Texture ObjectRecordID="4648">
+                            <SrcName href="/texture/Creatures/Dungeon/Minotaur.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported/Creatures/Dungeon/Minotaur/Minotaur.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_9f8fa80f-1992-4704-b844-6941ab202ba6">
+                    <Material ObjectRecordID="19762">
+                        <Texture ObjectRecordID="4649">
+                            <SrcName href="/texture/Creatures/Dungeon/Minotaur_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported/Creatures/Dungeon/Minotaur/Minotaur_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1310cfc5-654d-438c-96af-9a51bd6d98a1">
+                    <Skeleton ObjectRecordID="1601">
+                        <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/FD8AEDBD-F623-4F0A-839A-1F52C7DACA3D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_a3f51ba8-0612-411a-890b-376ef752eab9">
+                    <Geometry ObjectRecordID="6882">
+                        <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/4B78F19F-7D66-46E7-B94E-995F716D028C"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_6f5a6536-0ef3-4e4a-adfb-bc08445604c3">
+                            <AIGeometry ObjectRecordID="454">
+                                <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/AIGeometries/6F8249EE-FA8E-4B91-9F08-4C7224762B13"</uid>
+            <AnimSet ObjectRecordID="320">
+                <BasicSkelAnim ObjectRecordID="1000355">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/FF5FDB5A-FDDB-4DBA-943C-935CFEB787D2.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000228">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurAttack_correct.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/1DB455AE-E82D-43D9-B99B-996320E9E281.wav"</uid>
+                    <Effect ObjectRecordID="1000593">
+                        <ModelInstance ObjectRecordID="1000288">
+                            <Model ObjectRecordID="1002805">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001035">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/9A308984-C6AB-4C9D-99D3-339464871C99.gr2"</uid>
+                                <Geometry ObjectRecordID="1003264">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/FD35FC53-A9AC-4FD8-8DAA-FF13B1FDEFA4"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001036">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/B03E2F41-2787-435A-8993-353D798FEB26.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000356">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/7D66C28C-18DE-4A19-8562-7A05BB658B02.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000229">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/665CE492-E71A-4190-A7C6-08FB0DFAAF52.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000357">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/88245911-1503-4109-B475-E66456DC17D8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000230">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/548C17FE-F3CD-47E7-9619-0125D1BEA31D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000358">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/69955EF6-8AE4-4BDA-81BD-5E798751463B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001417">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/6A750D6A-5415-49A5-AFD0-DBBBE55A0BC1.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000359">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/615F1785-C3D9-4554-AE5B-DDF028DE6171.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000231">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurMove_cycle.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/BE4FA591-AF99-47D3-9638-C0DFC2747C01.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000360">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/A9957276-91C9-477D-9AE2-9EE4E6B1725B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000232">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\Minotaur_specability_correct.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/BC5BDD0E-C99E-482F-AA35-142B25A7E3A6.wav"</uid>
+                    <Effect ObjectRecordID="1000618">
+                        <ModelInstance ObjectRecordID="1000368">
+                            <Model ObjectRecordID="1002879">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001061">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurSpecability.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/B1C8A38F-862C-442B-A424-4AD2FF037458.gr2"</uid>
+                                <Geometry ObjectRecordID="1003292">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurSpecability.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/220EDEA3-9AA8-4FD4-A369-E3BA6790562F"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001071">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurSpecability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/CC9FEEA4-A2B6-4B83-930A-CD25E18B9F2A.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000821">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/2AF4E0A8-EC4F-4DC5-9D03-366698437750.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001415">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurAttack01_correct.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/24330B48-5981-4EAE-BC64-558DBFEA85AB.wav"</uid>
+                    <Effect ObjectRecordID="1000594">
+                        <ModelInstance ObjectRecordID="1000289">
+                            <Model ObjectRecordID="1002795">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001024">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Skeletons/676A3085-B23A-4B4F-B5BA-59E053BDC067.gr2"</uid>
+                                <Geometry ObjectRecordID="1003254">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Geometries/6B1C2C89-EA55-4E49-BF08-040E957839E6"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001037">
+                                <SrcName href="/Effects/Characters/DUNGEON/Minotaur/MinotaurAttack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/B9B39B35-748F-46AE-B29C-3DDC7470B49F.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000822">
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/1318850F-2347-421B-903E-3D157C40E6A8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001416">
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/AED52A7C-BD44-4E37-B349-F33672EF30C1.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/animations/D32EB3D2-4DA5-485A-8075-04FB36A0B468.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Minotaur/Clip/Minotaur.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Minotaur\MinotaurStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/Sounds/C3BDFA4F-4E6F-41BB-9037-E4488C4655D2.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Dungeon/Minotaur.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/Minotaur/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Minotaur/Textures/Effects/Spells/FlashGlow07.dds"/>

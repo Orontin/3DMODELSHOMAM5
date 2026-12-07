@@ -1,0 +1,708 @@
+<Creature ObjectRecordID="10">
+    <AdvMapMonsterShared ObjectRecordID="16">
+        <Model ObjectRecordID="3271">
+            <Material ObjectRecordID="1012027">
+                <Texture ObjectRecordID="1008802">
+                    <SrcName href="/texture/Creatures/Castle/Priest_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/_(Model)/Creatures/Haven/Priest_LOD-Priest_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_1c0eb8b3-69cd-4c52-ac32-99e12c20b662">
+                <Skeleton ObjectRecordID="224">
+                    <SrcName href="/models/Creatures/Castle/Priest_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/98922BF9-C060-4069-A1BA-7D151D624C1A.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_1802032f-c06e-4bfd-a315-c07e1dd6a18a">
+                <Geometry ObjectRecordID="2720">
+                    <SrcName href="/models/Creatures/Castle/Priest_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/4F372982-B0D7-4487-9859-23225CB526BB"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_121b2799-4bf7-45bf-96af-cf6a98178505">
+                        <AIGeometry ObjectRecordID="69">
+                            <SrcName href="/models/Creatures/Castle/Priest_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/AIGeometries/1C632E77-D902-4592-BF8F-F1E31BF52BCE"</uid>
+        <AnimSet ObjectRecordID="61">
+            <BasicSkelAnim ObjectRecordID="189">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/FAFB4B86-0476-442E-ADAD-36E1C84B821E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/186313DE-811C-4A88-BD7D-6EDCB0FDDF0D.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="190">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/F021A1DA-6351-407B-9C3D-C3CF16665F0C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/F7E79B9E-24C9-4EB0-9CF8-81EACA20A737.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="192">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/B3F263D4-99BE-4669-B4A2-F829D6E638E1.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/BF8CB628-7664-4E3B-BCC1-144B81C08A14.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="193">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/B97ED140-A3A2-40CB-A391-BB3E7EF21F4F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.rangeattack.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_spec.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/B4E8B9B9-8383-4D4D-A530-280CA1077A51.wav"</uid>
+                <Effect ObjectRecordID="230">
+                    <Item href="#n:inline(ParticleInstance)" id="item_fb2df422-7217-4354-9042-5fbc57888d81">
+                        <ParticleInstance ObjectRecordID="248">
+                            <Particle href="#n:inline(Particle)" id="item_c4da399a-da52-4441-be7d-324c5c1d00c7">
+                                <Particle ObjectRecordID="54">
+                                    <SrcName href="/Effects/Characters/PriestShot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/196B2DCA-4823-4BEE-8E16-F410BEA60594"</uid>
+                                <Texture ObjectRecordID="1425">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                <Texture ObjectRecordID="1426">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                <Texture ObjectRecordID="1427">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                <Texture ObjectRecordID="1428">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                <Texture ObjectRecordID="1429">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                <Texture ObjectRecordID="1430">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                <Texture ObjectRecordID="1431">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                <Texture ObjectRecordID="1432">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                <Texture ObjectRecordID="1433">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                <Texture ObjectRecordID="1434">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                <Texture ObjectRecordID="1435">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                                <Texture ObjectRecordID="701">
+                                    <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                <Texture ObjectRecordID="731">
+                                    <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Glow02.dds"/>
+                                <Texture ObjectRecordID="1507">
+                                    <SrcName href="/Effects/Textures/Glow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Glow06.dds"/>
+            <BasicSkelAnim ObjectRecordID="203">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/03530261-5A87-4373-BF8F-3A5001580DCA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/307E34F9-6D9E-4006-A10B-F7D1A4E43720.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="204">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/BD13B992-2BF6-4C7A-8360-B9D5FD64CE2F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.cast.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Cast.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/233CF70A-14E4-4784-81A6-692597D53DB6.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="612">
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/8430A665-F2B6-4EEE-B7DB-835AC358899C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/6AF5B99A-F1B7-4599-9824-30FDDEDA1A6E.wav"</uid>
+                <Effect ObjectRecordID="585">
+                    <Item href="#n:inline(ModelInstance)" id="item_02a52438-1fa0-4bdd-8149-477af27af26c">
+                        <ModelInstance ObjectRecordID="139">
+                            <Model ObjectRecordID="7451">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_bd304d55-9146-4629-8206-ea03e6a38dae">
+                                    <Skeleton ObjectRecordID="1443">
+                                        <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/A490ABE1-D713-44E2-9C1F-0B7BD472DA99.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_00300bb7-7323-4354-b469-3ce0cbf0514b">
+                                    <Geometry ObjectRecordID="6649">
+                                        <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/0CEAF978-AD87-4EF3-93F3-1557C9DDDA96"</uid>
+                            <BasicSkelAnim ObjectRecordID="865">
+                                <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/0D37C36D-A940-413F-A054-99EC65E77212.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/271FDFEF-D453-428C-9B61-F08B2A67E007.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.happy.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Castle/Priest.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Priest/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Text/Game/Creatures/Haven/Priest.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001252">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Text/Game/Creatures/Haven/Priest.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Text/Game/Creatures/Haven/PriestAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Text/Game/Creatures/Haven/PriestDescription.txt"/>
+        <Texture ObjectRecordID="1401">
+            <SrcName href="/UI/Icons/Creatures/Haven/priest_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Interface/CombatArena/Faces/Heaven/ico_Priest.dds"/>
+        <Texture ObjectRecordID="1003258">
+            <SrcName href="/UI/Icons/Creatures/Haven/priest_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Interface/CombatArena/Faces/Heaven/ico_Priest_32.dds"/>
+        <Texture ObjectRecordID="1003257">
+            <SrcName href="/UI/Icons/Creatures/Haven/priest_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Interface/CombatArena/Faces/Heaven/ico_Priest_64.dds"/>
+        <Texture ObjectRecordID="1003256">
+            <SrcName href="/UI/Icons/Creatures/Haven/priest_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Interface/CombatArena/Faces/Heaven/ico_Priest_128.dds"/>
+        <Character ObjectRecordID="52">
+            <Model ObjectRecordID="3270">
+                <Material ObjectRecordID="4244">
+                    <Texture ObjectRecordID="2141">
+                        <SrcName href="/texture/Creatures/Castle/Priest.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/auto-imported_______320/dev/Test/TMPcharacters/Priest/Priest.dds"/>
+                    <Texture ObjectRecordID="1001418">
+                        <SrcName href="/texture/Creatures/Castle/Priest_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/auto-imported_______320/dev/Test/TMPcharacters/Priest/Priest_Miror.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_53cc066e-07e0-471d-9fa0-720e1bcaa61e">
+                    <Skeleton ObjectRecordID="223">
+                        <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/37A1FEFF-117F-4BE6-BE40-022577909602.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ebd23199-a782-4a52-b0ca-d34ad2308a51">
+                    <Geometry ObjectRecordID="2719">
+                        <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/0E474184-501C-42A0-A860-70B7FC8BE4D8"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_eaf117fe-863d-40cb-b3cf-0b0bb43054a0">
+                            <AIGeometry ObjectRecordID="68">
+                                <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/AIGeometries/5B76B599-BE35-4616-B363-317827009556"</uid>
+            <AnimSet ObjectRecordID="61">
+                <BasicSkelAnim ObjectRecordID="189">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/FAFB4B86-0476-442E-ADAD-36E1C84B821E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/186313DE-811C-4A88-BD7D-6EDCB0FDDF0D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="190">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/F021A1DA-6351-407B-9C3D-C3CF16665F0C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/F7E79B9E-24C9-4EB0-9CF8-81EACA20A737.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="192">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/B3F263D4-99BE-4669-B4A2-F829D6E638E1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/BF8CB628-7664-4E3B-BCC1-144B81C08A14.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="193">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/B97ED140-A3A2-40CB-A391-BB3E7EF21F4F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_spec.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/B4E8B9B9-8383-4D4D-A530-280CA1077A51.wav"</uid>
+                    <Effect ObjectRecordID="230">
+                        <Item href="#n:inline(ParticleInstance)" id="item_fb2df422-7217-4354-9042-5fbc57888d81">
+                            <ParticleInstance ObjectRecordID="248">
+                                <Particle href="#n:inline(Particle)" id="item_c4da399a-da52-4441-be7d-324c5c1d00c7">
+                                    <Particle ObjectRecordID="54">
+                                        <SrcName href="/Effects/Characters/PriestShot.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/196B2DCA-4823-4BEE-8E16-F410BEA60594"</uid>
+                                    <Texture ObjectRecordID="1425">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1426">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                    <Texture ObjectRecordID="1427">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                    <Texture ObjectRecordID="1428">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                    <Texture ObjectRecordID="1429">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                    <Texture ObjectRecordID="1430">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                    <Texture ObjectRecordID="1431">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                    <Texture ObjectRecordID="1432">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                    <Texture ObjectRecordID="1433">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                    <Texture ObjectRecordID="1434">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                    <Texture ObjectRecordID="1435">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                    <Texture ObjectRecordID="731">
+                                        <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Glow02.dds"/>
+                                    <Texture ObjectRecordID="1507">
+                                        <SrcName href="/Effects/Textures/Glow06.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Glow06.dds"/>
+                <BasicSkelAnim ObjectRecordID="203">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/03530261-5A87-4373-BF8F-3A5001580DCA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/307E34F9-6D9E-4006-A10B-F7D1A4E43720.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="204">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/BD13B992-2BF6-4C7A-8360-B9D5FD64CE2F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Cast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/233CF70A-14E4-4784-81A6-692597D53DB6.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="612">
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/8430A665-F2B6-4EEE-B7DB-835AC358899C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Sounds/6AF5B99A-F1B7-4599-9824-30FDDEDA1A6E.wav"</uid>
+                    <Effect ObjectRecordID="585">
+                        <Item href="#n:inline(ModelInstance)" id="item_02a52438-1fa0-4bdd-8149-477af27af26c">
+                            <ModelInstance ObjectRecordID="139">
+                                <Model ObjectRecordID="7451">
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_bd304d55-9146-4629-8206-ea03e6a38dae">
+                                        <Skeleton ObjectRecordID="1443">
+                                            <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/A490ABE1-D713-44E2-9C1F-0B7BD472DA99.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_00300bb7-7323-4354-b469-3ce0cbf0514b">
+                                        <Geometry ObjectRecordID="6649">
+                                            <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/0CEAF978-AD87-4EF3-93F3-1557C9DDDA96"</uid>
+                                <BasicSkelAnim ObjectRecordID="865">
+                                    <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/0D37C36D-A940-413F-A054-99EC65E77212.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/271FDFEF-D453-428C-9B61-F08B2A67E007.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Priest/Clip/Priest.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Castle/Priest.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Priest/Clip/"/>
+        <Shot ObjectRecordID="4">
+            <Effect ObjectRecordID="228">
+                <Item href="#n:inline(ParticleInstance)" id="item_fa6ae130-4c8e-426d-9745-eee06fd39196">
+                    <ParticleInstance ObjectRecordID="246">
+                        <Particle ObjectRecordID="51">
+                            <SrcName href="/Effects/Characters/PriestMagicAttack_Flash.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/FB66207C-65A0-48C1-9607-90938B941EF4"</uid>
+                                <SrcName href="/Effects/Textures/Spells/Flash04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash04.(Texture).dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_5acbad99-243b-4353-84ed-ba867d2f5b06">
+                    <ParticleInstance ObjectRecordID="243">
+                        <Particle href="#n:inline(Particle)" id="item_d4268ded-1ab6-4c76-b20a-3364727f9ce6">
+                            <Particle ObjectRecordID="50">
+                                <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/7CDE9820-0557-4AAB-96F1-463A04951846"</uid>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="1275">
+                                <SrcName href="/Effects/Textures/Spells/ChargeBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/ChargeBlue.dds"/>
+                            <Texture ObjectRecordID="1269">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire00.dds"/>
+                            <Texture ObjectRecordID="1273">
+                                <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/SmokeADD00.dds"/>
+                            <Texture ObjectRecordID="1274">
+                                <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/SmokeADD01.dds"/>
+                            <Texture ObjectRecordID="1270">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire01.dds"/>
+                            <Texture ObjectRecordID="1271">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire02.dds"/>
+                            <Texture ObjectRecordID="1272">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire03.dds"/>
+                            <Texture ObjectRecordID="1272">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire03.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Smoke00.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_865b1dc1-214d-43a8-a0e7-9b042b28f80a">
+                    <ParticleInstance ObjectRecordID="245">
+                        <Particle href="#n:inline(Particle)" id="item_4ac33c0d-b09b-4378-9620-0861af393b95">
+                            <Particle ObjectRecordID="52">
+                                <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/E38D16F6-278F-404F-A396-07250789D348"</uid>
+                            <Texture ObjectRecordID="1379">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion00.dds"/>
+                            <Texture ObjectRecordID="1380">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion01.dds"/>
+                            <Texture ObjectRecordID="1382">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion02.dds"/>
+                            <Texture ObjectRecordID="1385">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion03.dds"/>
+                            <Texture ObjectRecordID="1390">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion04.dds"/>
+                            <Texture ObjectRecordID="1389">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion05.dds"/>
+                            <Texture ObjectRecordID="1384">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion06.dds"/>
+                            <Texture ObjectRecordID="1391">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion07.dds"/>
+                            <Texture ObjectRecordID="1388">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion08.dds"/>
+                            <Texture ObjectRecordID="1381">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion09.dds"/>
+                            <Texture ObjectRecordID="1386">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion10.dds"/>
+                            <Texture ObjectRecordID="1393">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell11.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion11.dds"/>
+                            <Texture ObjectRecordID="1392">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell12.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion12.dds"/>
+                            <Texture ObjectRecordID="1383">
+                                <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell13.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/ExplosionSequense/Blue/Explosion13.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="1399">
+                                <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Wave00.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_a3738d14-d36b-4b50-9033-8582c12800cf">
+                    <ParticleInstance ObjectRecordID="244">
+                        <Particle href="#n:inline(Particle)" id="item_bcbc62d1-aaf4-4d67-b595-1f11aba502d1">
+                            <Particle ObjectRecordID="53">
+                                <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/906C28E6-8FAC-459A-B92B-254949483026"</uid>
+                            <Texture ObjectRecordID="1275">
+                                <SrcName href="/Effects/Textures/Spells/ChargeBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/ChargeBlue.dds"/>
+                            <Texture ObjectRecordID="1396">
+                                <SrcName href="/Effects/Textures/Spells/GroundParts00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/GroundParts00.dds"/>
+                            <Texture ObjectRecordID="1397">
+                                <SrcName href="/Effects/Textures/Spells/GroundParts01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/GroundParts01.dds"/>
+                            <Texture ObjectRecordID="1396">
+                                <SrcName href="/Effects/Textures/Spells/GroundParts00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/GroundParts00.dds"/>
+                            <Texture ObjectRecordID="1269">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire00.dds"/>
+                            <Texture ObjectRecordID="1395">
+                                <SrcName href="/Effects/Textures/Spells/Dust00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Dust00.dds"/>
+                            <Texture ObjectRecordID="1273">
+                                <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/SmokeADD00.dds"/>
+                            <Texture ObjectRecordID="1274">
+                                <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/SmokeADD01.dds"/>
+                            <Texture ObjectRecordID="1270">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire01.dds"/>
+                            <Texture ObjectRecordID="1271">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire02.dds"/>
+                            <Texture ObjectRecordID="1272">
+                                <SrcName href="/Effects/Textures/Spells/BlueFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/BlueFire03.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Smoke01.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Smoke00.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_a827c09a-a99c-4986-9fa1-0134f0d5c414">
+                    <ParticleInstance ObjectRecordID="247">
+                        <Particle ObjectRecordID="51">
+                            <SrcName href="/Effects/Characters/PriestMagicAttack_Flash.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/FB66207C-65A0-48C1-9607-90938B941EF4"</uid>
+                                <SrcName href="/Effects/Textures/Spells/Flash04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash04.(Texture).dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            <SrcName href="/Effects/Textures/Spells/Flash04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash04.(Texture).dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_6c949584-80f4-43d2-b4f1-829e13b6f18f">
+                    <ModelInstance ObjectRecordID="20">
+                        <Model ObjectRecordID="5697">
+                            <Item href="#n:inline(Material)" id="item_ca4c1400-e615-4ab9-a8ca-42bf92047a15">
+                                <Material ObjectRecordID="13413">
+                                    <Texture ObjectRecordID="3594">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlow02NoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/FlashGlow02NoADD.dds"/>
+                            <Item href="#n:inline(Material)" id="item_7de77459-f2e0-455c-bb8b-f9a4f7397d81">
+                                <Material ObjectRecordID="13414">
+                                    <Texture ObjectRecordID="3595">
+                                        <SrcName href="/Effects/Textures/Spells/WaveNoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Wave00NoADD.dds"/>
+                            <Item href="#n:inline(Material)" id="item_7cbe8806-28f6-4082-b57e-a7831a810992">
+                                <Material ObjectRecordID="13415">
+                                    <Texture ObjectRecordID="3595">
+                                        <SrcName href="/Effects/Textures/Spells/WaveNoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Wave00NoADD.dds"/>
+                            <Skeleton ObjectRecordID="713">
+                                <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot2.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/FEDCAB8D-F10C-44AC-AEB9-CB00B45B52D5.gr2"</uid>
+                            <Geometry ObjectRecordID="5360">
+                                <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot2.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/A7BCEA01-E70E-4837-BEDA-51A7E1ED1509"</uid>
+                        <BasicSkelAnim ObjectRecordID="386">
+                            <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/977B357D-D0C4-455C-A416-CA976FFB5F5A.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_4a604270-cc65-40f2-bec2-ae13f5ec0dcf">
+            <Win3DObj ObjectRecordID="16">
+                <Model ObjectRecordID="3270">
+                    <Material ObjectRecordID="4244">
+                        <Texture ObjectRecordID="2141">
+                            <SrcName href="/texture/Creatures/Castle/Priest.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/auto-imported_______320/dev/Test/TMPcharacters/Priest/Priest.dds"/>
+                        <Texture ObjectRecordID="1001418">
+                            <SrcName href="/texture/Creatures/Castle/Priest_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Priest/Textures/auto-imported_______320/dev/Test/TMPcharacters/Priest/Priest_Miror.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_53cc066e-07e0-471d-9fa0-720e1bcaa61e">
+                        <Skeleton ObjectRecordID="223">
+                            <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Skeletons/37A1FEFF-117F-4BE6-BE40-022577909602.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_ebd23199-a782-4a52-b0ca-d34ad2308a51">
+                        <Geometry ObjectRecordID="2719">
+                            <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/Geometries/0E474184-501C-42A0-A860-70B7FC8BE4D8"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_eaf117fe-863d-40cb-b3cf-0b0bb43054a0">
+                                <AIGeometry ObjectRecordID="68">
+                                    <SrcName href="/models/Creatures/Castle/Priest.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Priest/bin/AIGeometries/5B76B599-BE35-4616-B363-317827009556"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

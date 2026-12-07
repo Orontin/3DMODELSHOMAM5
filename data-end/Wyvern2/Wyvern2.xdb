@@ -1,0 +1,717 @@
+<SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/poison_wyvern.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Characters/Creatures/Orcs/T6_Orc/T6b_PoisonedWyvern-poison_wyvern.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Skeletons/0AEA1A9A-DE1A-4582-9774-C75735ACB4F9.gr2"</uid>
+<SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Geometries/CCF3D6FE-FCBD-409F-967A-3962ABD872EC"</uid>
+    <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/AIGeometries/C86EECAA-6419-4DB1-954B-7522F94D64BE"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/CE217D24-E0F9-4651-A7F2-45148D22D89D.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.death.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/7F3B795A-7A10-4DF2-BE31-8C15F68DD75B.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Effect/FX_T6a_Wyvern_Death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/CEDCCB98-2EC2-49E5-A259-3007A9099A0A"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/EAE5927A-70E4-487C-8D48-23CEF0012344.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.happy.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/E2C06842-2188-4574-8E5C-C385B16A0C1E.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.happy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/0E44E3A4-E0B0-4850-9632-80F41CD011A0"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/1F3EF97A-FB52-4CF2-82C9-223EE1857344.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/7CEEDD24-495B-4F67-AE7A-3500DAACBF61.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.hit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/B9D41AF0-1DBC-4BD1-9FE5-AB8D528BAA76"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/C18AB7A4-2457-451F-9F1D-86B7771BCE8A.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/B087D9BA-C63E-495C-A5D2-5913B580CAE1.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/645AB86E-E49D-489E-85A5-947366107357"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/72BA0E80-CB15-4F5D-BC22-A2A9C3CB74F5.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.move.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/736948DD-7A35-4D81-9F03-785C95C1DEB5.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.move.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/00474498-6565-4918-B2C2-BD1123A21715"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.move_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/6489183E-3A9E-4E78-90C0-F9D883A8EF0A"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/9301AC84-5986-4BEE-AFBA-1EF3EA6CF40A.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6c_Paokai/Animations/Clip/WivernChar.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/F4AB2B0A-62CF-4271-8A8C-535DED26BA84.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.stir.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/4FE018D6-C7E2-479A-8683-B3DF56515F65"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/4663A39D-4C74-43BF-B7FA-A11470E5943A.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/24EDEE37-0B6C-4CC1-B927-113CE9D4EEE0.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.atack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/499DB5FC-90D4-4843-92F8-A62D0D015A5D"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/83FFFCBC-DEB9-4AEE-9B7D-4AA8CF3CF492.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.specability.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_specability.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/7DBD9098-28BD-400E-A052-9C408F310EDF.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.specabillity.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/52EB6C75-CC10-4EAC-BA45-FA36C6CAFE8E"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+<ExpSrcScene href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Text/Game/Creatures/Orcs/Poisonous_Wyvern.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Text/Game/Creatures/Orcs/Wyvern2.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Text/Game/Creatures/Orcs/Wyvern2_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Text/Game/Creatures/Orcs/Wyvern2_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Orc Creatures/Poisonous Wyvern.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/UI/H5A2/Icons/Creatures/Orcs/Poisonous_Wyvern.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/poison_wyvern.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Characters/Creatures/Orcs/T6_Orc/T6b_PoisonedWyvern-poison_wyvern.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Skeletons/0AEA1A9A-DE1A-4582-9774-C75735ACB4F9.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Geometries/CCF3D6FE-FCBD-409F-967A-3962ABD872EC"</uid>
+            <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/T6a_Wyvern.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/AIGeometries/C86EECAA-6419-4DB1-954B-7522F94D64BE"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/CE217D24-E0F9-4651-A7F2-45148D22D89D.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/7F3B795A-7A10-4DF2-BE31-8C15F68DD75B.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6a_Wyvern/Effect/FX_T6a_Wyvern_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/CEDCCB98-2EC2-49E5-A259-3007A9099A0A"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/EAE5927A-70E4-487C-8D48-23CEF0012344.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/E2C06842-2188-4574-8E5C-C385B16A0C1E.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.happy.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/0E44E3A4-E0B0-4850-9632-80F41CD011A0"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/1F3EF97A-FB52-4CF2-82C9-223EE1857344.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/7CEEDD24-495B-4F67-AE7A-3500DAACBF61.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.hit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/B9D41AF0-1DBC-4BD1-9FE5-AB8D528BAA76"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/C18AB7A4-2457-451F-9F1D-86B7771BCE8A.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/B087D9BA-C63E-495C-A5D2-5913B580CAE1.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/645AB86E-E49D-489E-85A5-947366107357"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/72BA0E80-CB15-4F5D-BC22-A2A9C3CB74F5.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/736948DD-7A35-4D81-9F03-785C95C1DEB5.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.move.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/00474498-6565-4918-B2C2-BD1123A21715"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.move_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/6489183E-3A9E-4E78-90C0-F9D883A8EF0A"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/9301AC84-5986-4BEE-AFBA-1EF3EA6CF40A.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6c_Paokai/Animations/Clip/WivernChar.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/F4AB2B0A-62CF-4271-8A8C-535DED26BA84.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.stir.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/4FE018D6-C7E2-479A-8683-B3DF56515F65"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/4663A39D-4C74-43BF-B7FA-A11470E5943A.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/24EDEE37-0B6C-4CC1-B927-113CE9D4EEE0.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.atack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/499DB5FC-90D4-4843-92F8-A62D0D015A5D"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/83FFFCBC-DEB9-4AEE-9B7D-4AA8CF3CF492.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/WivernChar.specability.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T6\Orc_T6b_specability.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Sounds/7DBD9098-28BD-400E-A052-9C408F310EDF.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.specabillity.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/52EB6C75-CC10-4EAC-BA45-FA36C6CAFE8E"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Effects/FX_T6b_PoysonedWyvern.idle00_IS.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/466FF198-F686-4217-9681-D0E7B77C3A43"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <SrcName href="/Effects/Textures/Clouds/Cloud.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Clouds/Cloud02_ADD.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/IceFireWhite.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/IceFireWhite_NoAdd.(Texture).dds"/>
+        <ExpSrcScene href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/T6b_PoysonedWyvern.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T6_Orc/T6b_Poisonous_Wyvern/Animations/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+<Win3DView href="#n:inline(Win3DObj)" id="item_5058e3ea-960e-4920-8f43-1b74fb82ccc5">
+    <Win3DObj ObjectRecordID="11">
+        <Model ObjectRecordID="3758">
+            <Material ObjectRecordID="5189">
+                <Texture ObjectRecordID="1553">
+                    <SrcName href="/texture/Creatures/Castle/Griffin.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/Textures/Creatures/Haven/Griffin/Griffin.tga.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_56b398de-c243-4d38-bfa9-503633876b3f">
+                <Skeleton ObjectRecordID="236">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Skeletons/010BFD49-7AC0-4F99-8C0D-758D2BF6DD70.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_bdfb8728-3385-436f-a56e-af9da0d7b507">
+                <Geometry ObjectRecordID="3201">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/Geometries/3AE1AF80-AA86-4988-9785-E1728E871E8B"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_e70532d1-7791-4c18-9f50-397daf90128e">
+                        <AIGeometry ObjectRecordID="105">
+                            <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wyvern2/bin/AIGeometries/D166629F-C75B-4027-A724-C522F1F05FC3"</uid>
+                <Win3DObjSizeDesc ObjectRecordID="5">

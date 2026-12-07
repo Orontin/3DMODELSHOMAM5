@@ -1,0 +1,788 @@
+<Creature ObjectRecordID="1000056">
+    <AdvMapMonsterShared ObjectRecordID="1000053">
+        <Model ObjectRecordID="1001391">
+            <Material ObjectRecordID="1011961">
+                <Texture ObjectRecordID="1008766">
+                    <SrcName href="/texture/Creatures/Neutral/WaterElemental_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Characters/Creatures/Neutral/WaterElemental_LOD-WaterElemental_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011962">
+                <Texture ObjectRecordID="1008767">
+                    <SrcName href="/texture/Creatures/Neutral/WaterElemental_head_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Characters/Creatures/Neutral/WaterElemental_LOD-WaterElemental_head_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011963">
+                <Texture ObjectRecordID="1008768">
+                    <SrcName href="/texture/Creatures/Neutral/WaterElemental_body_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Characters/Creatures/Neutral/WaterElemental_LOD-WaterElemental_body_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_ced02734-3c27-4399-8f2d-767dbdea9ab5">
+                <Skeleton ObjectRecordID="1000324">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Skeletons/86E48351-AD0D-4C2F-97E6-1AF80FD5D11B.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_fae5e5fa-9ded-4b69-970b-9487d0ec667c">
+                <Geometry ObjectRecordID="1001172">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Geometries/F78A7304-3AFF-4A96-8A1C-97D240C70C90"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_7ca4dd77-bfff-4f50-b2d6-28acc2d054fb">
+                        <AIGeometry ObjectRecordID="1000559">
+                            <SrcName href="/models/Creatures/Neutral/WaterElemental_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/AIGeometries/37FDA4B9-09DA-46AD-907E-D8660C1A827A"</uid>
+        <AnimSet ObjectRecordID="1000102">
+            <BasicSkelAnim ObjectRecordID="1000553">
+                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/46D89F0C-51EF-47AD-9792-CE5C29CBD894.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000668">
+                    <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/EDD61777-2D66-461C-8B43-91A563FB0C18.wav"</uid>
+                <Effect ObjectRecordID="1000338">
+                    <Item href="#n:inline(ParticleInstance)" id="item_2707d930-9f38-450e-bbe4-464bc00baabe">
+                        <ParticleInstance ObjectRecordID="1000469">
+                            <Particle href="#n:inline(Particle)" id="item_b5f67f99-2e24-4c12-9053-4fde080ff4d6">
+                                <Particle ObjectRecordID="1000384">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/FAA5A55A-E2D9-48A6-A4CA-46F4678B9560"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000554">
+                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/62A681AC-15D1-40FD-BB9C-7B0A03C92B6A.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.cast.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000669">
+                    <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalCast.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/AB2316F9-2FC0-41C1-B416-D123176E4A1E.wav"</uid>
+                <Effect ObjectRecordID="1000341">
+                    <Item href="#n:inline(ParticleInstance)" id="item_59a45980-cdc5-4b60-adad-c877eda7fd16">
+                        <ParticleInstance ObjectRecordID="1000473">
+                            <Particle href="#n:inline(Particle)" id="item_41fd5ad1-a666-4654-9735-02aeccdfb5fa">
+                                <Particle ObjectRecordID="1000388">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/cast.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/D6B38E96-4EC1-4D40-A3C9-D8A4803E3E1B"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000555">
+                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/3BFDA104-902B-4821-A51F-0FD78E9FAEBC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000670">
+                    <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/D8A02AC0-156C-47FF-922E-ED8FCD02F536.wav"</uid>
+                <Effect ObjectRecordID="1000342">
+                    <Item href="#n:inline(ParticleInstance)" id="item_11f6ad03-a267-4ad7-b84f-65c1901887b6">
+                        <ParticleInstance ObjectRecordID="1000474">
+                            <Particle href="#n:inline(Particle)" id="item_d4a9bd5c-216b-43fd-a92b-0208b45d2b8b">
+                                <Particle ObjectRecordID="1000389">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/95AD90A6-9986-4233-9056-5CEC29C4D5BB"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000556">
+                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/54D41F4B-2610-48BD-9EE4-8999538FABA8.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000671">
+                    <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/B92C53AA-51B5-4864-8147-32A97F3FD619.wav"</uid>
+                <Effect ObjectRecordID="1000336">
+                    <Item href="#n:inline(ParticleInstance)" id="item_50626ed1-de6d-4186-b1d2-6b6fa18ead70">
+                        <ParticleInstance ObjectRecordID="1000467">
+                            <Particle href="#n:inline(Particle)" id="item_bb90a2d0-41a1-4318-8547-b3506df04c2f">
+                                <Particle ObjectRecordID="1000381">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/7B5448D7-4465-44AA-833D-1F301371C542"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000557">
+                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/7E15EA74-70CC-41BE-A22D-E315E8263010.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\WaterElemental\Neutral_WaterElemental_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/3FCA9CC5-5745-49E0-8FF2-2903E980386E.wav"</uid>
+                <Effect ObjectRecordID="1000313">
+                    <Item href="#n:inline(ParticleInstance)" id="item_b710bdd8-39c5-41b0-b477-673cc353d032">
+                        <ParticleInstance ObjectRecordID="1000435">
+                            <Particle href="#n:inline(Particle)" id="item_bab96a80-1cb1-4390-b114-8f6bab10c03f">
+                                <Particle ObjectRecordID="1000352">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/D84C6A76-071C-4CBA-AA25-3DA85FF71C90"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                    <ParticleInstance ObjectRecordID="1000468">
+                        <Particle href="#n:inline(Particle)" id="item_16fa2b89-00e8-4ff4-911a-7c2cbc5e1c69">
+                            <Particle ObjectRecordID="1000383">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/IS.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/8F4E6938-6E16-42A9-A21B-6CDCB0F94356"</uid>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="698">
+                                <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="698">
+                                <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000558">
+                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/A938BBBE-6C8F-4173-863B-E7D01C0C3F0B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000673">
+                    <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/DBFC7DBE-42EC-491F-A91B-CDBE9117DD66.wav"</uid>
+                <Effect ObjectRecordID="1000343">
+                    <Item href="#n:inline(ParticleInstance)" id="item_3982068e-99c7-49bd-98ce-c762e3a34d5d">
+                        <ParticleInstance ObjectRecordID="1000475">
+                            <Particle href="#n:inline(Particle)" id="item_e5afe306-1e47-4ea5-bab8-e997b1c738c7">
+                                <Particle ObjectRecordID="1000390">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/move.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/63BE7445-CD28-4D66-A592-0E2B13A4408C"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                    <ParticleInstance ObjectRecordID="1000468">
+                        <Particle href="#n:inline(Particle)" id="item_16fa2b89-00e8-4ff4-911a-7c2cbc5e1c69">
+                            <Particle ObjectRecordID="1000383">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/IS.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/8F4E6938-6E16-42A9-A21B-6CDCB0F94356"</uid>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="698">
+                                <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="698">
+                                <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+            <ExpSrcScene href="/models/Creatures/Neutral/WaterElemental.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Text/Game/Creatures/Neutrals/Water_Elemental.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001202">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Text/Game/Creatures/Neutrals/Water_Elemental.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Text/Game/Creatures/Neutrals/Water_ElementalAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Text/Game/Creatures/Neutrals/Water_ElementalDescription.txt"/>
+        <Texture ObjectRecordID="1008175">
+            <SrcName href="/UI/Icons/Creatures/neutral/Water Elemental_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Water_Elemental.dds"/>
+        <Texture ObjectRecordID="1008177">
+            <SrcName href="/UI/Icons/Creatures/neutral/Water Elemental_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Water_Elemental_32.dds"/>
+        <Texture ObjectRecordID="1008176">
+            <SrcName href="/UI/Icons/Creatures/neutral/Water Elemental_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Water_Elemental_64.dds"/>
+        <Texture ObjectRecordID="1008178">
+            <SrcName href="/UI/Icons/Creatures/neutral/Water Elemental_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Water_Elemental_128.dds"/>
+        <Character ObjectRecordID="1000130">
+            <Model ObjectRecordID="1001390">
+                <Item href="#n:inline(Material)" id="item_aba19ef1-b767-4030-ad14-d6d3c0676e0a">
+                    <Material ObjectRecordID="1002627">
+                        <Texture ObjectRecordID="1001404">
+                            <SrcName href="/texture/Creatures/Neutral/WaterElemental_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Characters/Creatures/Neutral/WaterElemental-WaterElemental_add.(Texture).dds"/>
+                <Material ObjectRecordID="1010037">
+                    <Texture ObjectRecordID="1001405">
+                        <SrcName href="/texture/Creatures/Neutral/WaterElemental_body.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Characters/Creatures/Neutral/WaterElemental-WaterElemental_body.(Texture).dds"/>
+                <Item href="#n:inline(Material)" id="item_56dc05c0-3d2c-43c4-8b6b-3f8d6dc8bdfe">
+                    <Material ObjectRecordID="1002629">
+                        <Texture ObjectRecordID="1001406">
+                            <SrcName href="/texture/Creatures/Neutral/WaterElemental_head.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Characters/Creatures/Neutral/WaterElemental-WaterElemental_head.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_73bb3b70-8264-41aa-a3dd-418f9f7638f3">
+                    <Skeleton ObjectRecordID="1000323">
+                        <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Skeletons/6DFDD578-9C5E-4A70-AC02-3BCC69CFEE37.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_5dc01303-0e7d-414d-aa9b-8462876ad7d0">
+                    <Geometry ObjectRecordID="1001171">
+                        <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Geometries/DED67957-F67E-41AE-875F-95CAAC250B3F"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_87020392-2a84-4277-a4b6-2e46f6a9fdd9">
+                            <AIGeometry ObjectRecordID="1000558">
+                                <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/AIGeometries/AB8DA6BD-9FA1-4061-9190-D4D920F03999"</uid>
+            <AnimSet ObjectRecordID="1000102">
+                <BasicSkelAnim ObjectRecordID="1000553">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/46D89F0C-51EF-47AD-9792-CE5C29CBD894.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000668">
+                        <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/EDD61777-2D66-461C-8B43-91A563FB0C18.wav"</uid>
+                    <Effect ObjectRecordID="1000338">
+                        <Item href="#n:inline(ParticleInstance)" id="item_2707d930-9f38-450e-bbe4-464bc00baabe">
+                            <ParticleInstance ObjectRecordID="1000469">
+                                <Particle href="#n:inline(Particle)" id="item_b5f67f99-2e24-4c12-9053-4fde080ff4d6">
+                                    <Particle ObjectRecordID="1000384">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/FAA5A55A-E2D9-48A6-A4CA-46F4678B9560"</uid>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000554">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/62A681AC-15D1-40FD-BB9C-7B0A03C92B6A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000669">
+                        <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalCast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/AB2316F9-2FC0-41C1-B416-D123176E4A1E.wav"</uid>
+                    <Effect ObjectRecordID="1000341">
+                        <Item href="#n:inline(ParticleInstance)" id="item_59a45980-cdc5-4b60-adad-c877eda7fd16">
+                            <ParticleInstance ObjectRecordID="1000473">
+                                <Particle href="#n:inline(Particle)" id="item_41fd5ad1-a666-4654-9735-02aeccdfb5fa">
+                                    <Particle ObjectRecordID="1000388">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/D6B38E96-4EC1-4D40-A3C9-D8A4803E3E1B"</uid>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000555">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/3BFDA104-902B-4821-A51F-0FD78E9FAEBC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000670">
+                        <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/D8A02AC0-156C-47FF-922E-ED8FCD02F536.wav"</uid>
+                    <Effect ObjectRecordID="1000342">
+                        <Item href="#n:inline(ParticleInstance)" id="item_11f6ad03-a267-4ad7-b84f-65c1901887b6">
+                            <ParticleInstance ObjectRecordID="1000474">
+                                <Particle href="#n:inline(Particle)" id="item_d4a9bd5c-216b-43fd-a92b-0208b45d2b8b">
+                                    <Particle ObjectRecordID="1000389">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/95AD90A6-9986-4233-9056-5CEC29C4D5BB"</uid>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000556">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/54D41F4B-2610-48BD-9EE4-8999538FABA8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000671">
+                        <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/B92C53AA-51B5-4864-8147-32A97F3FD619.wav"</uid>
+                    <Effect ObjectRecordID="1000336">
+                        <Item href="#n:inline(ParticleInstance)" id="item_50626ed1-de6d-4186-b1d2-6b6fa18ead70">
+                            <ParticleInstance ObjectRecordID="1000467">
+                                <Particle href="#n:inline(Particle)" id="item_bb90a2d0-41a1-4318-8547-b3506df04c2f">
+                                    <Particle ObjectRecordID="1000381">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/7B5448D7-4465-44AA-833D-1F301371C542"</uid>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000557">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/7E15EA74-70CC-41BE-A22D-E315E8263010.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\WaterElemental\Neutral_WaterElemental_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/3FCA9CC5-5745-49E0-8FF2-2903E980386E.wav"</uid>
+                    <Effect ObjectRecordID="1000313">
+                        <Item href="#n:inline(ParticleInstance)" id="item_b710bdd8-39c5-41b0-b477-673cc353d032">
+                            <ParticleInstance ObjectRecordID="1000435">
+                                <Particle href="#n:inline(Particle)" id="item_bab96a80-1cb1-4390-b114-8f6bab10c03f">
+                                    <Particle ObjectRecordID="1000352">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/D84C6A76-071C-4CBA-AA25-3DA85FF71C90"</uid>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                        <ParticleInstance ObjectRecordID="1000468">
+                            <Particle href="#n:inline(Particle)" id="item_16fa2b89-00e8-4ff4-911a-7c2cbc5e1c69">
+                                <Particle ObjectRecordID="1000383">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/IS.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/8F4E6938-6E16-42A9-A21B-6CDCB0F94356"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000558">
+                    <SrcName href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/A938BBBE-6C8F-4173-863B-E7D01C0C3F0B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/WaterElemental.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000673">
+                        <SrcName>"Sounds\Creatures\Neutral\WaterElemental\WaterElementalMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/DBFC7DBE-42EC-491F-A91B-CDBE9117DD66.wav"</uid>
+                    <Effect ObjectRecordID="1000343">
+                        <Item href="#n:inline(ParticleInstance)" id="item_3982068e-99c7-49bd-98ce-c762e3a34d5d">
+                            <ParticleInstance ObjectRecordID="1000475">
+                                <Particle href="#n:inline(Particle)" id="item_e5afe306-1e47-4ea5-bab8-e997b1c738c7">
+                                    <Particle ObjectRecordID="1000390">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/move.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/63BE7445-CD28-4D66-A592-0E2B13A4408C"</uid>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                    <Texture ObjectRecordID="697">
+                                        <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                    <Texture ObjectRecordID="698">
+                                        <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                        <ParticleInstance ObjectRecordID="1000468">
+                            <Particle href="#n:inline(Particle)" id="item_16fa2b89-00e8-4ff4-911a-7c2cbc5e1c69">
+                                <Particle ObjectRecordID="1000383">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/WaterElemental/IS.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/8F4E6938-6E16-42A9-A21B-6CDCB0F94356"</uid>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                <ExpSrcScene href="/models/Creatures/Neutral/WaterElemental.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/WaterElemental/Clip/"/>
+            <Effect ObjectRecordID="1000295">
+                <Item href="#n:inline(ParticleInstance)" id="item_a3533109-2e65-4d64-9998-4415d49d25cd">
+                    <ParticleInstance ObjectRecordID="1000408">
+                        <Particle href="#n:inline(Particle)" id="item_4f9af9b4-93c7-48ba-9691-3b36453c6a5e">
+                            <Particle ObjectRecordID="1000332">
+                                <SrcName href="/Effects/Spells/SummonElemental_water.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/F76E9D4B-2DFD-4200-B773-9626BC4742D8"</uid>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="4488">
+                                <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water07.dds"/>
+                            <Texture ObjectRecordID="699">
+                                <SrcName href="/Effects/Textures/Water/water3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water03.dds"/>
+                            <Texture ObjectRecordID="700">
+                                <SrcName href="/Effects/Textures/Water/water4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="1001736">
+                                <SrcName href="/Effects/Textures/Water/water_flowADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water_flow.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="600">
+                                <SrcName href="/Effects/Textures/Spells/UnholyWord_Sphere.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Bubble00.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_fc27dfe3-f708-42c1-a7e0-ce8abda4ad06">
+                    <ParticleInstance ObjectRecordID="1000403">
+                        <Particle href="#n:inline(Particle)" id="item_78b0c033-8750-4447-b8d9-ee09cdba3c67">
+                            <Particle ObjectRecordID="1000327">
+                                <SrcName href="/Effects/Spells/SummonElemental_water.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/C54B580C-CE65-4CCC-A902-48F1A759DEBF"</uid>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="4488">
+                                <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water07.dds"/>
+                            <Texture ObjectRecordID="699">
+                                <SrcName href="/Effects/Textures/Water/water3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water03.dds"/>
+                            <Texture ObjectRecordID="700">
+                                <SrcName href="/Effects/Textures/Water/water4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="1001736">
+                                <SrcName href="/Effects/Textures/Water/water_flowADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water_flow.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="600">
+                                <SrcName href="/Effects/Textures/Spells/UnholyWord_Sphere.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Bubble00.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_7443a42f-09ab-49e0-9da6-1787e6aafe6d">
+                    <ModelInstance ObjectRecordID="1000107">
+                        <Model ObjectRecordID="1001814">
+                            <Material ObjectRecordID="1004656">
+                                <Texture ObjectRecordID="1001693">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbol.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbol.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004658">
+                                <Texture ObjectRecordID="1001695">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbolGlow.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbolGlow.(Texture).dds"/>
+                            <Material ObjectRecordID="1004678">
+                                <Texture ObjectRecordID="1001725">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_water.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Water-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Material ObjectRecordID="1004678">
+                                <Texture ObjectRecordID="1001725">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_water.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Water-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Material ObjectRecordID="1004678">
+                                <Texture ObjectRecordID="1001725">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_water.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/SummonElementals/Water-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Material ObjectRecordID="1004660">
+                                <Texture ObjectRecordID="3592">
+                                    <SrcName href="/Effects/Textures/AngleRayNoADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/auto-imported_______320/Effects/Characters/AngelDeath_rays/AngelRayNoADD.tga.dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1000406">
+                                <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Skeletons/D8B50BBE-C9AE-4BE1-9687-1BABBE81E526.gr2"</uid>
+                            <Geometry ObjectRecordID="1001585">
+                                <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Geometries/2BD2C538-F12E-4171-B2A4-E1940E029EC4"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000531">
+                            <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/animations/38FEA41D-2B25-4256-8CF3-B42AC5F54BDF.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Sound ObjectRecordID="1000551">
+                <SrcName>"Sounds\Spells\Summon-Water\SummonWater.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/Sounds/BABB763F-2EBE-452B-8B86-A8657B17EFAA.wav"</uid>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Water_Elemental/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_1abf9112-8ad1-4c1b-9a14-90a9e14f5995">
+            <Win3DObj ObjectRecordID="1000015">
+                <Win3DObjSizeDesc ObjectRecordID="5">

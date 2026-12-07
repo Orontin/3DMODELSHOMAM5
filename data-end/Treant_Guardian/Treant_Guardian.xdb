@@ -1,0 +1,260 @@
+<Creature ObjectRecordID="1000014">
+    <AdvMapMonsterShared ObjectRecordID="1000013">
+        <Model ObjectRecordID="7196">
+            <SrcName href="/texture/Creatures/Preserve/TreantSoldier.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/_(Model)/Creatures/Preserve/DendroidSolder-TreantSoldier.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_d36f46ff-5bda-4d3c-b1a2-92e371e81f08">
+                <Skeleton ObjectRecordID="1298">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Skeletons/B58C8F3C-8642-45D8-8DD7-BF52A01A4431.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_c619638a-c07b-484b-95ec-16b65c9adb78">
+                <Geometry ObjectRecordID="6398">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Geometries/76213583-9B47-4E2D-935E-A7DFD5A15AE9"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_d524d342-e797-4d60-85c5-7a83e6fda0d2">
+                        <AIGeometry ObjectRecordID="349">
+                            <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/AIGeometries/7295D824-C161-4D64-8435-68ECE8B21F59"</uid>
+        <AnimSet ObjectRecordID="263">
+            <BasicSkelAnim ObjectRecordID="1000175">
+                <SrcName href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/92730D76-518C-4274-A9D2-1DD0B71E3D52.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip_adventure/DendroidSoldier.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Preserve/DendroidSoldier_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001198">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Text/Game/Creatures/Preserve/Treant_Guardian_desc.txt"/>
+        <Texture ObjectRecordID="1003056">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier.dds"/>
+        <Texture ObjectRecordID="1003362">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier_32.dds"/>
+        <Texture ObjectRecordID="1003361">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier_64.dds"/>
+        <Texture ObjectRecordID="1003360">
+            <SrcName href="/UI/Icons/Creatures/Preseve/Treant_upr_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Interface/CombatArena/Faces/Preseve/ico_dendroidsoldier_128.dds"/>
+        <Character ObjectRecordID="179">
+            <Model ObjectRecordID="7195">
+                <SrcName href="/texture/Creatures/Preserve/TreantSoldier.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/_(Model)/Creatures/Preserve/DendroidSolder-TreantSoldier.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_9eb821d8-9287-4063-b3e0-455db60faaca">
+                    <Skeleton ObjectRecordID="1297">
+                        <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Skeletons/170A4A07-EB1B-4230-8916-AE08E6C6CAC5.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_5e0f0714-48b1-422c-8e1a-f7f045c72478">
+                    <Geometry ObjectRecordID="6397">
+                        <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Geometries/444E4A33-203C-4F6A-8069-8F7019921797"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_8a808a20-fd56-49dc-9a6f-07124d3ed119">
+                            <AIGeometry ObjectRecordID="348">
+                                <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/AIGeometries/BDD6248B-D4E6-48AF-A637-98CC2F6AAAC6"</uid>
+            <AnimSet ObjectRecordID="262">
+                <BasicSkelAnim ObjectRecordID="998">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/6BB5D561-21F6-42A9-93A0-BBCE5FEFCD6F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001410">
+                        <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/2BE9CB49-A03D-4ECB-92D6-DBADBE9B1C01.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/EDEA5851-1B6D-4078-98E3-847F712A6C8B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001412">
+                        <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/2FDB57C6-2C2D-466C-A2BD-1A38498175B8.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1002">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/4ACB952D-1FB7-49D6-A080-63FBA9F9BFE6.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/C8AD2E4A-15FB-4490-ABFA-05452ABF7127.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1004">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/BF3D78D6-B18A-4FB4-A6C2-74DFE2C5234F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/8DF96B6D-55BF-4464-9C79-6F114247E07D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000154">
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/2C6ED76E-0CE8-44C9-8906-EF319ABC4BB9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001413">
+                        <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Specability.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/B8AE3565-B673-4939-915F-364D888BAAAF.wav"</uid>
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/D928E936-A1B3-468C-B7BF-F3E1E4DBA7B5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\DendroidSoldier\DendroidSoldier_Death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Sounds/D4AE0DDE-432F-4383-809B-517EDF00007A.wav"</uid>
+                    <SrcName href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/animations/9DF6EA1C-4A37-42FB-B2BD-B9550420C0E7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/DendroidSoldier.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Preserve/DendroidSoldier.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/DendroidSoldier/Clip/"/>
+        <DamageEffect href="#n:inline(CreatureDamage)" id="item_23e51815-c33f-47a6-8fb2-442034924721">
+            <CreatureDamage ObjectRecordID="1000000">
+                <Effect ObjectRecordID="1000122">
+                    <ParticleInstance ObjectRecordID="768">
+                        <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                            <Particle ObjectRecordID="413">
+                                <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="698">
+                                <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Water/Water02.dds"/>
+                            <Texture ObjectRecordID="3784">
+                                <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/FlashGlow06.dds"/>
+                            <Texture ObjectRecordID="2355">
+                                <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/WaveFire.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="813">
+                                <SrcName href="/Effects/Textures/Rays.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Rays01.dds"/>
+                            <Texture ObjectRecordID="1451">
+                                <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/Flash02.dds"/>
+                            <Texture ObjectRecordID="1450">
+                                <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/Flash01.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke02.dds"/>
+                    <ParticleInstance ObjectRecordID="769">
+                        <Particle ObjectRecordID="414">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/DCEE8564-19E9-4CBC-81D2-1139B1F80A8E"</uid>
+                            <Texture ObjectRecordID="704">
+                                <SrcName href="/Effects/Textures/Wood00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood00.dds"/>
+                            <Texture ObjectRecordID="705">
+                                <SrcName href="/Effects/Textures/Wood01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood01.dds"/>
+                            <Texture ObjectRecordID="706">
+                                <SrcName href="/Effects/Textures/Wood02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood02.dds"/>
+                            <Texture ObjectRecordID="1989">
+                                <SrcName href="/Effects/Textures/Arenas/Desk00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk00.dds"/>
+                            <Texture ObjectRecordID="1990">
+                                <SrcName href="/Effects/Textures/Arenas/Desk01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk01.dds"/>
+                            <Texture ObjectRecordID="1992">
+                                <SrcName href="/Effects/Textures/Arenas/Stone00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone00.dds"/>
+                            <Texture ObjectRecordID="1993">
+                                <SrcName href="/Effects/Textures/Arenas/Stone01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone01.dds"/>
+                            <Texture ObjectRecordID="1994">
+                                <SrcName href="/Effects/Textures/Arenas/Stone02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone02.dds"/>
+                            <Texture ObjectRecordID="1991">
+                                <SrcName href="/Effects/Textures/Arenas/SmallStones.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/SmallStones00.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke00.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke01.dds"/>
+                    <ParticleInstance ObjectRecordID="770">
+                        <Particle ObjectRecordID="414">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/DCEE8564-19E9-4CBC-81D2-1139B1F80A8E"</uid>
+                            <Texture ObjectRecordID="704">
+                                <SrcName href="/Effects/Textures/Wood00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood00.dds"/>
+                            <Texture ObjectRecordID="705">
+                                <SrcName href="/Effects/Textures/Wood01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood01.dds"/>
+                            <Texture ObjectRecordID="706">
+                                <SrcName href="/Effects/Textures/Wood02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Wood02.dds"/>
+                            <Texture ObjectRecordID="1989">
+                                <SrcName href="/Effects/Textures/Arenas/Desk00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk00.dds"/>
+                            <Texture ObjectRecordID="1990">
+                                <SrcName href="/Effects/Textures/Arenas/Desk01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Desk01.dds"/>
+                            <Texture ObjectRecordID="1992">
+                                <SrcName href="/Effects/Textures/Arenas/Stone00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone00.dds"/>
+                            <Texture ObjectRecordID="1993">
+                                <SrcName href="/Effects/Textures/Arenas/Stone01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone01.dds"/>
+                            <Texture ObjectRecordID="1994">
+                                <SrcName href="/Effects/Textures/Arenas/Stone02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/Stone02.dds"/>
+                            <Texture ObjectRecordID="1991">
+                                <SrcName href="/Effects/Textures/Arenas/SmallStones.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Arenas/SmallStones00.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke00.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/_Various/Smoke01.dds"/>
+                    <ParticleInstance ObjectRecordID="1000026">
+                        <Particle href="#n:inline(Particle)" id="item_2b35ec01-5198-4653-8276-d6015d80b359">
+                            <Particle ObjectRecordID="1000036">
+                                <SrcName href="/Effects/Characters/PRESERVE/DendroidSoldier/hit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/effects/63FB5564-8A44-40D9-9C12-98A2C05B8095"</uid>
+                            <Texture ObjectRecordID="1000921">
+                                <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/leaf00.dds"/>
+                            <Texture ObjectRecordID="1000923">
+                                <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/Effects/Spells/leaf01.dds"/>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Material ObjectRecordID="4213">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Material ObjectRecordID="4214">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Treant_Guardian/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                    <Win3DObjSizeDesc ObjectRecordID="5">

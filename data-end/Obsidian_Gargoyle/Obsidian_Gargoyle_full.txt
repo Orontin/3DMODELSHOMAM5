@@ -1,0 +1,1811 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000040">
+    <AttackSkill>3</AttackSkill>
+    <DefenceSkill>5</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>1</MinDamage>
+    <MaxDamage>2</MaxDamage>
+    <Speed>7</Speed>
+    <Initiative>10</Initiative>
+    <Flying>true</Flying>
+    <Health>20</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>18</Exp>
+    <Power>172</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>2</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_STONE_GARGOYLE</PairCreature>
+    <CreatureTown>TOWN_ACADEMY</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_AIR</Second>
+    </MagicElement>
+    <WeeklyGrowth>14</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>70</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000025">
+        <Model ObjectRecordID="1001067">
+            <Materials>
+                <Material ObjectRecordID="1011933">
+                    <Texture ObjectRecordID="1008738">
+                        <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Characters/Creatures/Academy/ObsidianGargoyle_LOD-ObsidianGargoyle_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-14342361</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_OPAQUE</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1011934">
+                    <Texture ObjectRecordID="1008739">
+                        <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle_add_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Characters/Creatures/Academy/ObsidianGargoyle_LOD-ObsidianGargoyle_add_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>128</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-14474458</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_OPAQUE</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_d6524571-495c-4055-acab-650aaa45adbd">
+                <Skeleton ObjectRecordID="1000245">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Skeletons/B5ECC2D2-08DE-405B-A4C7-806EBAFF1565.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_83c87ecc-6b64-43d1-83a3-f498e2172045">
+                <Geometry ObjectRecordID="1000850">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Geometries/D54373E5-B354-46CF-A629-114A35CEC4C1"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.95692</x>
+                        <y>1.06284</y>
+                        <z>0.968924</z>
+                    </Size>
+                    <Center>
+                        <x>0</x>
+                        <y>0.064559</y>
+                        <z>0.480781</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>-0.0654185</x>
+                        <y>-0.0119413</y>
+                        <z>0.833113</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_7557ce40-f9bd-4324-a9a4-4f60e9fd8f47">
+                        <AIGeometry ObjectRecordID="1000458">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>0.0717425</y>
+                                <z>0.491473</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.408771</x>
+                                <y>0.541342</y>
+                                <z>0.491556</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/AIGeometries/B60DADA7-A2AF-4592-AACB-A3B6E288119C"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>2</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="1000079">
+            <animations>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000285">
+                        <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/D34EB83A-E6DB-47EF-A8AE-644B52FF87BA.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip_adventure/ObsidianGargoyle.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect ObjectRecordID="1000305">
+                            <Instances>
+                                <ParticleInstance ObjectRecordID="1000570">
+                                    <SrcName/>
+                                    <Light>L_NORMAL</Light>
+                                    <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                        <Particle ObjectRecordID="1000475">
+                                            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                            <ExportPrefix>Head_bone</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>80513bbabdec10be30c7793ba4101f3e8475f23dc44d913d3af8913d</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                        </Particle>
+                                    </Particle>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1</Scale>
+                                    <Speed>1</Speed>
+                                    <Offset>0</Offset>
+                                    <EndCycle>1.16666</EndCycle>
+                                    <CycleCount>0</CycleCount>
+                                    <Pivot>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </Pivot>
+                                    <Textures>
+                                        <Texture ObjectRecordID="1098">
+                                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>536870911</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                    </Textures>
+                                    <IsCrown>false</IsCrown>
+                                    <Static>P_STATIC</Static>
+                                    <DoesCastShadow>false</DoesCastShadow>
+                                    <GlueToBone>0</GlueToBone>
+                                    <GlueToNamedBone>Head</GlueToNamedBone>
+                                    <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                    <Priority>0</Priority>
+                                </ParticleInstance>
+                            </Instances>
+                            <Lights/>
+                            <Models/>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip_adventure/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_Gargoyle.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_OBSIDIAN_GARGOYLE</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001217">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_Gargoyle.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_GargoyleAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_GargoyleDescription.txt"/>
+        <Texture ObjectRecordID="1003047">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Obsidiangargoyle.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1691865298</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003164">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_obsidiangargoyle_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1691865298</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003163">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_obsidiangargoyle_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1691865042</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003162">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_obsidiangargoyle_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1691865042</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="209">
+            <Model ObjectRecordID="7597">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_4a67a0ab-971d-47e4-928a-42227c1dc020">
+                        <Material ObjectRecordID="18798">
+                            <Texture ObjectRecordID="4481">
+                                <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/ObsidianGargoyle/ObsidianGargoyle.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT1</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>-14342361</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_OPAQUE</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_f7e86741-57f3-4f52-918b-d5fc456d0db2">
+                        <Material ObjectRecordID="18799">
+                            <Texture ObjectRecordID="4482">
+                                <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle_add.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/ObsidianGargoyle/ObsidianGargoyle_add.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT1</Format>
+                                <Width>256</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>-14474459</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_OPAQUE</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_abdf3326-63f9-4da8-8f74-0a1aba97d9ad">
+                    <Skeleton ObjectRecordID="1527">
+                        <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Skeletons/C2C2572A-FE60-40E4-857A-78C2E1E3AFC7.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_6bbc2d61-bf51-461a-878e-0544d77471e9">
+                    <Geometry ObjectRecordID="6771">
+                        <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Geometries/78830DEE-6C4C-4C5B-9430-3AD26D8418EB"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>0.65503</x>
+                            <y>1.06315</y>
+                            <z>0.973062</z>
+                        </Size>
+                        <Center>
+                            <x>-0.00405061</x>
+                            <y>0.0644063</y>
+                            <z>0.48285</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.0217477</x>
+                            <y>0.0239171</y>
+                            <z>0.8489</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_c1893952-6cc3-4f10-b911-52917d79d52d">
+                            <AIGeometry ObjectRecordID="388">
+                                <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>0.0717425</y>
+                                    <z>0.491473</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.408771</x>
+                                    <y>0.541342</y>
+                                    <z>0.491556</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/AIGeometries/55D4B021-CAC9-4007-9CBB-78A8F5F0156F"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>2</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="302">
+                <animations>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000287">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/8334FE78-C68B-4528-AAB8-B7223F6AB1F2.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001345">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/FE518031-BAD9-4F61-B9DB-F7D8B0FDD37D.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000308">
+                                <Instances>
+                                    <Item href="#n:inline(ParticleInstance)" id="item_f7fbe0ae-235b-4060-af2e-026c8c4df41d">
+                                        <ParticleInstance ObjectRecordID="1000428">
+                                            <SrcName/>
+                                            <Light>L_NORMAL</Light>
+                                            <Particle href="#n:inline(Particle)" id="item_a865bd3b-dadb-414e-9af0-3f19373562f4">
+                                                <Particle ObjectRecordID="1000345">
+                                                    <SrcName href="/Effects/Characters/ACADEMY/ObsidianGargoyle/death.mb"/>
+                                                    <ExportPrefix>death</ExportPrefix>
+                                                    <WrapSize>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                    </WrapSize>
+                                                    <Bound>3cfdb43db58fa63e25a3fd3e9e64e63fb6f2743f854b933f4001803f</Bound>
+                                                    <PerParticleFog>false</PerParticleFog>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/14DD21D6-1186-4BFB-8B06-1447B9508D85"</uid>
+                                                </Particle>
+                                            </Particle>
+                                            <Position>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                            </Position>
+                                            <Rotation>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>1</w>
+                                            </Rotation>
+                                            <Scale>1</Scale>
+                                            <Speed>1</Speed>
+                                            <Offset>0</Offset>
+                                            <EndCycle>0</EndCycle>
+                                            <CycleCount>1</CycleCount>
+                                            <Pivot>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </Pivot>
+                                            <Textures>
+                                                <Texture ObjectRecordID="1098">
+                                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>536870911</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="598">
+                                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>1233553030</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="599">
+                                                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>1266449532</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="2427">
+                                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>0</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                            </Textures>
+                                            <IsCrown>false</IsCrown>
+                                            <Static>P_STATIC</Static>
+                                            <DoesCastShadow>false</DoesCastShadow>
+                                            <GlueToBone>0</GlueToBone>
+                                            <GlueToNamedBone/>
+                                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                            <Priority>0</Priority>
+                                        </ParticleInstance>
+                                    </Item>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000288">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/79772CE5-6ABF-4FA7-ADDE-2546F082C5B8.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001349">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\Upgr\ObsidianGargoyle_hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/3B88F535-DC64-467E-B320-38CDE7987260.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000307">
+                                <Instances>
+                                    <Item href="#n:inline(ParticleInstance)" id="item_d03ef1f9-6b69-4999-9f0d-f764c5b13794">
+                                        <ParticleInstance ObjectRecordID="1000422">
+                                            <SrcName/>
+                                            <Light>L_NORMAL</Light>
+                                            <Particle href="#n:inline(Particle)" id="item_f9407cfc-6f13-4176-81c7-a45cb90f80fb">
+                                                <Particle ObjectRecordID="1000344">
+                                                    <SrcName href="/Effects/Characters/ACADEMY/ObsidianGargoyle/hit.mb"/>
+                                                    <ExportPrefix>hit</ExportPrefix>
+                                                    <WrapSize>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                    </WrapSize>
+                                                    <Bound>18f31dbd5fb78bbed857fb3d284bc13f54ad7e3f8693723fa274203f</Bound>
+                                                    <PerParticleFog>false</PerParticleFog>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/EE5E6290-DC70-4BC1-A923-AEBD93B61677"</uid>
+                                                </Particle>
+                                            </Particle>
+                                            <Position>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                            </Position>
+                                            <Rotation>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>1</w>
+                                            </Rotation>
+                                            <Scale>1</Scale>
+                                            <Speed>1</Speed>
+                                            <Offset>0</Offset>
+                                            <EndCycle>0</EndCycle>
+                                            <CycleCount>1</CycleCount>
+                                            <Pivot>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </Pivot>
+                                            <Textures>
+                                                <Texture ObjectRecordID="1098">
+                                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>536870911</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="598">
+                                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>1233553030</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="599">
+                                                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>1266449532</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="2427">
+                                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                    <AddrType>CLAMP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>0</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                            </Textures>
+                                            <IsCrown>false</IsCrown>
+                                            <Static>P_STATIC</Static>
+                                            <DoesCastShadow>false</DoesCastShadow>
+                                            <GlueToBone>0</GlueToBone>
+                                            <GlueToNamedBone/>
+                                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                            <Priority>0</Priority>
+                                        </ParticleInstance>
+                                    </Item>
+                                    <ParticleInstance ObjectRecordID="1000570">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                            <Particle ObjectRecordID="1000475">
+                                                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                                <ExportPrefix>Head_bone</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>80513bbabdec10be30c7793ba4101f3e8475f23dc44d913d3af8913d</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>1.16666</EndCycle>
+                                        <CycleCount>0</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone>Head</GlueToNamedBone>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000289">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/872CC5C6-0978-4043-9764-34527B0801ED.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect ObjectRecordID="1000305">
+                                <Instances>
+                                    <ParticleInstance ObjectRecordID="1000570">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                            <Particle ObjectRecordID="1000475">
+                                                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                                <ExportPrefix>Head_bone</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>80513bbabdec10be30c7793ba4101f3e8475f23dc44d913d3af8913d</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>1.16666</EndCycle>
+                                        <CycleCount>0</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone>Head</GlueToNamedBone>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000290">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/04B878F0-76F1-4A80-B60A-12375C3CC74C.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>1.48357</MovementSpeed>
+                            <SpeedFactor>1.5</SpeedFactor>
+                            <Sound ObjectRecordID="1001347">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleMove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/544C5195-3BD9-4170-9294-12D189892943.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000309">
+                                <Instances>
+                                    <ParticleInstance ObjectRecordID="1000570">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                            <Particle ObjectRecordID="1000475">
+                                                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                                <ExportPrefix>Head_bone</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>80513bbabdec10be30c7793ba4101f3e8475f23dc44d913d3af8913d</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>1.16666</EndCycle>
+                                        <CycleCount>0</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone>Head</GlueToNamedBone>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000827">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/B07869A8-36ED-4398-AE1F-65F05B7FE472.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001348">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\Upgr\ObsidianGargoyle_attack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/58BDCD91-31E4-4D12-A776-3CB2F8C0C258.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000306">
+                                <Instances>
+                                    <ParticleInstance ObjectRecordID="1000570">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                            <Particle ObjectRecordID="1000475">
+                                                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                                <ExportPrefix>Head_bone</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>80513bbabdec10be30c7793ba4101f3e8475f23dc44d913d3af8913d</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>1.16666</EndCycle>
+                                        <CycleCount>0</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone>Head</GlueToNamedBone>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000281">
+                                        <Model ObjectRecordID="1002785">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001014">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003244">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>1.68361</x>
+                                                    <y>1.67269</y>
+                                                    <z>1.2332</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.352415</x>
+                                                    <y>-1.03571</y>
+                                                    <z>1.01162</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.911952</x>
+                                                    <y>-0.959601</y>
+                                                    <z>1.58929</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>1</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail04Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001027">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/9440D769-5E74-4F16-B2F0-3915F75EB8AD.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>0</x>
+            <y>-0.00682404</y>
+            <z>0.536985</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_STONE_GARGOYLE</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_ELEMENTAL</Item>
+        <Item>ABILITY_ENRAGED</Item>
+        <Item>ABILITY_IMMUNITY_TO_AIR</Item>
+        <Item>ABILITY_IMMUNITY_TO_FIRE</Item>
+        <Item>ABILITY_IMMUNITY_TO_WATER</Item>
+    </Abilities>
+</Creature>

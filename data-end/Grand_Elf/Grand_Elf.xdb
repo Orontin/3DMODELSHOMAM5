@@ -1,0 +1,369 @@
+<Creature ObjectRecordID="1000009">
+    <AdvMapMonsterShared ObjectRecordID="1000008">
+        <Model ObjectRecordID="7036">
+            <Material ObjectRecordID="1012093">
+                <Texture ObjectRecordID="1008856">
+                    <SrcName href="/texture/Creatures/Preserve/HighElf_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/_(Model)/Creatures/Preserve/HighElf_LOD-HighElf_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012094">
+                <Texture ObjectRecordID="1008857">
+                    <SrcName href="/texture/Creatures/Preserve/HighElf_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/_(Model)/Creatures/Preserve/HighElf_LOD-HighElf_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012093">
+                <Texture ObjectRecordID="1008856">
+                    <SrcName href="/texture/Creatures/Preserve/HighElf_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/_(Model)/Creatures/Preserve/HighElf_LOD-HighElf_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_fa3335de-f217-436b-bd93-ce00bb1518d1">
+                <Skeleton ObjectRecordID="1256">
+                    <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/A2F2FE7E-7B5E-4754-A965-7A44AAECC99A.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_07691afb-eec6-489b-a606-92733b42511b">
+                <Geometry ObjectRecordID="6238">
+                    <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/24B90F95-F6E1-416F-9840-DA09D9F20081"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_5666947e-5db0-4cf2-9dd8-00f9f8afbcc8">
+                        <AIGeometry ObjectRecordID="334">
+                            <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/AIGeometries/56EA3779-12FF-4712-AD4F-6D65E7AF6DF9"</uid>
+        <AnimSet ObjectRecordID="243">
+            <BasicSkelAnim ObjectRecordID="755">
+                <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/C25FE8EF-30F9-4504-8BA5-506574D6A54F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip_adventure/HighElf.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/HighElf/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001236">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf_desc.txt"/>
+        <Texture ObjectRecordID="1003061">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf.dds"/>
+        <Texture ObjectRecordID="1003379">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf_32.dds"/>
+        <Texture ObjectRecordID="1003378">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf_64.dds"/>
+        <Texture ObjectRecordID="1003377">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf_128.dds"/>
+        <Character ObjectRecordID="1000089">
+            <Model ObjectRecordID="7035">
+                <Item href="#n:inline(Material)" id="item_c21d3a8b-4c4b-4fb3-b36a-b1a9105146e9">
+                    <Material ObjectRecordID="15346">
+                        <Texture ObjectRecordID="3780">
+                            <SrcName href="/texture/Creatures/Preserve/HighElf_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/HighElf/HighElf_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_5ce09972-e619-4e2b-b48f-2e2727a0f085">
+                    <Material ObjectRecordID="15347">
+                        <Texture ObjectRecordID="3781">
+                            <SrcName href="/texture/Creatures/Preserve/HighElf.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/HighElf/HighElf.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_6b7f5819-4c25-47e5-ba6a-1aa6e8cd62d8">
+                    <Material ObjectRecordID="15348">
+                        <Texture ObjectRecordID="3781">
+                            <SrcName href="/texture/Creatures/Preserve/HighElf.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/HighElf/HighElf.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_03165687-5eb0-4d9e-9837-6a5b179fb612">
+                    <Skeleton ObjectRecordID="1255">
+                        <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/608BAD45-E153-411D-BB8C-42CE28CB3C24.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_33bc44dc-6973-46ef-bc72-a683c0247b8b">
+                    <Geometry ObjectRecordID="6237">
+                        <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/B89D3525-F95E-49EA-9322-242AFE983278"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_53481a80-761c-4eed-9d63-0b64b8b1a352">
+                            <AIGeometry ObjectRecordID="333">
+                                <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/AIGeometries/B798DF17-E460-436C-859B-2C9366B1421E"</uid>
+            <AnimSet ObjectRecordID="242">
+                <BasicSkelAnim ObjectRecordID="754">
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/3896D4B8-5DD9-4D02-B535-BB1EE6171B2C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/68732544-5CD3-4E88-A31C-F8883463CEA4.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000090">
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/250241C4-8EEB-4C19-BF3D-663A89794C9F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000162">
+                        <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/B0093081-79A5-406F-B4F0-041607586685.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000091">
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/23B37659-3C79-48CD-8F24-604B0267607C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000164">
+                        <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/48BCF2DE-D26A-4E05-92DC-7A9165CA50C0.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000092">
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/4D021BF8-A81F-46F8-913C-093CB41B69E3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+                    <Sound ObjectRecordID="1000165">
+                        <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_RangeAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/FAA20D18-C70E-48DC-90C7-5A47FDF5C38A.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000161">
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/604767BC-CEEA-4B09-84E6-62C95F209B07.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000161">
+                        <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/2D8CF107-6B0B-4CBA-87DC-265C2B45BF58.wav"</uid>
+                    <Effect ObjectRecordID="1000611">
+                        <ModelInstance ObjectRecordID="1000308">
+                            <Model ObjectRecordID="1002814">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001044">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Elf/HighElfAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/87CD9388-7586-4022-BDAA-466F5A62E84A.gr2"</uid>
+                                <Geometry ObjectRecordID="1003273">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Elf/HighElfAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/DB6096B5-A39B-4F35-9A9E-386DB7C9301C"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001058">
+                                <SrcName href="/Effects/Characters/PRESERVE/Elf/HighElfAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/76D84C40-0073-4B41-940F-144D9EF13D85.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000162">
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/6A4ACCD8-947F-440E-B3DE-3EFDD58D4081.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000163">
+                        <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/433DAE40-20D5-4945-8110-F4B0357139C9.wav"</uid>
+                    <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/FA22458F-8148-4AD7-A251-608A7D601D56.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Preserve/HighElf.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/HighElf/Clip/"/>
+        <Shot ObjectRecordID="1000016">
+            <Model ObjectRecordID="2790">
+                <Item href="#n:inline(Material)" id="item_218ffbd3-cfcf-4d69-925b-50f303c78fb3">
+                    <Material ObjectRecordID="8814">
+                        <Texture ObjectRecordID="378">
+                            <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                <Geometry href="#n:inline(Geometry)" id="item_fe3f90f3-d62c-4a36-b60f-e8f1db5545c7">
+                    <Geometry ObjectRecordID="2246">
+                        <SrcName href="/models/Creatures/Prodgy/Archer_arrow.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/EDE50A09-C8A5-4707-9638-27D25F966614"</uid>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Material ObjectRecordID="4213">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Material ObjectRecordID="4214">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                    <Win3DObjSizeDesc ObjectRecordID="5">

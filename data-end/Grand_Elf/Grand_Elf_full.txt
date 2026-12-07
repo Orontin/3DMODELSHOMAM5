@@ -1,0 +1,2783 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000009">
+    <AttackSkill>5</AttackSkill>
+    <DefenceSkill>4</DefenceSkill>
+    <Shots>16</Shots>
+    <MinDamage>5</MinDamage>
+    <MaxDamage>8</MaxDamage>
+    <Speed>5</Speed>
+    <Initiative>10</Initiative>
+    <Flying>false</Flying>
+    <Health>14</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>37</Exp>
+    <Power>433</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>3</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_WOOD_ELF</PairCreature>
+    <CreatureTown>TOWN_PRESERVE</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_AIR</First>
+        <Second>ELEMENT_WATER</Second>
+    </MagicElement>
+    <WeeklyGrowth>7</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>190</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000008">
+        <Model ObjectRecordID="7036">
+            <Materials>
+                <Material ObjectRecordID="1012093">
+                    <Texture ObjectRecordID="1008856">
+                        <SrcName href="/texture/Creatures/Preserve/HighElf_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/_(Model)/Creatures/Preserve/HighElf_LOD-HighElf_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-163431637</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1012094">
+                    <Texture ObjectRecordID="1008857">
+                        <SrcName href="/texture/Creatures/Preserve/HighElf_add_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/_(Model)/Creatures/Preserve/HighElf_LOD-HighElf_add_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>128</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-783666405</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1012093">
+                    <Texture ObjectRecordID="1008856">
+                        <SrcName href="/texture/Creatures/Preserve/HighElf_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/_(Model)/Creatures/Preserve/HighElf_LOD-HighElf_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-163431637</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_fa3335de-f217-436b-bd93-ce00bb1518d1">
+                <Skeleton ObjectRecordID="1256">
+                    <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/A2F2FE7E-7B5E-4754-A965-7A44AAECC99A.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_07691afb-eec6-489b-a606-92733b42511b">
+                <Geometry ObjectRecordID="6238">
+                    <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/24B90F95-F6E1-416F-9840-DA09D9F20081"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>2.1446</x>
+                        <y>1.25142</y>
+                        <z>1.92965</z>
+                    </Size>
+                    <Center>
+                        <x>0.0527769</x>
+                        <y>-0.432873</y>
+                        <z>0.964538</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0.230042</x>
+                        <y>-0.0222257</y>
+                        <z>1.65885</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_5666947e-5db0-4cf2-9dd8-00f9f8afbcc8">
+                        <AIGeometry ObjectRecordID="334">
+                            <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>-0.0325497</y>
+                                <z>0.879712</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.292086</x>
+                                <y>0.262333</y>
+                                <z>0.87048</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/AIGeometries/56EA3779-12FF-4712-AD4F-6D65E7AF6DF9"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>2</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>2</Item>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>Body_meshShape</Item>
+                        <Item>Bow_meshShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="243">
+            <animations>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="755">
+                        <SrcName href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/C25FE8EF-30F9-4504-8BA5-506574D6A54F.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip_adventure/HighElf.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Preserve/HighElf_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/HighElf/Clip_adventure/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_GRAND_ELF</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001236">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Text/Game/Creatures/Preserve/Grand_Elf_desc.txt"/>
+        <Texture ObjectRecordID="1003061">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1539033562</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003379">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1555745242</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003378">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1539033562</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003377">
+            <SrcName href="/UI/Icons/Creatures/Preseve/highelf_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Interface/CombatArena/Faces/Preseve/ico_Highelf_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1539033818</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="1000089">
+            <Model ObjectRecordID="7035">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_c21d3a8b-4c4b-4fb3-b36a-b1a9105146e9">
+                        <Material ObjectRecordID="15346">
+                            <Texture ObjectRecordID="3780">
+                                <SrcName href="/texture/Creatures/Preserve/HighElf_add.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/HighElf/HighElf_add.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>256</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>4862747</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_5ce09972-e619-4e2b-b48f-2e2727a0f085">
+                        <Material ObjectRecordID="15347">
+                            <Texture ObjectRecordID="3781">
+                                <SrcName href="/texture/Creatures/Preserve/HighElf.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/HighElf/HighElf.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>4340523</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_6b7f5819-4c25-47e5-ba6a-1aa6e8cd62d8">
+                        <Material ObjectRecordID="15348">
+                            <Texture ObjectRecordID="3781">
+                                <SrcName href="/texture/Creatures/Preserve/HighElf.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/HighElf/HighElf.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>4340523</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_03165687-5eb0-4d9e-9837-6a5b179fb612">
+                    <Skeleton ObjectRecordID="1255">
+                        <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/608BAD45-E153-411D-BB8C-42CE28CB3C24.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_33bc44dc-6973-46ef-bc72-a683c0247b8b">
+                    <Geometry ObjectRecordID="6237">
+                        <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/B89D3525-F95E-49EA-9322-242AFE983278"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>2.14473</x>
+                            <y>1.25142</y>
+                            <z>1.93148</z>
+                        </Size>
+                        <Center>
+                            <x>0.0527123</x>
+                            <y>-0.432873</y>
+                            <z>0.965455</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>0.185062</x>
+                            <y>-0.027232</y>
+                            <z>1.64657</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_53481a80-761c-4eed-9d63-0b64b8b1a352">
+                            <AIGeometry ObjectRecordID="333">
+                                <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>-0.0325497</y>
+                                    <z>0.879712</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.292086</x>
+                                    <y>0.262333</y>
+                                    <z>0.87048</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/AIGeometries/B798DF17-E460-436C-859B-2C9366B1421E"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>2</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>2</Item>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>Body_meshShape</Item>
+                            <Item>Bow_meshShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="242">
+                <animations>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="754">
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/3896D4B8-5DD9-4D02-B535-BB1EE6171B2C.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/68732544-5CD3-4E88-A31C-F8883463CEA4.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000090">
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/250241C4-8EEB-4C19-BF3D-663A89794C9F.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000162">
+                                <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/B0093081-79A5-406F-B4F0-041607586685.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000091">
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/23B37659-3C79-48CD-8F24-604B0267607C.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>5.55298</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000164">
+                                <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/48BCF2DE-D26A-4E05-92DC-7A9165CA50C0.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>rangeattack</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000092">
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/4D021BF8-A81F-46F8-913C-093CB41B69E3.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.rangeattack.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_actor_play.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000165">
+                                <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_RangeAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/FAA20D18-C70E-48DC-90C7-5A47FDF5C38A.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000161">
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/604767BC-CEEA-4B09-84E6-62C95F209B07.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000161">
+                                <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Attack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/2D8CF107-6B0B-4CBA-87DC-265C2B45BF58.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000611">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000308">
+                                        <Model ObjectRecordID="1002814">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001044">
+                                                <SrcName href="/Effects/Characters/PRESERVE/Elf/HighElfAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/87CD9388-7586-4022-BDAA-466F5A62E84A.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003273">
+                                                <SrcName href="/Effects/Characters/PRESERVE/Elf/HighElfAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/DB6096B5-A39B-4F35-9A9E-386DB7C9301C"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>0.504672</x>
+                                                    <y>1.69085</y>
+                                                    <z>1.97997</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.155664</x>
+                                                    <y>-1.25434</y>
+                                                    <z>1.1805</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.297608</x>
+                                                    <y>-0.97562</y>
+                                                    <z>2.13515</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>2</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail01Shape</Item>
+                                                    <Item>Trail02Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001058">
+                                            <SrcName href="/Effects/Characters/PRESERVE/Elf/HighElfAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/76D84C40-0073-4B41-940F-144D9EF13D85.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000162">
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/6A4ACCD8-947F-440E-B3DE-3EFDD58D4081.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000163">
+                                <SrcName>"Sounds\Creatures\Sylvan\HighElf\HighElf_Hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Sounds/433DAE40-20D5-4945-8110-F4B0357139C9.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Preserve/HighElf.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/FA22458F-8148-4AD7-A251-608A7D601D56.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/PRESERVE/HighElf/Clip/HighElf.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Preserve/HighElf.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/HighElf/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <Shot ObjectRecordID="1000016">
+            <StartEffect/>
+            <RotateStartEffectToTarget>false</RotateStartEffectToTarget>
+            <MissileShot>
+                <Model ObjectRecordID="2790">
+                    <Materials>
+                        <Item href="#n:inline(Material)" id="item_218ffbd3-cfcf-4d69-925b-50f303c78fb3">
+                            <Material ObjectRecordID="8814">
+                                <Texture ObjectRecordID="378">
+                                    <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_DXT1</Format>
+                                    <Width>512</Width>
+                                    <Height>512</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>-12632772</AverageColor>
+                                    <InstantLoad>false</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>false</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Bump/>
+                                <SpecFactor>0</SpecFactor>
+                                <SpecColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </SpecColor>
+                                <Gloss/>
+                                <MetalMirror>0</MetalMirror>
+                                <DielMirror>0</DielMirror>
+                                <Mirror/>
+                                <CastShadow>true</CastShadow>
+                                <ReceiveShadow>true</ReceiveShadow>
+                                <Priority>0</Priority>
+                                <TranslucentColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </TranslucentColor>
+                                <FloatParam>0</FloatParam>
+                                <DetailTexture/>
+                                <DetailScale>5</DetailScale>
+                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                <LightingMode>L_NORMAL</LightingMode>
+                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                <Is2Sided>false</Is2Sided>
+                                <Effect>M_GENERIC</Effect>
+                                <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                <AffectedByFog>true</AffectedByFog>
+                                <AddPlaced>false</AddPlaced>
+                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                            </Material>
+                        </Item>
+                    </Materials>
+                    <Skeleton/>
+                    <Geometry href="#n:inline(Geometry)" id="item_fe3f90f3-d62c-4a36-b60f-e8f1db5545c7">
+                        <Geometry ObjectRecordID="2246">
+                            <SrcName href="/models/Creatures/Prodgy/Archer_arrow.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/EDE50A09-C8A5-4707-9638-27D25F966614"</uid>
+                            <RootMesh>Archer_arrow</RootMesh>
+                            <RootJoint/>
+                            <Size>
+                                <x>0.0813376</x>
+                                <y>1.08031</y>
+                                <z>0.0793427</z>
+                            </Size>
+                            <Center>
+                                <x>3.50177e-007</x>
+                                <y>-0.438876</y>
+                                <z>2.81259e-007</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>0.000215693</x>
+                                <y>-0.35234</y>
+                                <z>0.0030552</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry/>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>Archer_arrowShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <Effect/>
+                <Speed>0.03</Speed>
+                <Height>0.03</Height>
+                <ForwardOffset>0.652</ForwardOffset>
+                <StartZOffset>1.584</StartZOffset>
+                <RightOffset>0</RightOffset>
+            </MissileShot>
+            <LineShot>
+                <Effects/>
+                <SkipSegmentsNumber>1</SkipSegmentsNumber>
+                <SegmentLength>2</SegmentLength>
+                <StepDelay>0</StepDelay>
+                <EffectLifeTime>1000</EffectLifeTime>
+            </LineShot>
+            <StrikeDelay>0</StrikeDelay>
+            <StrikeEffectID>SPELL_NONE</StrikeEffectID>
+            <DelayBetweenChains>0</DelayBetweenChains>
+            <StrikeVisualEffect/>
+        </Shot>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effects>
+                <Effect ObjectRecordID="574">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="231">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="249">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                                <Particle ObjectRecordID="55">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>50040ebe060ca13f904f2f3e60c83841afe7c1407e81e3408d4dd940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1001218">
+                                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/SparkWhite.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>16</Width>
+                                    <Height>16</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1056964607</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="126">
+                            <Model ObjectRecordID="7429">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                                    <Skeleton ObjectRecordID="1422">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                                    <Geometry ObjectRecordID="6627">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>2.71523</x>
+                                            <y>0.141421</y>
+                                            <z>2.47113</z>
+                                        </Size>
+                                        <Center>
+                                            <x>-1.2869</x>
+                                            <y>0</y>
+                                            <z>1.35206</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>-2.60401</x>
+                                            <y>-0.014637</y>
+                                            <z>2.55155</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave01Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="854">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="1000119">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="127">
+                            <Model ObjectRecordID="7430">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                                    <Skeleton ObjectRecordID="1423">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                                    <Geometry ObjectRecordID="6628">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>4.31871</x>
+                                            <y>1.26612</y>
+                                            <z>2.82659</z>
+                                        </Size>
+                                        <Center>
+                                            <x>0.0590988</x>
+                                            <y>-0.562351</y>
+                                            <z>1.52979</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave04Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="855">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Materials>
+                    <Material ObjectRecordID="4213">
+                        <Texture ObjectRecordID="511">
+                            <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>WRAP</AddrType>
+                            <Format>TF_DXT1</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-13091522</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                    <Material ObjectRecordID="4214">
+                        <Texture ObjectRecordID="511">
+                            <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>WRAP</AddrType>
+                            <Format>TF_DXT1</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-13091522</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>1.8068</x>
+                            <y>2.09758</y>
+                            <z>1.6026</z>
+                        </Size>
+                        <Center>
+                            <x>-0.0203128</x>
+                            <y>0.124129</y>
+                            <z>0.801224</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.0161046</x>
+                            <y>-0.0341759</y>
+                            <z>1.42382</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>-0.0885088</y>
+                                    <z>0.803958</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.425881</x>
+                                    <y>0.334043</y>
+                                    <z>0.803958</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Grand_Elf/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>2</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                            <Item>PitchForkShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <placements>
+                <Item>
+                    <Win3DObjSizeDesc ObjectRecordID="5">
+                        <Width>103</Width>
+                        <Height>133</Height>
+                    </Win3DObjSizeDesc>
+                    <Matrix>fdf2bc3fdf0bda3da370bd3100000000b58c6a3a19414bbcee6ebd3f8941a0bfe509da3d49f1bcbfc7c74bbc000000000000000000000000000000000000803f</Matrix>
+                    <Shift>
+                        <x>0</x>
+                        <y>-1.252</y>
+                    </Shift>
+                    <RollY>-0.072</RollY>
+                    <RollX>-1.5792</RollX>
+                    <Scale>1.48</Scale>
+                </Item>
+            </placements>
+        </Win3DObj>
+        <MountPoint>
+            <x>0.00948414</x>
+            <y>0.0362078</y>
+            <z>1.10822</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>-2</Range>
+    <BaseCreature>CREATURE_WOOD_ELF</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_ELVES_DOUBLE_SHOT</Item>
+        <Item>ABILITY_WARDING_ARROWS</Item>
+    </Abilities>
+</Creature>

@@ -1,0 +1,2817 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature>
+    <AttackSkill>4</AttackSkill>
+    <DefenceSkill>4</DefenceSkill>
+    <Shots>6</Shots>
+    <MinDamage>3</MinDamage>
+    <MaxDamage>5</MaxDamage>
+    <Speed>6</Speed>
+    <Initiative>10</Initiative>
+    <Flying>false</Flying>
+    <Health>10</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>19</Exp>
+    <Power>181</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>2</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_UNKNOWN</PairCreature>
+    <CreatureTown>TOWN_STRONGHOLD</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>14</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>70</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared>
+        <Model>
+            <Materials>
+                <Material>
+                    <Texture>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMarauder.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Characters/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur-T2c_CentaurMarauder.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>1024</Width>
+                        <Height>1024</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-46060779</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>false</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_OPAQUE</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton>
+                <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                <RootJoint>Global</RootJoint>
+                <MSRFormat>true</MSRFormat>
+                <Animations/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Skeletons/68503BC0-1336-4CE1-A11F-6037716A28D3.gr2"</uid>
+            </Skeleton>
+            <Geometry>
+                <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Geometries/AFF4709D-3812-4ECB-9C1E-AA11314E3E82"</uid>
+                <RootMesh/>
+                <RootJoint>Global</RootJoint>
+                <Size>
+                    <x>1.9021</x>
+                    <y>3.63875</y>
+                    <z>2.82373</z>
+                </Size>
+                <Center>
+                    <x>-0.181843</x>
+                    <y>0.256508</y>
+                    <z>0.956075</z>
+                </Center>
+                <BestFitPoint>
+                    <x>0</x>
+                    <y>0</y>
+                    <z>0</z>
+                </BestFitPoint>
+                <Dir>
+                    <x>0</x>
+                    <y>0</y>
+                    <z>0</z>
+                    <w>0</w>
+                </Dir>
+                <AIGeometry>
+                    <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2a_Centaur/T2a_Centaur.mb"/>
+                    <RootMesh>AI</RootMesh>
+                    <RootJoint/>
+                    <Volume>0</Volume>
+                    <SolidPart>0</SolidPart>
+                    <AABBCenter>
+                        <x>-0.00224239</x>
+                        <y>-0.0892727</y>
+                        <z>1.18357</z>
+                    </AABBCenter>
+                    <AABBHalfSize>
+                        <x>0.563691</x>
+                        <y>0.771497</y>
+                        <z>1.15131</z>
+                    </AABBHalfSize>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/AIGeometries/EC029964-2EC9-4663-8832-B66D2A4BE25C"</uid>
+                </AIGeometry>
+                <NumMeshes>1</NumMeshes>
+                <MaterialQuantities>
+                    <Item>1</Item>
+                </MaterialQuantities>
+                <MeshNames>
+                    <Item>CentaurMarauderShape</Item>
+                </MeshNames>
+                <MeshAnimated/>
+                <MeshWindAffected/>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet>
+            <animations>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/94D3D76B-9AF5-4B51-8AB5-8DC110EA862E.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_attack00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/21788D72-4376-4387-9871-3AF859826BEE.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/07197446-D46F-4E93-83D6-76424A64C747.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_death.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/F7085934-9707-45F0-A9BE-7DB55EF5A0BC.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect>
+                            <Instances>
+                                <ParticleInstance>
+                                    <SrcName/>
+                                    <Light>L_NORMAL</Light>
+                                    <Particle>
+                                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2a_Centaur/Effects/death.mb"/>
+                                        <ExportPrefix>FX</ExportPrefix>
+                                        <WrapSize>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </WrapSize>
+                                        <Bound>fcbe233e8090a13ed01a1b3e9c031340d1b99a3f857dd13f727a883f</Bound>
+                                        <PerParticleFog>false</PerParticleFog>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/4F1B2EE3-F9DD-41B4-A00C-AA00351C8B13"</uid>
+                                    </Particle>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1</Scale>
+                                    <Speed>1</Speed>
+                                    <Offset>0</Offset>
+                                    <EndCycle>1</EndCycle>
+                                    <CycleCount>1</CycleCount>
+                                    <Pivot>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </Pivot>
+                                    <Textures>
+                                        <Texture ObjectRecordID="1748">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1749">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud02.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1748">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                    </Textures>
+                                    <IsCrown>false</IsCrown>
+                                    <Static>P_STATIC</Static>
+                                    <DoesCastShadow>false</DoesCastShadow>
+                                    <GlueToBone>0</GlueToBone>
+                                    <GlueToNamedBone/>
+                                    <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                    <Priority>0</Priority>
+                                </ParticleInstance>
+                            </Instances>
+                            <Lights/>
+                            <Models/>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/AF72CA86-1A36-48F0-9F5C-BFBBB5271713.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_happy.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/CB82EA4A-7BD7-4C2A-9A32-4A3BD2119968.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/9DF2996D-61C2-4F84-8D25-4A4B9377232D.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_hit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/CDC37C8E-D825-40C5-90E6-C3AE525A88E5.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/E430435A-ACF8-4B59-A8B3-5150451E825A.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_idle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/708E8196-A28D-460A-AEA9-2DBCC0963C54.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/44E7B6DF-4DC2-49F1-BB62-3EF317E3FC1F.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>5.08119</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_move.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/3196852C-4ED4-4DDA-89A6-D52BEE12F185.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect>
+                            <Instances>
+                                <ParticleInstance>
+                                    <SrcName/>
+                                    <Light>L_NORMAL</Light>
+                                    <Particle>
+                                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2a_Centaur/Effects/moveDust.mb"/>
+                                        <ExportPrefix>FX</ExportPrefix>
+                                        <WrapSize>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </WrapSize>
+                                        <Bound>00c848bc31abb23f90a93dbd3bf37040d179a03f05225740f61a923f</Bound>
+                                        <PerParticleFog>false</PerParticleFog>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/3D4C07A5-8594-4639-8DC4-22A1F38E9333"</uid>
+                                    </Particle>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1</Scale>
+                                    <Speed>1</Speed>
+                                    <Offset>0</Offset>
+                                    <EndCycle>0.666</EndCycle>
+                                    <CycleCount>0</CycleCount>
+                                    <Pivot>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </Pivot>
+                                    <Textures>
+                                        <Texture ObjectRecordID="1748">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1749">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud02.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1748">
+                                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                    </Textures>
+                                    <IsCrown>false</IsCrown>
+                                    <Static>P_STATIC</Static>
+                                    <DoesCastShadow>false</DoesCastShadow>
+                                    <GlueToBone>0</GlueToBone>
+                                    <GlueToNamedBone/>
+                                    <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                    <Priority>0</Priority>
+                                </ParticleInstance>
+                            </Instances>
+                            <Lights/>
+                            <Models/>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>rangeattack</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/30BBD8C1-6345-4397-8EF7-C812928CD5A3.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.rangeattack.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_rangeattack.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/012BABFB-0EB0-4E59-86E2-A166A610442A.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>stir00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/759B7D6D-CAD9-45DF-BB54-FADF25ECBAA8.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.stir00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_stir00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/6B7CD477-AE9F-4D9B-8B77-90AEB9CF5A3A.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+            <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Text/Game/Creatures/Orcs/3rd/CentaurMaradeur_Name.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_CENTAUR_MARADEUR</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>2</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual>
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Text/Game/Creatures/Orcs/3rd/CentaurMaradeur_Name.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Text/Game/Creatures/Orcs/3rd/CentaurMaradeur_Abils.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Text/Game/Creatures/Orcs/3rd/CentaurMaradeur_Desc.txt"/>
+        <Icon/>
+        <Icon32/>
+        <Icon64/>
+        <Texture>
+            <SrcName href="/H5A2/UI/Icons/Creatures/Orc Creatures/Centaur Marauder.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/UI/H5A2/Icons/Creatures/Orcs/Centaur_Marauder.(Texture).dds"/>
+            <Type>REGULAR</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1001700557</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character>
+            <Model>
+                <Materials>
+                    <Material>
+                        <Texture>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMarauder.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Characters/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur-T2c_CentaurMarauder.(Texture).dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>1024</Width>
+                            <Height>1024</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-46060779</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>false</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_OPAQUE</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton>
+                    <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Skeletons/68503BC0-1336-4CE1-A11F-6037716A28D3.gr2"</uid>
+                </Skeleton>
+                <Geometry>
+                    <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Geometries/AFF4709D-3812-4ECB-9C1E-AA11314E3E82"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.9021</x>
+                        <y>3.63875</y>
+                        <z>2.82373</z>
+                    </Size>
+                    <Center>
+                        <x>-0.181843</x>
+                        <y>0.256508</y>
+                        <z>0.956075</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry>
+                        <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2a_Centaur/T2a_Centaur.mb"/>
+                        <RootMesh>AI</RootMesh>
+                        <RootJoint/>
+                        <Volume>0</Volume>
+                        <SolidPart>0</SolidPart>
+                        <AABBCenter>
+                            <x>-0.00224239</x>
+                            <y>-0.0892727</y>
+                            <z>1.18357</z>
+                        </AABBCenter>
+                        <AABBHalfSize>
+                            <x>0.563691</x>
+                            <y>0.771497</y>
+                            <z>1.15131</z>
+                        </AABBHalfSize>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/AIGeometries/EC029964-2EC9-4663-8832-B66D2A4BE25C"</uid>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>CentaurMarauderShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet>
+                <animations>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/94D3D76B-9AF5-4B51-8AB5-8DC110EA862E.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_attack00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/21788D72-4376-4387-9871-3AF859826BEE.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/07197446-D46F-4E93-83D6-76424A64C747.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/F7085934-9707-45F0-A9BE-7DB55EF5A0BC.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect>
+                                <Instances>
+                                    <ParticleInstance>
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle>
+                                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2a_Centaur/Effects/death.mb"/>
+                                            <ExportPrefix>FX</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>fcbe233e8090a13ed01a1b3e9c031340d1b99a3f857dd13f727a883f</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/4F1B2EE3-F9DD-41B4-A00C-AA00351C8B13"</uid>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>1</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1749">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/AF72CA86-1A36-48F0-9F5C-BFBBB5271713.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_happy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/CB82EA4A-7BD7-4C2A-9A32-4A3BD2119968.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/9DF2996D-61C2-4F84-8D25-4A4B9377232D.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/CDC37C8E-D825-40C5-90E6-C3AE525A88E5.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/E430435A-ACF8-4B59-A8B3-5150451E825A.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/708E8196-A28D-460A-AEA9-2DBCC0963C54.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/44E7B6DF-4DC2-49F1-BB62-3EF317E3FC1F.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>5.08119</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/3196852C-4ED4-4DDA-89A6-D52BEE12F185.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect>
+                                <Instances>
+                                    <ParticleInstance>
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle>
+                                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2a_Centaur/Effects/moveDust.mb"/>
+                                            <ExportPrefix>FX</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>00c848bc31abb23f90a93dbd3bf37040d179a03f05225740f61a923f</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/3D4C07A5-8594-4639-8DC4-22A1F38E9333"</uid>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>0.666</EndCycle>
+                                        <CycleCount>0</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1749">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1748">
+                                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Clouds/Cloud01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>rangeattack</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/30BBD8C1-6345-4397-8EF7-C812928CD5A3.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.rangeattack.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_rangeattack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/012BABFB-0EB0-4E59-86E2-A166A610442A.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/759B7D6D-CAD9-45DF-BB54-FADF25ECBAA8.smd"</uid>
+                            <ExpSrcClip href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/Centaur.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"H5A2\Sounds\Creatures\Orcs\T2\Orc_T2c_stir00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Sounds/6B7CD477-AE9F-4D9B-8B77-90AEB9CF5A3A.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/T2c_CentaurMaradeur.mb"/>
+                <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T2_Orc/T2c_CentaurMaradeur/Animations/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <Shot>
+            <StartEffect/>
+            <RotateStartEffectToTarget>false</RotateStartEffectToTarget>
+            <MissileShot>
+                <Model ObjectRecordID="2790">
+                    <Materials>
+                        <Item href="#n:inline(Material)" id="item_218ffbd3-cfcf-4d69-925b-50f303c78fb3">
+                            <Material ObjectRecordID="8814">
+                                <Texture ObjectRecordID="378">
+                                    <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_DXT1</Format>
+                                    <Width>512</Width>
+                                    <Height>512</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>-12632772</AverageColor>
+                                    <InstantLoad>false</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>false</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Bump/>
+                                <SpecFactor>0</SpecFactor>
+                                <SpecColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </SpecColor>
+                                <Gloss/>
+                                <MetalMirror>0</MetalMirror>
+                                <DielMirror>0</DielMirror>
+                                <Mirror/>
+                                <CastShadow>true</CastShadow>
+                                <ReceiveShadow>true</ReceiveShadow>
+                                <Priority>0</Priority>
+                                <TranslucentColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </TranslucentColor>
+                                <FloatParam>0</FloatParam>
+                                <DetailTexture/>
+                                <DetailScale>5</DetailScale>
+                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                <LightingMode>L_NORMAL</LightingMode>
+                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                <Is2Sided>false</Is2Sided>
+                                <Effect>M_GENERIC</Effect>
+                                <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                <AffectedByFog>true</AffectedByFog>
+                                <AddPlaced>false</AddPlaced>
+                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                            </Material>
+                        </Item>
+                    </Materials>
+                    <Skeleton/>
+                    <Geometry href="#n:inline(Geometry)" id="item_fe3f90f3-d62c-4a36-b60f-e8f1db5545c7">
+                        <Geometry ObjectRecordID="2246">
+                            <SrcName href="/models/Creatures/Prodgy/Archer_arrow.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Geometries/EDE50A09-C8A5-4707-9638-27D25F966614"</uid>
+                            <RootMesh>Archer_arrow</RootMesh>
+                            <RootJoint/>
+                            <Size>
+                                <x>0.0813376</x>
+                                <y>1.08031</y>
+                                <z>0.0793427</z>
+                            </Size>
+                            <Center>
+                                <x>3.50177e-007</x>
+                                <y>-0.438876</y>
+                                <z>2.81259e-007</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>0.000215693</x>
+                                <y>-0.35234</y>
+                                <z>0.0030552</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry/>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>Archer_arrowShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <Effect/>
+                <Speed>0.03</Speed>
+                <Height>0.03</Height>
+                <ForwardOffset>0.999</ForwardOffset>
+                <StartZOffset>1.99</StartZOffset>
+                <RightOffset>-0.091</RightOffset>
+            </MissileShot>
+            <LineShot>
+                <Effects/>
+                <SkipSegmentsNumber>1</SkipSegmentsNumber>
+                <SegmentLength>2</SegmentLength>
+                <StepDelay>0</StepDelay>
+                <EffectLifeTime>1000</EffectLifeTime>
+            </LineShot>
+            <StrikeDelay>0</StrikeDelay>
+            <DelayBetweenChains>0</DelayBetweenChains>
+            <StrikeVisualEffect/>
+        </Shot>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effects>
+                <Effect ObjectRecordID="574">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="231">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="249">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                                <Particle ObjectRecordID="55">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>50040ebe060ca13f904f2f3e60c83841afe7c1407e81e3408d4dd940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1001218">
+                                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/SparkWhite.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>16</Width>
+                                    <Height>16</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1056964607</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="126">
+                            <Model ObjectRecordID="7429">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                                    <Skeleton ObjectRecordID="1422">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                                    <Geometry ObjectRecordID="6627">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>2.71523</x>
+                                            <y>0.141421</y>
+                                            <z>2.47113</z>
+                                        </Size>
+                                        <Center>
+                                            <x>-1.2869</x>
+                                            <y>0</y>
+                                            <z>1.35206</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>-2.60401</x>
+                                            <y>-0.014637</y>
+                                            <z>2.55155</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave01Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="854">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+                <Effect ObjectRecordID="1000119">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="767">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                                <Particle ObjectRecordID="412">
+                                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b8cb84beea718e3fa040893e50253d41940fd740f8dade40d43ad940</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1399">
+                                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Wave00.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1068472012</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="4488">
+                                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Water/Water07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>548911031</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models>
+                        <ModelInstance ObjectRecordID="127">
+                            <Model ObjectRecordID="7430">
+                                <Materials>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10349">
+                                        <Texture ObjectRecordID="3596">
+                                            <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>935684623</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                    <Material ObjectRecordID="10347">
+                                        <Texture ObjectRecordID="1008332">
+                                            <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>256</Width>
+                                            <Height>256</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>481758984</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>false</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Bump/>
+                                        <SpecFactor>0</SpecFactor>
+                                        <SpecColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </SpecColor>
+                                        <Gloss/>
+                                        <MetalMirror>0</MetalMirror>
+                                        <DielMirror>0</DielMirror>
+                                        <Mirror/>
+                                        <CastShadow>false</CastShadow>
+                                        <ReceiveShadow>true</ReceiveShadow>
+                                        <Priority>10</Priority>
+                                        <TranslucentColor>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </TranslucentColor>
+                                        <FloatParam>0</FloatParam>
+                                        <DetailTexture/>
+                                        <DetailScale>5</DetailScale>
+                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                        <LightingMode>L_NORMAL</LightingMode>
+                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                        <Is2Sided>false</Is2Sided>
+                                        <Effect>M_GENERIC</Effect>
+                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                        <AffectedByFog>true</AffectedByFog>
+                                        <AddPlaced>true</AddPlaced>
+                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                    </Material>
+                                </Materials>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                                    <Skeleton ObjectRecordID="1423">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <RootJoint>Global</RootJoint>
+                                        <MSRFormat>true</MSRFormat>
+                                        <Animations/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                                    </Skeleton>
+                                </Skeleton>
+                                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                                    <Geometry ObjectRecordID="6628">
+                                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                                        <RootMesh>Global</RootMesh>
+                                        <RootJoint>Global</RootJoint>
+                                        <Size>
+                                            <x>4.31871</x>
+                                            <y>1.26612</y>
+                                            <z>2.82659</z>
+                                        </Size>
+                                        <Center>
+                                            <x>0.0590988</x>
+                                            <y>-0.562351</y>
+                                            <z>1.52979</z>
+                                        </Center>
+                                        <BestFitPoint>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </BestFitPoint>
+                                        <Dir>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>0</w>
+                                        </Dir>
+                                        <AIGeometry/>
+                                        <NumMeshes>3</NumMeshes>
+                                        <MaterialQuantities>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                            <Item>1</Item>
+                                        </MaterialQuantities>
+                                        <MeshNames>
+                                            <Item>Wave03Shape</Item>
+                                            <Item>Wave02Shape</Item>
+                                            <Item>Wave04Shape</Item>
+                                        </MeshNames>
+                                        <MeshAnimated/>
+                                        <MeshWindAffected/>
+                                    </Geometry>
+                                </Geometry>
+                                <Animations/>
+                                <WindPower>1</WindPower>
+                            </Model>
+                            <BasicSkelAnim ObjectRecordID="855">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/CentaurMaradeur/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpRootTransform>Global</ExpRootTransform>
+                                <ExpFrameFirst>0</ExpFrameFirst>
+                                <ExpFrameLast>0</ExpFrameLast>
+                                <ExpSettingsFile href=""/>
+                                <MovementSpeed>0</MovementSpeed>
+                                <SpeedFactor>1</SpeedFactor>
+                                <Sound/>
+                                <Effect/>
+                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                <SpeedLineMaterial/>
+                            </BasicSkelAnim>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.6</Scale>
+                            <Offset>0</Offset>
+                            <CycleLength>0</CycleLength>
+                            <CycleCount>1</CycleCount>
+                            <GlueToBone>0</GlueToBone>
+                        </ModelInstance>
+                    </Models>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>-0.0124115</x>
+            <y>-0.600927</y>
+            <z>1.64666</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>-2</Range>
+    <BaseCreature>CREATURE_CENTAUR</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_DEMON_RAGED</Item>
+        <Item>ABILITY_NO_MELEE_PENALTY</Item>
+    </Abilities>
+</Creature>

@@ -1,0 +1,456 @@
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/zombieUP.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Characters/Creatures/Necropolis/AlternativeUpgrade/DeseaseZombie-zombieUP.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Skeletons/5BF99553-CCDC-4446-B5C8-D507F4F3471D.gr2"</uid>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Geometries/3251E289-F170-4A3B-9FAB-322FD0062783"</uid>
+    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/AIGeometries/588B240E-970C-449B-9EF0-9614CE642892"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/71EBE342-2E3B-45B1-9F01-39A39D559C11.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/8736D2E9-7CA7-4EFF-AE85-E54C19CFDA0C.wav"</uid>
+        <Effect ObjectRecordID="551">
+            <ParticleInstance ObjectRecordID="1000584">
+                <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                    <Particle ObjectRecordID="1000489">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+            <Item href="#n:inline(ParticleInstance)" id="item_82e7b1b4-af67-4540-ac4b-94f6aacb625b">
+                <ParticleInstance ObjectRecordID="742">
+                    <Particle href="#n:inline(Particle)" id="item_f8b4dd7d-6a60-4b59-bba8-9874b92dfc44">
+                        <Particle ObjectRecordID="388">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/37AD05C1-7076-4DE7-A2B0-72BD877592BC"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+            <ModelInstance ObjectRecordID="1000306">
+                <Model ObjectRecordID="1002812">
+                    <Material ObjectRecordID="18049">
+                        <Texture ObjectRecordID="4374">
+                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                    <Material ObjectRecordID="1011582">
+                        <Texture ObjectRecordID="1008613">
+                            <SrcName href="/Effects/Textures/AttackTrail2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail2.(Texture).dds"/>
+                    <Skeleton ObjectRecordID="1001042">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Skeletons/55497849-FC5B-43FF-A18D-CBC17355F933.gr2"</uid>
+                    <Geometry ObjectRecordID="1003271">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Geometries/41C0A164-6338-4B74-9164-C541B495F567"</uid>
+                <BasicSkelAnim ObjectRecordID="1001056">
+                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/3F44BC61-43CB-4604-B0B2-C2B784166897.smd"</uid>
+                    <ExpSrcClip href=""/>
+                    <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/C35C3538-B51F-429A-A9EA-75BED04324C3.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/90C78FED-D6B2-488F-84A6-6C45921AD9CC.wav"</uid>
+        <Effect ObjectRecordID="552">
+            <Item href="#n:inline(ParticleInstance)" id="item_d7429b2b-cad5-4393-a48d-29176170d2b3">
+                <ParticleInstance ObjectRecordID="743">
+                    <Particle href="#n:inline(Particle)" id="item_d732ec1f-4c3d-478f-8059-8623dbf4ca90">
+                        <Particle ObjectRecordID="389">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/death.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/0071D156-FEF6-4190-BA28-EB17E17BA1D1"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/B7F37DF6-EADB-4EB4-9522-89122015F68A.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/FFE3A61D-8169-4D59-B575-B8BF50292B9E.wav"</uid>
+        <Effect ObjectRecordID="554">
+            <ParticleInstance ObjectRecordID="1000584">
+                <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                    <Particle ObjectRecordID="1000489">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+            <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                <ParticleInstance ObjectRecordID="748">
+                    <Particle ObjectRecordID="394">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/C57EE4E3-CC2E-4771-8E6F-3B7658A316CE.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/BA1C324F-23B5-4B5E-A502-C31E4886A8D1.wav"</uid>
+        <Effect ObjectRecordID="553">
+            <Item href="#n:inline(ParticleInstance)" id="item_53539bee-45b4-4b6b-921a-ffb09040fbe7">
+                <ParticleInstance ObjectRecordID="744">
+                    <Particle href="#n:inline(Particle)" id="item_c20640e2-3439-42d1-9eee-88cd828af61b">
+                        <Particle ObjectRecordID="390">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/hit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/7F77E8AC-6D59-4182-AE1A-80937A82F3D2"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+            <ParticleInstance ObjectRecordID="1000584">
+                <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                    <Particle ObjectRecordID="1000489">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/F15B6EAD-F09D-4CD3-A6E1-08B73D366A4E.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/88691E19-479D-490F-90BE-2D9B2AE53A56.wav"</uid>
+        <Effect ObjectRecordID="554">
+            <ParticleInstance ObjectRecordID="1000584">
+                <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                    <Particle ObjectRecordID="1000489">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+            <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                <ParticleInstance ObjectRecordID="748">
+                    <Particle ObjectRecordID="394">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/B2403106-7FFB-47F4-9115-715DA1B37AF4.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/FC04A5B0-E714-4B46-B827-38D21102C12C.wav"</uid>
+        <Effect ObjectRecordID="555">
+            <ParticleInstance ObjectRecordID="1000584">
+                <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                    <Particle ObjectRecordID="1000489">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+            <Item href="#n:inline(ParticleInstance)" id="item_17243fe0-cc7c-4076-ba31-c12e23e092ae">
+                <ParticleInstance ObjectRecordID="749">
+                    <Particle ObjectRecordID="394">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/86E5AB22-5E23-4025-B9C9-869929745AB8.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.spneutral.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_spneutral.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/0606F145-D11E-4B49-A5EF-4387D59AFE4B.wav"</uid>
+        <Effect ObjectRecordID="554">
+            <ParticleInstance ObjectRecordID="1000584">
+                <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                    <Particle ObjectRecordID="1000489">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+            <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                <ParticleInstance ObjectRecordID="748">
+                    <Particle ObjectRecordID="394">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                        <Texture ObjectRecordID="4336">
+                            <SrcName href="/Effects/Textures/Fly.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+<ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Text/Game/Creatures/Necropolis/3rd/DiseaseZombie_Name.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Text/Game/Creatures/Necropolis/3rd/DiseaseZombie_Name.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Text/Game/Creatures/Necropolis/3rd/DiseaseZombie_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Text/Game/Creatures/Necropolis/3rd/DiseaseZombie_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Necropolis_second_upg/Desease Zombie.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/UI/H5A2/Icons/Creatures/Necropolis_second_upg/Disease_Zombie.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/zombieUP.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Characters/Creatures/Necropolis/AlternativeUpgrade/DeseaseZombie-zombieUP.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Skeletons/5BF99553-CCDC-4446-B5C8-D507F4F3471D.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Geometries/3251E289-F170-4A3B-9FAB-322FD0062783"</uid>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/AIGeometries/588B240E-970C-449B-9EF0-9614CE642892"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/71EBE342-2E3B-45B1-9F01-39A39D559C11.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/8736D2E9-7CA7-4EFF-AE85-E54C19CFDA0C.wav"</uid>
+                <Effect ObjectRecordID="551">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_82e7b1b4-af67-4540-ac4b-94f6aacb625b">
+                        <ParticleInstance ObjectRecordID="742">
+                            <Particle href="#n:inline(Particle)" id="item_f8b4dd7d-6a60-4b59-bba8-9874b92dfc44">
+                                <Particle ObjectRecordID="388">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/37AD05C1-7076-4DE7-A2B0-72BD877592BC"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+                    <ModelInstance ObjectRecordID="1000306">
+                        <Model ObjectRecordID="1002812">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="1011582">
+                                <Texture ObjectRecordID="1008613">
+                                    <SrcName href="/Effects/Textures/AttackTrail2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail2.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1001042">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Skeletons/55497849-FC5B-43FF-A18D-CBC17355F933.gr2"</uid>
+                            <Geometry ObjectRecordID="1003271">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Geometries/41C0A164-6338-4B74-9164-C541B495F567"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001056">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/3F44BC61-43CB-4604-B0B2-C2B784166897.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/C35C3538-B51F-429A-A9EA-75BED04324C3.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/90C78FED-D6B2-488F-84A6-6C45921AD9CC.wav"</uid>
+                <Effect ObjectRecordID="552">
+                    <Item href="#n:inline(ParticleInstance)" id="item_d7429b2b-cad5-4393-a48d-29176170d2b3">
+                        <ParticleInstance ObjectRecordID="743">
+                            <Particle href="#n:inline(Particle)" id="item_d732ec1f-4c3d-478f-8059-8623dbf4ca90">
+                                <Particle ObjectRecordID="389">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/0071D156-FEF6-4190-BA28-EB17E17BA1D1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/B7F37DF6-EADB-4EB4-9522-89122015F68A.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/FFE3A61D-8169-4D59-B575-B8BF50292B9E.wav"</uid>
+                <Effect ObjectRecordID="554">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                        <ParticleInstance ObjectRecordID="748">
+                            <Particle ObjectRecordID="394">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/C57EE4E3-CC2E-4771-8E6F-3B7658A316CE.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/BA1C324F-23B5-4B5E-A502-C31E4886A8D1.wav"</uid>
+                <Effect ObjectRecordID="553">
+                    <Item href="#n:inline(ParticleInstance)" id="item_53539bee-45b4-4b6b-921a-ffb09040fbe7">
+                        <ParticleInstance ObjectRecordID="744">
+                            <Particle href="#n:inline(Particle)" id="item_c20640e2-3439-42d1-9eee-88cd828af61b">
+                                <Particle ObjectRecordID="390">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/7F77E8AC-6D59-4182-AE1A-80937A82F3D2"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/F15B6EAD-F09D-4CD3-A6E1-08B73D366A4E.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/88691E19-479D-490F-90BE-2D9B2AE53A56.wav"</uid>
+                <Effect ObjectRecordID="554">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                        <ParticleInstance ObjectRecordID="748">
+                            <Particle ObjectRecordID="394">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/B2403106-7FFB-47F4-9115-715DA1B37AF4.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/FC04A5B0-E714-4B46-B827-38D21102C12C.wav"</uid>
+                <Effect ObjectRecordID="555">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_17243fe0-cc7c-4076-ba31-c12e23e092ae">
+                        <ParticleInstance ObjectRecordID="749">
+                            <Particle ObjectRecordID="394">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/animations/86E5AB22-5E23-4025-B9C9-869929745AB8.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/Zombie.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T2\Necropolis_T2_spneutral.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/Sounds/0606F145-D11E-4B49-A5EF-4387D59AFE4B.wav"</uid>
+                <Effect ObjectRecordID="554">
+                    <ParticleInstance ObjectRecordID="1000584">
+                        <Particle href="#n:inline(Particle)" id="item_2e09fa71-f38d-4ef1-99b5-cc0724bcebf8">
+                            <Particle ObjectRecordID="1000489">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/197EE597-ECE1-420F-8DE0-050A1B990C9E"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_3db83be5-9995-4dfb-a1a2-c77729f8c3bb">
+                        <ParticleInstance ObjectRecordID="748">
+                            <Particle ObjectRecordID="394">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/WalkingDead/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/A0BCCBF3-9E3A-4BA8-B47C-753EADD47F81"</uid>
+                                <Texture ObjectRecordID="4336">
+                                    <SrcName href="/Effects/Textures/Fly.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Fly.dds"/>
+        <ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/DeseaseZombie.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T2_DiseaseZombie/Animations/Clip/"/>
+<CreatureDamage ObjectRecordID="1000003">
+    <Effect ObjectRecordID="1000684">
+        <ParticleInstance ObjectRecordID="1001093">
+            <Particle ObjectRecordID="1000814">
+                <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <Texture ObjectRecordID="3640">
+                    <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/Spells/Wave01.dds"/>
+                <Texture ObjectRecordID="1001043">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/DiseaseZombie/Textures/Effects/Spells/FlashGlow07.dds"/>

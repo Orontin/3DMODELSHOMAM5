@@ -1,0 +1,484 @@
+<SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Butcher.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Characters/Creatures/Orcs/T5_Orc/T5a_Butcher-Butcher.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/140F516F-9E44-41CA-BFDB-1212BA4BEC2A.gr2"</uid>
+<SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/BD1823A2-BEF5-4EF0-A1BD-18764DC4A540"</uid>
+    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/AIGeometries/AA50093D-63B3-4B8E-B90E-250CFB1762B9"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/1E79A87F-79AB-4283-92DD-7C5D8F0B1019.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/BE8067FD-669D-4543-AED3-7314C175C1E8.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/800E435D-531E-469B-939E-85E9EF0F82E4.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/F0B5AEA0-F807-4418-B2F7-35A6A2F12D76.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5b_Executioner/Effects/FX_T5b_Executer_Attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/D5D701EE-DA46-4949-AF16-BFD1D8B08FC4"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1775">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5b_Executioner/Effects/FX_T5b_Executer_Attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/C6F78401-205B-4377-982F-BE222A99A7F2"</uid>
+                <Texture ObjectRecordID="1992">
+                    <SrcName href="/Effects/Textures/Arenas/Stone00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Arenas/Stone00.dds"/>
+                <Texture ObjectRecordID="704">
+                    <SrcName href="/Effects/Textures/Wood00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Wood00.dds"/>
+                <Texture ObjectRecordID="706">
+                    <SrcName href="/Effects/Textures/Wood02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Wood02.dds"/>
+                    <SrcName href="/Effects/Textures/SparkRed02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/SparkRed02.(Texture).dds"/>
+                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Blade_Barrier_Trail.(Texture).dds"/>
+                    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/6FAC96E1-3000-411A-83D8-3C0ACCBD5430.gr2"</uid>
+                    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/B1DD3EE1-933D-4793-8EF6-A9324E52661E"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/54E521E8-07B0-40C1-8C20-F0C8D39BDAAA.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Blade_Barrier_Trail.(Texture).dds"/>
+                    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/6FAC96E1-3000-411A-83D8-3C0ACCBD5430.gr2"</uid>
+                    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/B1DD3EE1-933D-4793-8EF6-A9324E52661E"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/54E521E8-07B0-40C1-8C20-F0C8D39BDAAA.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Blade_Barrier_Trail.(Texture).dds"/>
+                    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/6FAC96E1-3000-411A-83D8-3C0ACCBD5430.gr2"</uid>
+                    <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/B1DD3EE1-933D-4793-8EF6-A9324E52661E"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/54E521E8-07B0-40C1-8C20-F0C8D39BDAAA.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/2BD95CDD-5A22-4000-96EF-48D8FEB73E91.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/2A7103D0-5222-4722-991D-2F3C2CCBF904.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/FF13DC05-7C64-41A4-8B22-480AA820C74A"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1775">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/B7F0715A-8A0B-471F-96A1-B4794E3ABECA.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/C208C56C-4FE6-430A-B5B8-7C3DF089A556.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/AE038EC1-59AE-4606-B059-420F3E8D09F1.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/43417E98-1729-4984-9C93-2116EC12F2CB.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/moveDust.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/0BD675E5-1D36-4F06-9F30-BA8D26FB08CA"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/BA79BA38-2149-49AD-9FC6-CED3A97697FC.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/4640FD66-4E51-4ECB-A79B-B342DB7750E2.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/D2054427-1088-487C-A977-1F88DCB95AFB.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/8B06AE16-6F5D-4001-B57E-62EEEF6D5EBC.wav"</uid>
+<ExpSrcScene href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Text/Game/Creatures/Orcs/Butcher.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Text/Game/Creatures/Orcs/OrcChief1.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Text/Game/Creatures/Orcs/OrcChief1_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Text/Game/Creatures/Orcs/OrcChief1_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Orc Creatures/Butcher.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/UI/H5A2/Icons/Creatures/Orcs/Butcher.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Butcher.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Characters/Creatures/Orcs/T5_Orc/T5a_Butcher-Butcher.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/140F516F-9E44-41CA-BFDB-1212BA4BEC2A.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/BD1823A2-BEF5-4EF0-A1BD-18764DC4A540"</uid>
+            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/AIGeometries/AA50093D-63B3-4B8E-B90E-250CFB1762B9"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/1E79A87F-79AB-4283-92DD-7C5D8F0B1019.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/BE8067FD-669D-4543-AED3-7314C175C1E8.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/800E435D-531E-469B-939E-85E9EF0F82E4.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/F0B5AEA0-F807-4418-B2F7-35A6A2F12D76.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5b_Executioner/Effects/FX_T5b_Executer_Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/D5D701EE-DA46-4949-AF16-BFD1D8B08FC4"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1775">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5b_Executioner/Effects/FX_T5b_Executer_Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/C6F78401-205B-4377-982F-BE222A99A7F2"</uid>
+                        <Texture ObjectRecordID="1992">
+                            <SrcName href="/Effects/Textures/Arenas/Stone00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Arenas/Stone00.dds"/>
+                        <Texture ObjectRecordID="704">
+                            <SrcName href="/Effects/Textures/Wood00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Wood00.dds"/>
+                        <Texture ObjectRecordID="706">
+                            <SrcName href="/Effects/Textures/Wood02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Wood02.dds"/>
+                            <SrcName href="/Effects/Textures/SparkRed02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/SparkRed02.(Texture).dds"/>
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Blade_Barrier_Trail.(Texture).dds"/>
+                            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/6FAC96E1-3000-411A-83D8-3C0ACCBD5430.gr2"</uid>
+                            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/B1DD3EE1-933D-4793-8EF6-A9324E52661E"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/54E521E8-07B0-40C1-8C20-F0C8D39BDAAA.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Blade_Barrier_Trail.(Texture).dds"/>
+                            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/6FAC96E1-3000-411A-83D8-3C0ACCBD5430.gr2"</uid>
+                            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/B1DD3EE1-933D-4793-8EF6-A9324E52661E"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/54E521E8-07B0-40C1-8C20-F0C8D39BDAAA.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Blade_Barrier_Trail.(Texture).dds"/>
+                            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/6FAC96E1-3000-411A-83D8-3C0ACCBD5430.gr2"</uid>
+                            <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/B1DD3EE1-933D-4793-8EF6-A9324E52661E"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/54E521E8-07B0-40C1-8C20-F0C8D39BDAAA.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/2BD95CDD-5A22-4000-96EF-48D8FEB73E91.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/2A7103D0-5222-4722-991D-2F3C2CCBF904.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/FF13DC05-7C64-41A4-8B22-480AA820C74A"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1775">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/B7F0715A-8A0B-471F-96A1-B4794E3ABECA.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/C208C56C-4FE6-430A-B5B8-7C3DF089A556.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/AE038EC1-59AE-4606-B059-420F3E8D09F1.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/43417E98-1729-4984-9C93-2116EC12F2CB.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Effects/moveDust.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/0BD675E5-1D36-4F06-9F30-BA8D26FB08CA"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/BA79BA38-2149-49AD-9FC6-CED3A97697FC.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/4640FD66-4E51-4ECB-A79B-B342DB7750E2.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/D2054427-1088-487C-A977-1F88DCB95AFB.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/Butcher_char.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T5\Orc_T5a_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Sounds/8B06AE16-6F5D-4001-B57E-62EEEF6D5EBC.wav"</uid>
+        <ExpSrcScene href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/T5_Butcher.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T5_Orc/T5a_Butcher/Animations/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+<Win3DView href="#n:inline(Win3DObj)" id="item_0d92ed27-13b9-4983-b46f-231efc0df1c5">
+    <Win3DObj ObjectRecordID="10">
+        <Model ObjectRecordID="2898">
+            <Item href="#n:inline(Material)" id="item_28a5e8bc-e3a0-40e2-b097-6dd9fb1d684d">
+                <Material ObjectRecordID="7288">
+                    <Texture ObjectRecordID="1114">
+                        <SrcName href="/texture/Creatures/Castle/Footman_weapon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Creatures/Haven/Footman_LOD/Footman_weapon.tga.dds"/>
+                    <Texture ObjectRecordID="2117">
+                        <SrcName href="/texture/Creatures/Castle/Footman_weapon_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Creatures/Haven/Footman_LOD/Footman_weapon_Miror.dds"/>
+            <Item href="#n:inline(Material)" id="item_db387094-2aa8-4462-9cc3-b15bcb01cb65">
+                <Material ObjectRecordID="7289">
+                    <Texture ObjectRecordID="1741">
+                        <SrcName href="/texture/Creatures/Castle/Footman.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Creatures/Haven/Footman/Footman.tga.dds"/>
+                    <Texture ObjectRecordID="2116">
+                        <SrcName href="/texture/Creatures/Castle/Footman_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/Textures/Creatures/Haven/Footman/Footman_Miror.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_9e85c033-cf43-424c-a673-1989e799a593">
+                <Skeleton ObjectRecordID="141">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Skeletons/E5856CB4-F3E3-44FD-9FBF-74639A66F72A.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_95f2acc3-22b8-40f7-aa47-890fea12f761">
+                <Geometry ObjectRecordID="2355">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/Geometries/044854ED-7D70-4D36-894C-853F853ECACC"</uid>
+                    <AIGeometry ObjectRecordID="25">
+                        <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/OrcChief1/bin/AIGeometries/3A17FDBC-3F86-49FA-9D02-9BBC4E8CB13F"</uid>
+                <Win3DObjSizeDesc ObjectRecordID="5">

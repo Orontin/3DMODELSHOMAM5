@@ -1,0 +1,360 @@
+<Creature ObjectRecordID="35">
+    <AdvMapMonsterShared ObjectRecordID="29">
+        <Model ObjectRecordID="5581">
+            <Material ObjectRecordID="1012040">
+                <Texture ObjectRecordID="1008815">
+                    <SrcName href="/texture/Creatures/Inferno/Familiar_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/_(Model)/Creatures/Inferno/Familiar_LOD-Familiar_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_9567a3b6-4d68-403b-ba5a-e0154a58f796">
+                <Skeleton ObjectRecordID="454">
+                    <SrcName href="/models/Creatures/Inferno/Familiar_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/7D588F4D-D763-43EE-BB03-DB18C2EAEAA9.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_73d7dc8a-255b-4bf8-a7de-0acd8d14c4d9">
+                <Geometry ObjectRecordID="4772">
+                    <SrcName href="/models/Creatures/Inferno/Familiar_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/835709E2-07D7-47DB-8BF1-07A5A6BD553B"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_4df99b8d-5f91-4fe1-ab3b-ac7845854ead">
+                        <AIGeometry ObjectRecordID="142">
+                            <SrcName href="/models/Creatures/Inferno/Familiar_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/AIGeometries/A671E61C-FBC4-4B29-8DA1-4582FC847C41"</uid>
+        <AnimSet ObjectRecordID="127">
+            <BasicSkelAnim ObjectRecordID="281">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/5F6E9A2E-8922-4D16-9093-551FF836BBD9.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001451">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/ABF9463B-68E2-40AC-AD1E-C9B0E3DBE935.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="282">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/2E7EA3C0-4271-40C2-BD96-31A8FE0771FA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001450">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/57B12DB3-6143-4587-8685-61E1D31594C9.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="283">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/3748A0A8-1D0C-4CBD-9178-9A4B0AD5C571.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/9CF4EE33-6F46-4280-8F87-80D99DAADE7C.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="284">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/C73F01B6-0A87-451B-8D30-5C6BD03EC3C7.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001452">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/89D92534-4187-4BFC-9952-550FD0453089.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="440">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/72799A93-F4BA-4A69-BA50-FC0184930C8B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.specability.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001454">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_specability.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/D94D2843-B5B2-452F-91C3-452F1078AA5B.wav"</uid>
+                <Effect ObjectRecordID="343">
+                    <Item href="#n:inline(ParticleInstance)" id="item_1fcfe1d5-cb70-4489-b762-66042f863c30">
+                        <ParticleInstance ObjectRecordID="418">
+                            <Particle href="#n:inline(Particle)" id="item_4814928e-6ed2-49e5-95b2-81fe2376ebe8">
+                                <Particle ObjectRecordID="181">
+                                    <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/54FC50DE-5BDA-45EB-B322-A4E927A17420"</uid>
+                                <Texture ObjectRecordID="2455">
+                                    <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                <Texture ObjectRecordID="2455">
+                                    <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Glow08.dds"/>
+                                <Texture ObjectRecordID="2455">
+                                    <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                    <Item href="#n:inline(ModelInstance)" id="item_181c74cc-d0fd-4ff0-bf65-34e7eb4c3ad8">
+                        <ModelInstance ObjectRecordID="67">
+                            <Model ObjectRecordID="6620">
+                                <Material ObjectRecordID="13241">
+                                    <Texture ObjectRecordID="3598">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                <Material ObjectRecordID="13241">
+                                    <Texture ObjectRecordID="3598">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_c28eb7fa-7f64-4675-9ab3-47a42e7f87af">
+                                    <Skeleton ObjectRecordID="981">
+                                        <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/43D17D6E-7C6D-448D-B008-AE25FC07A9A7.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_4120998e-54a0-40f9-a8fe-2a5b0fd8ec0e">
+                                    <Geometry ObjectRecordID="5809">
+                                        <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/644C4FD6-DFF0-4438-ADF8-0421CABA124F"</uid>
+                            <BasicSkelAnim ObjectRecordID="441">
+                                <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/336500D6-1725-4809-B920-38A9CAA5EC27.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="465">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/120BC11B-4351-4E72-A13E-561576ABB500.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001455">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/C43F3A91-D3A4-4D44-9DDA-ADFA73326256.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="535">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FBC2B045-89AB-443C-9655-CC5FDBF2C566.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001448">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/F409C07D-0BA0-44A5-909D-88E797FA2EF9.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="536">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FD94F96F-31BC-4B02-A9CA-855FBE67C24F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001449">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/01123EC1-5875-49F7-A897-E942F7126DEA.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="537">
+                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/9815B892-4777-4F54-96BC-F1556DF054AC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.stir00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001453">
+                    <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_stir.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/B62032E4-4FDD-45B3-8E9D-C893D0BFEE5B.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Inferno/Familiar.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Familiar/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/Familiar.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Visibility_Types/Units.txt"/>
+            <Script href="#n:inline(Script)" id="item_d3dbb688-2892-4728-8f6d-66842cbb39d9">
+                <Script ObjectRecordID="1">
+                    <FileName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/scripts/creature-tutorials/Inferno/familiar-first.lua"/>
+    <CreatureVisual ObjectRecordID="1001199">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/Familiar.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/FamiliarAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/FamiliarDescription.txt"/>
+        <Texture ObjectRecordID="2087">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar.dds"/>
+        <Texture ObjectRecordID="1003283">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar_32.dds"/>
+        <Texture ObjectRecordID="1003282">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar_64.dds"/>
+        <Texture ObjectRecordID="1003281">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar_128.dds"/>
+        <Character ObjectRecordID="99">
+            <Model ObjectRecordID="5580">
+                <Item href="#n:inline(Material)" id="item_bdec21db-6fb6-44a5-99b6-f06368ca6622">
+                    <Material ObjectRecordID="8942">
+                        <Texture ObjectRecordID="1940">
+                            <SrcName href="/texture/Creatures/Inferno/Familiar.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Creatures/Inferno/Familiar/Familiar.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7c26c500-462c-498d-ad43-afcd5033f67b">
+                    <Skeleton ObjectRecordID="453">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/C8723FCD-26AA-4F12-885B-6EEBE2DED493.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_550cd9f6-287d-4f05-b08a-1701d92c9057">
+                    <Geometry ObjectRecordID="4771">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/E404DFA3-541F-48AF-BB96-6F6BC0DFBE1C"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_db873f16-b41c-427c-ae36-1a31c593b7df">
+                            <AIGeometry ObjectRecordID="141">
+                                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/AIGeometries/080A1E0E-3DCE-4A0C-B9C5-652328EA0830"</uid>
+            <AnimSet ObjectRecordID="127">
+                <BasicSkelAnim ObjectRecordID="281">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/5F6E9A2E-8922-4D16-9093-551FF836BBD9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001451">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/ABF9463B-68E2-40AC-AD1E-C9B0E3DBE935.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="282">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/2E7EA3C0-4271-40C2-BD96-31A8FE0771FA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001450">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/57B12DB3-6143-4587-8685-61E1D31594C9.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="283">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/3748A0A8-1D0C-4CBD-9178-9A4B0AD5C571.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/9CF4EE33-6F46-4280-8F87-80D99DAADE7C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="284">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/C73F01B6-0A87-451B-8D30-5C6BD03EC3C7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001452">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/89D92534-4187-4BFC-9952-550FD0453089.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="440">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/72799A93-F4BA-4A69-BA50-FC0184930C8B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001454">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_specability.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/D94D2843-B5B2-452F-91C3-452F1078AA5B.wav"</uid>
+                    <Effect ObjectRecordID="343">
+                        <Item href="#n:inline(ParticleInstance)" id="item_1fcfe1d5-cb70-4489-b762-66042f863c30">
+                            <ParticleInstance ObjectRecordID="418">
+                                <Particle href="#n:inline(Particle)" id="item_4814928e-6ed2-49e5-95b2-81fe2376ebe8">
+                                    <Particle ObjectRecordID="181">
+                                        <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/54FC50DE-5BDA-45EB-B322-A4E927A17420"</uid>
+                                    <Texture ObjectRecordID="2455">
+                                        <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                    <Texture ObjectRecordID="2455">
+                                        <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Glow08.dds"/>
+                                    <Texture ObjectRecordID="2455">
+                                        <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_181c74cc-d0fd-4ff0-bf65-34e7eb4c3ad8">
+                            <ModelInstance ObjectRecordID="67">
+                                <Model ObjectRecordID="6620">
+                                    <Material ObjectRecordID="13241">
+                                        <Texture ObjectRecordID="3598">
+                                            <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                    <Material ObjectRecordID="13241">
+                                        <Texture ObjectRecordID="3598">
+                                            <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_c28eb7fa-7f64-4675-9ab3-47a42e7f87af">
+                                        <Skeleton ObjectRecordID="981">
+                                            <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/43D17D6E-7C6D-448D-B008-AE25FC07A9A7.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_4120998e-54a0-40f9-a8fe-2a5b0fd8ec0e">
+                                        <Geometry ObjectRecordID="5809">
+                                            <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/644C4FD6-DFF0-4438-ADF8-0421CABA124F"</uid>
+                                <BasicSkelAnim ObjectRecordID="441">
+                                    <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/336500D6-1725-4809-B920-38A9CAA5EC27.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="465">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/120BC11B-4351-4E72-A13E-561576ABB500.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001455">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/C43F3A91-D3A4-4D44-9DDA-ADFA73326256.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="535">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FBC2B045-89AB-443C-9655-CC5FDBF2C566.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001448">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/F409C07D-0BA0-44A5-909D-88E797FA2EF9.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="536">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FD94F96F-31BC-4B02-A9CA-855FBE67C24F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001449">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/01123EC1-5875-49F7-A897-E942F7126DEA.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="537">
+                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/9815B892-4777-4F54-96BC-F1556DF054AC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.stir00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001453">
+                        <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_stir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/B62032E4-4FDD-45B3-8E9D-C893D0BFEE5B.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Inferno/Familiar.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Familiar/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_beef0e5d-6e53-4394-a032-45323e5b45c0">
+            <Win3DObj ObjectRecordID="24">
+                <Model ObjectRecordID="5580">
+                    <Item href="#n:inline(Material)" id="item_bdec21db-6fb6-44a5-99b6-f06368ca6622">
+                        <Material ObjectRecordID="8942">
+                            <Texture ObjectRecordID="1940">
+                                <SrcName href="/texture/Creatures/Inferno/Familiar.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Creatures/Inferno/Familiar/Familiar.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_7c26c500-462c-498d-ad43-afcd5033f67b">
+                        <Skeleton ObjectRecordID="453">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/C8723FCD-26AA-4F12-885B-6EEBE2DED493.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_550cd9f6-287d-4f05-b08a-1701d92c9057">
+                        <Geometry ObjectRecordID="4771">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/E404DFA3-541F-48AF-BB96-6F6BC0DFBE1C"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_db873f16-b41c-427c-ae36-1a31c593b7df">
+                                <AIGeometry ObjectRecordID="141">
+                                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/AIGeometries/080A1E0E-3DCE-4A0C-B9C5-652328EA0830"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

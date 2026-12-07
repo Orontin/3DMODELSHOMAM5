@@ -1,0 +1,640 @@
+<Creature ObjectRecordID="1000032">
+    <AdvMapMonsterShared ObjectRecordID="1000047">
+        <Model ObjectRecordID="1000863">
+            <Material ObjectRecordID="1011952">
+                <Texture ObjectRecordID="1008757">
+                    <SrcName href="/texture/Creatures/Dungeon/Priestess_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Characters/Creatures/Dungeon/Priestess_LOD-Priestess_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011953">
+                <Texture ObjectRecordID="1008758">
+                    <SrcName href="/texture/Creatures/Dungeon/Priestess_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Characters/Creatures/Dungeon/Priestess_LOD-Priestess_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011952">
+                <Texture ObjectRecordID="1008757">
+                    <SrcName href="/texture/Creatures/Dungeon/Priestess_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Characters/Creatures/Dungeon/Priestess_LOD-Priestess_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_4a7e0292-683b-4f40-9f53-ea7a9c339836">
+                <Skeleton ObjectRecordID="1000159">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Skeletons/EBFBB35F-86C3-44D1-8136-EEAAB7CFAC7C.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_4a2a9b89-acbe-4026-b3dc-6ed2693a90b9">
+                <Geometry ObjectRecordID="1000652">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Geometries/6FD8563B-7AFB-424F-ABF9-A0373CC5CAC8"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_6f7521dc-7b02-41ac-b818-702bf398caa0">
+                        <AIGeometry ObjectRecordID="1000281">
+                            <SrcName href="/models/Creatures/Dungeon/Priestess_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/AIGeometries/DDE95931-AF88-49EF-A881-E6F065A926CD"</uid>
+        <AnimSet ObjectRecordID="1000026">
+            <BasicSkelAnim ObjectRecordID="1000375">
+                <SrcName href="/models/Creatures/Dungeon/Priestess_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/D23C29DD-45D2-470C-8960-67DC0F82BC64.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Priestess/Clip_adventure/Priestess.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Dungeon/Priestess_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/Priestess/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Text/Game/Creatures/Dungeon/Matron.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001178">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Text/Game/Creatures/Dungeon/Matron.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Text/Game/Creatures/Dungeon/MatronAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Text/Game/Creatures/Dungeon/MatronDescription.txt"/>
+        <Texture ObjectRecordID="1003077">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/priestess_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Interface/CombatArena/Faces/Dungeon/ico_Priestess.dds"/>
+        <Texture ObjectRecordID="1003216">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/priestess_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Interface/CombatArena/Faces/Dungeon/ico_Priestess_32.dds"/>
+        <Texture ObjectRecordID="1003215">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/priestess_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Interface/CombatArena/Faces/Dungeon/ico_Priestess_64.dds"/>
+        <Texture ObjectRecordID="1003214">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/priestess_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Interface/CombatArena/Faces/Dungeon/ico_Priestess_128.dds"/>
+        <Character ObjectRecordID="1000021">
+            <Model ObjectRecordID="1000860">
+                <Material ObjectRecordID="1001312">
+                    <Texture ObjectRecordID="1001090">
+                        <SrcName href="/texture/Creatures/Dungeon/Priestess.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Characters/Creatures/Dungeon/Priestess-Priestess.(Texture).dds"/>
+                <Item href="#n:inline(Material)" id="item_0c53055a-8e82-41a0-8087-7ff0d7175297">
+                    <Material ObjectRecordID="1001313">
+                        <Texture ObjectRecordID="1001091">
+                            <SrcName href="/texture/Creatures/Dungeon/Priestess_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Characters/Creatures/Dungeon/Priestess-Priestess_add.(Texture).dds"/>
+                <Material ObjectRecordID="1001312">
+                    <Texture ObjectRecordID="1001090">
+                        <SrcName href="/texture/Creatures/Dungeon/Priestess.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Characters/Creatures/Dungeon/Priestess-Priestess.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_adfca170-2ac6-499d-a089-86894476d7d3">
+                    <Skeleton ObjectRecordID="1000156">
+                        <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Skeletons/1F0C9B65-9E13-40EA-8373-0EC1CE64D85B.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ce6b6b40-56a5-4055-a455-4cd042b557e4">
+                    <Geometry ObjectRecordID="1000649">
+                        <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Geometries/36518B8F-C2BF-4987-A8E8-80A37A5D67F4"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_42855b1a-c4ab-434b-ad15-3d3fc3e2f476">
+                            <AIGeometry ObjectRecordID="1000280">
+                                <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/AIGeometries/A59064AB-DAB2-4EEA-8697-07EC5A404A0F"</uid>
+            <AnimSet ObjectRecordID="1000025">
+                <BasicSkelAnim ObjectRecordID="1000369">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/B5F245AA-CB73-4DA2-8AC2-9003FE8085D4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000622">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_cast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/6A27950F-A03B-4F37-87DE-FD16F506740F.wav"</uid>
+                    <Effect ObjectRecordID="1000383">
+                        <Item href="#n:inline(ParticleInstance)" id="item_7560554b-27f4-4ceb-939e-95c44faf58d9">
+                            <ParticleInstance ObjectRecordID="1000588">
+                                <Particle href="#n:inline(Particle)" id="item_9a658331-f402-4588-b991-730f9b2aadcb">
+                                    <Particle ObjectRecordID="1000493">
+                                        <SrcName href="/Effects/Characters/DUNGEON/Matron/Cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/01FD8B32-3610-4496-8DFD-37632318F987"</uid>
+                                    <Texture ObjectRecordID="1001699">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                                    <Texture ObjectRecordID="1003392">
+                                        <SrcName href="/Effects/Textures/Spells/EvilClot_05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/EvilClot05.(Texture).dds"/>
+                                    <Texture ObjectRecordID="1001165">
+                                        <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/SparkBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_665716eb-2685-4486-b4d0-05c1d060e514">
+                            <ParticleInstance ObjectRecordID="1000590">
+                                <Particle href="#n:inline(Particle)" id="item_faa45cf1-a554-4b2c-90da-d0a0e547f668">
+                                    <Particle ObjectRecordID="1000505">
+                                        <SrcName href="/Effects/Characters/DUNGEON/Matron/Cast_handGlow.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/FD4A1238-911F-41F4-9918-64C659718523"</uid>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow08.dds"/>
+                                    <Texture ObjectRecordID="1001699">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/IceFire.dds"/>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                    <Texture ObjectRecordID="1001165">
+                                        <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                                    <Texture ObjectRecordID="1001480">
+                                        <SrcName href="/Effects/Textures/Spells/RaysBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/RaysBlue00.dds"/>
+                        <Item href="#n:inline(LightInstance)" id="item_b347321d-47f1-4360-8834-d3cc1f56140a">
+                            <LightInstance ObjectRecordID="1000056">
+                                <Light href="#n:inline(AnimLight)" id="item_06bf37f7-75c8-44e0-829d-d8d118cd7bb2">
+                                    <AnimLight ObjectRecordID="1000052">
+                                        <SrcName href="/Effects/Characters/DUNGEON/Matron/Cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Lights/A26442C1-3AD8-4A43-8EB6-9EAA1E102304"</uid>
+                        <Item href="#n:inline(ModelInstance)" id="item_993a18cc-54e5-493a-85e4-206ec616807e">
+                            <ModelInstance ObjectRecordID="1000153">
+                                <Model ObjectRecordID="1002100">
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006214">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006215">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Item href="#n:inline(Material)" id="item_ee892104-ae50-4d6f-9963-5146666cdaf9">
+                                        <Material ObjectRecordID="1006216">
+                                            <Texture ObjectRecordID="1001020">
+                                                <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Item href="#n:inline(Material)" id="item_3827bf14-f54b-48ba-9758-78f4d133117b">
+                                        <Material ObjectRecordID="1006217">
+                                            <Texture ObjectRecordID="1001020">
+                                                <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Item href="#n:inline(Material)" id="item_d9074234-280f-468a-bd9d-033ec899253d">
+                                        <Material ObjectRecordID="1006218">
+                                            <Texture ObjectRecordID="1001020">
+                                                <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006215">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006215">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006215">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Material ObjectRecordID="1006215">
+                                        <Texture ObjectRecordID="1001020">
+                                            <SrcName href="/Effects/Textures/Spells/Moire01.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Characters/vampirelord/MoveStart_FX-Moire01.(Texture).dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_51d178c6-2f00-4e7f-8bda-c5ad2d548649">
+                                        <Skeleton ObjectRecordID="1000562">
+                                            <SrcName href="/Effects/Characters/DUNGEON/Matron/Cast.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Skeletons/35ED4219-A5FF-40A6-BA62-158F6167BFA3.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_928cabc7-ee3f-455f-85d4-195c40c5208e">
+                                        <Geometry ObjectRecordID="1001871">
+                                            <SrcName href="/Effects/Characters/DUNGEON/Matron/Cast.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Geometries/E232DD6C-875B-4ECD-8EC4-708386D7FED9"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000726">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Matron/Cast.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/E2B26EF6-A043-4F91-8404-8E06C7A51644.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000370">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/F2F44448-5458-4EAA-BBF1-B965557EB7ED.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000623">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/BC51F54A-9FEB-453F-8C7F-507B06CCB014.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000371">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/E57BBDF1-AC9B-4180-8CA5-2A161EE3369B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000624">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/4727BA1C-B627-4D93-8F2D-1BA2620E4032.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000372">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/F7488F6A-E89E-4834-A209-56818BD85C01.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <BasicSkelAnim ObjectRecordID="1000373">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/76C5B517-4EA6-411E-AA3C-95A01B5933D7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000625">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/1CEAE064-EECC-4C4A-8FBE-BD030A58DE0B.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000374">
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/0718B304-7C98-48D5-BC9D-702860E1EA93.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000212">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_rangeattack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/2A22566C-497C-4E17-B15F-930DABC4F018.wav"</uid>
+                    <Effect ObjectRecordID="1000377">
+                        <Item href="#n:inline(ParticleInstance)" id="item_2a3ebdf3-7db1-4561-a4df-d60dce34ac91">
+                            <ParticleInstance ObjectRecordID="1000576">
+                                <Particle href="#n:inline(Particle)" id="item_0728ef63-5058-42ad-ba77-d27bd7541fd4">
+                                    <Particle ObjectRecordID="1000481">
+                                        <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/146F5491-26F8-4FA2-AA22-CE97151AA2D9"</uid>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow08.dds"/>
+                                    <Texture ObjectRecordID="1001699">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/IceFire.dds"/>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                    <Texture ObjectRecordID="1001165">
+                                        <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                                    <Texture ObjectRecordID="1001480">
+                                        <SrcName href="/Effects/Textures/Spells/RaysBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/RaysBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_aeef8e43-7d63-414f-9adc-d263844de256">
+                            <ParticleInstance ObjectRecordID="1000577">
+                                <Particle href="#n:inline(Particle)" id="item_833ea63b-a73c-4dd5-87c6-71be9a6f8b94">
+                                    <Particle ObjectRecordID="1000482">
+                                        <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/B2ADC39D-4EA3-418F-83AB-B3E4E8A310AB"</uid>
+                                    <Texture ObjectRecordID="2198">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning00.dds"/>
+                                    <Texture ObjectRecordID="2180">
+                                        <SrcName href="/Effects/Textures/ElectricDischarge01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/ElectricDischarge01.dds"/>
+                                    <Texture ObjectRecordID="1001536">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning03.dds"/>
+                        <Item href="#n:inline(LightInstance)" id="item_bb96a5f6-4918-43d0-9bcf-409b63874dcd">
+                            <LightInstance ObjectRecordID="1000054">
+                                <Light href="#n:inline(AnimLight)" id="item_c4f81a51-24a3-4de8-8564-0bd284da8713">
+                                    <AnimLight ObjectRecordID="1000050">
+                                        <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Lights/528AB587-B552-4457-B871-590DB8238572"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/2FE707D2-1237-47C5-B1F7-32682B829CE1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.attack00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000621">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/5FE53DEA-0A6B-4AD7-8116-C11A02DA35AD.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/35B85BA9-E1F2-4EF7-885D-B39B585BC3E3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000626">
+                        <SrcName>"Sounds\Creatures\Dungeon\Pristess\DungeonPristess_idle01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/74DB2D4B-9664-4678-957C-9CA7319D1B4A.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Priestess.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/13DFB0E9-5719-4449-BB4E-0D4DB6E2D1EC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/DUNGEON/Priestess/Clip/Priestess.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Dungeon/Priestess.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/DUNGEON/Priestess/Clip/"/>
+        <Shot ObjectRecordID="1000004">
+            <Effect ObjectRecordID="1000381">
+                <Item href="#n:inline(ParticleInstance)" id="item_dcb370ef-13fc-4b19-bf9c-747a5a62f7fb">
+                    <ParticleInstance ObjectRecordID="1000581">
+                        <Particle href="#n:inline(Particle)" id="item_b2be8c34-910c-430b-b373-2f8669877408">
+                            <Particle ObjectRecordID="1000486">
+                                <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/C372A0CA-3B93-4072-A1C3-BA017913DAE9"</uid>
+                            <Texture ObjectRecordID="1002978">
+                                <SrcName href="/Effects/Textures/Spells/RaysBlue01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/RaysBlue01.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1001059">
+                                <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/IceFire.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="1001165">
+                                <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                            <Texture ObjectRecordID="1001480">
+                                <SrcName href="/Effects/Textures/Spells/RaysBlue00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/RaysBlue00.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_c0a5b0fc-15bd-41e8-a426-5cae85e158ab">
+                    <ParticleInstance ObjectRecordID="1000582">
+                        <Particle href="#n:inline(Particle)" id="item_a003cc9e-94ba-48e2-8fcb-792dd3630902">
+                            <Particle ObjectRecordID="1000487">
+                                <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/4DAB4EF0-BBE7-4535-A488-3B389E26FC5E"</uid>
+                            <Texture ObjectRecordID="2198">
+                                <SrcName href="/Effects/Textures/Spells/Lightning00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning00.dds"/>
+                            <Texture ObjectRecordID="2200">
+                                <SrcName href="/Effects/Textures/Spells/Lightning02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning02.dds"/>
+                            <Texture ObjectRecordID="1001536">
+                                <SrcName href="/Effects/Textures/Spells/Lightning03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning03.dds"/>
+                <Item href="#n:inline(LightInstance)" id="item_f582992e-aa23-40fb-a5d1-d40cd825f815">
+                    <LightInstance ObjectRecordID="1000053">
+                        <Light href="#n:inline(AnimLight)" id="item_a8e3b1ad-2ce2-4b3e-984a-b0f8d844f3a8">
+                            <AnimLight ObjectRecordID="1000049">
+                                <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Lights/D71A1054-F276-488C-A3DF-3BF4FE5E009B"</uid>
+                <Item href="#n:inline(ModelInstance)" id="item_1dbae9a1-c7ca-41a2-a0c7-757d64223301">
+                    <ModelInstance ObjectRecordID="1000151">
+                        <Model ObjectRecordID="1002092">
+                            <Item href="#n:inline(Material)" id="item_73a5a8c0-1e55-4849-ae73-5f531d89e967">
+                                <Material ObjectRecordID="1006108">
+                                    <Texture ObjectRecordID="1001345">
+                                        <SrcName href="/Effects/Textures/Spells/DeflectArrows_shield.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/_(Model)/Effects/Spells/DeflectArrows-DeflectArrows_shield.(Texture).dds"/>
+                            <Item href="#n:inline(Material)" id="item_0401febf-ff3d-4888-b0a3-a41b49d4f441">
+                                <Material ObjectRecordID="1006109">
+                                    <Texture ObjectRecordID="4320">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning01NoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/auto-imported_______320/Effects/Spells/UnholyWord/Lightning01NoADD.tga.dds"/>
+                            <Item href="#n:inline(Material)" id="item_c5c99e15-4266-4271-996a-ba16b63a01b4">
+                                <Material ObjectRecordID="1006110">
+                                    <Texture ObjectRecordID="4321">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning02NoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/auto-imported_______320/Effects/Spells/UnholyWord/Lightning02NoADD.tga.dds"/>
+                            <Item href="#n:inline(Material)" id="item_6235b0f0-d027-4022-9b48-0d2c19656a27">
+                                <Material ObjectRecordID="1006111">
+                                    <Texture ObjectRecordID="4322">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning00NoADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/auto-imported_______320/Effects/Spells/UnholyWord/Lightning00NoADD.tga.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_3722678a-fd15-46e2-a0a7-e8c7eed9a87f">
+                                <Skeleton ObjectRecordID="1000554">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Skeletons/222E0BD5-7359-4763-8C4B-3C10F963EEB0.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_67af67f0-5771-4e62-9685-06e4e54f4b00">
+                                <Geometry ObjectRecordID="1001863">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Geometries/25B1654A-ECE4-483F-B870-FE883A34B5F2"</uid>
+                                    <AIGeometry href="#n:inline(AIGeometry)" id="item_a59e320e-5d7d-4ded-bb61-9ff6448349fd">
+                                        <AIGeometry ObjectRecordID="1000831">
+                                            <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/AIGeometries/1DD6E62B-13FA-4634-B520-79126F8E6DE6"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000724">
+                            <SrcName href="/Effects/Characters/DUNGEON/Matron/RangeAttack_charge.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/A6AD2225-6DA1-454A-9E4C-65A9291F15A7.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="295">
+                <Item href="#n:inline(ParticleInstance)" id="item_82ba29fb-0ce1-4418-8ba6-049823c1d80a">
+                    <ParticleInstance ObjectRecordID="347">
+                        <Particle ObjectRecordID="124">
+                            <SrcName href="/Effects/Spells/ChainLightning_hit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/8DD0A69C-77D6-4677-8244-DABF9875AFBE"</uid>
+                            <Texture ObjectRecordID="2198">
+                                <SrcName href="/Effects/Textures/Spells/Lightning00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning00.dds"/>
+                            <Texture ObjectRecordID="2199">
+                                <SrcName href="/Effects/Textures/Spells/Lightning01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning01.dds"/>
+                            <Texture ObjectRecordID="2200">
+                                <SrcName href="/Effects/Textures/Spells/Lightning02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning02.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_1ae7cb36-b416-4d54-91a5-88f952da10eb">
+                    <ParticleInstance ObjectRecordID="348">
+                        <Particle ObjectRecordID="123">
+                            <SrcName href="/Effects/Spells/ChainLightning_hit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/6C2A8CED-F107-4B33-ADA9-1CD18519D038"</uid>
+                            <Texture ObjectRecordID="2198">
+                                <SrcName href="/Effects/Textures/Spells/Lightning00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning00.dds"/>
+                            <Texture ObjectRecordID="2199">
+                                <SrcName href="/Effects/Textures/Spells/Lightning01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning01.dds"/>
+                            <Texture ObjectRecordID="2200">
+                                <SrcName href="/Effects/Textures/Spells/Lightning02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Lightning02.dds"/>
+                            <Texture ObjectRecordID="1230">
+                                <SrcName href="/Effects/Textures/Spells/FlashGlow01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlow01.dds"/>
+                            <Texture ObjectRecordID="731">
+                                <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Glow02.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/SparkBlue00.dds"/>
+                <LightInstance ObjectRecordID="1000110">
+                    <AnimLight ObjectRecordID="1000108">
+                        <SrcName href="/Effects/Spells/ChainLightning_hit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Lights/130BE4C0-C021-4AF8-B048-91832DF874AA"</uid>
+            <Sound ObjectRecordID="153">
+                <SrcName>"Sounds\Spells\ChainLightning_hit\ChainLightning_hit.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Sounds/41F204BA-DAF8-497B-87D1-E8F85FA26836.wav"</uid>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Matron/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Matron/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>

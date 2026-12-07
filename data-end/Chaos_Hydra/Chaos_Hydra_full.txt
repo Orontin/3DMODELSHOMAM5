@@ -1,0 +1,1380 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000031">
+    <AttackSkill>15</AttackSkill>
+    <DefenceSkill>15</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>9</MinDamage>
+    <MaxDamage>14</MaxDamage>
+    <Speed>5</Speed>
+    <Initiative>7</Initiative>
+    <Flying>false</Flying>
+    <Health>125</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>85</Exp>
+    <Power>1324</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>5</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_HYDRA</PairCreature>
+    <CreatureTown>TOWN_DUNGEON</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_WATER</First>
+        <Second>ELEMENT_AIR</Second>
+    </MagicElement>
+    <WeeklyGrowth>3</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>800</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000046">
+        <Model ObjectRecordID="1000937">
+            <Materials>
+                <Material ObjectRecordID="1011942">
+                    <Texture ObjectRecordID="1008747">
+                        <SrcName href="/texture/Creatures/Dungeon/ChaosHydra_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra_LOD-ChaosHydra_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-97767639</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+                <Material ObjectRecordID="1011943">
+                    <Texture ObjectRecordID="1008748">
+                        <SrcName href="/texture/Creatures/Dungeon/ChaosHydra_add_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra_LOD-ChaosHydra_add_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>64</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-29015744</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_07bf1c27-f1e6-400e-b2c5-e6f03c1d584a">
+                <Skeleton ObjectRecordID="1000227">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Skeletons/C2664F19-CF31-4AF9-9AE7-4029D1E27442.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_cd812c0a-8bfa-444f-9956-e750b2bd4d52">
+                <Geometry ObjectRecordID="1000720">
+                    <SrcName href="/models/Creatures/Dungeon/ChaosHydra_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Geometries/A502591D-4189-4E0C-8B07-65C785F73608"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.46837</x>
+                        <y>6.01858</y>
+                        <z>4.14031</z>
+                    </Size>
+                    <Center>
+                        <x>0</x>
+                        <y>1.77637</y>
+                        <z>2.0483</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>-0.011724</x>
+                        <y>-0.00948759</y>
+                        <z>3.93406</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_045162ed-e3e5-4904-8a0c-4c16f6a9b05a">
+                        <AIGeometry ObjectRecordID="1000472">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>-0.00856864</x>
+                                <y>0.0543674</y>
+                                <z>2.02825</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.678219</x>
+                                <y>1.28408</y>
+                                <z>2.01602</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/AIGeometries/AB309D22-8F5E-4FB6-AF43-F1EEC7344A22"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>2</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="1000073">
+            <animations>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000419">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/FBE50FF5-26C1-4AE7-9902-B4C92718C1C9.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000616">
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraDeath.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/E99E42B4-DEBA-4AB5-AAE1-A48A682F84F1.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000420">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3AADC7D1-4512-40F0-9F61-FF027682E6DE.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraIdle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/5178260A-82C5-4367-A2B1-62BE74F8308D.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000421">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/7D44C7AF-63F6-4888-B36E-943CAC0FAAE4.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>5.79016</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000620">
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraMove.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/3D302533-CDEB-4C51-9A09-591B400BE859.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000493">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/D5AFFC56-C67C-442F-8C93-7F438B4C2324.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000615">
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraAttack02.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/ED500680-0C6B-4D4E-8E6B-E9B135E2A5DE.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000529">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/C82EE010-A6E0-4F2A-BB47-A64E32861B95.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000618">
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/972CD815-5E81-4139-B940-887A321F8A6D.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000840">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/09ACD545-1BFD-474B-83DB-6D5466B86A3D.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000617">
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHappy.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/2D84CA37-753A-478C-AC2F-1E35AC485A45.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>stir00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3CA98479-E73F-4857-9D86-E32A6C83A544.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.stir00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraStir00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/6670F464-F1F3-4F73-9225-24986D1A49CA.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_Hydra.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_CHAOS_HYDRA</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>2</CombatSize>
+    <PatternAttack href="#n:inline(PatternAttack)" id="item_fb3fb69d-cb8f-4bec-afff-308e58dee81c">
+        <PatternAttack ObjectRecordID="1000013">
+            <Patterns>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>1</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>0</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>-2</y>
+                        </Item>
+                        <Item>
+                            <x>0</x>
+                            <y>-2</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>-2</y>
+                        </Item>
+                        <Item>
+                            <x>-2</x>
+                            <y>-2</y>
+                        </Item>
+                        <Item>
+                            <x>-2</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>-2</x>
+                            <y>0</y>
+                        </Item>
+                        <Item>
+                            <x>-2</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>0</x>
+                            <y>1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>0</AngleRotateTo>
+                </Item>
+            </Patterns>
+            <RotateToMainTarget>true</RotateToMainTarget>
+            <DamageToMainTargetCoefficient>1</DamageToMainTargetCoefficient>
+            <DamageToOtherTargetsCoefficient>1</DamageToOtherTargetsCoefficient>
+            <DamageAll>false</DamageAll>
+        </PatternAttack>
+    </PatternAttack>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001161">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_Hydra.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_HydraAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Text/Game/Creatures/Dungeon/Chaos_HydraDescription.txt"/>
+        <Texture ObjectRecordID="1003068">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1438831566</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003188">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1455542990</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003187">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1438831567</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003186">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/chaoshydra_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Interface/CombatArena/Faces/Dungeon/ico_Chaoshydra_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1438831567</AverageColor>
+            <InstantLoad>true</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="1000111">
+            <Model ObjectRecordID="1000935">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_916e9a27-c6f2-4512-9479-a8aafcddbb17">
+                        <Material ObjectRecordID="1001552">
+                            <Texture ObjectRecordID="1001190">
+                                <SrcName href="/texture/Creatures/Dungeon/ChaosHydra_add.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra-ChaosHydra_add.(Texture).dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT1</Format>
+                                <Width>128</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>-12238528</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>false</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_OPAQUE</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_dc99595f-402c-41bb-b35c-99136a10f591">
+                        <Material ObjectRecordID="1002209">
+                            <Texture ObjectRecordID="1001191">
+                                <SrcName href="/texture/Creatures/Dungeon/ChaosHydra.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Characters/Creatures/Dungeon/ChaosHydra-ChaosHydra.(Texture).dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>2895657</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>false</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_b52bd64f-0302-417c-a62f-e64a297eca84">
+                    <Skeleton ObjectRecordID="1000225">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Skeletons/43FBD5DD-B8D7-49A3-9F87-94FA73569BD3.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_7b9b2080-df81-40a5-b1f9-754845c0bdce">
+                    <Geometry ObjectRecordID="1000718">
+                        <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Geometries/236C7FC7-9AA8-4DA3-8123-6C955C0ECE01"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>1.91468</x>
+                            <y>7.82415</y>
+                            <z>5.3824</z>
+                        </Size>
+                        <Center>
+                            <x>-2.41995e-005</x>
+                            <y>2.30928</y>
+                            <z>2.66279</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.00706798</x>
+                            <y>0.0282757</y>
+                            <z>5.16264</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_6ca6ffc1-2e19-4ec1-aa67-803603e9cc92">
+                            <AIGeometry ObjectRecordID="1000477">
+                                <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>0.68702</y>
+                                    <z>2.57871</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.65</x>
+                                    <y>1.90559</y>
+                                    <z>2.58097</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/AIGeometries/03867D52-C6FA-4351-8F57-58E834754A40"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>2</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="1000073">
+                <animations>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000419">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/FBE50FF5-26C1-4AE7-9902-B4C92718C1C9.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000616">
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/E99E42B4-DEBA-4AB5-AAE1-A48A682F84F1.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000420">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3AADC7D1-4512-40F0-9F61-FF027682E6DE.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraIdle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/5178260A-82C5-4367-A2B1-62BE74F8308D.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000421">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/7D44C7AF-63F6-4888-B36E-943CAC0FAAE4.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>5.79016</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000620">
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraMove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/3D302533-CDEB-4C51-9A09-591B400BE859.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000493">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/D5AFFC56-C67C-442F-8C93-7F438B4C2324.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000615">
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraAttack02.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/ED500680-0C6B-4D4E-8E6B-E9B135E2A5DE.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000529">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/C82EE010-A6E0-4F2A-BB47-A64E32861B95.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000618">
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/972CD815-5E81-4139-B940-887A321F8A6D.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000840">
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/09ACD545-1BFD-474B-83DB-6D5466B86A3D.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000617">
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraHappy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/2D84CA37-753A-478C-AC2F-1E35AC485A45.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/animations/3CA98479-E73F-4857-9D86-E32A6C83A544.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/ChaosHydra.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Dungeon\ChaosHydra\ChaosHydraStir00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/Sounds/6670F464-F1F3-4F73-9225-24986D1A49CA.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Dungeon/ChaosHydra.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/ChaosHydra/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Chaos_Hydra/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>0.00902084</x>
+            <y>-1.37027</y>
+            <z>1.80235</z>
+        </MountPoint>
+        <MountBone>M_Neck</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_HYDRA</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_NO_ENEMY_RETALIATION</Item>
+        <Item>ABILITY_ENRAGED</Item>
+        <Item>ABILITY_SIX_HEADED_ATTACK</Item>
+        <Item>ABILITY_REGENERATION</Item>
+    </Abilities>
+</Creature>

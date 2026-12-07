@@ -1,0 +1,281 @@
+<Creature ObjectRecordID="1000029">
+    <AdvMapMonsterShared ObjectRecordID="1000044">
+        <Model ObjectRecordID="1000917">
+            <SrcName href="/texture/Creatures/Dungeon/Marauder_add_03.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur-Marauder_add_03.(Texture).dds"/>
+            <Texture ObjectRecordID="1008753">
+                <SrcName href="/texture/Creatures/Dungeon/Marauder_add_02_LOD.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur_LOD-Marauder_add_02_LOD.(Texture).dds"/>
+            <Texture ObjectRecordID="1008754">
+                <SrcName href="/texture/Creatures/Dungeon/Marauder_LOD.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur_LOD-Marauder_LOD.(Texture).dds"/>
+            <Texture ObjectRecordID="1008752">
+                <SrcName href="/texture/Creatures/Dungeon/Marauder_add_01_LOD.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur_LOD-Marauder_add_01_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_5925118b-56e4-4feb-a8f5-3788c85e8190">
+                <Skeleton ObjectRecordID="1000208">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Skeletons/597C5598-EC21-4FDA-A8D4-55C734401FDF.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_32457cd1-06c5-4e2a-a05f-b6243891f8d6">
+                <Geometry ObjectRecordID="1000701">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Geometries/E8242688-570F-4A31-9D4D-81473E1A1E79"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_41145ddf-1b33-4fac-b77b-6b97d7ebe7a3">
+                        <AIGeometry ObjectRecordID="1000464">
+                            <SrcName href="/models/Creatures/Dungeon/Maradeur_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/AIGeometries/713F1879-B5AC-4102-B388-DD6E4E9831E2"</uid>
+        <AnimSet ObjectRecordID="1000048">
+            <BasicSkelAnim ObjectRecordID="1000197">
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/D64917D3-8F6D-4721-810B-8AC874D73074.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001353">
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Upgr\Maradeur_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/92439BFB-55D9-44D7-8A82-B8AD545B069D.wav"</uid>
+                <Effect ObjectRecordID="1000592">
+                    <ModelInstance ObjectRecordID="1000287">
+                        <Model ObjectRecordID="1002793">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001022">
+                                <SrcName href="/Effects/Characters/DUNGEON/Maradeur/MaradeurAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Skeletons/5247869C-3C53-4B5A-9F1E-E46D889FDC20.gr2"</uid>
+                            <Geometry ObjectRecordID="1003252">
+                                <SrcName href="/Effects/Characters/DUNGEON/Maradeur/MaradeurAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Geometries/9EA3FCC7-EAB9-4941-BDB7-D22141C8D733"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001032">
+                            <SrcName href="/Effects/Characters/DUNGEON/Maradeur/MaradeurAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/FAB60660-D32E-42E2-A6A1-450393D2F3A2.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000198">
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/96350B7A-CC70-4656-A2A3-9998E150B1CB.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000573">
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/769E3FAF-E955-4CC5-8C8E-8FE68AF598FD.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000199">
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/E5F6A078-95D1-411A-AD89-4003E846803E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001354">
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Upgr\Maradeur_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/58854847-72B6-494D-99EB-03BE5CBA143E.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000200">
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/AA824DD6-71FE-42F9-A19E-B1BB6C70C90C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000575">
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/BE4E4A63-421F-40F2-825A-5D7DEDFAA0C7.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000201">
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/2AE29E01-B0F3-4956-A137-E93C173E3013.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000576">
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_Move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/67C675CF-5CF9-409D-8E15-AA2E2A0B4B34.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000202">
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/AD65BC18-6830-49AF-BA27-BBADC5BE560A.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.specability.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001355">
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Upgr\Maradeur_specability.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/86374E8A-230B-43FB-86EB-5A1E644A6DE4.wav"</uid>
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/3186AFFC-956E-4DF3-BD45-EC2BAB2FDC83.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_Stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/0B71FC5C-BE8F-42E1-A8AB-8AD44E374EDD.wav"</uid>
+                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/2986C6D9-7660-4D06-8C86-3685EC998D0B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.happy.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Dungeon/Maradeur.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/Maradeur/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Text/Game/Creatures/Dungeon/Ravager.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001224">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Text/Game/Creatures/Dungeon/Ravager.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Text/Game/Creatures/Dungeon/RavagerAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Text/Game/Creatures/Dungeon/RavagerDescription.txt"/>
+        <Texture ObjectRecordID="1003073">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/marauder_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Interface/CombatArena/Faces/Dungeon/ico_Marauder.dds"/>
+        <Texture ObjectRecordID="1003204">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/marauder_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Interface/CombatArena/Faces/Dungeon/ico_Marauder_32.dds"/>
+        <Texture ObjectRecordID="1003203">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/marauder_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Interface/CombatArena/Faces/Dungeon/ico_Marauder_64.dds"/>
+        <Texture ObjectRecordID="1003202">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/marauder_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Interface/CombatArena/Faces/Dungeon/ico_Marauder_128.dds"/>
+        <Character ObjectRecordID="1000098">
+            <Model ObjectRecordID="1000916">
+                <SrcName href="/texture/Creatures/Dungeon/Marauder_add_03.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur-Marauder_add_03.(Texture).dds"/>
+                <Texture ObjectRecordID="1001150">
+                    <SrcName href="/texture/Creatures/Dungeon/Marauder.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur-Marauder.(Texture).dds"/>
+                <Texture ObjectRecordID="1001151">
+                    <SrcName href="/texture/Creatures/Dungeon/Marauder_add_02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur-Marauder_add_02.(Texture).dds"/>
+                <Texture ObjectRecordID="1001152">
+                    <SrcName href="/texture/Creatures/Dungeon/Marauder_add_01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Characters/Creatures/Dungeon/Maradeur-Marauder_add_01.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_f5655659-ccb5-4578-a221-fc84b5bcb677">
+                    <Skeleton ObjectRecordID="1000207">
+                        <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Skeletons/42598466-917B-4940-98F0-74436E2A3E33.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_a6ed6987-1e08-4cd1-8875-738a4f5ff083">
+                    <Geometry ObjectRecordID="1000700">
+                        <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Geometries/9B98702C-B31A-4E99-A295-62F33229864A"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_0a33287b-1c2f-42b5-b957-4b6314e33c9d">
+                            <AIGeometry ObjectRecordID="1000470">
+                                <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/AIGeometries/693E0B04-C2FC-4E40-90E8-B6369AF935E2"</uid>
+            <AnimSet ObjectRecordID="1000048">
+                <BasicSkelAnim ObjectRecordID="1000197">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/D64917D3-8F6D-4721-810B-8AC874D73074.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001353">
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Upgr\Maradeur_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/92439BFB-55D9-44D7-8A82-B8AD545B069D.wav"</uid>
+                    <Effect ObjectRecordID="1000592">
+                        <ModelInstance ObjectRecordID="1000287">
+                            <Model ObjectRecordID="1002793">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001022">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Maradeur/MaradeurAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Skeletons/5247869C-3C53-4B5A-9F1E-E46D889FDC20.gr2"</uid>
+                                <Geometry ObjectRecordID="1003252">
+                                    <SrcName href="/Effects/Characters/DUNGEON/Maradeur/MaradeurAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Geometries/9EA3FCC7-EAB9-4941-BDB7-D22141C8D733"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001032">
+                                <SrcName href="/Effects/Characters/DUNGEON/Maradeur/MaradeurAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/FAB60660-D32E-42E2-A6A1-450393D2F3A2.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000198">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/96350B7A-CC70-4656-A2A3-9998E150B1CB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000573">
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/769E3FAF-E955-4CC5-8C8E-8FE68AF598FD.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000199">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/E5F6A078-95D1-411A-AD89-4003E846803E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001354">
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Upgr\Maradeur_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/58854847-72B6-494D-99EB-03BE5CBA143E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000200">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/AA824DD6-71FE-42F9-A19E-B1BB6C70C90C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000575">
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/BE4E4A63-421F-40F2-825A-5D7DEDFAA0C7.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000201">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/2AE29E01-B0F3-4956-A137-E93C173E3013.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000576">
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_Move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/67C675CF-5CF9-409D-8E15-AA2E2A0B4B34.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000202">
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/AD65BC18-6830-49AF-BA27-BBADC5BE560A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001355">
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Upgr\Maradeur_specability.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/86374E8A-230B-43FB-86EB-5A1E644A6DE4.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/3186AFFC-956E-4DF3-BD45-EC2BAB2FDC83.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\Maradeur\Maradeur_Stir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/Sounds/0B71FC5C-BE8F-42E1-A8AB-8AD44E374EDD.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/animations/2986C6D9-7660-4D06-8C86-3685EC998D0B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/Maradeur/Clip/Maradeur.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Dungeon/Maradeur.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/Maradeur/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Ravager/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Ravager/Textures/Effects/Spells/FlashGlow07.dds"/>

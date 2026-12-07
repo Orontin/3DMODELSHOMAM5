@@ -1,0 +1,363 @@
+<Creature ObjectRecordID="1000020">
+    <AdvMapMonsterShared ObjectRecordID="1000017">
+        <Model ObjectRecordID="7593">
+            <Material ObjectRecordID="1012064">
+                <Texture ObjectRecordID="1008829">
+                    <SrcName href="/texture/Creatures/Necropolis/Ghosts_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Creatures/Necropolis/Ghosts_LOD-Ghosts_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012065">
+                <Texture ObjectRecordID="1008830">
+                    <SrcName href="/texture/Creatures/Necropolis/Ghosts_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Creatures/Necropolis/Ghosts_LOD-Ghosts_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012064">
+                <Texture ObjectRecordID="1008829">
+                    <SrcName href="/texture/Creatures/Necropolis/Ghosts_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Creatures/Necropolis/Ghosts_LOD-Ghosts_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012065">
+                <Texture ObjectRecordID="1008830">
+                    <SrcName href="/texture/Creatures/Necropolis/Ghosts_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Creatures/Necropolis/Ghosts_LOD-Ghosts_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012064">
+                <Texture ObjectRecordID="1008829">
+                    <SrcName href="/texture/Creatures/Necropolis/Ghosts_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Creatures/Necropolis/Ghosts_LOD-Ghosts_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012065">
+                <Texture ObjectRecordID="1008830">
+                    <SrcName href="/texture/Creatures/Necropolis/Ghosts_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Creatures/Necropolis/Ghosts_LOD-Ghosts_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_c1c6dffc-a855-4a3e-a5ba-05beaf5fb65e">
+                <Skeleton ObjectRecordID="1523">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Skeletons/0EC6575A-5F4E-4F63-B28B-B6A78CD5E7F7.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_6ae35d0b-c3f1-423f-8388-2b91104a463c">
+                <Geometry ObjectRecordID="6767">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Geometries/C9CA7DD3-19F8-452E-85FB-1B9FD9A90183"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_5f48c812-b87e-40e5-ab09-3b0ab86dd126">
+                        <AIGeometry ObjectRecordID="386">
+                            <SrcName href="/models/Creatures/Necropolis/Ghosts_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/AIGeometries/B4787A9A-D33A-47CB-AA26-3F152C9E7213"</uid>
+        <AnimSet ObjectRecordID="300">
+            <BasicSkelAnim ObjectRecordID="895">
+                <SrcName href="/models/Creatures/Necropolis/Ghosts_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/213C5E48-1D1E-4E18-B996-4CF3E0F9EB22.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip_adventure/Ghosts.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Ghosts_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Text/Game/Creatures/Necropolis/Manes.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001261">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Text/Game/Creatures/Necropolis/Manes.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Text/Game/Creatures/Necropolis/Manes_abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Text/Game/Creatures/Necropolis/Manes_desc.txt"/>
+        <Texture ObjectRecordID="1001220">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/manes_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Interface/CombatArena/Faces/Necropolis/ico_Manes.dds"/>
+        <Texture ObjectRecordID="1003322">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/manes_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Interface/CombatArena/Faces/Necropolis/ico_Manes_32.dds"/>
+        <Texture ObjectRecordID="1003321">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/manes_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Interface/CombatArena/Faces/Necropolis/ico_Manes_64.dds"/>
+        <Texture ObjectRecordID="1003320">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/manes_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Interface/CombatArena/Faces/Necropolis/ico_Manes_128.dds"/>
+        <Character ObjectRecordID="200">
+            <Model ObjectRecordID="7432">
+                <Item href="#n:inline(Material)" id="item_712c9e11-30b5-4959-beae-dc6acb0b28b3">
+                    <Material ObjectRecordID="18052">
+                        <Texture ObjectRecordID="4376">
+                            <SrcName href="/texture/Creatures/Necropolis/Ghosts_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_393acb1c-b081-4945-9486-f2da7bd528af">
+                    <Material ObjectRecordID="18053">
+                        <Texture ObjectRecordID="4375">
+                            <SrcName href="/texture/Creatures/Necropolis/Ghosts.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_91d3f4ba-e925-4b21-99e3-c7e8066d73a4">
+                    <Material ObjectRecordID="18054">
+                        <Texture ObjectRecordID="4376">
+                            <SrcName href="/texture/Creatures/Necropolis/Ghosts_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_5cb80fb0-17eb-4a84-a30d-56d2eb1e5a81">
+                    <Material ObjectRecordID="18055">
+                        <Texture ObjectRecordID="4375">
+                            <SrcName href="/texture/Creatures/Necropolis/Ghosts.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_86a2401e-3151-4720-a923-e255210f1eb5">
+                    <Material ObjectRecordID="18056">
+                        <Texture ObjectRecordID="4376">
+                            <SrcName href="/texture/Creatures/Necropolis/Ghosts_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_f104c74e-5518-4845-be02-667c417cf67b">
+                    <Material ObjectRecordID="18057">
+                        <Texture ObjectRecordID="4375">
+                            <SrcName href="/texture/Creatures/Necropolis/Ghosts.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1a06d0c0-f5f8-4b73-908f-228e56ed2274">
+                    <Skeleton ObjectRecordID="1425">
+                        <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Skeletons/D3736985-E053-44D0-96BF-49F087BB5784.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_55347b5e-6ea2-464d-8488-8772fec8b753">
+                    <Geometry ObjectRecordID="6630">
+                        <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Geometries/45C4AA62-FF9B-4A4F-B56B-8DA181D224E5"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_decc5004-3e38-4abc-bbd8-8f84531cc753">
+                            <AIGeometry ObjectRecordID="379">
+                                <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/AIGeometries/A2B6EF31-653B-470C-8144-47DBA349D4A5"</uid>
+            <AnimSet ObjectRecordID="293">
+                <BasicSkelAnim ObjectRecordID="893">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/7BE67019-397C-4F70-86B8-CB09465C9BDF.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.attack00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/C00C512C-01F0-47A9-B8E2-4B6B9771C3F0.wav"</uid>
+                    <Effect ObjectRecordID="1000652">
+                        <ParticleInstance ObjectRecordID="1001022">
+                            <Particle ObjectRecordID="1000755">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/2397DEAE-FC63-4C26-BCF5-FDB39267AAE1"</uid>
+                                <Texture ObjectRecordID="1002352">
+                                    <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/SparksGreen.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1002352">
+                                    <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/SparksGreen.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Glow08.dds"/>
+                        <ModelInstance ObjectRecordID="1000384">
+                            <Model ObjectRecordID="1002929">
+                                <Material ObjectRecordID="1011672">
+                                    <Texture ObjectRecordID="1008671">
+                                        <SrcName href="/Effects/Textures/AttackTrail3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Effects/Characters/Ghosts2/AttackTrail-AttackTrail3.(Texture).dds"/>
+                                <Material ObjectRecordID="1011672">
+                                    <Texture ObjectRecordID="1008671">
+                                        <SrcName href="/Effects/Textures/AttackTrail3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Effects/Characters/Ghosts2/AttackTrail-AttackTrail3.(Texture).dds"/>
+                                <Material ObjectRecordID="1011672">
+                                    <Texture ObjectRecordID="1008671">
+                                        <SrcName href="/Effects/Textures/AttackTrail3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Effects/Characters/Ghosts2/AttackTrail-AttackTrail3.(Texture).dds"/>
+                                <Skeleton ObjectRecordID="1001109">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Skeletons/4463E18E-4E5F-47D8-8FE1-55D1BF290EAB.gr2"</uid>
+                                <Geometry ObjectRecordID="1003340">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Geometries/09EA6F60-8656-47CD-9590-C1452A6D3D63"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001156">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/88D8FBDD-303A-48D2-8875-9E1D265284C0.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="894">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/5CEA7126-BE5A-4FFF-AA82-6BEE48191949.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/77A58B09-7A31-42A1-8AB9-7343B729699A.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000078">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/0D56F429-339F-4AA0-A471-D50098EEA317.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/8F0387CB-0F1B-4F28-9334-E414804CF961.wav"</uid>
+                            <ParticleInstance ObjectRecordID="1001021">
+                                <Particle ObjectRecordID="1000754">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/2D732F7E-B3CE-4DDC-9E85-6EE8CBBB5CCB"</uid>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Texture ObjectRecordID="2629">
+                                        <SrcName href="/Effects/Textures/Smoke05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke05.dds"/>
+                                    <Texture ObjectRecordID="1002352">
+                                        <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/SparksGreen.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1002352">
+                                        <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/SparksGreen.dds"/>
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/2ACA05AA-C55E-4602-989E-1EAD53FA1B29"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/ACA17266-440E-4329-8AF7-A05FABE6F03B"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                                            <Texture ObjectRecordID="4376">
+                                                <SrcName href="/texture/Creatures/Necropolis/Ghosts_add.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts_add.tga.dds"/>
+                                            <Texture ObjectRecordID="4375">
+                                                <SrcName href="/texture/Creatures/Necropolis/Ghosts.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/auto-imported_______320/Creatures/Necropolis/Ghosts/Ghosts.tga.dds"/>
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/mane_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Skeletons/632F70F5-DA03-4456-86D7-6330FC5E11B4.gr2"</uid>
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/mane_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Geometries/E0528FB8-4A35-4A4C-B973-2F28F3433F7F"</uid>
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/mane_dead.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/571E44FD-638F-47CD-ADB3-43DDA63DB421.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000079">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/A6AA4C81-4994-42A4-9E99-E26993014033.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/D2622BF4-2A56-445B-92A6-06E13AEE6A70.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000080">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/B42AE874-1B6D-4157-A7B1-1FC51530AE2D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/635171B3-7D85-42FF-A449-75C8A4228116.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000780">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/6B899E65-40AE-409E-88B6-E29B0590176F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_attack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/2D667919-22D8-4A87-8E33-57CDF4BA0978.wav"</uid>
+                    <Effect ObjectRecordID="1000655">
+                        <ParticleInstance ObjectRecordID="1001028">
+                            <Particle ObjectRecordID="1000760">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/75BEAF9F-D88B-4F00-8CC7-7C7B7F030281"</uid>
+                                <Texture ObjectRecordID="1002352">
+                                    <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/SparksGreen.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1002352">
+                                    <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/SparksGreen.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Glow08.dds"/>
+                        <ModelInstance ObjectRecordID="1000385">
+                            <Model ObjectRecordID="1002932">
+                                <Material ObjectRecordID="1011672">
+                                    <Texture ObjectRecordID="1008671">
+                                        <SrcName href="/Effects/Textures/AttackTrail3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Effects/Characters/Ghosts2/AttackTrail-AttackTrail3.(Texture).dds"/>
+                                <Material ObjectRecordID="1011672">
+                                    <Texture ObjectRecordID="1008671">
+                                        <SrcName href="/Effects/Textures/AttackTrail3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Effects/Characters/Ghosts2/AttackTrail-AttackTrail3.(Texture).dds"/>
+                                <Material ObjectRecordID="1011672">
+                                    <Texture ObjectRecordID="1008671">
+                                        <SrcName href="/Effects/Textures/AttackTrail3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/_(Model)/Effects/Characters/Ghosts2/AttackTrail-AttackTrail3.(Texture).dds"/>
+                                <Skeleton ObjectRecordID="1001112">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Skeletons/8B9EE1BC-6A28-4F7C-BE4A-E73561A7973E.gr2"</uid>
+                                <Geometry ObjectRecordID="1003343">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Geometries/239FF234-8C95-4A4A-9314-FE923287DED4"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001157">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Ghosts2/attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/608CA73A-82A5-4B08-8097-B824A84D523C.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000781">
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/04511714-75AA-4557-B80E-42B02D8E75ED.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/DC7BD96F-688C-41DE-A803-FC89FC99396C.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/animations/1F8AEA9B-19E9-48FF-94DE-4B653BAF39C4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/Ghosts.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Manes\Manes_idle.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/Sounds/0018A914-801B-44C6-93BC-83A3D022EC1E.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Ghosts.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Ghosts/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Manes/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Manes/Textures/Effects/Spells/FlashGlow07.dds"/>

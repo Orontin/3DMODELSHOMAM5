@@ -1,0 +1,739 @@
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2_add.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2_add.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2_add.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2_add.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/B1C9261E-1559-450B-99D4-C0B82664191B.gr2"</uid>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/CBFC852D-9A87-4D3A-B536-B2E007E46155"</uid>
+    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/AIGeometries/9F66BF5E-6D61-445C-8CB7-B8D6EC518EEC"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/4C7EDE83-6CBF-4F13-91A6-121A87C56ACF.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/3889D0D2-B6B2-47A1-8980-C30AD0852374.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <ModelInstance ObjectRecordID="1000295">
+                    <Model ObjectRecordID="1002800">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton ObjectRecordID="1001030">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/43827DDB-225E-44E2-84D4-06E891052286.gr2"</uid>
+                        <Geometry ObjectRecordID="1003259">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/E6509BFF-D49C-4876-9DE3-E69273758FD4"</uid>
+                    <BasicSkelAnim ObjectRecordID="1001043">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/DB871E59-50C6-4AEB-90A1-9D24C14625CD.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/26E7E21C-6B09-49A0-B9C8-6B0B19EF1A75.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.cast.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_cast.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/CDF819D8-CAA5-46F7-8E6B-9231C20B5FAD.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/cast.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/1BD0DC9C-1C1E-412C-B1D1-395C72E96355"</uid>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2428">
+                    <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke03.dds"/>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="1385">
+                    <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion03.dds"/>
+                <Texture ObjectRecordID="1389">
+                    <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion05.dds"/>
+                <Texture ObjectRecordID="1388">
+                    <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell08.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion08.dds"/>
+                <Texture ObjectRecordID="1393">
+                    <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell11.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion11.dds"/>
+                <Texture ObjectRecordID="1383">
+                    <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell13.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion13.dds"/>
+                <Texture ObjectRecordID="1001165">
+                    <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                    <SrcName href="/Effects/Textures/SparksMagenta.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparksMagenta.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic0.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic0.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic1.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic1.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic2.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic2.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic3.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic3.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic4.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic4.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic5.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic5.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic6.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic6.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic7.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic8.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic8.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic9.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic9.(Texture).dds"/>
+                    <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic10.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic10.(Texture).dds"/>
+                <Texture ObjectRecordID="1001698">
+                    <SrcName href="/Effects/Textures/SparkMagenta01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparkMagenta01.dds"/>
+                    <SrcName href="/Effects/Textures/SparksMagenta.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparksMagenta.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/68A6C754-D661-4A9B-9F6B-F4DD07C7BCE3.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/610EF59F-9ED3-491D-A7DC-ED586D81407C.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/49D20269-46CB-41C1-8AB8-5F4053F279A3"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1001048">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                <Texture ObjectRecordID="1001049">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire01.dds"/>
+                <Texture ObjectRecordID="1001050">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                <Texture ObjectRecordID="1001040">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire03.dds"/>
+                <Texture ObjectRecordID="1001041">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                <Texture ObjectRecordID="1001043">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                <Texture ObjectRecordID="1001043">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                <Texture ObjectRecordID="1001045">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire07.dds"/>
+                <Texture ObjectRecordID="1001046">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                <Texture ObjectRecordID="1001047">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.09.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire09.dds"/>
+                <Texture ObjectRecordID="1001042">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/5A4AA90E-0A8E-4DE8-9051-C9F9400790F1.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/06B93C2A-CE9A-4E6C-9221-35E2FE9B0EDB.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/C6D54A1E-9D2E-45AD-B7DC-5F094FD694A9.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/9C1AA5B1-7388-456F-BB87-398332D2123D.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/hit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/C72CEBE6-B361-46F2-A33A-CF8F95A9B8AC"</uid>
+                <Texture ObjectRecordID="1273">
+                    <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/SmokeADD00.dds"/>
+                <Texture ObjectRecordID="1274">
+                    <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/SmokeADD01.dds"/>
+                <Texture ObjectRecordID="1274">
+                    <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/SmokeADD01.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/B2F842C1-7BA0-462D-8D65-2F23B8E88388.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/5764C0DD-9256-4204-919B-CEADC1EB9952.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/A6FEE9C3-EA17-4157-A032-2D940F208613.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/17B2DFAC-DBF5-4AC4-9938-2CFF3860F7A4.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/C9BC872E-F72E-4A40-83DA-07CD957437B3.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.rangeattack.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_rangeattack.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/8B223421-0B3B-4DF7-8976-3C9C812D22D4.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/RangeAttack.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/4DE8BEB7-7BF0-4DAD-95E1-9A98DB3FC7CE"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                    <SrcName href="/Effects/Textures/SparksMagenta.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparksMagenta.(Texture).dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/RangeAttack.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3615A2D2-0AF1-41E9-8821-6EBB4881E0D6"</uid>
+                <Texture ObjectRecordID="1001699">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                <Texture ObjectRecordID="1001156">
+                    <SrcName href="/Effects/Textures/Spells/ImplosionSpiral.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Spiral.dds"/>
+                <Texture ObjectRecordID="1001165">
+                    <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                <Model ObjectRecordID="1000921">
+                    <Item href="#n:inline(Material)" id="item_3654e323-33c1-48a7-a6e7-fa751c478f53">
+                        <Material ObjectRecordID="1002114">
+                            <Texture ObjectRecordID="1001164">
+                                <SrcName href="/Effects/Textures/Spells/Wave_necromanser_Violet.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Wave_Necromancer_Violet.dds"/>
+                    <Skeleton ObjectRecordID="1000209">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/ADEEB2D0-A707-46A2-9F0B-23CAAD4A3717.gr2"</uid>
+                    <Geometry ObjectRecordID="1000702">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/F8BE0246-7081-4FA3-941F-15545FFF6FC6"</uid>
+                <BasicSkelAnim ObjectRecordID="1000220">
+                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/8E7C1CEB-98A3-44BC-94CB-AE8D5C758990.smd"</uid>
+                    <ExpSrcClip href=""/>
+                    <ExpSettingsFile href=""/>
+<ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Text/Game/Creatures/Necropolis/3rd/LichMaster_Name.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Text/Game/Creatures/Necropolis/3rd/LichMaster_Name.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Text/Game/Creatures/Necropolis/3rd/LichMaster_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Text/Game/Creatures/Necropolis/3rd/LichMaster_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Necropolis_second_upg/Lich Master.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/UI/H5A2/Icons/Creatures/Necropolis_second_upg/Lich_Master.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2_add.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2_add.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichUP2_add.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Characters/Creatures/Necropolis/AlternativeUpgrade/LichMaster-LichUP2_add.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/B1C9261E-1559-450B-99D4-C0B82664191B.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/CBFC852D-9A87-4D3A-B536-B2E007E46155"</uid>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/AIGeometries/9F66BF5E-6D61-445C-8CB7-B8D6EC518EEC"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/4C7EDE83-6CBF-4F13-91A6-121A87C56ACF.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/3889D0D2-B6B2-47A1-8980-C30AD0852374.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000295">
+                            <Model ObjectRecordID="1002800">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001030">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/43827DDB-225E-44E2-84D4-06E891052286.gr2"</uid>
+                                <Geometry ObjectRecordID="1003259">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/E6509BFF-D49C-4876-9DE3-E69273758FD4"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001043">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/DB871E59-50C6-4AEB-90A1-9D24C14625CD.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/26E7E21C-6B09-49A0-B9C8-6B0B19EF1A75.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.cast.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_cast.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/CDF819D8-CAA5-46F7-8E6B-9231C20B5FAD.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/cast.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/1BD0DC9C-1C1E-412C-B1D1-395C72E96355"</uid>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1385">
+                            <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion03.dds"/>
+                        <Texture ObjectRecordID="1389">
+                            <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion05.dds"/>
+                        <Texture ObjectRecordID="1388">
+                            <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion08.dds"/>
+                        <Texture ObjectRecordID="1393">
+                            <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell11.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion11.dds"/>
+                        <Texture ObjectRecordID="1383">
+                            <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell13.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/ExplosionSequense/Blue/Explosion13.dds"/>
+                        <Texture ObjectRecordID="1001165">
+                            <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                            <SrcName href="/Effects/Textures/SparksMagenta.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparksMagenta.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic0.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic0.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic1.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic2.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic3.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic3.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic4.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic4.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic5.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic5.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic6.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic6.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic7.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic8.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic8.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic9.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic9.(Texture).dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/Fire_white/FireSic10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/White/FireSic10.(Texture).dds"/>
+                        <Texture ObjectRecordID="1001698">
+                            <SrcName href="/Effects/Textures/SparkMagenta01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparkMagenta01.dds"/>
+                            <SrcName href="/Effects/Textures/SparksMagenta.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparksMagenta.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/68A6C754-D661-4A9B-9F6B-F4DD07C7BCE3.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/610EF59F-9ED3-491D-A7DC-ED586D81407C.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/49D20269-46CB-41C1-8AB8-5F4053F279A3"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1001048">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                        <Texture ObjectRecordID="1001049">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire01.dds"/>
+                        <Texture ObjectRecordID="1001050">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                        <Texture ObjectRecordID="1001040">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire03.dds"/>
+                        <Texture ObjectRecordID="1001041">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="1001045">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire07.dds"/>
+                        <Texture ObjectRecordID="1001046">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                        <Texture ObjectRecordID="1001047">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.09.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire09.dds"/>
+                        <Texture ObjectRecordID="1001042">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/5A4AA90E-0A8E-4DE8-9051-C9F9400790F1.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/06B93C2A-CE9A-4E6C-9221-35E2FE9B0EDB.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/C6D54A1E-9D2E-45AD-B7DC-5F094FD694A9.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/9C1AA5B1-7388-456F-BB87-398332D2123D.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/hit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/C72CEBE6-B361-46F2-A33A-CF8F95A9B8AC"</uid>
+                        <Texture ObjectRecordID="1273">
+                            <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/SmokeADD00.dds"/>
+                        <Texture ObjectRecordID="1274">
+                            <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/SmokeADD01.dds"/>
+                        <Texture ObjectRecordID="1274">
+                            <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/SmokeADD01.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/B2F842C1-7BA0-462D-8D65-2F23B8E88388.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/5764C0DD-9256-4204-919B-CEADC1EB9952.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/A6FEE9C3-EA17-4157-A032-2D940F208613.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/17B2DFAC-DBF5-4AC4-9938-2CFF3860F7A4.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/C9BC872E-F72E-4A40-83DA-07CD957437B3.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/DemiLich.rangeattack.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Necropolis\T5\Necropolis_T5_rangeattack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/8B223421-0B3B-4DF7-8976-3C9C812D22D4.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/RangeAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/4DE8BEB7-7BF0-4DAD-95E1-9A98DB3FC7CE"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                            <SrcName href="/Effects/Textures/SparksMagenta.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/SparksMagenta.(Texture).dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_L_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/67553366-6522-4FDD-B7B2-26332BC2B1B4"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/Bone/FX_R_Forearm_Twist.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3800DBBE-B269-477F-BF31-964C3CF5DFF7"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Effects/RangeAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/3615A2D2-0AF1-41E9-8821-6EBB4881E0D6"</uid>
+                        <Texture ObjectRecordID="1001699">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                        <Texture ObjectRecordID="1001156">
+                            <SrcName href="/Effects/Textures/Spells/ImplosionSpiral.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Spiral.dds"/>
+                        <Texture ObjectRecordID="1001165">
+                            <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                        <Model ObjectRecordID="1000921">
+                            <Item href="#n:inline(Material)" id="item_3654e323-33c1-48a7-a6e7-fa751c478f53">
+                                <Material ObjectRecordID="1002114">
+                                    <Texture ObjectRecordID="1001164">
+                                        <SrcName href="/Effects/Textures/Spells/Wave_necromanser_Violet.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Wave_Necromancer_Violet.dds"/>
+                            <Skeleton ObjectRecordID="1000209">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/ADEEB2D0-A707-46A2-9F0B-23CAAD4A3717.gr2"</uid>
+                            <Geometry ObjectRecordID="1000702">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/F8BE0246-7081-4FA3-941F-15545FFF6FC6"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000220">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/8E7C1CEB-98A3-44BC-94CB-AE8D5C758990.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+        <ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/LichMaster.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Necropolis/T5_Lichmaster/Animations/Clip/"/>
+            <Effect ObjectRecordID="1000129">
+                <Item href="#n:inline(ModelInstance)" id="item_8d6a7818-de68-4764-8cf9-ae0b037f17ca">
+                    <ModelInstance ObjectRecordID="1000035">
+                        <Model ObjectRecordID="1000895">
+                            <Item href="#n:inline(Material)" id="item_68690f65-96b7-478a-b04b-3678b7166537">
+                                <Material ObjectRecordID="1002070">
+                                    <Texture ObjectRecordID="1001160">
+                                        <SrcName href="/Effects/Textures/VioletLazer2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/_(Model)/Effects/Characters/LichMaster/Shot-VioletLazer.(Texture).dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_00919c74-e3fa-4f05-bdbb-b87980be2a51">
+                                <Skeleton ObjectRecordID="1000271">
+                                    <SrcName href="/H5A2/Creatures/Orcs/T7_Orc/T7a_Cyclop/Effects/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Skeletons/7D922C7E-F5A3-42A7-9750-04E8A8B79603.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_7046280a-2ba0-4612-b414-43545a3dfd56">
+                                <Geometry ObjectRecordID="1000683">
+                                    <SrcName href="/H5A2/Creatures/Orcs/T7_Orc/T7a_Cyclop/Effects/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Geometries/912724B7-6DF6-401F-86CB-1B89777A93E4"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000173">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/animations/E57BC9C6-A1F8-4929-BB54-DA86017F81B9.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <Particle ObjectRecordID="1000569">
+                    <SrcName href="/Effects/Spells/Flash.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                    <Texture ObjectRecordID="1001699">
+                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                <Particle ObjectRecordID="1000569">
+                    <SrcName href="/Effects/Spells/Flash.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                    <Texture ObjectRecordID="1001699">
+                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                <Particle ObjectRecordID="1000569">
+                    <SrcName href="/Effects/Spells/Flash.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                    <Texture ObjectRecordID="1001699">
+                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+        <Sound ObjectRecordID="132">
+            <SrcName>"Sounds\Spells\DisruptingRay\DisruptingRay.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/Sounds/7BB1BDA8-3C25-4B18-9175-E8BBD90BEDD8.wav"</uid>
+<CreatureDamage ObjectRecordID="1000003">
+    <Effect ObjectRecordID="1000684">
+        <ParticleInstance ObjectRecordID="1001093">
+            <Particle ObjectRecordID="1000814">
+                <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <Texture ObjectRecordID="3640">
+                    <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Wave01.dds"/>
+                <Texture ObjectRecordID="1001043">
+                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/LichMaster/Textures/Effects/Spells/FlashGlow07.dds"/>

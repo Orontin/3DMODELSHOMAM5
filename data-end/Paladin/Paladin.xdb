@@ -1,0 +1,588 @@
+<Creature ObjectRecordID="13">
+    <AdvMapMonsterShared ObjectRecordID="23">
+        <Model ObjectRecordID="2914">
+            <Material ObjectRecordID="1012023">
+                <Texture ObjectRecordID="1008798">
+                    <SrcName href="/texture/Creatures/Castle/Paladin_horse_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/_(Model)/Creatures/Haven/Paladin_LOD-Paladin_horse_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012024">
+                <Texture ObjectRecordID="1008799">
+                    <SrcName href="/texture/Creatures/Castle/Paladin_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/_(Model)/Creatures/Haven/Paladin_LOD-Paladin_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012025">
+                <Texture ObjectRecordID="1008800">
+                    <SrcName href="/texture/Creatures/Castle/Paladin_weapon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/_(Model)/Creatures/Haven/Paladin_LOD-Paladin_weapon_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012025">
+                <Texture ObjectRecordID="1008800">
+                    <SrcName href="/texture/Creatures/Castle/Paladin_weapon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/_(Model)/Creatures/Haven/Paladin_LOD-Paladin_weapon_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_060eb124-9d78-488b-b34e-9818a7cd09f9">
+                <Skeleton ObjectRecordID="1148">
+                    <SrcName href="/models/Creatures/Castle/Paladin_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Skeletons/731DE8A1-0782-46DD-BD6B-EAE19B2E189F.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_6d680b7c-706d-48af-8948-dbf0a5086aed">
+                <Geometry ObjectRecordID="6056">
+                    <SrcName href="/models/Creatures/Castle/Paladin_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Geometries/1DC18837-56E2-4469-A26E-7390517D82B0"</uid>
+                    <AIGeometry ObjectRecordID="24">
+                        <SrcName href="/models/Creatures/Castle/Champion_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/AIGeometries/1F82E256-F0BF-456D-BD6F-0C7D50BF7EE9"</uid>
+        <AnimSet ObjectRecordID="29">
+            <BasicSkelAnim ObjectRecordID="126">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/09E64A4B-7D3A-4C11-BD6C-1D3626D0F02C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001420">
+                    <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/D8EBE288-0CEE-41E8-BA3C-AC83908DBE6C.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="127">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/DCDA3DF7-AE36-46CD-A346-5BD9F2292723.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001421">
+                    <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/17FBD9BD-8275-4C30-8E6B-15C5F0253FC3.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="128">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/D1DB2F44-51EA-4DD6-ADFA-F8E3E22D1558.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Paladin\Paladin_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/62B7939A-481D-4063-B2FA-52A6D1E27D58.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="129">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/33927C7C-0A55-493B-90C7-4A3917DDF72E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.specability.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Paladin\Paladin_Specability.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/EFB65523-F96D-404B-93F8-25382BAE6954.wav"</uid>
+                <Effect ObjectRecordID="234">
+                    <Item href="#n:inline(ParticleInstance)" id="item_8c2cc7d2-c8ba-4f19-8007-a15cbd3ca665">
+                        <ParticleInstance ObjectRecordID="253">
+                            <Particle href="#n:inline(Particle)" id="item_a2398f65-6db4-4175-a768-939db08fb68e">
+                                <Particle ObjectRecordID="57">
+                                    <SrcName href="/Effects/Characters/Paladin_SpecAbility.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/B0205108-64F1-4793-B05B-CEAC9C87CEF5"</uid>
+                                <Texture ObjectRecordID="1425">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                <Texture ObjectRecordID="1426">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                <Texture ObjectRecordID="1427">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                <Texture ObjectRecordID="1428">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                <Texture ObjectRecordID="1429">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                <Texture ObjectRecordID="1430">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                <Texture ObjectRecordID="1431">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                <Texture ObjectRecordID="1432">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                <Texture ObjectRecordID="1433">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                <Texture ObjectRecordID="1434">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                <Texture ObjectRecordID="1435">
+                                    <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                                <Texture ObjectRecordID="701">
+                                    <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                <Texture ObjectRecordID="731">
+                                    <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Glow02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1001480">
+                                    <SrcName href="/Effects/Textures/Spells/RaysBlue00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/RaysBlue00.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_656ed600-dab9-41e7-8e9a-39eeafd61ee0">
+                        <ParticleInstance ObjectRecordID="255">
+                            <Particle href="#n:inline(Particle)" id="item_a3e8d2bf-18cc-4134-b711-a3df7e2f8d45">
+                                <Particle ObjectRecordID="59">
+                                    <SrcName href="/Effects/Characters/Paladin_LayHands.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/BAF972F2-6D5F-4A29-987C-09E5913A806D"</uid>
+                                <Texture ObjectRecordID="678">
+                                    <SrcName href="/Effects/Textures/Glow01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Glow01.dds"/>
+            <BasicSkelAnim ObjectRecordID="139">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/CB5CFD41-E6DD-419F-B87D-CA8C3B983DCA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001422">
+                    <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/C5CFEACD-FCD5-4DFA-8058-A90597E0ADEA.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="516">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/2EE652FF-E52C-4201-BF71-61E5C739A639.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001418">
+                    <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/0D529EF5-CB9A-42CA-AA49-B3C350A2D287.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="517">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/B37CDAB0-AD06-4852-84D0-71E28582A4FC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001419">
+                    <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Attack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/4C3A050A-C487-4948-88B0-EDF2DC09C1F9.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="518">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/1A9EB033-1090-4EE1-BD18-00A7B65C4704.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Paladin\Paladin_Stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/0DF0C39A-DD92-4A44-B7DF-BEF977FAC50D.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="693">
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/CBE04445-F0BA-41AD-B1C4-D0394CDBF9E5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001423">
+                    <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/1B7DF298-E79B-4009-BC71-B08539E012D5.wav"</uid>
+                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/DAFACA39-AF54-4F66-8520-91366055F77F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Castle/Champion.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Champion/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Text/Game/Creatures/Haven/Paladin.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001227">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Text/Game/Creatures/Haven/Paladin.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Text/Game/Creatures/Haven/PaladinAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Text/Game/Creatures/Haven/PaladinDescription.txt"/>
+        <Texture ObjectRecordID="1561">
+            <SrcName href="/UI/Icons/Creatures/Haven/t6_Paladin_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Interface/CombatArena/Faces/Heaven/ico_Paladin.dds"/>
+        <Texture ObjectRecordID="1003252">
+            <SrcName href="/UI/Icons/Creatures/Haven/t6_Paladin_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Interface/CombatArena/Faces/Heaven/ico_Paladin_32.dds"/>
+        <Texture ObjectRecordID="1003251">
+            <SrcName href="/UI/Icons/Creatures/Haven/t6_Paladin_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Interface/CombatArena/Faces/Heaven/ico_Paladin_64.dds"/>
+        <Texture ObjectRecordID="1003250">
+            <SrcName href="/UI/Icons/Creatures/Haven/t6_Paladin_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Interface/CombatArena/Faces/Heaven/ico_Paladin_128.dds"/>
+        <Character ObjectRecordID="33">
+            <Model ObjectRecordID="2911">
+                <Material ObjectRecordID="3647">
+                    <Texture ObjectRecordID="1144">
+                        <SrcName href="/texture/Creatures/Castle/Paladin_horse.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_horse.dds"/>
+                    <Texture ObjectRecordID="2113">
+                        <SrcName href="/texture/Creatures/Castle/Champion_horse_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Champion_horse_Miror.dds"/>
+                <Material ObjectRecordID="3648">
+                    <Texture ObjectRecordID="1143">
+                        <SrcName href="/texture/Creatures/Castle/Paladin.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin.dds"/>
+                    <Texture ObjectRecordID="3444">
+                        <SrcName href="/texture/Creatures/Castle/Champion_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_Miror_.dds"/>
+                <Material ObjectRecordID="3649">
+                    <Texture ObjectRecordID="1145">
+                        <SrcName href="/texture/Creatures/Castle/Paladin_weapon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_weapon.dds"/>
+                    <Texture ObjectRecordID="2114">
+                        <SrcName href="/texture/Creatures/Castle/Champion_weapon_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Champion_weapon_Miror.dds"/>
+                <Material ObjectRecordID="3649">
+                    <Texture ObjectRecordID="1145">
+                        <SrcName href="/texture/Creatures/Castle/Paladin_weapon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_weapon.dds"/>
+                    <Texture ObjectRecordID="2114">
+                        <SrcName href="/texture/Creatures/Castle/Champion_weapon_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Champion_weapon_Miror.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7064144b-d00a-439d-8f3c-5f479cc8e3ba">
+                    <Skeleton ObjectRecordID="1147">
+                        <SrcName href="/models/Creatures/Castle/Paladin.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Skeletons/487A43A8-4017-4498-AB26-7646588FFC7E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_5e0f951c-2184-4ceb-8e5a-a17e284cbba7">
+                    <Geometry ObjectRecordID="6055">
+                        <SrcName href="/models/Creatures/Castle/Paladin.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Geometries/EB795106-0F65-40B9-966B-F815712388B8"</uid>
+                        <AIGeometry ObjectRecordID="23">
+                            <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/AIGeometries/F431EC75-65ED-4B53-A503-2FFC74F3AA8A"</uid>
+            <AnimSet ObjectRecordID="29">
+                <BasicSkelAnim ObjectRecordID="126">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/09E64A4B-7D3A-4C11-BD6C-1D3626D0F02C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001420">
+                        <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/D8EBE288-0CEE-41E8-BA3C-AC83908DBE6C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="127">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/DCDA3DF7-AE36-46CD-A346-5BD9F2292723.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001421">
+                        <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/17FBD9BD-8275-4C30-8E6B-15C5F0253FC3.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="128">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/D1DB2F44-51EA-4DD6-ADFA-F8E3E22D1558.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Paladin\Paladin_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/62B7939A-481D-4063-B2FA-52A6D1E27D58.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="129">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/33927C7C-0A55-493B-90C7-4A3917DDF72E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.specability.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Paladin\Paladin_Specability.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/EFB65523-F96D-404B-93F8-25382BAE6954.wav"</uid>
+                    <Effect ObjectRecordID="234">
+                        <Item href="#n:inline(ParticleInstance)" id="item_8c2cc7d2-c8ba-4f19-8007-a15cbd3ca665">
+                            <ParticleInstance ObjectRecordID="253">
+                                <Particle href="#n:inline(Particle)" id="item_a2398f65-6db4-4175-a768-939db08fb68e">
+                                    <Particle ObjectRecordID="57">
+                                        <SrcName href="/Effects/Characters/Paladin_SpecAbility.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/B0205108-64F1-4793-B05B-CEAC9C87CEF5"</uid>
+                                    <Texture ObjectRecordID="1425">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1426">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                    <Texture ObjectRecordID="1427">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                    <Texture ObjectRecordID="1428">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                    <Texture ObjectRecordID="1429">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                    <Texture ObjectRecordID="1430">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                    <Texture ObjectRecordID="1431">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                    <Texture ObjectRecordID="1432">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                    <Texture ObjectRecordID="1433">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                    <Texture ObjectRecordID="1434">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                    <Texture ObjectRecordID="1435">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                    <Texture ObjectRecordID="731">
+                                        <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Glow02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1001480">
+                                        <SrcName href="/Effects/Textures/Spells/RaysBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/RaysBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_656ed600-dab9-41e7-8e9a-39eeafd61ee0">
+                            <ParticleInstance ObjectRecordID="255">
+                                <Particle href="#n:inline(Particle)" id="item_a3e8d2bf-18cc-4134-b711-a3df7e2f8d45">
+                                    <Particle ObjectRecordID="59">
+                                        <SrcName href="/Effects/Characters/Paladin_LayHands.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/BAF972F2-6D5F-4A29-987C-09E5913A806D"</uid>
+                                    <Texture ObjectRecordID="678">
+                                        <SrcName href="/Effects/Textures/Glow01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Glow01.dds"/>
+                <BasicSkelAnim ObjectRecordID="139">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/CB5CFD41-E6DD-419F-B87D-CA8C3B983DCA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001422">
+                        <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/C5CFEACD-FCD5-4DFA-8058-A90597E0ADEA.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="516">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/2EE652FF-E52C-4201-BF71-61E5C739A639.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001418">
+                        <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Attack00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/0D529EF5-CB9A-42CA-AA49-B3C350A2D287.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="517">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/B37CDAB0-AD06-4852-84D0-71E28582A4FC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001419">
+                        <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Attack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/4C3A050A-C487-4948-88B0-EDF2DC09C1F9.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="518">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/1A9EB033-1090-4EE1-BD18-00A7B65C4704.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Paladin\Paladin_Stir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/0DF0C39A-DD92-4A44-B7DF-BEF977FAC50D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="693">
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/CBE04445-F0BA-41AD-B1C4-D0394CDBF9E5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001423">
+                        <SrcName>"Sounds\Creatures\Haven\Champion\Cavalier_Happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Sounds/1B7DF298-E79B-4009-BC71-B08539E012D5.wav"</uid>
+                    <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/DAFACA39-AF54-4F66-8520-91366055F77F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Champion/Clip/Champion.spneutral.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Castle/Champion.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Champion/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_b8a29137-263d-4eff-b728-75718c91a8aa">
+            <Win3DObj ObjectRecordID="14">
+                <Model ObjectRecordID="2911">
+                    <Material ObjectRecordID="3647">
+                        <Texture ObjectRecordID="1144">
+                            <SrcName href="/texture/Creatures/Castle/Paladin_horse.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_horse.dds"/>
+                        <Texture ObjectRecordID="2113">
+                            <SrcName href="/texture/Creatures/Castle/Champion_horse_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Champion_horse_Miror.dds"/>
+                    <Material ObjectRecordID="3648">
+                        <Texture ObjectRecordID="1143">
+                            <SrcName href="/texture/Creatures/Castle/Paladin.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin.dds"/>
+                        <Texture ObjectRecordID="3444">
+                            <SrcName href="/texture/Creatures/Castle/Champion_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_Miror_.dds"/>
+                    <Material ObjectRecordID="3649">
+                        <Texture ObjectRecordID="1145">
+                            <SrcName href="/texture/Creatures/Castle/Paladin_weapon.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_weapon.dds"/>
+                        <Texture ObjectRecordID="2114">
+                            <SrcName href="/texture/Creatures/Castle/Champion_weapon_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Champion_weapon_Miror.dds"/>
+                    <Material ObjectRecordID="3649">
+                        <Texture ObjectRecordID="1145">
+                            <SrcName href="/texture/Creatures/Castle/Paladin_weapon.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Paladin_weapon.dds"/>
+                        <Texture ObjectRecordID="2114">
+                            <SrcName href="/texture/Creatures/Castle/Champion_weapon_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Paladin/Textures/auto-imported_______320/dev/Test/TMPcharacters/Champion/Champion_weapon_Miror.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_7064144b-d00a-439d-8f3c-5f479cc8e3ba">
+                        <Skeleton ObjectRecordID="1147">
+                            <SrcName href="/models/Creatures/Castle/Paladin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Skeletons/487A43A8-4017-4498-AB26-7646588FFC7E.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_5e0f951c-2184-4ceb-8e5a-a17e284cbba7">
+                        <Geometry ObjectRecordID="6055">
+                            <SrcName href="/models/Creatures/Castle/Paladin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/Geometries/EB795106-0F65-40B9-966B-F815712388B8"</uid>
+                            <AIGeometry ObjectRecordID="23">
+                                <SrcName href="/models/Creatures/Castle/Champion.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Paladin/bin/AIGeometries/F431EC75-65ED-4B53-A503-2FFC74F3AA8A"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

@@ -1,0 +1,276 @@
+<Creature ObjectRecordID="67">
+    <AdvMapMonsterShared ObjectRecordID="43">
+        <Model ObjectRecordID="3936">
+            <Material ObjectRecordID="1012077">
+                <Texture ObjectRecordID="1008842">
+                    <SrcName href="/texture/Creatures/Necropolis/Wight_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Creatures/Necropolis/Wight_LOD-Wight_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_6e92db11-2d37-446a-a7c0-4936bc149ec9">
+                <Skeleton ObjectRecordID="1288">
+                    <SrcName href="/models/Creatures/Necropolis/Wight_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Skeletons/27F27CFB-4B9E-4587-AC29-5CD8E26CC357.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_1d8909e2-4eba-43c9-a89b-18d5ccc021e6">
+                <Geometry ObjectRecordID="3386">
+                    <SrcName href="/models/Creatures/Necropolis/Wight_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Geometries/5744BB64-5FE5-49C4-A07F-6E68AD4BCDDA"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_c6455097-d5db-407f-a0de-4f81f1a3515f">
+                        <AIGeometry ObjectRecordID="113">
+                            <SrcName href="/models/Creatures/Necropolis/Wight_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/AIGeometries/FA765F24-B2B3-4617-A3C3-6BB64252A237"</uid>
+        <AnimSet ObjectRecordID="74">
+            <BasicSkelAnim ObjectRecordID="824">
+                <SrcName href="/models/Creatures/Necropolis/Wight_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/658D48D9-8441-49F4-93E7-A15AFC308276.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip_adventure/Wight.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Wight_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Wight/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Text/Game/Creatures/Necropolis/Wight.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001260">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Text/Game/Creatures/Necropolis/Wight.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Text/Game/Creatures/Necropolis/Wight_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Text/Game/Creatures/Necropolis/Wight_desc.txt"/>
+        <Texture ObjectRecordID="4233">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/wigth_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wight.dds"/>
+        <Texture ObjectRecordID="1003343">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/wigth_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wight_32.dds"/>
+        <Texture ObjectRecordID="1003342">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/wigth_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wight_64.dds"/>
+        <Texture ObjectRecordID="1003341">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/wigth_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wight_128.dds"/>
+        <Character ObjectRecordID="74">
+            <Model ObjectRecordID="3934">
+                <Item href="#n:inline(Material)" id="item_f2e7e19a-d2d2-49b3-8462-02ae7046b0b5">
+                    <Material ObjectRecordID="15819">
+                        <Texture ObjectRecordID="1617">
+                            <SrcName href="/texture/Creatures/Necropolis/Wight.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Creatures/Necropolis/Wight/Wight.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_a3816f0f-39da-4ec2-a9db-4ba8d80aea88">
+                    <Material ObjectRecordID="15820">
+                        <Texture ObjectRecordID="1617">
+                            <SrcName href="/texture/Creatures/Necropolis/Wight.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Creatures/Necropolis/Wight/Wight.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_e3e8983b-0fe5-4147-81b2-e8414fd4043d">
+                    <Skeleton ObjectRecordID="273">
+                        <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Skeletons/B080C7E8-4B44-4157-996B-FEC6BBEC3EF6.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_20e13b50-2537-415c-b41b-d1d240b3df92">
+                    <Geometry ObjectRecordID="3375">
+                        <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Geometries/172502D9-17FD-4615-81C0-9FCC2180A1BD"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_3433a6c5-9472-4518-8d89-30f02198fcbd">
+                            <AIGeometry ObjectRecordID="112">
+                                <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/AIGeometries/795E7565-56B9-4792-9882-1DF8F5E97DA8"</uid>
+            <AnimSet ObjectRecordID="75">
+                <BasicSkelAnim ObjectRecordID="574">
+                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/D137E468-6A24-4FDB-9CC9-645C71A8E9FC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip/Wight.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000151">
+                        <SrcName>"Sounds\Creatures\Necropolis\Wight\Wight_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Sounds/67F59138-76EB-41A6-BF1C-60B3E28F0FF3.wav"</uid>
+                    <Effect ObjectRecordID="1000609">
+                        <ModelInstance ObjectRecordID="1000305">
+                            <Model ObjectRecordID="1002811">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001041">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/AttackTrail/WightAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Skeletons/03DE6AD6-5EB4-4EFC-AE57-EC1D7D6EDEF8.gr2"</uid>
+                                <Geometry ObjectRecordID="1003270">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/AttackTrail/WightAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Geometries/9F947691-8382-4B2E-8A77-EF6156C944B5"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001055">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/AttackTrail/WightAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/54944DA9-C926-439D-8CBD-C6F29185D0D7.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="575">
+                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/1896E922-EDEF-46A1-86B1-1BDF601B580F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip/Wight.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000152">
+                        <SrcName>"Sounds\Creatures\Necropolis\Wight\Wight_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Sounds/8E3FEBAB-DD1D-40DE-999A-5781A2E45E0E.wav"</uid>
+                    <Effect ObjectRecordID="1000685">
+                        <ParticleInstance ObjectRecordID="1001062">
+                            <Particle ObjectRecordID="1000791">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/effects/18CE3058-BB7C-49AC-97C7-740AB78DB47E"</uid>
+                                <Texture ObjectRecordID="1001048">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                                <Texture ObjectRecordID="1001044">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/FireSequence/NoADD/Colorless/Fire06.dds"/>
+                                <Texture ObjectRecordID="1001046">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                                <Texture ObjectRecordID="1001050">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                                <Texture ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                        <ModelInstance ObjectRecordID="1000400">
+                            <Model ObjectRecordID="1002974">
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012373">
+                                    <Texture ObjectRecordID="1009055">
+                                        <SrcName href="/Effects/Textures/AttackTrail5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail5.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012373">
+                                    <Texture ObjectRecordID="1009055">
+                                        <SrcName href="/Effects/Textures/AttackTrail5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail5.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012373">
+                                    <Texture ObjectRecordID="1009055">
+                                        <SrcName href="/Effects/Textures/AttackTrail5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail5.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Skeleton ObjectRecordID="1001151">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Skeletons/323171F2-A6C5-43AA-8860-C17EFA1CFEAB.gr2"</uid>
+                                <Geometry ObjectRecordID="1003384">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Geometries/93293581-393C-42C9-B170-111950C97C4A"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001193">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/ED1E6BE0-F1D2-466E-B859-C0CEB889A4ED.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="576">
+                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/5769309F-E2EB-4EAF-BD42-4091CFAA8121.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip/Wight.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000153">
+                        <SrcName>"Sounds\Creatures\Necropolis\Wight\Wight_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Sounds/BE3F6159-D277-4404-BAD7-9D5DAC7817B4.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="577">
+                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/CC39D03D-D9F3-46A8-9215-62BBAF808045.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip/Wight.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wight_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Sounds/5D7CA529-2D07-4C75-BD3E-3C02C66AA43C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="578">
+                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/F042CD2C-D40F-4451-95F3-F9CD10A6CF1C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip/Wight.move.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000155">
+                        <SrcName>"Sounds\Creatures\Necropolis\Wight\Wight_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Sounds/212F40AE-7A3F-4EE6-B3A2-7623F8A385BC.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/animations/D85A4768-158F-4DF6-9F68-5654C11B7ECB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wight/Clip/Wight.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Wight.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Wight/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_970212ce-7803-46fa-a6bc-6b3e1d486b09">
+            <Win3DObj ObjectRecordID="41">
+                <Model ObjectRecordID="3934">
+                    <Item href="#n:inline(Material)" id="item_f2e7e19a-d2d2-49b3-8462-02ae7046b0b5">
+                        <Material ObjectRecordID="15819">
+                            <Texture ObjectRecordID="1617">
+                                <SrcName href="/texture/Creatures/Necropolis/Wight.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Creatures/Necropolis/Wight/Wight.tga.dds"/>
+                    <Item href="#n:inline(Material)" id="item_a3816f0f-39da-4ec2-a9db-4ba8d80aea88">
+                        <Material ObjectRecordID="15820">
+                            <Texture ObjectRecordID="1617">
+                                <SrcName href="/texture/Creatures/Necropolis/Wight.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wight/Textures/Creatures/Necropolis/Wight/Wight.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_e3e8983b-0fe5-4147-81b2-e8414fd4043d">
+                        <Skeleton ObjectRecordID="273">
+                            <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Skeletons/B080C7E8-4B44-4157-996B-FEC6BBEC3EF6.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_20e13b50-2537-415c-b41b-d1d240b3df92">
+                        <Geometry ObjectRecordID="3375">
+                            <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/Geometries/172502D9-17FD-4615-81C0-9FCC2180A1BD"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_3433a6c5-9472-4518-8d89-30f02198fcbd">
+                                <AIGeometry ObjectRecordID="112">
+                                    <SrcName href="/models/Creatures/Necropolis/Wight.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wight/bin/AIGeometries/795E7565-56B9-4792-9882-1DF8F5E97DA8"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

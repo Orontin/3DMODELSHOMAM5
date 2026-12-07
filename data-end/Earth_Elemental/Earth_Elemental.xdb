@@ -1,0 +1,616 @@
+<Creature ObjectRecordID="1000057">
+    <AdvMapMonsterShared ObjectRecordID="1000054">
+        <Model ObjectRecordID="7630">
+            <Material ObjectRecordID="1012080">
+                <Texture ObjectRecordID="1008845">
+                    <SrcName href="/texture/Creatures/Neutral/Earth_Elemental_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Creatures/Neutral/EarthElemental_LOD-Earth_Elemental_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_320f56ae-1dfe-46a1-862a-a5227198af5b">
+                <Skeleton ObjectRecordID="1550">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Skeletons/610D4B81-6638-4EC4-AC49-4B73EC5DC60F.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_aea036b5-5b54-41b0-9b34-190260c12551">
+                <Geometry ObjectRecordID="6800">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Geometries/04293182-38AD-4B9D-B668-2419C7B21ADE"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_49cbf64b-9c14-4595-ac9c-e3b3785b4563">
+                        <AIGeometry ObjectRecordID="394">
+                            <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/AIGeometries/8CE5467E-CC95-4A4D-8F64-2F7E56CAEC26"</uid>
+        <AnimSet ObjectRecordID="309">
+            <BasicSkelAnim ObjectRecordID="1001066">
+                <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/532BB512-257C-4B7B-91B8-B9315FB8A008.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip_adventure/EarthElemental.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Text/Game/Creatures/Neutrals/Earth_Elemental.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001190">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Text/Game/Creatures/Neutrals/Earth_Elemental.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Text/Game/Creatures/Neutrals/Earth_ElementalAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Text/Game/Creatures/Neutrals/Earth_ElementalDescription.txt"/>
+        <Texture ObjectRecordID="1008194">
+            <SrcName href="/UI/Icons/Creatures/neutral/Earth Elemental_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Earth_Elemental.dds"/>
+        <Texture ObjectRecordID="1008196">
+            <SrcName href="/UI/Icons/Creatures/neutral/Earth Elemental_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Earth_Elemental_32.dds"/>
+        <Texture ObjectRecordID="1008197">
+            <SrcName href="/UI/Icons/Creatures/neutral/Earth Elemental_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Earth_Elemental_64.dds"/>
+        <Texture ObjectRecordID="1008198">
+            <SrcName href="/UI/Icons/Creatures/neutral/Earth Elemental_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Earth_Elemental_128.dds"/>
+        <Character ObjectRecordID="215">
+            <Model ObjectRecordID="7629">
+                <Item href="#n:inline(Material)" id="item_7e595a7d-1be5-474c-b572-6b90a0cf8ca6">
+                    <Material ObjectRecordID="18956">
+                        <Texture ObjectRecordID="4516">
+                            <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_5b93f70d-0e38-45d1-85e4-edf6be6defff">
+                    <Skeleton ObjectRecordID="1549">
+                        <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Skeletons/9592EC39-E9AA-400B-835E-7DDAF23B823F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_2fb6d8da-16c1-42e3-87bd-23d3d12a6a35">
+                    <Geometry ObjectRecordID="6799">
+                        <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Geometries/6BCDE885-BC7C-40A7-ABC0-0409D2E69A5E"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_71fbc896-006f-4cb0-b3a5-3e2baf499415">
+                            <AIGeometry ObjectRecordID="393">
+                                <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/AIGeometries/55B5BA3A-AA2A-415B-8CBF-2C9E9E5AD3D6"</uid>
+            <AnimSet ObjectRecordID="308">
+                <BasicSkelAnim ObjectRecordID="1000474">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/2128D515-2CDF-4338-82E3-278D4B983DF7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip/EarthElemental.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000658">
+                        <SrcName>"Sounds\Creatures\Neutral\EarthElemental\EarthElementalAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Sounds/A90615FF-5F25-4042-A371-68CA0F07945A.wav"</uid>
+                    <Effect ObjectRecordID="1000244">
+                        <Item href="#n:inline(ParticleInstance)" id="item_eaf4693e-fea6-42ad-85cb-043ff498e59a">
+                            <ParticleInstance ObjectRecordID="1000292">
+                                <Particle href="#n:inline(Particle)" id="item_d5a97047-4c65-458c-9c59-1926067322de">
+                                    <Particle ObjectRecordID="1000239">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/EarthElemental_attack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/B098F1B3-A330-44E4-84D0-D02BC3968B28"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <ParticleInstance ObjectRecordID="1000617">
+                            <Particle href="#n:inline(Particle)" id="item_02a3675e-a37e-44b5-8ac6-2fd98faf33e1">
+                                <Particle ObjectRecordID="1000521">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/AEA32783-3714-4DFE-80E4-10FF65A15A4C"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000614">
+                            <Particle href="#n:inline(Particle)" id="item_a37217fe-6cd8-4f51-a35a-436ae6f7eb91">
+                                <Particle ObjectRecordID="1000520">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/L_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/8082BAD9-1476-4A93-AB35-9896170B5D6D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000616">
+                            <Particle href="#n:inline(Particle)" id="item_4a5cb436-a1b4-40b5-923b-3ab26add32a6">
+                                <Particle ObjectRecordID="1000518">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_Arm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/1C0B9328-2DDC-483C-97E9-FF6833EE5FBA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000613">
+                            <Particle href="#n:inline(Particle)" id="item_2f812c61-3d4c-4e40-93e4-8e12a2118384">
+                                <Particle ObjectRecordID="1000519">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/CF3BC416-9FDB-4DF0-9B80-732227A8D758"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_307a3c39-15c4-4287-91c9-295e74d30aba">
+                            <ModelInstance ObjectRecordID="1000090">
+                                <Model ObjectRecordID="1001708">
+                                    <Item href="#n:inline(Material)" id="item_5780ea82-b657-44f1-a91a-e1b565beaac0">
+                                        <Material ObjectRecordID="1004326">
+                                            <Texture ObjectRecordID="3596">
+                                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_99393b3d-e76a-4b9f-8c81-71eda17b5110">
+                                        <Skeleton ObjectRecordID="1000350">
+                                            <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/EarthElemental_attack.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Skeletons/3914A7F5-9D29-4C12-BF77-6F4F3042D96B.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_16c168d2-835d-49cb-a305-49711a997a6d">
+                                        <Geometry ObjectRecordID="1001488">
+                                            <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/EarthElemental_attack.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Geometries/6382489A-B2C9-4CBE-83D2-48D00CF57BA0"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000483">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/EarthElemental_attack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/42668CFF-CF8C-456E-AB66-71F0D835A4F1.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000475">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/38DBA791-3D4F-4B4C-98FA-16FE7E4849D8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip/EarthElemental.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000660">
+                        <SrcName>"Sounds\Creatures\Neutral\EarthElemental\EarthElementalHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Sounds/A9E57781-AD09-41AC-8F72-A38D13DD9CAC.wav"</uid>
+                    <Effect ObjectRecordID="1000243">
+                        <ParticleInstance ObjectRecordID="1000617">
+                            <Particle href="#n:inline(Particle)" id="item_02a3675e-a37e-44b5-8ac6-2fd98faf33e1">
+                                <Particle ObjectRecordID="1000521">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/AEA32783-3714-4DFE-80E4-10FF65A15A4C"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000614">
+                            <Particle href="#n:inline(Particle)" id="item_a37217fe-6cd8-4f51-a35a-436ae6f7eb91">
+                                <Particle ObjectRecordID="1000520">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/L_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/8082BAD9-1476-4A93-AB35-9896170B5D6D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000616">
+                            <Particle href="#n:inline(Particle)" id="item_4a5cb436-a1b4-40b5-923b-3ab26add32a6">
+                                <Particle ObjectRecordID="1000518">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_Arm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/1C0B9328-2DDC-483C-97E9-FF6833EE5FBA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000613">
+                            <Particle href="#n:inline(Particle)" id="item_2f812c61-3d4c-4e40-93e4-8e12a2118384">
+                                <Particle ObjectRecordID="1000519">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/CF3BC416-9FDB-4DF0-9B80-732227A8D758"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000477">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/E92676C2-4FCC-47AA-B334-EA1218BDA777.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip/EarthElemental.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000661">
+                        <SrcName>"Sounds\Creatures\Neutral\EarthElemental\EarthElementalMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Sounds/B8A19527-C4D7-4964-9F43-39790C3A3340.wav"</uid>
+                    <Effect ObjectRecordID="1000247">
+                        <Item href="#n:inline(ParticleInstance)" id="item_3d34f1de-d5db-450c-bc6f-9f938bb2715c">
+                            <ParticleInstance ObjectRecordID="1000297">
+                                <Particle href="#n:inline(Particle)" id="item_7b48fee0-bb22-4d0c-9e57-46c042f1ed6c">
+                                    <Particle ObjectRecordID="1000244">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/EarthElemental_move.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/8CCEBDE2-667F-4A27-8E59-2EBA0C61196C"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <ParticleInstance ObjectRecordID="1000617">
+                            <Particle href="#n:inline(Particle)" id="item_02a3675e-a37e-44b5-8ac6-2fd98faf33e1">
+                                <Particle ObjectRecordID="1000521">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/AEA32783-3714-4DFE-80E4-10FF65A15A4C"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000614">
+                            <Particle href="#n:inline(Particle)" id="item_a37217fe-6cd8-4f51-a35a-436ae6f7eb91">
+                                <Particle ObjectRecordID="1000520">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/L_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/8082BAD9-1476-4A93-AB35-9896170B5D6D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000616">
+                            <Particle href="#n:inline(Particle)" id="item_4a5cb436-a1b4-40b5-923b-3ab26add32a6">
+                                <Particle ObjectRecordID="1000518">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_Arm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/1C0B9328-2DDC-483C-97E9-FF6833EE5FBA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000613">
+                            <Particle href="#n:inline(Particle)" id="item_2f812c61-3d4c-4e40-93e4-8e12a2118384">
+                                <Particle ObjectRecordID="1000519">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/CF3BC416-9FDB-4DF0-9B80-732227A8D758"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000481">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/ADAD235F-4007-4D18-B8D7-E66EA95FD608.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip/EarthElemental.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\EarthElemental\Neutral_EarthElemental_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Sounds/B5811A9C-BBF5-41D7-9771-A964A264D57D.wav"</uid>
+                    <Effect ObjectRecordID="1000242">
+                        <ParticleInstance ObjectRecordID="1000617">
+                            <Particle href="#n:inline(Particle)" id="item_02a3675e-a37e-44b5-8ac6-2fd98faf33e1">
+                                <Particle ObjectRecordID="1000521">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/AEA32783-3714-4DFE-80E4-10FF65A15A4C"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000614">
+                            <Particle href="#n:inline(Particle)" id="item_a37217fe-6cd8-4f51-a35a-436ae6f7eb91">
+                                <Particle ObjectRecordID="1000520">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/L_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/8082BAD9-1476-4A93-AB35-9896170B5D6D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000616">
+                            <Particle href="#n:inline(Particle)" id="item_4a5cb436-a1b4-40b5-923b-3ab26add32a6">
+                                <Particle ObjectRecordID="1000518">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_Arm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/1C0B9328-2DDC-483C-97E9-FF6833EE5FBA"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000613">
+                            <Particle href="#n:inline(Particle)" id="item_2f812c61-3d4c-4e40-93e4-8e12a2118384">
+                                <Particle ObjectRecordID="1000519">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/Bone/R_ForeArm_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/CF3BC416-9FDB-4DF0-9B80-732227A8D758"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <ExpSrcScene href="/models/Creatures/Neutral/EarthElemental.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip/"/>
+        <Character ObjectRecordID="1000134">
+            <Model ObjectRecordID="1001716">
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Material ObjectRecordID="1004331">
+                    <Texture ObjectRecordID="4516">
+                        <SrcName href="/texture/Creatures/Neutral/Earth_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/EarthElemental/Earth_Elemental.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_aa381b57-6a49-405d-bb13-95efc4a29d65">
+                    <Skeleton ObjectRecordID="1000358">
+                        <SrcName href="/models/Creatures/Neutral/EarthElemental_death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Skeletons/39898A87-C011-4F29-A950-46EDCA1104FF.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_cc18b9be-9fb1-4a01-a3e0-c0fbbb0719ae">
+                    <Geometry ObjectRecordID="1001496">
+                        <SrcName href="/models/Creatures/Neutral/EarthElemental_death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Geometries/2F926F32-3C51-4333-A84B-45FACF6CEF34"</uid>
+            <AnimSet ObjectRecordID="1000112">
+                <BasicSkelAnim ObjectRecordID="1000494">
+                    <SrcName href="/models/Creatures/Neutral/EarthElemental_death.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/3E20DA42-3C99-47F3-8073-4C2A366B99F7.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip_Death/EarthElemental.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000659">
+                        <SrcName>"Sounds\Creatures\Neutral\EarthElemental\EarthElementalDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Sounds/C1481DE5-D46C-4058-95F1-7C8A5DA25090.wav"</uid>
+                    <Effect ObjectRecordID="1000250">
+                        <Item href="#n:inline(ParticleInstance)" id="item_b7e1e90f-7bb9-4028-9480-290e89b5c337">
+                            <ParticleInstance ObjectRecordID="1000301">
+                                <Particle href="#n:inline(Particle)" id="item_a6eb15af-decc-4733-b3f9-99594d592dfd">
+                                    <Particle ObjectRecordID="1000248">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/EarthElemental/EarthElemental_death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/6295A959-9FAE-427A-B297-ED7ED9328F35"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                <ExpSrcScene href="/models/Creatures/Neutral/EarthElemental_death.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/EarthElemental/Clip_Death/"/>
+            <Effect ObjectRecordID="1000296">
+                <Item href="#n:inline(ParticleInstance)" id="item_444fff06-64a2-4aca-b3a3-b6624026e8a2">
+                    <ParticleInstance ObjectRecordID="1000409">
+                        <Particle href="#n:inline(Particle)" id="item_e9e7c1e9-8aae-485a-8468-ece599a6fa57">
+                            <Particle ObjectRecordID="1000334">
+                                <SrcName href="/Effects/Spells/SummonElemental_earth.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/C28B6E45-136F-4F13-B14E-CA69A43DE503"</uid>
+                            <Texture ObjectRecordID="696">
+                                <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water00.dds"/>
+                            <Texture ObjectRecordID="697">
+                                <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water01.dds"/>
+                            <Texture ObjectRecordID="4488">
+                                <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water07.dds"/>
+                            <Texture ObjectRecordID="699">
+                                <SrcName href="/Effects/Textures/Water/water3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water03.dds"/>
+                            <Texture ObjectRecordID="700">
+                                <SrcName href="/Effects/Textures/Water/water4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water04.dds"/>
+                            <Texture ObjectRecordID="3873">
+                                <SrcName href="/Effects/Textures/Arenas/Stone08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Arenas/Stone08.dds"/>
+                            <Texture ObjectRecordID="3871">
+                                <SrcName href="/Effects/Textures/Arenas/Stone06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Arenas/Stone06.dds"/>
+                            <Texture ObjectRecordID="3872">
+                                <SrcName href="/Effects/Textures/Arenas/Stone07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Arenas/Stone07.dds"/>
+                            <Texture ObjectRecordID="3873">
+                                <SrcName href="/Effects/Textures/Arenas/Stone08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Arenas/Stone08.dds"/>
+                            <Texture ObjectRecordID="3874">
+                                <SrcName href="/Effects/Textures/Arenas/SmallStones01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Arenas/SmallStones01.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="809">
+                                <SrcName href="/Effects/Textures/SparkYellow.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/SparkYellow00.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_e326e165-bf2f-445c-ac9f-161094b0f1df">
+                    <ModelInstance ObjectRecordID="1000108">
+                        <Model ObjectRecordID="1001815">
+                            <Material ObjectRecordID="1004671">
+                                <Texture ObjectRecordID="1001693">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbol.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbol.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004658">
+                                <Texture ObjectRecordID="1001695">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbolGlow.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbolGlow.(Texture).dds"/>
+                            <Material ObjectRecordID="1004679">
+                                <Texture ObjectRecordID="1001726">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_earth.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Earth-SummonElementals_lineG_earth.(Texture).dds"/>
+                            <Material ObjectRecordID="1004679">
+                                <Texture ObjectRecordID="1001726">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_earth.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Earth-SummonElementals_lineG_earth.(Texture).dds"/>
+                            <Material ObjectRecordID="1004679">
+                                <Texture ObjectRecordID="1001726">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_earth.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Earth-SummonElementals_lineG_earth.(Texture).dds"/>
+                            <Material ObjectRecordID="1004660">
+                                <Texture ObjectRecordID="3592">
+                                    <SrcName href="/Effects/Textures/AngleRayNoADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/auto-imported_______320/Effects/Characters/AngelDeath_rays/AngelRayNoADD.tga.dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004679">
+                                <Texture ObjectRecordID="1001726">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_earth.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Effects/Spells/SummonElementals/Earth-SummonElementals_lineG_earth.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1000412">
+                                <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Skeletons/FFFC2F9E-B68C-4E1A-976C-A0A691B1E33A.gr2"</uid>
+                            <Geometry ObjectRecordID="1001591">
+                                <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Geometries/BDF3B46E-5532-453F-9371-E4ED22E896C5"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000536">
+                            <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/animations/0CF1472C-697E-4705-9EB4-0B9282650200.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Sound ObjectRecordID="1000549">
+                <SrcName>"Sounds\Spells\Summon-Earth\SummonEarth.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Sounds/12962D3B-F878-4A5F-A877-6CB3720A2331.wav"</uid>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_7b00a907-2b6b-48e6-85b4-50922815a531">
+            <Win3DObj ObjectRecordID="1000016">
+                <Model ObjectRecordID="7630">
+                    <Material ObjectRecordID="1012080">
+                        <Texture ObjectRecordID="1008845">
+                            <SrcName href="/texture/Creatures/Neutral/Earth_Elemental_LOD.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/_(Model)/Creatures/Neutral/EarthElemental_LOD-Earth_Elemental_LOD.(Texture).dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_320f56ae-1dfe-46a1-862a-a5227198af5b">
+                        <Skeleton ObjectRecordID="1550">
+                            <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Skeletons/610D4B81-6638-4EC4-AC49-4B73EC5DC60F.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_aea036b5-5b54-41b0-9b34-190260c12551">
+                        <Geometry ObjectRecordID="6800">
+                            <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/Geometries/04293182-38AD-4B9D-B668-2419C7B21ADE"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_49cbf64b-9c14-4595-ac9c-e3b3785b4563">
+                                <AIGeometry ObjectRecordID="394">
+                                    <SrcName href="/models/Creatures/Neutral/EarthElemental_LOD.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Earth_Elemental/bin/AIGeometries/8CE5467E-CC95-4A4D-8F64-2F7E56CAEC26"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

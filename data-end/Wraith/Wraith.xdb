@@ -1,0 +1,675 @@
+<Creature ObjectRecordID="73">
+    <AdvMapMonsterShared ObjectRecordID="44">
+        <Model ObjectRecordID="3947">
+            <Material ObjectRecordID="1012078">
+                <Texture ObjectRecordID="1008843">
+                    <SrcName href="/texture/Creatures/Necropolis/Wraith_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Creatures/Necropolis/Wraith_LOD-Wraith_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_603691a3-5a46-40a6-a011-48a51143562d">
+                <Skeleton ObjectRecordID="1290">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Skeletons/37D4FA6F-88FB-4C15-8E1E-7C0D8697968C.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_05110a8b-465e-4324-b26d-611f6a0c1298">
+                <Geometry ObjectRecordID="3388">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Geometries/667EB33D-EEFC-44FB-AA19-8B647F5192AE"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_cb1c0edd-749a-4df8-a53a-c5ba2dfe7a45">
+                        <AIGeometry ObjectRecordID="345">
+                            <SrcName href="/models/Creatures/Necropolis/Wraith_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/AIGeometries/FA927F64-B9E5-487C-99B1-FDE58A99D379"</uid>
+        <AnimSet ObjectRecordID="260">
+            <BasicSkelAnim ObjectRecordID="825">
+                <SrcName href="/models/Creatures/Necropolis/Wraith_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/894D4246-71C2-4A1D-99EE-F6AD3CEDADC2.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip_adventure/Wraith.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Effect ObjectRecordID="1000657">
+                    <ParticleInstance ObjectRecordID="1000868">
+                        <Particle ObjectRecordID="1000660">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/42192CA2-0A37-45E7-8FF8-44D1996D3E84"</uid>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                    <ParticleInstance ObjectRecordID="1000585">
+                        <Particle href="#n:inline(Particle)" id="item_08a6acf9-4ce9-4f1c-9fe6-a12531c750f9">
+                            <Particle ObjectRecordID="1000492">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/0ADE969A-BA81-48FC-82E3-2DAAD2B30F19"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000586">
+                        <Particle href="#n:inline(Particle)" id="item_2df4c279-772e-4477-ab99-99f48c32648b">
+                            <Particle ObjectRecordID="1000490">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/L_Hand_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/533D9D05-E080-4561-A965-24D7F3493F9A"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000587">
+                        <Particle href="#n:inline(Particle)" id="item_2fe73ded-553a-498f-9d2e-01eb734250d8">
+                            <Particle ObjectRecordID="1000491">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/R_Hand_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/793C1DA7-3154-4136-B397-18128FD234C1"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1001030">
+                        <Particle ObjectRecordID="1000686">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Stick_Bone.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/2E8A8749-8672-4DB1-8C02-E27BE8F09304"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Wraith_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Wraith/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Text/Game/Creatures/Necropolis/Wraith.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001188">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Text/Game/Creatures/Necropolis/Wraith.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Text/Game/Creatures/Necropolis/Wraith_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Text/Game/Creatures/Necropolis/Wraith_desc.txt"/>
+        <Texture ObjectRecordID="4234">
+            <SrcName href="/H5A1/UI/Icons/Creatures/Necropolis/wraith_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wraith.dds"/>
+        <Texture ObjectRecordID="1003346">
+            <SrcName href="/H5A1/UI/Icons/Creatures/Necropolis/wraith_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wraith_32.dds"/>
+        <Texture ObjectRecordID="1003345">
+            <SrcName href="/H5A1/UI/Icons/Creatures/Necropolis/wraith_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wraith_64.dds"/>
+        <Texture ObjectRecordID="1003344">
+            <SrcName href="/H5A1/UI/Icons/Creatures/Necropolis/wraith_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Interface/CombatArena/Faces/Necropolis/ico_Wraith_128.dds"/>
+        <Character ObjectRecordID="84">
+            <Model ObjectRecordID="3946">
+                <Material ObjectRecordID="1009739">
+                    <Texture ObjectRecordID="1624">
+                        <SrcName href="/texture/Creatures/Necropolis/Wraith.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Creatures/Necropolis/Wraith/Wraith.tga.dds"/>
+                <Material ObjectRecordID="1009739">
+                    <Texture ObjectRecordID="1624">
+                        <SrcName href="/texture/Creatures/Necropolis/Wraith.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Creatures/Necropolis/Wraith/Wraith.tga.dds"/>
+                <Material ObjectRecordID="1009741">
+                    <Texture ObjectRecordID="1624">
+                        <SrcName href="/texture/Creatures/Necropolis/Wraith.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Creatures/Necropolis/Wraith/Wraith.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_e6ceda56-0c32-4302-9fdb-155d5d27c4d3">
+                    <Skeleton ObjectRecordID="1289">
+                        <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Skeletons/83861619-F497-41B7-976B-228C4F845035.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_b61ade1f-29bb-4f25-99eb-a4e2befa98fb">
+                    <Geometry ObjectRecordID="3387">
+                        <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Geometries/34F7499B-BF96-448E-BF25-7DB866C21A7B"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_57876ea2-3040-4338-8539-e88d6410bacb">
+                            <AIGeometry ObjectRecordID="344">
+                                <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/AIGeometries/B1F214D9-3581-4290-AFCA-E064E92917CF"</uid>
+            <AnimSet ObjectRecordID="261">
+                <BasicSkelAnim ObjectRecordID="794">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/0BC1A9AB-5E17-407D-8171-621074549E62.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wraith_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Sounds/4417A432-27ED-4374-9C23-C6B9EE109775.wav"</uid>
+                    <Effect ObjectRecordID="561">
+                        <Item href="#n:inline(ParticleInstance)" id="item_6f4850ec-71c3-4ab8-a768-f58dd0fec5f2">
+                            <ParticleInstance ObjectRecordID="755">
+                                <Particle href="#n:inline(Particle)" id="item_755293e5-71d1-462e-8ab7-b685c5c7c97d">
+                                    <Particle ObjectRecordID="400">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/A2DAD09A-427E-424B-87A6-88AE779226EC"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000585">
+                            <Particle href="#n:inline(Particle)" id="item_08a6acf9-4ce9-4f1c-9fe6-a12531c750f9">
+                                <Particle ObjectRecordID="1000492">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/0ADE969A-BA81-48FC-82E3-2DAAD2B30F19"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000586">
+                            <Particle href="#n:inline(Particle)" id="item_2df4c279-772e-4477-ab99-99f48c32648b">
+                                <Particle ObjectRecordID="1000490">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/L_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/533D9D05-E080-4561-A965-24D7F3493F9A"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000587">
+                            <Particle href="#n:inline(Particle)" id="item_2fe73ded-553a-498f-9d2e-01eb734250d8">
+                                <Particle ObjectRecordID="1000491">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/R_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/793C1DA7-3154-4136-B397-18128FD234C1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000907">
+                            <Particle ObjectRecordID="1000686">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Stick_Bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/2E8A8749-8672-4DB1-8C02-E27BE8F09304"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000305">
+                            <Model ObjectRecordID="1002811">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001041">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/AttackTrail/WightAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Skeletons/03DE6AD6-5EB4-4EFC-AE57-EC1D7D6EDEF8.gr2"</uid>
+                                <Geometry ObjectRecordID="1003270">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/AttackTrail/WightAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Geometries/9F947691-8382-4B2E-8A77-EF6156C944B5"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001055">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/AttackTrail/WightAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/54944DA9-C926-439D-8CBD-C6F29185D0D7.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="796">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/EB582B3B-56D4-43F3-99F4-BC2A3475343F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wraith_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Sounds/1FF274E6-BDEE-447B-ABD7-B84F655B2463.wav"</uid>
+                    <Effect ObjectRecordID="562">
+                        <Item href="#n:inline(ParticleInstance)" id="item_9ebb9bca-f5e0-4582-8200-b5663381d32e">
+                            <ParticleInstance ObjectRecordID="756">
+                                <Particle href="#n:inline(Particle)" id="item_1142441a-90f4-4d11-9562-f41d1d0e39a7">
+                                    <Particle ObjectRecordID="401">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/B3C300CF-5647-4BF1-9F5C-F4F2993E168E"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1001062">
+                            <Particle ObjectRecordID="1000791">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/18CE3058-BB7C-49AC-97C7-740AB78DB47E"</uid>
+                                <Texture ObjectRecordID="1001048">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                                <Texture ObjectRecordID="1001044">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/FireSequence/NoADD/Colorless/Fire06.dds"/>
+                                <Texture ObjectRecordID="1001046">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                                <Texture ObjectRecordID="1001050">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                                <Texture ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                        <ModelInstance ObjectRecordID="1000400">
+                            <Model ObjectRecordID="1002974">
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012373">
+                                    <Texture ObjectRecordID="1009055">
+                                        <SrcName href="/Effects/Textures/AttackTrail5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail5.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012373">
+                                    <Texture ObjectRecordID="1009055">
+                                        <SrcName href="/Effects/Textures/AttackTrail5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail5.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Material ObjectRecordID="1012373">
+                                    <Texture ObjectRecordID="1009055">
+                                        <SrcName href="/Effects/Textures/AttackTrail5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail5.(Texture).dds"/>
+                                <Material ObjectRecordID="1012371">
+                                    <Texture ObjectRecordID="1009054">
+                                        <SrcName href="/Effects/Textures/AttackTrail4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/_(Model)/Effects/Characters/Wraith/death-AttackTrail4.(Texture).dds"/>
+                                <Skeleton ObjectRecordID="1001151">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Skeletons/323171F2-A6C5-43AA-8860-C17EFA1CFEAB.gr2"</uid>
+                                <Geometry ObjectRecordID="1003384">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Geometries/93293581-393C-42C9-B170-111950C97C4A"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001193">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/WraithDeath2.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/ED1E6BE0-F1D2-466E-B859-C0CEB889A4ED.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="798">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/55F9C033-A5A0-4FD1-81E9-3C90B5FAD85C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wraith_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Sounds/D0D496F8-1DC0-439C-9E83-6AAA76BD8AEE.wav"</uid>
+                    <Effect ObjectRecordID="564">
+                        <ParticleInstance ObjectRecordID="1000868">
+                            <Particle ObjectRecordID="1000660">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/42192CA2-0A37-45E7-8FF8-44D1996D3E84"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000585">
+                            <Particle href="#n:inline(Particle)" id="item_08a6acf9-4ce9-4f1c-9fe6-a12531c750f9">
+                                <Particle ObjectRecordID="1000492">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/0ADE969A-BA81-48FC-82E3-2DAAD2B30F19"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000586">
+                            <Particle href="#n:inline(Particle)" id="item_2df4c279-772e-4477-ab99-99f48c32648b">
+                                <Particle ObjectRecordID="1000490">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/L_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/533D9D05-E080-4561-A965-24D7F3493F9A"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000587">
+                            <Particle href="#n:inline(Particle)" id="item_2fe73ded-553a-498f-9d2e-01eb734250d8">
+                                <Particle ObjectRecordID="1000491">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/R_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/793C1DA7-3154-4136-B397-18128FD234C1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_39a778d7-e053-47f3-b915-d2a58551d167">
+                            <ParticleInstance ObjectRecordID="759">
+                                <Particle ObjectRecordID="404">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/ABA08079-07D8-4988-8ED0-1845694CCC2E"</uid>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000907">
+                            <Particle ObjectRecordID="1000686">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Stick_Bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/2E8A8749-8672-4DB1-8C02-E27BE8F09304"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="799">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/A5BA282C-FA06-486B-A278-108707600AB8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.move.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wraith_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Sounds/DFAE9992-5F71-4CD3-9003-5DFCEBF23EDF.wav"</uid>
+                    <Effect ObjectRecordID="564">
+                        <ParticleInstance ObjectRecordID="1000868">
+                            <Particle ObjectRecordID="1000660">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/42192CA2-0A37-45E7-8FF8-44D1996D3E84"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000585">
+                            <Particle href="#n:inline(Particle)" id="item_08a6acf9-4ce9-4f1c-9fe6-a12531c750f9">
+                                <Particle ObjectRecordID="1000492">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/0ADE969A-BA81-48FC-82E3-2DAAD2B30F19"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000586">
+                            <Particle href="#n:inline(Particle)" id="item_2df4c279-772e-4477-ab99-99f48c32648b">
+                                <Particle ObjectRecordID="1000490">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/L_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/533D9D05-E080-4561-A965-24D7F3493F9A"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000587">
+                            <Particle href="#n:inline(Particle)" id="item_2fe73ded-553a-498f-9d2e-01eb734250d8">
+                                <Particle ObjectRecordID="1000491">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/R_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/793C1DA7-3154-4136-B397-18128FD234C1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_39a778d7-e053-47f3-b915-d2a58551d167">
+                            <ParticleInstance ObjectRecordID="759">
+                                <Particle ObjectRecordID="404">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/ABA08079-07D8-4988-8ED0-1845694CCC2E"</uid>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000907">
+                            <Particle ObjectRecordID="1000686">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Stick_Bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/2E8A8749-8672-4DB1-8C02-E27BE8F09304"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="853">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/2906AA7E-1DF3-4EF0-ABAB-6ED1CA8B3679.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wraith_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Sounds/8DA5995A-AD2B-4ECB-97BE-43AF1CCC26E3.wav"</uid>
+                    <Effect ObjectRecordID="564">
+                        <ParticleInstance ObjectRecordID="1000868">
+                            <Particle ObjectRecordID="1000660">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/42192CA2-0A37-45E7-8FF8-44D1996D3E84"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000585">
+                            <Particle href="#n:inline(Particle)" id="item_08a6acf9-4ce9-4f1c-9fe6-a12531c750f9">
+                                <Particle ObjectRecordID="1000492">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/0ADE969A-BA81-48FC-82E3-2DAAD2B30F19"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000586">
+                            <Particle href="#n:inline(Particle)" id="item_2df4c279-772e-4477-ab99-99f48c32648b">
+                                <Particle ObjectRecordID="1000490">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/L_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/533D9D05-E080-4561-A965-24D7F3493F9A"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000587">
+                            <Particle href="#n:inline(Particle)" id="item_2fe73ded-553a-498f-9d2e-01eb734250d8">
+                                <Particle ObjectRecordID="1000491">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/R_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/793C1DA7-3154-4136-B397-18128FD234C1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_39a778d7-e053-47f3-b915-d2a58551d167">
+                            <ParticleInstance ObjectRecordID="759">
+                                <Particle ObjectRecordID="404">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/ABA08079-07D8-4988-8ED0-1845694CCC2E"</uid>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000907">
+                            <Particle ObjectRecordID="1000686">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Stick_Bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/2E8A8749-8672-4DB1-8C02-E27BE8F09304"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000418">
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/A4ADD0CC-621D-4ACA-8672-1473BED05DC0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.specability.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Wraith\Wraith_specability.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Sounds/7CA988C2-4BA6-4C05-8CCE-6DF3566CFB5B.wav"</uid>
+                    <Effect ObjectRecordID="1000543">
+                        <ParticleInstance ObjectRecordID="1000868">
+                            <Particle ObjectRecordID="1000660">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/42192CA2-0A37-45E7-8FF8-44D1996D3E84"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000585">
+                            <Particle href="#n:inline(Particle)" id="item_08a6acf9-4ce9-4f1c-9fe6-a12531c750f9">
+                                <Particle ObjectRecordID="1000492">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/0ADE969A-BA81-48FC-82E3-2DAAD2B30F19"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000586">
+                            <Particle href="#n:inline(Particle)" id="item_2df4c279-772e-4477-ab99-99f48c32648b">
+                                <Particle ObjectRecordID="1000490">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/L_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/533D9D05-E080-4561-A965-24D7F3493F9A"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000587">
+                            <Particle href="#n:inline(Particle)" id="item_2fe73ded-553a-498f-9d2e-01eb734250d8">
+                                <Particle ObjectRecordID="1000491">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/R_Hand_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/793C1DA7-3154-4136-B397-18128FD234C1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000871">
+                            <Particle ObjectRecordID="1000663">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/specability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/21675939-4DDC-431F-97EC-6AB8A73D5CE1"</uid>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                                <Texture ObjectRecordID="3239">
+                                    <SrcName href="/Effects/Textures/SparkBlue03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/SparkBlue03.dds"/>
+                                <Texture ObjectRecordID="4815">
+                                    <SrcName href="/Effects/Textures/SparkGreen01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/SparkGreen01.dds"/>
+                        <ParticleInstance ObjectRecordID="1000873">
+                            <Particle ObjectRecordID="404">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wright/idle00_hip_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/ABA08079-07D8-4988-8ED0-1845694CCC2E"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow08.dds"/>
+                        <ParticleInstance ObjectRecordID="1000907">
+                            <Particle ObjectRecordID="1000686">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Wraith/Bone/Stick_Bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/2E8A8749-8672-4DB1-8C02-E27BE8F09304"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Glow05.dds"/>
+                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/animations/C7267454-CE44-452E-9870-58FEC25DFC96.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/Wraith.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Wraith.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Wraith/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_afb71e8d-31ab-4bba-b7db-df493632d74d">
+            <Win3DObj ObjectRecordID="42">
+                <Model ObjectRecordID="3946">
+                    <Material ObjectRecordID="1009739">
+                        <Texture ObjectRecordID="1624">
+                            <SrcName href="/texture/Creatures/Necropolis/Wraith.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Creatures/Necropolis/Wraith/Wraith.tga.dds"/>
+                    <Material ObjectRecordID="1009739">
+                        <Texture ObjectRecordID="1624">
+                            <SrcName href="/texture/Creatures/Necropolis/Wraith.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Creatures/Necropolis/Wraith/Wraith.tga.dds"/>
+                    <Material ObjectRecordID="1009741">
+                        <Texture ObjectRecordID="1624">
+                            <SrcName href="/texture/Creatures/Necropolis/Wraith.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Wraith/Textures/Creatures/Necropolis/Wraith/Wraith.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_e6ceda56-0c32-4302-9fdb-155d5d27c4d3">
+                        <Skeleton ObjectRecordID="1289">
+                            <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Skeletons/83861619-F497-41B7-976B-228C4F845035.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_b61ade1f-29bb-4f25-99eb-a4e2befa98fb">
+                        <Geometry ObjectRecordID="3387">
+                            <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/Geometries/34F7499B-BF96-448E-BF25-7DB866C21A7B"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_57876ea2-3040-4338-8539-e88d6410bacb">
+                                <AIGeometry ObjectRecordID="344">
+                                    <SrcName href="/models/Creatures/Necropolis/Wraith.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Wraith/bin/AIGeometries/B1F214D9-3581-4290-AFCA-E064E92917CF"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

@@ -1,0 +1,586 @@
+<Creature ObjectRecordID="1000001">
+    <AdvMapMonsterShared ObjectRecordID="1000001">
+        <Model ObjectRecordID="6160">
+            <Material ObjectRecordID="1012086">
+                <Texture ObjectRecordID="1008851">
+                    <SrcName href="/texture/Creatures/Preserve/Druid_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/_(Model)/Creatures/Preserve/Druid_LOD-Druid_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012087">
+                <Texture ObjectRecordID="1008852">
+                    <SrcName href="/texture/Creatures/Preserve/Druid_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/_(Model)/Creatures/Preserve/Druid_LOD-Druid_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012087">
+                <Texture ObjectRecordID="1008852">
+                    <SrcName href="/texture/Creatures/Preserve/Druid_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/_(Model)/Creatures/Preserve/Druid_LOD-Druid_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_4cc8a4ae-94ca-4e47-8b70-dac6a887128a">
+                <Skeleton ObjectRecordID="703">
+                    <SrcName href="/models/Creatures/Preserve/Druid_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/376FF433-15A1-4120-AB39-22A8DBB57AFD.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_4c1f74a0-9962-4738-9d8a-0c2a83bc1de1">
+                <Geometry ObjectRecordID="5350">
+                    <SrcName href="/models/Creatures/Preserve/Druid_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/9E3DD414-4739-4A91-A5BE-79E72D4B190E"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_344e6a10-dded-42ba-90c7-1bd119363ce6">
+                        <AIGeometry ObjectRecordID="243">
+                            <SrcName href="/models/Creatures/Preserve/Druid_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/AIGeometries/DA27B827-9A0D-4B23-870D-C7A2432731DF"</uid>
+        <AnimSet ObjectRecordID="188">
+            <BasicSkelAnim ObjectRecordID="411">
+                <SrcName href="/models/Creatures/Preserve/Druid_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/6CACFCA9-3428-4705-BA90-0FCEF5F30609.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip_adventure/Druid.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Preserve/Druid_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/Druid/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Text/Game/Creatures/Preserve/Druid.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001254">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Text/Game/Creatures/Preserve/Druid.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Text/Game/Creatures/Preserve/Druid_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Text/Game/Creatures/Preserve/Druid_desc.txt"/>
+        <Texture ObjectRecordID="1003057">
+            <SrcName href="/UI/Icons/Creatures/Preseve/druid_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Interface/CombatArena/Faces/Preseve/ico_Druid.dds"/>
+        <Texture ObjectRecordID="1003365">
+            <SrcName href="/UI/Icons/Creatures/Preseve/druid_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Interface/CombatArena/Faces/Preseve/ico_Druid_32.dds"/>
+        <Texture ObjectRecordID="1003364">
+            <SrcName href="/UI/Icons/Creatures/Preseve/druid_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Interface/CombatArena/Faces/Preseve/ico_Druid_64.dds"/>
+        <Texture ObjectRecordID="1003363">
+            <SrcName href="/UI/Icons/Creatures/Preseve/druid_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Interface/CombatArena/Faces/Preseve/ico_Druid_128.dds"/>
+        <Character ObjectRecordID="126">
+            <Model ObjectRecordID="6158">
+                <Item href="#n:inline(Material)" id="item_ecb50fa6-c18c-42e7-b5e6-80e0c6c4faa9">
+                    <Material ObjectRecordID="10292">
+                        <Texture ObjectRecordID="2591">
+                            <SrcName href="/texture/Creatures/Preserve/Druid.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Preserve_____11264/Druid/Druid.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_16c453eb-c5cc-46de-aa20-6c4946349bca">
+                    <Material ObjectRecordID="10293">
+                        <Texture ObjectRecordID="2592">
+                            <SrcName href="/texture/Creatures/Preserve/Druid_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Preserve_____11264/Druid/Druid_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_b91285a3-fd24-4ec1-a705-5f53c0e58356">
+                    <Material ObjectRecordID="10294">
+                        <Texture ObjectRecordID="2592">
+                            <SrcName href="/texture/Creatures/Preserve/Druid_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Preserve_____11264/Druid/Druid_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_ac53d2c3-8075-4cb3-a2fe-5ef47504d9aa">
+                    <Skeleton ObjectRecordID="701">
+                        <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/EF6A8E5E-82F4-4BA5-910A-DE2850F13CA4.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_c1a8fa7b-76bc-47e0-b2fb-1ee780d51877">
+                    <Geometry ObjectRecordID="5348">
+                        <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/C5425F9A-2B36-496E-904C-3775BB87BE88"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_a0e4e1f1-2a61-446b-bd9a-84de10cf0ab1">
+                            <AIGeometry ObjectRecordID="242">
+                                <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/AIGeometries/211B8D3B-F481-41E0-B9B8-C0406E6C1E05"</uid>
+            <AnimSet ObjectRecordID="187">
+                <BasicSkelAnim ObjectRecordID="410">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/810D8A72-FE4B-4C4F-9A70-071C68877559.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/D8057018-5680-427F-8BE4-860ADBDC4984.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="423">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/20C99A85-2B23-4A03-B4EF-F8C49882FF26.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000067">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/75E57D23-620B-41C5-8507-2ED713BB59D5.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="580">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/EB8052AF-DD2A-4D0D-A1BC-A0642C3BFB42.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000063">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/61D2E2BF-1725-4296-86B8-747D643729EF.wav"</uid>
+                    <Effect ObjectRecordID="743">
+                        <ParticleInstance ObjectRecordID="965">
+                            <Particle href="#n:inline(Particle)" id="item_6be59f6b-1652-433b-a2bd-41753974a94c">
+                                <Particle ObjectRecordID="527">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/99EC0653-AB8C-4D3E-93D5-A70B14CA2330"</uid>
+                                <Texture ObjectRecordID="4814">
+                                    <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SmokeColored00.dds"/>
+                                <Texture ObjectRecordID="818">
+                                    <SrcName href="/Effects/Textures/GlowOrange01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange01.dds"/>
+                                <Texture ObjectRecordID="4815">
+                                    <SrcName href="/Effects/Textures/SparkGreen01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SparkGreen01.dds"/>
+                                <Texture ObjectRecordID="819">
+                                    <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange02.dds"/>
+                        <ModelInstance ObjectRecordID="214">
+                            <Model ObjectRecordID="7880">
+                                <Item href="#n:inline(Material)" id="item_b046e058-f8f0-494f-9d5e-41907ac9d329">
+                                    <Material ObjectRecordID="20464">
+                                        <Texture ObjectRecordID="4810">
+                                            <SrcName href="/Effects/Textures/Spells/Druid_symbol.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Druid_symbol.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_9fed45e4-5886-413c-b319-aa53cc946be1">
+                                    <Material ObjectRecordID="20465">
+                                        <Texture ObjectRecordID="4811">
+                                            <SrcName href="/Effects/Textures/Spells/Druid_thorn.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Druid_thorn.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_b4086863-468d-4a29-8c15-b7100dd10aa2">
+                                    <Material ObjectRecordID="20466">
+                                        <Texture ObjectRecordID="4812">
+                                            <SrcName href="/Effects/Textures/Spells/Wave06NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Wave06NoADD.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_5006ad8b-983c-400d-8f65-442765b40f30">
+                                    <Skeleton ObjectRecordID="1671">
+                                        <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/B8DCDFBA-135A-4995-B912-1AEDDE41BA21.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_4916a180-c109-4b29-8471-23082b6571b4">
+                                    <Geometry ObjectRecordID="7039">
+                                        <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/8347ACB6-6DD3-42F3-823E-DB0A6148EEDF"</uid>
+                                        <AIGeometry href="#n:inline(AIGeometry)" id="item_7f4ce9d0-9aba-445d-91d9-c43e2133c432">
+                                            <AIGeometry ObjectRecordID="462">
+                                                <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/AIGeometries/7F9A52BE-438C-4BAC-83AB-A3E5959FE855"</uid>
+                            <BasicSkelAnim ObjectRecordID="977">
+                                <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/5C45CF8C-03C5-4F38-B7E6-2B30F6CFAB8A.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="581">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/C597F640-D799-4D23-B491-418E3C48B909.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000064">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_cast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/33DD282E-426D-426E-A989-93CD17404F90.wav"</uid>
+                    <Effect ObjectRecordID="746">
+                        <ParticleInstance ObjectRecordID="968">
+                            <Particle href="#n:inline(Particle)" id="item_dcdb4832-789c-4e48-a134-624003adbe08">
+                                <Particle ObjectRecordID="530">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Druid/Cast.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/BD826F52-E400-4D34-A6F5-2CEAB7452AF1"</uid>
+                                <Texture ObjectRecordID="4814">
+                                    <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SmokeColored00.dds"/>
+                                <Texture ObjectRecordID="819">
+                                    <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange02.dds"/>
+                                <Texture ObjectRecordID="4815">
+                                    <SrcName href="/Effects/Textures/SparkGreen01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SparkGreen01.dds"/>
+                                <Texture ObjectRecordID="1001384">
+                                    <SrcName href="/Effects/Textures/Spells/RaysGold04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/RaysGold04.dds"/>
+                        <ModelInstance ObjectRecordID="217">
+                            <Model ObjectRecordID="7892">
+                                <Item href="#n:inline(Material)" id="item_b4b99adf-ad11-40e4-91a8-637e3ee557d6">
+                                    <Material ObjectRecordID="20547">
+                                        <Texture ObjectRecordID="4826">
+                                            <SrcName href="/Effects/Textures/Clouds/Lightning05.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Cast/Lightning05.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_11641ac6-3bea-484e-b6b1-c9346a323f78">
+                                    <Material ObjectRecordID="20548">
+                                        <Texture ObjectRecordID="4826">
+                                            <SrcName href="/Effects/Textures/Clouds/Lightning05.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Cast/Lightning05.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_76c3f836-fc2a-4f2e-8b61-c283f9809101">
+                                    <Material ObjectRecordID="20549">
+                                        <Texture ObjectRecordID="3619">
+                                            <SrcName href="/Effects/Textures/GlowYellow01NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowYellow01NoADD.dds"/>
+                                <Item href="#n:inline(Material)" id="item_8f71f5f7-75c5-4e3a-8465-85595cb1cc06">
+                                    <Material ObjectRecordID="20550">
+                                        <Texture ObjectRecordID="4426">
+                                            <SrcName href="/Effects/Textures/Glow10NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported_______320/Effects/Towns/HavenRays/Glow10NoADD.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_beb78cfb-1fe9-4043-89dc-d2ed7cb6e31b">
+                                    <Material ObjectRecordID="20551">
+                                        <Texture ObjectRecordID="4812">
+                                            <SrcName href="/Effects/Textures/Spells/Wave06NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Wave06NoADD.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_ed02ffc8-7e7b-4990-9479-0546a2af9ed1">
+                                    <Material ObjectRecordID="20552">
+                                        <Texture ObjectRecordID="4812">
+                                            <SrcName href="/Effects/Textures/Spells/Wave06NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Wave06NoADD.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_1408b117-e37b-4c7c-a40e-35f02e9fb7dc">
+                                    <Skeleton ObjectRecordID="1680">
+                                        <SrcName href="/Effects/Characters/PRESERVE/Druid/Cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/3FED56D1-B408-4D1F-A139-A1A642F4B3E5.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_8ecf2516-2793-4fb2-89a3-87688295a416">
+                                    <Geometry ObjectRecordID="7051">
+                                        <SrcName href="/Effects/Characters/PRESERVE/Druid/Cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/AD2DFC4C-5A3D-40AF-9478-DAEDA28D333A"</uid>
+                            <BasicSkelAnim ObjectRecordID="980">
+                                <SrcName href="/Effects/Characters/PRESERVE/Druid/Cast.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/6FCA49A2-13F5-4798-B65B-34670E7180F9.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="582">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/22AF7D43-122F-4B63-B7F0-DCC1C3E4B23C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000065">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/566BC99C-279B-4807-B1F4-23378C5B08BD.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="583">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/C113D635-BCC6-4734-A12A-99D2375934A6.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.move.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000068">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/9771D290-994C-4215-BB4F-3F9857773909.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="580">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/EB8052AF-DD2A-4D0D-A1BC-A0642C3BFB42.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000063">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/61D2E2BF-1725-4296-86B8-747D643729EF.wav"</uid>
+                    <Effect ObjectRecordID="743">
+                        <ParticleInstance ObjectRecordID="965">
+                            <Particle href="#n:inline(Particle)" id="item_6be59f6b-1652-433b-a2bd-41753974a94c">
+                                <Particle ObjectRecordID="527">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/99EC0653-AB8C-4D3E-93D5-A70B14CA2330"</uid>
+                                <Texture ObjectRecordID="4814">
+                                    <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SmokeColored00.dds"/>
+                                <Texture ObjectRecordID="818">
+                                    <SrcName href="/Effects/Textures/GlowOrange01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange01.dds"/>
+                                <Texture ObjectRecordID="4815">
+                                    <SrcName href="/Effects/Textures/SparkGreen01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SparkGreen01.dds"/>
+                                <Texture ObjectRecordID="819">
+                                    <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange02.dds"/>
+                        <ModelInstance ObjectRecordID="214">
+                            <Model ObjectRecordID="7880">
+                                <Item href="#n:inline(Material)" id="item_b046e058-f8f0-494f-9d5e-41907ac9d329">
+                                    <Material ObjectRecordID="20464">
+                                        <Texture ObjectRecordID="4810">
+                                            <SrcName href="/Effects/Textures/Spells/Druid_symbol.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Druid_symbol.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_9fed45e4-5886-413c-b319-aa53cc946be1">
+                                    <Material ObjectRecordID="20465">
+                                        <Texture ObjectRecordID="4811">
+                                            <SrcName href="/Effects/Textures/Spells/Druid_thorn.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Druid_thorn.tga.dds"/>
+                                <Item href="#n:inline(Material)" id="item_b4086863-468d-4a29-8c15-b7100dd10aa2">
+                                    <Material ObjectRecordID="20466">
+                                        <Texture ObjectRecordID="4812">
+                                            <SrcName href="/Effects/Textures/Spells/Wave06NoADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot/Wave06NoADD.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_5006ad8b-983c-400d-8f65-442765b40f30">
+                                    <Skeleton ObjectRecordID="1671">
+                                        <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/B8DCDFBA-135A-4995-B912-1AEDDE41BA21.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_4916a180-c109-4b29-8471-23082b6571b4">
+                                    <Geometry ObjectRecordID="7039">
+                                        <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/8347ACB6-6DD3-42F3-823E-DB0A6148EEDF"</uid>
+                                        <AIGeometry href="#n:inline(AIGeometry)" id="item_7f4ce9d0-9aba-445d-91d9-c43e2133c432">
+                                            <AIGeometry ObjectRecordID="462">
+                                                <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/AIGeometries/7F9A52BE-438C-4BAC-83AB-A3E5959FE855"</uid>
+                            <BasicSkelAnim ObjectRecordID="977">
+                                <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/5C45CF8C-03C5-4F38-B7E6-2B30F6CFAB8A.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="964">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/98A04FF0-B195-47D9-BEC0-E3E7C6A2046C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.attack01.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000062">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_attack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/FF516809-0ABE-4798-B326-B2B256C5E553.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="965">
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/5A10FFAC-4D51-4EFC-80A1-8E1EA013C555.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000066">
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/2A847EF6-49B8-402E-9728-1C97645F5C3B.wav"</uid>
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/3E0A8412-605F-41FD-857F-813084483DBB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.stir.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\Druid\Druid_stir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Sounds/FE0AD564-2B7C-449A-8491-30469C73B48D.wav"</uid>
+                    <SrcName href="/models/Creatures/Preserve/Druid.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/2762FEF3-CE6E-45E7-9747-AED97BA1DA08.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Druid/Clip/Druid.spneutral.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Preserve/Druid.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/Druid/Clip/"/>
+        <Shot ObjectRecordID="1000000">
+            <Effect ObjectRecordID="744">
+                <Item href="#n:inline(LightInstance)" id="item_da22c2de-f83b-47fa-8856-6c76c0e702c4">
+                    <LightInstance ObjectRecordID="1000055">
+                        <Light href="#n:inline(AnimLight)" id="item_d53a77d0-8582-48f9-b52b-52f2db12d211">
+                            <AnimLight ObjectRecordID="1000051">
+                                <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Lights/72BC1BD5-89E0-4038-83E3-729C6004FC54"</uid>
+                <Item href="#n:inline(ModelInstance)" id="item_f5dd749a-3730-482e-b565-ebe2179adec6">
+                    <ModelInstance ObjectRecordID="215">
+                        <Model ObjectRecordID="7881">
+                            <Item href="#n:inline(Material)" id="item_e1b259be-787d-4c16-b68d-039adf428195">
+                                <Material ObjectRecordID="20467">
+                                    <Texture ObjectRecordID="4813">
+                                        <SrcName href="/Effects/Textures/Spells/DruidShot_charge.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported/Effects/Characters/Druid/Shot_Charge/DruidShot_charge.tga.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_860a3a95-04d3-4123-a75d-3cfed67a7b92">
+                                <Skeleton ObjectRecordID="1672">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/4493AC2A-C197-4A62-81CF-CE5ABFDDE023.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_b7846a1b-d77a-4d7c-89b0-e2460892d57b">
+                                <Geometry ObjectRecordID="7040">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/9B655C0C-0C1B-4BAF-B103-0A0A36530E2D"</uid>
+                                    <AIGeometry href="#n:inline(AIGeometry)" id="item_12caf9db-8872-4105-8ecc-c4fb5d93e4ed">
+                                        <AIGeometry ObjectRecordID="463">
+                                            <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/AIGeometries/CBE64131-CAA0-4848-8168-4B29489051C2"</uid>
+                        <BasicSkelAnim ObjectRecordID="978">
+                            <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/43DCD402-B93D-45E8-A1BE-0AA1202B6C82.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <Effect ObjectRecordID="1000012">
+                    <Item href="#n:inline(ParticleInstance)" id="item_0846d5bc-04eb-4503-9b66-8a99af8e98ff">
+                        <ParticleInstance ObjectRecordID="966">
+                            <Particle href="#n:inline(Particle)" id="item_7088e189-a1f2-4b56-b671-fedaa8d21d9f">
+                                <Particle ObjectRecordID="528">
+                                    <SrcName href="/Effects/Characters/PRESERVE/Druid/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/02B72319-A25B-4868-9F58-D1706E6C7E41"</uid>
+                                <Texture ObjectRecordID="4814">
+                                    <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SmokeColored00.dds"/>
+                                <Texture ObjectRecordID="818">
+                                    <SrcName href="/Effects/Textures/GlowOrange01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange01.dds"/>
+                                <Texture ObjectRecordID="818">
+                                    <SrcName href="/Effects/Textures/GlowOrange01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange01.dds"/>
+                                <Texture ObjectRecordID="819">
+                                    <SrcName href="/Effects/Textures/GlowOrange02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/GlowOrange02.dds"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Material ObjectRecordID="4213">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Material ObjectRecordID="4214">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Druid/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Druid/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                    <Win3DObjSizeDesc ObjectRecordID="5">

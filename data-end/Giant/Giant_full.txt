@@ -1,0 +1,2700 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000049">
+    <AttackSkill>27</AttackSkill>
+    <DefenceSkill>27</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>40</MinDamage>
+    <MaxDamage>70</MaxDamage>
+    <Speed>6</Speed>
+    <Initiative>10</Initiative>
+    <Flying>false</Flying>
+    <Health>175</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>242</Exp>
+    <Power>4822</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>7</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_TITAN</PairCreature>
+    <CreatureTown>TOWN_ACADEMY</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_AIR</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>1</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>1</Gem>
+        <Gold>2700</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000034">
+        <Model ObjectRecordID="7444">
+            <Materials>
+                <Material ObjectRecordID="18087">
+                    <Texture ObjectRecordID="4385">
+                        <SrcName href="/texture/Creatures/Academy/Giant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Giant/Giant.tga.dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>512</Width>
+                        <Height>512</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>5788509</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0.3</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Texture ObjectRecordID="1001528">
+                        <SrcName href="/texture/Creatures/Academy/Titan_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Titan/Titan_miror.dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>4342338</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_2fc601d6-9192-4c2d-bf65-2f20599139f6">
+                <Skeleton ObjectRecordID="1436">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/87B71C0A-93B6-4398-980C-50FA9B4F1BF7.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_2e4ac5c8-a463-446a-bcb9-a538e7a153ce">
+                <Geometry ObjectRecordID="6642">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/D2991035-4575-47E8-88F8-321E802F4618"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>4.78131</x>
+                        <y>1.01924</y>
+                        <z>4.74447</z>
+                    </Size>
+                    <Center>
+                        <x>0</x>
+                        <y>-0.0493073</y>
+                        <z>2.37114</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>0.00602187</x>
+                        <y>0.0726621</y>
+                        <z>4.57201</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_e27ebcfc-370c-4997-8da6-7034131b9abf">
+                        <AIGeometry ObjectRecordID="380">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>0.082227</y>
+                                <z>2.38937</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>1.37188</x>
+                                <y>0.669147</y>
+                                <z>2.41443</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/AIGeometries/03980452-781A-43E5-8B6A-77387A0F0701"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>Body_meshShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="294">
+            <animations>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000035">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/A6D35D44-DF1B-4B2C-8CDF-72C4A2CB2DD4.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000403">
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantAttack.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B771140E-A8F1-48FA-8D81-66B595048C48.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect ObjectRecordID="1000591">
+                            <Instances/>
+                            <Lights/>
+                            <Models>
+                                <ModelInstance ObjectRecordID="1000286">
+                                    <Model ObjectRecordID="1002792">
+                                        <Materials>
+                                            <Material ObjectRecordID="18049">
+                                                <Texture ObjectRecordID="4374">
+                                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                    <AddrType>WRAP_X</AddrType>
+                                                    <Format>TF_DXT3</Format>
+                                                    <Width>64</Width>
+                                                    <Height>128</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>733617156</AverageColor>
+                                                    <InstantLoad>false</InstantLoad>
+                                                    <IsDXT>true</IsDXT>
+                                                    <FlipY>false</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Bump/>
+                                                <SpecFactor>0</SpecFactor>
+                                                <SpecColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </SpecColor>
+                                                <Gloss/>
+                                                <MetalMirror>0</MetalMirror>
+                                                <DielMirror>0</DielMirror>
+                                                <Mirror/>
+                                                <CastShadow>false</CastShadow>
+                                                <ReceiveShadow>false</ReceiveShadow>
+                                                <Priority>0</Priority>
+                                                <TranslucentColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </TranslucentColor>
+                                                <FloatParam>0</FloatParam>
+                                                <DetailTexture/>
+                                                <DetailScale>5</DetailScale>
+                                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                <LightingMode>L_SELFILLUM</LightingMode>
+                                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                <Is2Sided>true</Is2Sided>
+                                                <Effect>M_GENERIC</Effect>
+                                                <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                <AffectedByFog>true</AffectedByFog>
+                                                <AddPlaced>true</AddPlaced>
+                                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                                            </Material>
+                                            <Material ObjectRecordID="18049">
+                                                <Texture ObjectRecordID="4374">
+                                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                    <AddrType>WRAP_X</AddrType>
+                                                    <Format>TF_DXT3</Format>
+                                                    <Width>64</Width>
+                                                    <Height>128</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>733617156</AverageColor>
+                                                    <InstantLoad>false</InstantLoad>
+                                                    <IsDXT>true</IsDXT>
+                                                    <FlipY>false</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Bump/>
+                                                <SpecFactor>0</SpecFactor>
+                                                <SpecColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </SpecColor>
+                                                <Gloss/>
+                                                <MetalMirror>0</MetalMirror>
+                                                <DielMirror>0</DielMirror>
+                                                <Mirror/>
+                                                <CastShadow>false</CastShadow>
+                                                <ReceiveShadow>false</ReceiveShadow>
+                                                <Priority>0</Priority>
+                                                <TranslucentColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </TranslucentColor>
+                                                <FloatParam>0</FloatParam>
+                                                <DetailTexture/>
+                                                <DetailScale>5</DetailScale>
+                                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                <LightingMode>L_SELFILLUM</LightingMode>
+                                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                <Is2Sided>true</Is2Sided>
+                                                <Effect>M_GENERIC</Effect>
+                                                <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                <AffectedByFog>true</AffectedByFog>
+                                                <AddPlaced>true</AddPlaced>
+                                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                                            </Material>
+                                            <Material ObjectRecordID="18049">
+                                                <Texture ObjectRecordID="4374">
+                                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                    <AddrType>WRAP_X</AddrType>
+                                                    <Format>TF_DXT3</Format>
+                                                    <Width>64</Width>
+                                                    <Height>128</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>733617156</AverageColor>
+                                                    <InstantLoad>false</InstantLoad>
+                                                    <IsDXT>true</IsDXT>
+                                                    <FlipY>false</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Bump/>
+                                                <SpecFactor>0</SpecFactor>
+                                                <SpecColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </SpecColor>
+                                                <Gloss/>
+                                                <MetalMirror>0</MetalMirror>
+                                                <DielMirror>0</DielMirror>
+                                                <Mirror/>
+                                                <CastShadow>false</CastShadow>
+                                                <ReceiveShadow>false</ReceiveShadow>
+                                                <Priority>0</Priority>
+                                                <TranslucentColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </TranslucentColor>
+                                                <FloatParam>0</FloatParam>
+                                                <DetailTexture/>
+                                                <DetailScale>5</DetailScale>
+                                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                <LightingMode>L_SELFILLUM</LightingMode>
+                                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                <Is2Sided>true</Is2Sided>
+                                                <Effect>M_GENERIC</Effect>
+                                                <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                <AffectedByFog>true</AffectedByFog>
+                                                <AddPlaced>true</AddPlaced>
+                                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                                            </Material>
+                                        </Materials>
+                                        <Skeleton ObjectRecordID="1001021">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                            <RootJoint>Global</RootJoint>
+                                            <MSRFormat>true</MSRFormat>
+                                            <Animations/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/4896BD0B-DB88-4FCD-BF86-257C94403503.gr2"</uid>
+                                        </Skeleton>
+                                        <Geometry ObjectRecordID="1003251">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/2029EB07-E5FC-49FA-BBF8-89672AF9B190"</uid>
+                                            <RootMesh>Global</RootMesh>
+                                            <RootJoint>Global</RootJoint>
+                                            <Size>
+                                                <x>3.89111</x>
+                                                <y>4.68918</y>
+                                                <z>3.2098</z>
+                                            </Size>
+                                            <Center>
+                                                <x>0.23493</x>
+                                                <y>-0.945094</y>
+                                                <z>2.35743</z>
+                                            </Center>
+                                            <BestFitPoint>
+                                                <x>-0.149633</x>
+                                                <y>-1.59972</y>
+                                                <z>3.92265</z>
+                                            </BestFitPoint>
+                                            <Dir>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>0</w>
+                                            </Dir>
+                                            <AIGeometry/>
+                                            <NumMeshes>3</NumMeshes>
+                                            <MaterialQuantities>
+                                                <Item>1</Item>
+                                                <Item>1</Item>
+                                                <Item>1</Item>
+                                            </MaterialQuantities>
+                                            <MeshNames>
+                                                <Item>Trail01Shape</Item>
+                                                <Item>Trail02Shape</Item>
+                                                <Item>Trail03Shape</Item>
+                                            </MeshNames>
+                                            <MeshAnimated/>
+                                            <MeshWindAffected/>
+                                        </Geometry>
+                                        <Animations/>
+                                        <WindPower>1</WindPower>
+                                    </Model>
+                                    <BasicSkelAnim ObjectRecordID="1001031">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/0D44FCE8-D48E-45DA-8D12-E0E2FE745202.smd"</uid>
+                                        <ExpSrcClip href=""/>
+                                        <ExpRootTransform>Global</ExpRootTransform>
+                                        <ExpFrameFirst>0</ExpFrameFirst>
+                                        <ExpFrameLast>0</ExpFrameLast>
+                                        <ExpSettingsFile href=""/>
+                                        <MovementSpeed>0</MovementSpeed>
+                                        <SpeedFactor>1</SpeedFactor>
+                                        <Sound/>
+                                        <Effect/>
+                                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                                        <SpeedLineMaterial/>
+                                    </BasicSkelAnim>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1</Scale>
+                                    <Offset>0</Offset>
+                                    <CycleLength>0</CycleLength>
+                                    <CycleCount>1</CycleCount>
+                                    <GlueToBone>0</GlueToBone>
+                                </ModelInstance>
+                            </Models>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000036">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B12F2366-D3EA-41A3-BDC6-DD7257B906F1.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000536">
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantDeath.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/F447B97C-5220-4AF2-9FD4-716E669427EA.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000037">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/593246A2-31EE-4242-B249-E1A00E3CEEA0.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000404">
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantHit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/BE32D07A-D561-4A4F-B56E-F0A610C8F073.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000038">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/804EADD3-9FB5-485A-B13C-05B62F3FE6A1.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000405">
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantIdle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/8FC92F7A-31BE-42E8-9991-20794D8CAAE3.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000039">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/7589A661-BFEE-43A0-935E-1E1BC2F47F73.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>1.86999</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000406">
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantMove.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/002E18AE-FA08-47BE-8435-564B6F42FBB5.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>rangeattack</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000040">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B0663CE6-7F31-4A52-B06D-EB7DE939754A.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.rangeattack.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantRangeAttack.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/C2C2D77F-7DEA-4FB3-8E76-F338A5622946.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect>
+                            <Instances>
+                                <ParticleInstance>
+                                    <SrcName/>
+                                    <Light>L_NORMAL</Light>
+                                    <Particle>
+                                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot.mb"/>
+                                        <ExportPrefix>Hit</ExportPrefix>
+                                        <WrapSize>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </WrapSize>
+                                        <Bound>0047fb3eac587ebfacb35240bc712c412101ad409ae6b640d8b8eb40</Bound>
+                                        <PerParticleFog>false</PerParticleFog>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/D4C04E07-26C0-45E7-91B3-DC7B4BB7770B"</uid>
+                                    </Particle>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>-1.4</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>1</z>
+                                        <w>0</w>
+                                    </Rotation>
+                                    <Scale>0.55</Scale>
+                                    <Speed>1.4</Speed>
+                                    <Offset>0.95</Offset>
+                                    <EndCycle>0</EndCycle>
+                                    <CycleCount>1</CycleCount>
+                                    <Pivot>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </Pivot>
+                                    <Textures>
+                                        <Texture ObjectRecordID="587">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="588">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="589">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="590">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="591">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="592">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="593">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="594">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="595">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="596">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="597">
+                                            <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="1098">
+                                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow05.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>536870911</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="695">
+                                            <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>32</Width>
+                                            <Height>32</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>1201216581</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="2398">
+                                            <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/SparksRed.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>128</Width>
+                                            <Height>128</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>299638537</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="2427">
+                                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>0</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="2428">
+                                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke03.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                            <AddrType>CLAMP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>1071373275</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                        <Texture ObjectRecordID="3816">
+                                            <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water06ADD.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>1053872336</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                    </Textures>
+                                    <IsCrown>false</IsCrown>
+                                    <Static>P_STATIC</Static>
+                                    <DoesCastShadow>false</DoesCastShadow>
+                                    <GlueToBone>0</GlueToBone>
+                                    <GlueToNamedBone/>
+                                    <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                    <Priority>0</Priority>
+                                </ParticleInstance>
+                                <ParticleInstance ObjectRecordID="1000571">
+                                    <SrcName/>
+                                    <Light>L_NORMAL</Light>
+                                    <Particle href="#n:inline(Particle)" id="item_6f2ef5c8-20b7-42e8-a75f-0156647443c3">
+                                        <Particle ObjectRecordID="1000476">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Titan/Bone/Head_Bone.mb"/>
+                                            <ExportPrefix>Head_bone</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>403f5c3b04fd99be9296133ea65d093fd2d5b43edd36913e8145933e</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/4466BBC1-BE8F-4EFA-8BE9-745686A22592"</uid>
+                                        </Particle>
+                                    </Particle>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>0.4</Scale>
+                                    <Speed>1</Speed>
+                                    <Offset>0</Offset>
+                                    <EndCycle>5</EndCycle>
+                                    <CycleCount>0</CycleCount>
+                                    <Pivot>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </Pivot>
+                                    <Textures>
+                                        <Item/>
+                                        <Item/>
+                                        <Texture ObjectRecordID="911">
+                                            <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow04.dds"/>
+                                            <Type>REGULAR</Type>
+                                            <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                            <AddrType>WRAP</AddrType>
+                                            <Format>TF_8888</Format>
+                                            <Width>64</Width>
+                                            <Height>64</Height>
+                                            <MappingSize>0</MappingSize>
+                                            <NMips>0</NMips>
+                                            <Gain>0</Gain>
+                                            <AverageColor>522215056</AverageColor>
+                                            <InstantLoad>true</InstantLoad>
+                                            <IsDXT>false</IsDXT>
+                                            <FlipY>true</FlipY>
+                                            <StandardExport>true</StandardExport>
+                                            <UseS3TC>false</UseS3TC>
+                                        </Texture>
+                                    </Textures>
+                                    <IsCrown>false</IsCrown>
+                                    <Static>P_STATIC</Static>
+                                    <DoesCastShadow>false</DoesCastShadow>
+                                    <GlueToBone>0</GlueToBone>
+                                    <GlueToNamedBone>Head</GlueToNamedBone>
+                                    <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                    <Priority>0</Priority>
+                                </ParticleInstance>
+                            </Instances>
+                            <Lights/>
+                            <Models/>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000796">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/FF2AB962-4E03-4868-99AE-4FDF837AA8EA.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1000535">
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantHappy.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B39D67EB-4AB8-4A49-B2E6-CEC9DD6C95CF.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>stir00</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/CF69DB9A-5A9B-434C-AF9B-4F1A1076847B.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.stir00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Academy\Giant\GiantStir00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/D91DB5B5-28FC-4FBD-BDF3-3D0AA11D365B.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Academy/Giant.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/Giant/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/Giant.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_GIANT</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>2</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001228">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/Giant.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/GiantAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/GiantDescription.txt"/>
+        <Texture ObjectRecordID="1003041">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_Giant.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-2109192112</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003144">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_giant_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-2092546482</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003145">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_giant_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-2092414896</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003143">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_giant_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-2092414896</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="201">
+            <Model ObjectRecordID="7444">
+                <Materials>
+                    <Material ObjectRecordID="18087">
+                        <Texture ObjectRecordID="4385">
+                            <SrcName href="/texture/Creatures/Academy/Giant.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Giant/Giant.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>5788509</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0.3</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Texture ObjectRecordID="1001528">
+                            <SrcName href="/texture/Creatures/Academy/Titan_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Titan/Titan_miror.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT3</Format>
+                            <Width>256</Width>
+                            <Height>256</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>4342338</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_2fc601d6-9192-4c2d-bf65-2f20599139f6">
+                    <Skeleton ObjectRecordID="1436">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/87B71C0A-93B6-4398-980C-50FA9B4F1BF7.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_2e4ac5c8-a463-446a-bcb9-a538e7a153ce">
+                    <Geometry ObjectRecordID="6642">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/D2991035-4575-47E8-88F8-321E802F4618"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>4.78131</x>
+                            <y>1.01924</y>
+                            <z>4.74447</z>
+                        </Size>
+                        <Center>
+                            <x>0</x>
+                            <y>-0.0493073</y>
+                            <z>2.37114</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>0.00602187</x>
+                            <y>0.0726621</y>
+                            <z>4.57201</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_e27ebcfc-370c-4997-8da6-7034131b9abf">
+                            <AIGeometry ObjectRecordID="380">
+                                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>0.082227</y>
+                                    <z>2.38937</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>1.37188</x>
+                                    <y>0.669147</y>
+                                    <z>2.41443</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/AIGeometries/03980452-781A-43E5-8B6A-77387A0F0701"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>Body_meshShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="294">
+                <animations>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000035">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/A6D35D44-DF1B-4B2C-8CDF-72C4A2CB2DD4.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000403">
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B771140E-A8F1-48FA-8D81-66B595048C48.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000591">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000286">
+                                        <Model ObjectRecordID="1002792">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001021">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/4896BD0B-DB88-4FCD-BF86-257C94403503.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003251">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/2029EB07-E5FC-49FA-BBF8-89672AF9B190"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>3.89111</x>
+                                                    <y>4.68918</y>
+                                                    <z>3.2098</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>0.23493</x>
+                                                    <y>-0.945094</y>
+                                                    <z>2.35743</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.149633</x>
+                                                    <y>-1.59972</y>
+                                                    <z>3.92265</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>3</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail01Shape</Item>
+                                                    <Item>Trail02Shape</Item>
+                                                    <Item>Trail03Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001031">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/0D44FCE8-D48E-45DA-8D12-E0E2FE745202.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000036">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B12F2366-D3EA-41A3-BDC6-DD7257B906F1.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000536">
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/F447B97C-5220-4AF2-9FD4-716E669427EA.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000037">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/593246A2-31EE-4242-B249-E1A00E3CEEA0.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000404">
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantHit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/BE32D07A-D561-4A4F-B56E-F0A610C8F073.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000038">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/804EADD3-9FB5-485A-B13C-05B62F3FE6A1.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000405">
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantIdle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/8FC92F7A-31BE-42E8-9991-20794D8CAAE3.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000039">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/7589A661-BFEE-43A0-935E-1E1BC2F47F73.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>1.86999</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000406">
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantMove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/002E18AE-FA08-47BE-8435-564B6F42FBB5.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>rangeattack</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000040">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B0663CE6-7F31-4A52-B06D-EB7DE939754A.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.rangeattack.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantRangeAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/C2C2D77F-7DEA-4FB3-8E76-F338A5622946.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect>
+                                <Instances>
+                                    <ParticleInstance>
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle>
+                                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot.mb"/>
+                                            <ExportPrefix>Hit</ExportPrefix>
+                                            <WrapSize>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </WrapSize>
+                                            <Bound>0047fb3eac587ebfacb35240bc712c412101ad409ae6b640d8b8eb40</Bound>
+                                            <PerParticleFog>false</PerParticleFog>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/D4C04E07-26C0-45E7-91B3-DC7B4BB7770B"</uid>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>-1.4</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>1</z>
+                                            <w>0</w>
+                                        </Rotation>
+                                        <Scale>0.55</Scale>
+                                        <Speed>1.4</Speed>
+                                        <Offset>0.95</Offset>
+                                        <EndCycle>0</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Texture ObjectRecordID="587">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="588">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="589">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="590">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="591">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="592">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="593">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="594">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="595">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="596">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="597">
+                                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="1098">
+                                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow05.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>536870911</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="695">
+                                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>32</Width>
+                                                <Height>32</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1201216581</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="2398">
+                                                <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/SparksRed.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>128</Width>
+                                                <Height>128</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>299638537</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="2427">
+                                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>0</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="2428">
+                                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke03.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                                <AddrType>CLAMP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1071373275</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="3816">
+                                                <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water06ADD.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>1053872336</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                    <ParticleInstance ObjectRecordID="1000571">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_6f2ef5c8-20b7-42e8-a75f-0156647443c3">
+                                            <Particle ObjectRecordID="1000476">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Titan/Bone/Head_Bone.mb"/>
+                                                <ExportPrefix>Head_bone</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>403f5c3b04fd99be9296133ea65d093fd2d5b43edd36913e8145933e</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/4466BBC1-BE8F-4EFA-8BE9-745686A22592"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>0.4</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>5</EndCycle>
+                                        <CycleCount>0</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Item/>
+                                            <Item/>
+                                            <Texture ObjectRecordID="911">
+                                                <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow04.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>522215056</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone>Head</GlueToNamedBone>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Instances>
+                                <Lights/>
+                                <Models/>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000796">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/FF2AB962-4E03-4868-99AE-4FDF837AA8EA.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1000535">
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantHappy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B39D67EB-4AB8-4A49-B2E6-CEC9DD6C95CF.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/CF69DB9A-5A9B-434C-AF9B-4F1A1076847B.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Academy\Giant\GiantStir00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/D91DB5B5-28FC-4FBD-BDF3-3D0AA11D365B.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Academy/Giant.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/Giant/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>-0.227313</x>
+            <y>-0.330737</y>
+            <z>3.09476</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades>
+        <Item>CREATURE_TITAN</Item>
+        <Item>CREATURE_STORM_LORD</Item>
+    </Upgrades>
+    <Abilities>
+        <Item>ABILITY_IMMUNITY_TO_MIND_CONTROL</Item>
+    </Abilities>
+</Creature>

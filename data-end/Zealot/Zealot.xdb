@@ -1,0 +1,770 @@
+<SrcName href="/H5A1/Textures/Creatures/Renegates/Cleric.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Characters/Creatures/Renegades/Cleric-Cleric.(Texture).dds"/>
+<SrcName href="/H5A1/Models/Creatures/Renegates/Cleric_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/F0B5746B-192E-46A1-B2A1-318AC666923D.gr2"</uid>
+<SrcName href="/H5A1/Models/Creatures/Renegates/Cleric_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/3D661C0F-2086-45AA-81AB-E7A050A7C7F8"</uid>
+    <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric_LOD.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/AIGeometries/1EC2D000-225D-4B12-AD87-56E3C8F0577D"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/013DD70A-E327-4790-91BA-838E600868D0.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="66">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericAttack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/C8E29979-DE67-4AEB-8483-BFCD1782AB8B.wav"</uid>
+        <Effect ObjectRecordID="581">
+            <Item href="#n:inline(ModelInstance)" id="item_1ec0d397-cf01-479f-a718-4d2fef7926b6">
+                <ModelInstance ObjectRecordID="135">
+                    <Model ObjectRecordID="7451">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_bd304d55-9146-4629-8206-ea03e6a38dae">
+                            <Skeleton ObjectRecordID="1443">
+                                <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/A490ABE1-D713-44E2-9C1F-0B7BD472DA99.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00300bb7-7323-4354-b469-3ce0cbf0514b">
+                            <Geometry ObjectRecordID="6649">
+                                <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/0CEAF978-AD87-4EF3-93F3-1557C9DDDA96"</uid>
+                    <BasicSkelAnim ObjectRecordID="865">
+                        <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/0D37C36D-A940-413F-A054-99EC65E77212.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/64B8228F-93CD-4742-97E5-F47C491CB9E7.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.attack01.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="1001443">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericAttack01.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/0481EA74-2D5A-4D33-B563-D3E266AE67ED.wav"</uid>
+        <Effect ObjectRecordID="582">
+            <Item href="#n:inline(ModelInstance)" id="item_65a379b4-2488-45d6-be41-d0bcd00bb302">
+                <ModelInstance ObjectRecordID="136">
+                    <Model ObjectRecordID="7452">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_8de6c357-8f78-4296-8f62-b7fc3077259e">
+                            <Skeleton ObjectRecordID="1444">
+                                <SrcName href="/Effects/Characters/Cleric/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/535D4A31-F5AC-4E21-81F9-AFEAFFECB840.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_77020082-ddc0-499d-8ca5-74341c3aabdd">
+                            <Geometry ObjectRecordID="6650">
+                                <SrcName href="/Effects/Characters/Cleric/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/FF202732-90AD-45A1-BEC1-EAFE8BC14210"</uid>
+                    <BasicSkelAnim ObjectRecordID="866">
+                        <SrcName href="/Effects/Characters/Cleric/Attack01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/48E76E13-D09B-4E93-AE90-F78FE8202F94.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/F9236C42-72FA-4696-A108-ED0BC4C768FA.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.cast.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound ObjectRecordID="70">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericCast.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/57603C63-6670-4E3E-B728-8C2D1A7E335C.wav"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Renegates/Cleric_cast.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/5124B476-2AD4-45B1-8BC5-C511DD759AD9"</uid>
+                <Texture ObjectRecordID="587">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                <Texture ObjectRecordID="588">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                <Texture ObjectRecordID="589">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                <Texture ObjectRecordID="590">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                <Texture ObjectRecordID="591">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                <Texture ObjectRecordID="592">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                <Texture ObjectRecordID="593">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                <Texture ObjectRecordID="594">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                <Texture ObjectRecordID="595">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                <Texture ObjectRecordID="596">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                <Texture ObjectRecordID="597">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                <Texture ObjectRecordID="747">
+                    <SrcName href="/Effects/Textures/SparkRed.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkRed00.dds"/>
+                <Texture ObjectRecordID="2631">
+                    <SrcName href="/Effects/Textures/Glow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow07.dds"/>
+                <Texture ObjectRecordID="1507">
+                    <SrcName href="/Effects/Textures/Glow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow06.dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/A58CD475-D303-478A-BAD3-23826C24ECA5.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="67">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/BEAC2A82-BF71-4D7E-8343-3017A3B085A6.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/807ED1DF-9FEF-4803-A126-B0C7E179A8D3.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="68">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/C8A9903A-6781-4421-B2FA-DE59120E5F17.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/401337E8-1E9A-4997-AC80-828FC16DDF31.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/59D2E7C3-37D6-45A0-901E-833E0B1175A6.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/1BA893E5-84B4-4C0F-86F9-C8E89084357C.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound ObjectRecordID="69">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/3CE213A7-29BC-40DE-B2DC-2C7AF2096136.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/BEBAF63E-7F38-4A14-8014-00F665532711.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.rangeattack.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound ObjectRecordID="64">
+            <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericRangeattack.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/9BC2D282-3D91-4E8F-B29D-10A07DCCACC8.wav"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Renegates/Cleric_rangeattac.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/DD73B561-2832-4F39-B197-A7CC478FB4D3"</uid>
+                <Texture ObjectRecordID="587">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                <Texture ObjectRecordID="588">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                <Texture ObjectRecordID="589">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                <Texture ObjectRecordID="590">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                <Texture ObjectRecordID="591">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                <Texture ObjectRecordID="592">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                <Texture ObjectRecordID="593">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                <Texture ObjectRecordID="594">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                <Texture ObjectRecordID="595">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                <Texture ObjectRecordID="596">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                <Texture ObjectRecordID="597">
+                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                <Texture ObjectRecordID="747">
+                    <SrcName href="/Effects/Textures/SparkRed.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkRed00.dds"/>
+                <Texture ObjectRecordID="2631">
+                    <SrcName href="/Effects/Textures/Glow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow07.dds"/>
+                <Texture ObjectRecordID="1507">
+                    <SrcName href="/Effects/Textures/Glow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow06.dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/5271806F-C529-482C-83AC-FC4A496502A7.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.happy.ma"/>
+        <ExpSettingsFile href=""/>
+<ExpSrcScene href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+<ExpSrcClipFolder href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Text/Game/Creatures/Haven/Zealot.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Text/Game/Creatures/Haven/Zealot.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Text/Game/Creatures/Haven/ZealotAbilites.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Text/Game/Creatures/Haven/ZealotDescription.txt"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Regenerats/64x64/Zealot.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/UI/H5A1/Icons/Creatures/Regenerats/64x64/Zealot.(Texture).dds"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Regenerats/128x128/Zealot.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/UI/H5A1/Icons/Creatures/Regenerats/128x128/Zealot.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Renegates/Cleric.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Characters/Creatures/Renegades/Cleric-Cleric.(Texture).dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/30110199-5B10-4C5B-B366-8AD684DA7A39.gr2"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/AD495D71-EF4C-4819-A952-A2C3FABEFEE2"</uid>
+            <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/AIGeometries/1E72DB5A-6A8A-4BB2-9061-F940D4E69BEB"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/013DD70A-E327-4790-91BA-838E600868D0.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="66">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericAttack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/C8E29979-DE67-4AEB-8483-BFCD1782AB8B.wav"</uid>
+                <Effect ObjectRecordID="581">
+                    <Item href="#n:inline(ModelInstance)" id="item_1ec0d397-cf01-479f-a718-4d2fef7926b6">
+                        <ModelInstance ObjectRecordID="135">
+                            <Model ObjectRecordID="7451">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_bd304d55-9146-4629-8206-ea03e6a38dae">
+                                    <Skeleton ObjectRecordID="1443">
+                                        <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/A490ABE1-D713-44E2-9C1F-0B7BD472DA99.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_00300bb7-7323-4354-b469-3ce0cbf0514b">
+                                    <Geometry ObjectRecordID="6649">
+                                        <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/0CEAF978-AD87-4EF3-93F3-1557C9DDDA96"</uid>
+                            <BasicSkelAnim ObjectRecordID="865">
+                                <SrcName href="/Effects/Characters/Cleric/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/0D37C36D-A940-413F-A054-99EC65E77212.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/64B8228F-93CD-4742-97E5-F47C491CB9E7.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.attack01.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001443">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericAttack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/0481EA74-2D5A-4D33-B563-D3E266AE67ED.wav"</uid>
+                <Effect ObjectRecordID="582">
+                    <Item href="#n:inline(ModelInstance)" id="item_65a379b4-2488-45d6-be41-d0bcd00bb302">
+                        <ModelInstance ObjectRecordID="136">
+                            <Model ObjectRecordID="7452">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_8de6c357-8f78-4296-8f62-b7fc3077259e">
+                                    <Skeleton ObjectRecordID="1444">
+                                        <SrcName href="/Effects/Characters/Cleric/Attack01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/535D4A31-F5AC-4E21-81F9-AFEAFFECB840.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_77020082-ddc0-499d-8ca5-74341c3aabdd">
+                                    <Geometry ObjectRecordID="6650">
+                                        <SrcName href="/Effects/Characters/Cleric/Attack01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/FF202732-90AD-45A1-BEC1-EAFE8BC14210"</uid>
+                            <BasicSkelAnim ObjectRecordID="866">
+                                <SrcName href="/Effects/Characters/Cleric/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/48E76E13-D09B-4E93-AE90-F78FE8202F94.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/F9236C42-72FA-4696-A108-ED0BC4C768FA.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.cast.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="70">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericCast.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/57603C63-6670-4E3E-B728-8C2D1A7E335C.wav"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Renegates/Cleric_cast.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/5124B476-2AD4-45B1-8BC5-C511DD759AD9"</uid>
+                        <Texture ObjectRecordID="587">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                        <Texture ObjectRecordID="588">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                        <Texture ObjectRecordID="589">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                        <Texture ObjectRecordID="590">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                        <Texture ObjectRecordID="591">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                        <Texture ObjectRecordID="592">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                        <Texture ObjectRecordID="593">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                        <Texture ObjectRecordID="594">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                        <Texture ObjectRecordID="595">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                        <Texture ObjectRecordID="596">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                        <Texture ObjectRecordID="597">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                        <Texture ObjectRecordID="747">
+                            <SrcName href="/Effects/Textures/SparkRed.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkRed00.dds"/>
+                        <Texture ObjectRecordID="2631">
+                            <SrcName href="/Effects/Textures/Glow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow07.dds"/>
+                        <Texture ObjectRecordID="1507">
+                            <SrcName href="/Effects/Textures/Glow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow06.dds"/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/A58CD475-D303-478A-BAD3-23826C24ECA5.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="67">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Priest_Death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/BEAC2A82-BF71-4D7E-8343-3017A3B085A6.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/807ED1DF-9FEF-4803-A126-B0C7E179A8D3.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="68">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/C8A9903A-6781-4421-B2FA-DE59120E5F17.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/401337E8-1E9A-4997-AC80-828FC16DDF31.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/59D2E7C3-37D6-45A0-901E-833E0B1175A6.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/1BA893E5-84B4-4C0F-86F9-C8E89084357C.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="69">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\Cleric_Move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/3CE213A7-29BC-40DE-B2DC-2C7AF2096136.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/BEBAF63E-7F38-4A14-8014-00F665532711.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.rangeattack.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="64">
+                    <SrcName>"Sounds\Creatures\Haven\Priest_Cleric\ClericRangeattack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Sounds/9BC2D282-3D91-4E8F-B29D-10A07DCCACC8.wav"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Renegates/Cleric_rangeattac.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/DD73B561-2832-4F39-B197-A7CC478FB4D3"</uid>
+                        <Texture ObjectRecordID="587">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                        <Texture ObjectRecordID="588">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                        <Texture ObjectRecordID="589">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                        <Texture ObjectRecordID="590">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                        <Texture ObjectRecordID="591">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                        <Texture ObjectRecordID="592">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                        <Texture ObjectRecordID="593">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                        <Texture ObjectRecordID="594">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                        <Texture ObjectRecordID="595">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                        <Texture ObjectRecordID="596">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                        <Texture ObjectRecordID="597">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                        <Texture ObjectRecordID="747">
+                            <SrcName href="/Effects/Textures/SparkRed.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkRed00.dds"/>
+                        <Texture ObjectRecordID="2631">
+                            <SrcName href="/Effects/Textures/Glow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow07.dds"/>
+                        <Texture ObjectRecordID="1507">
+                            <SrcName href="/Effects/Textures/Glow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Glow06.dds"/>
+                <SrcName href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/5271806F-C529-482C-83AC-FC4A496502A7.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/Cleric.happy.ma"/>
+                <ExpSettingsFile href=""/>
+        <ExpSrcScene href="/H5A1/Models/Creatures/Renegates/Cleric.mb"/>
+        <ExpSrcClipFolder href="/H5A1/Animations/Creatures/Renegades/Cleric/Clip/"/>
+<Shot ObjectRecordID="4">
+    <Effect ObjectRecordID="228">
+        <Item href="#n:inline(ParticleInstance)" id="item_fa6ae130-4c8e-426d-9745-eee06fd39196">
+            <ParticleInstance ObjectRecordID="246">
+                <Particle ObjectRecordID="51">
+                    <SrcName href="/Effects/Characters/PriestMagicAttack_Flash.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/FB66207C-65A0-48C1-9607-90938B941EF4"</uid>
+                        <SrcName href="/Effects/Textures/Spells/Flash04.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash04.(Texture).dds"/>
+        <Item href="#n:inline(ParticleInstance)" id="item_5acbad99-243b-4353-84ed-ba867d2f5b06">
+            <ParticleInstance ObjectRecordID="243">
+                <Particle href="#n:inline(Particle)" id="item_d4268ded-1ab6-4c76-b20a-3364727f9ce6">
+                    <Particle ObjectRecordID="50">
+                        <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/7CDE9820-0557-4AAB-96F1-463A04951846"</uid>
+                    <Texture ObjectRecordID="701">
+                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkBlue00.dds"/>
+                    <Texture ObjectRecordID="1275">
+                        <SrcName href="/Effects/Textures/Spells/ChargeBlue.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/ChargeBlue.dds"/>
+                    <Texture ObjectRecordID="1269">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire00.dds"/>
+                    <Texture ObjectRecordID="1273">
+                        <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/SmokeADD00.dds"/>
+                    <Texture ObjectRecordID="1274">
+                        <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/SmokeADD01.dds"/>
+                    <Texture ObjectRecordID="1270">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire01.dds"/>
+                    <Texture ObjectRecordID="1271">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire02.dds"/>
+                    <Texture ObjectRecordID="1272">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire03.dds"/>
+                    <Texture ObjectRecordID="1272">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire03.dds"/>
+                    <Texture ObjectRecordID="598">
+                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Smoke00.dds"/>
+        <Item href="#n:inline(ParticleInstance)" id="item_865b1dc1-214d-43a8-a0e7-9b042b28f80a">
+            <ParticleInstance ObjectRecordID="245">
+                <Particle href="#n:inline(Particle)" id="item_4ac33c0d-b09b-4378-9620-0861af393b95">
+                    <Particle ObjectRecordID="52">
+                        <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/E38D16F6-278F-404F-A396-07250789D348"</uid>
+                    <Texture ObjectRecordID="1379">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion00.dds"/>
+                    <Texture ObjectRecordID="1380">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion01.dds"/>
+                    <Texture ObjectRecordID="1382">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion02.dds"/>
+                    <Texture ObjectRecordID="1385">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion03.dds"/>
+                    <Texture ObjectRecordID="1390">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell04.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion04.dds"/>
+                    <Texture ObjectRecordID="1389">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion05.dds"/>
+                    <Texture ObjectRecordID="1384">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell06.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion06.dds"/>
+                    <Texture ObjectRecordID="1391">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell07.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion07.dds"/>
+                    <Texture ObjectRecordID="1388">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell08.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion08.dds"/>
+                    <Texture ObjectRecordID="1381">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell09.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion09.dds"/>
+                    <Texture ObjectRecordID="1386">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell10.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion10.dds"/>
+                    <Texture ObjectRecordID="1393">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell11.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion11.dds"/>
+                    <Texture ObjectRecordID="1392">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell12.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion12.dds"/>
+                    <Texture ObjectRecordID="1383">
+                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell13.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/ExplosionSequense/Blue/Explosion13.dds"/>
+                    <Texture ObjectRecordID="701">
+                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkBlue00.dds"/>
+                    <Texture ObjectRecordID="1399">
+                        <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Wave00.dds"/>
+        <Item href="#n:inline(ParticleInstance)" id="item_a3738d14-d36b-4b50-9033-8582c12800cf">
+            <ParticleInstance ObjectRecordID="244">
+                <Particle href="#n:inline(Particle)" id="item_bcbc62d1-aaf4-4d67-b595-1f11aba502d1">
+                    <Particle ObjectRecordID="53">
+                        <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/906C28E6-8FAC-459A-B92B-254949483026"</uid>
+                    <Texture ObjectRecordID="1275">
+                        <SrcName href="/Effects/Textures/Spells/ChargeBlue.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/ChargeBlue.dds"/>
+                    <Texture ObjectRecordID="1396">
+                        <SrcName href="/Effects/Textures/Spells/GroundParts00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/GroundParts00.dds"/>
+                    <Texture ObjectRecordID="1397">
+                        <SrcName href="/Effects/Textures/Spells/GroundParts01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/GroundParts01.dds"/>
+                    <Texture ObjectRecordID="1396">
+                        <SrcName href="/Effects/Textures/Spells/GroundParts00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/GroundParts00.dds"/>
+                    <Texture ObjectRecordID="1269">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire00.dds"/>
+                    <Texture ObjectRecordID="1395">
+                        <SrcName href="/Effects/Textures/Spells/Dust00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Dust00.dds"/>
+                    <Texture ObjectRecordID="1273">
+                        <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/SmokeADD00.dds"/>
+                    <Texture ObjectRecordID="1274">
+                        <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/SmokeADD01.dds"/>
+                    <Texture ObjectRecordID="1270">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire01.dds"/>
+                    <Texture ObjectRecordID="1271">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire02.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire02.dds"/>
+                    <Texture ObjectRecordID="1272">
+                        <SrcName href="/Effects/Textures/Spells/BlueFire03.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/BlueFire03.dds"/>
+                    <Texture ObjectRecordID="599">
+                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Smoke01.dds"/>
+                    <Texture ObjectRecordID="598">
+                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Smoke00.dds"/>
+        <Item href="#n:inline(ParticleInstance)" id="item_a827c09a-a99c-4986-9fa1-0134f0d5c414">
+            <ParticleInstance ObjectRecordID="247">
+                <Particle ObjectRecordID="51">
+                    <SrcName href="/Effects/Characters/PriestMagicAttack_Flash.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/FB66207C-65A0-48C1-9607-90938B941EF4"</uid>
+                        <SrcName href="/Effects/Textures/Spells/Flash04.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash04.(Texture).dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                    <SrcName href="/Effects/Textures/Spells/Flash04.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash04.(Texture).dds"/>
+        <Item href="#n:inline(ModelInstance)" id="item_6c949584-80f4-43d2-b4f1-829e13b6f18f">
+            <ModelInstance ObjectRecordID="20">
+                <Model ObjectRecordID="5697">
+                    <Item href="#n:inline(Material)" id="item_ca4c1400-e615-4ab9-a8ca-42bf92047a15">
+                        <Material ObjectRecordID="13413">
+                            <Texture ObjectRecordID="3594">
+                                <SrcName href="/Effects/Textures/Spells/FlashGlow02NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/FlashGlow02NoADD.dds"/>
+                    <Item href="#n:inline(Material)" id="item_7de77459-f2e0-455c-bb8b-f9a4f7397d81">
+                        <Material ObjectRecordID="13414">
+                            <Texture ObjectRecordID="3595">
+                                <SrcName href="/Effects/Textures/Spells/WaveNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Wave00NoADD.dds"/>
+                    <Item href="#n:inline(Material)" id="item_7cbe8806-28f6-4082-b57e-a7831a810992">
+                        <Material ObjectRecordID="13415">
+                            <Texture ObjectRecordID="3595">
+                                <SrcName href="/Effects/Textures/Spells/WaveNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Wave00NoADD.dds"/>
+                    <Skeleton ObjectRecordID="713">
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot2.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/FEDCAB8D-F10C-44AC-AEB9-CB00B45B52D5.gr2"</uid>
+                    <Geometry ObjectRecordID="5360">
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot2.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/A7BCEA01-E70E-4837-BEDA-51A7E1ED1509"</uid>
+                <BasicSkelAnim ObjectRecordID="386">
+                    <SrcName href="/Effects/Characters/PriestMagicAttack.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/977B357D-D0C4-455C-A416-CA976FFB5F5A.smd"</uid>
+                    <ExpSrcClip href=""/>
+                    <ExpSettingsFile href=""/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zealot/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zealot/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

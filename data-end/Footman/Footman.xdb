@@ -1,0 +1,564 @@
+<Creature ObjectRecordID="7">
+    <AdvMapMonsterShared ObjectRecordID="15">
+        <Model ObjectRecordID="2899">
+            <Material ObjectRecordID="1012019">
+                <Texture ObjectRecordID="1008794">
+                    <SrcName href="/texture/Creatures/Castle/Footman_weapon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/_(Model)/Creatures/Haven/Footman_LOD-Footman_weapon_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012020">
+                <Texture ObjectRecordID="1008795">
+                    <SrcName href="/texture/Creatures/Castle/Footman_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/_(Model)/Creatures/Haven/Footman_LOD-Footman_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_a3053649-4dc3-479f-bf72-0a8a98f81934">
+                <Skeleton ObjectRecordID="142">
+                    <SrcName href="/models/Creatures/Castle/Footman_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/A06166D6-9D32-403A-BB3A-220414A985CC.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_3f907c09-8e06-4255-ad3d-bccaf7ace376">
+                <Geometry ObjectRecordID="2356">
+                    <SrcName href="/models/Creatures/Castle/Footman_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/19F614EA-BD5A-42FD-B7B9-8FDBED891207"</uid>
+                    <AIGeometry ObjectRecordID="26">
+                        <SrcName href="/models/Creatures/Castle/Footman_LOD.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/AIGeometries/3FB72DB3-CE9B-4020-9262-04D26CBED790"</uid>
+        <AnimSet ObjectRecordID="31">
+            <BasicSkelAnim ObjectRecordID="134">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/CEE6065E-38F3-4D1B-AA32-90567BC146E9.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/1FF87A47-B73B-4EDD-90D0-8C7A6BCBC567.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="453">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/E3648ED9-D0B0-4BC8-9E18-D56CB3EA2050.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/A3206E7F-8A91-4844-9DF9-8C79B2357BF4.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="135">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/E7CCEBB0-8CF2-4769-B763-4D08CB5BD938.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/661653FD-2BE5-430C-8F5B-7A9C9F47822A.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="136">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/30E2E396-F605-4D5E-A78A-1FD15EC10949.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/0F1C5EBE-3624-4DF9-9D9F-0F7D217B331C.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="137">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/6727C385-F451-447C-994C-52F1B8CD757E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/19EB1B79-A327-4F7C-AFFB-819DED16B1C4.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="138">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/0385C2F0-3492-487D-BE1D-F978EA7FEEA9.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.specability.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_spec.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/C541AC12-1993-4684-9DAE-9DA88B1FF5B4.wav"</uid>
+                <Effect ObjectRecordID="586">
+                    <Item href="#n:inline(ModelInstance)" id="item_a47dbafc-e80b-4c11-9636-a40e73fcf73e">
+                        <ModelInstance ObjectRecordID="140">
+                            <Model ObjectRecordID="7479">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_a169ea5e-5356-4a63-8b90-73c304b3a448">
+                                    <Skeleton ObjectRecordID="1449">
+                                        <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/D0C934B4-CFE9-4C1C-BE89-C859479D1705.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_8631b3e4-897d-4937-a056-ca0c514b7dc9">
+                                    <Geometry ObjectRecordID="6676">
+                                        <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/0F1FDAEE-FF6F-455D-A95B-CA0E1EE6C203"</uid>
+                            <BasicSkelAnim ObjectRecordID="868">
+                                <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/1C8550B8-1C9D-44EC-9665-EC365C0A20A3.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SpeedLineMaterial href="#n:inline(Material)" id="item_e32e6d3e-6699-425c-867b-0f7d0bbde17d">
+                    <Material ObjectRecordID="9305">
+                        <Texture ObjectRecordID="2157">
+                            <SrcName href="/texture/Tests/SpeedLine/SpeedLine_2bv.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Test/Malkovsky/SpeedLine.dds"/>
+            <BasicSkelAnim ObjectRecordID="520">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/06661489-7EB6-4E78-9137-20B6753570AF.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\Footman_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/30F7ADB8-CBBB-4B0C-ACB8-00EC5E5B8772.wav"</uid>
+                <Effect ObjectRecordID="573">
+                    <Item href="#n:inline(ModelInstance)" id="item_0e16cbaa-d5f6-45d3-8441-74e994b764fe">
+                        <ModelInstance ObjectRecordID="128">
+                            <Model ObjectRecordID="7431">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_6d25b36d-fff6-4f7b-b4d4-7035b69f28f5">
+                                    <Skeleton ObjectRecordID="1424">
+                                        <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/1BC05247-40D0-4BDB-B2F4-CA8BA53782DD.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_e9f2ae5c-6c5b-46cd-9d62-17415b48c555">
+                                    <Geometry ObjectRecordID="6629">
+                                        <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/88BA0262-8594-4390-B590-845923D6F91D"</uid>
+                            <BasicSkelAnim ObjectRecordID="856">
+                                <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/046B5162-1FB7-437F-A7BF-4CF3352F00E9.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="521">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/B20BFB04-EB34-49C3-AA2B-01E9DACBC8F9.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\FootmanAttack02.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/5E187513-23EF-4DF8-AEF9-4D3644D5A0F9.wav"</uid>
+                <Effect ObjectRecordID="1000596">
+                    <ModelInstance ObjectRecordID="1000291">
+                        <Model ObjectRecordID="1002796">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001026">
+                                <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/1369C33D-86D6-408D-9587-50638B64D54F.gr2"</uid>
+                            <Geometry ObjectRecordID="1003255">
+                                <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/20EE977F-CBB2-4AB4-907E-2573320D67C7"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001039">
+                            <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/6C368D1B-E0CB-4FF2-8C17-A5E887243FFC.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="522">
+                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/3F997497-7B8A-47FD-8651-9EE09543D1E5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Footman\FootmanIdle01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/59467EBD-95AB-4E85-9987-6A23EADCE985.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Castle/Footman.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Footman/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Text/Game/Creatures/Haven/Footman.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001255">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Text/Game/Creatures/Haven/Footman.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Text/Game/Creatures/Haven/FootmanAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Text/Game/Creatures/Haven/FootmanDescription.txt"/>
+        <Texture ObjectRecordID="1551">
+            <SrcName href="/UI/Icons/Creatures/Haven/t3_Footman_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Interface/CombatArena/Faces/Heaven/ico_Footman.dds"/>
+        <Texture ObjectRecordID="1003240">
+            <SrcName href="/UI/Icons/Creatures/Haven/t3_Footman_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Interface/CombatArena/Faces/Heaven/ico_Footman_32.dds"/>
+        <Texture ObjectRecordID="1003239">
+            <SrcName href="/UI/Icons/Creatures/Haven/t3_Footman_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Interface/CombatArena/Faces/Heaven/ico_Footman_64.dds"/>
+        <Texture ObjectRecordID="1003238">
+            <SrcName href="/UI/Icons/Creatures/Haven/t3_Footman_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Interface/CombatArena/Faces/Heaven/ico_Footman_128.dds"/>
+        <Character ObjectRecordID="30">
+            <Model ObjectRecordID="2898">
+                <Item href="#n:inline(Material)" id="item_28a5e8bc-e3a0-40e2-b097-6dd9fb1d684d">
+                    <Material ObjectRecordID="7288">
+                        <Texture ObjectRecordID="1114">
+                            <SrcName href="/texture/Creatures/Castle/Footman_weapon.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman_LOD/Footman_weapon.tga.dds"/>
+                        <Texture ObjectRecordID="2117">
+                            <SrcName href="/texture/Creatures/Castle/Footman_weapon_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman_LOD/Footman_weapon_Miror.dds"/>
+                <Item href="#n:inline(Material)" id="item_db387094-2aa8-4462-9cc3-b15bcb01cb65">
+                    <Material ObjectRecordID="7289">
+                        <Texture ObjectRecordID="1741">
+                            <SrcName href="/texture/Creatures/Castle/Footman.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman/Footman.tga.dds"/>
+                        <Texture ObjectRecordID="2116">
+                            <SrcName href="/texture/Creatures/Castle/Footman_Miror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman/Footman_Miror.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_9e85c033-cf43-424c-a673-1989e799a593">
+                    <Skeleton ObjectRecordID="141">
+                        <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/E5856CB4-F3E3-44FD-9FBF-74639A66F72A.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_95f2acc3-22b8-40f7-aa47-890fea12f761">
+                    <Geometry ObjectRecordID="2355">
+                        <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/044854ED-7D70-4D36-894C-853F853ECACC"</uid>
+                        <AIGeometry ObjectRecordID="25">
+                            <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/AIGeometries/3A17FDBC-3F86-49FA-9D02-9BBC4E8CB13F"</uid>
+            <AnimSet ObjectRecordID="31">
+                <BasicSkelAnim ObjectRecordID="134">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/CEE6065E-38F3-4D1B-AA32-90567BC146E9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\Footman_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/1FF87A47-B73B-4EDD-90D0-8C7A6BCBC567.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="453">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/E3648ED9-D0B0-4BC8-9E18-D56CB3EA2050.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Swordsman\Swordsman_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/A3206E7F-8A91-4844-9DF9-8C79B2357BF4.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="135">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/E7CCEBB0-8CF2-4769-B763-4D08CB5BD938.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\Footman_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/661653FD-2BE5-430C-8F5B-7A9C9F47822A.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="136">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/30E2E396-F605-4D5E-A78A-1FD15EC10949.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\Footman_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/0F1C5EBE-3624-4DF9-9D9F-0F7D217B331C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="137">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/6727C385-F451-447C-994C-52F1B8CD757E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\Footman_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/19EB1B79-A327-4F7C-AFFB-819DED16B1C4.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="138">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/0385C2F0-3492-487D-BE1D-F978EA7FEEA9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.specability.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\Footman_spec.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/C541AC12-1993-4684-9DAE-9DA88B1FF5B4.wav"</uid>
+                    <Effect ObjectRecordID="586">
+                        <Item href="#n:inline(ModelInstance)" id="item_a47dbafc-e80b-4c11-9636-a40e73fcf73e">
+                            <ModelInstance ObjectRecordID="140">
+                                <Model ObjectRecordID="7479">
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_a169ea5e-5356-4a63-8b90-73c304b3a448">
+                                        <Skeleton ObjectRecordID="1449">
+                                            <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/D0C934B4-CFE9-4C1C-BE89-C859479D1705.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_8631b3e4-897d-4937-a056-ca0c514b7dc9">
+                                        <Geometry ObjectRecordID="6676">
+                                            <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/0F1FDAEE-FF6F-455D-A95B-CA0E1EE6C203"</uid>
+                                <BasicSkelAnim ObjectRecordID="868">
+                                    <SrcName href="/Effects/Characters/Footman/Specability.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/1C8550B8-1C9D-44EC-9665-EC365C0A20A3.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                    <SpeedLineMaterial href="#n:inline(Material)" id="item_e32e6d3e-6699-425c-867b-0f7d0bbde17d">
+                        <Material ObjectRecordID="9305">
+                            <Texture ObjectRecordID="2157">
+                                <SrcName href="/texture/Tests/SpeedLine/SpeedLine_2bv.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Test/Malkovsky/SpeedLine.dds"/>
+                <BasicSkelAnim ObjectRecordID="520">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/06661489-7EB6-4E78-9137-20B6753570AF.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\Footman_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/30F7ADB8-CBBB-4B0C-ACB8-00EC5E5B8772.wav"</uid>
+                    <Effect ObjectRecordID="573">
+                        <Item href="#n:inline(ModelInstance)" id="item_0e16cbaa-d5f6-45d3-8441-74e994b764fe">
+                            <ModelInstance ObjectRecordID="128">
+                                <Model ObjectRecordID="7431">
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_6d25b36d-fff6-4f7b-b4d4-7035b69f28f5">
+                                        <Skeleton ObjectRecordID="1424">
+                                            <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/1BC05247-40D0-4BDB-B2F4-CA8BA53782DD.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_e9f2ae5c-6c5b-46cd-9d62-17415b48c555">
+                                        <Geometry ObjectRecordID="6629">
+                                            <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/88BA0262-8594-4390-B590-845923D6F91D"</uid>
+                                <BasicSkelAnim ObjectRecordID="856">
+                                    <SrcName href="/Effects/Characters/Footman/Attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/046B5162-1FB7-437F-A7BF-4CF3352F00E9.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="521">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/B20BFB04-EB34-49C3-AA2B-01E9DACBC8F9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\FootmanAttack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/5E187513-23EF-4DF8-AEF9-4D3644D5A0F9.wav"</uid>
+                    <Effect ObjectRecordID="1000596">
+                        <ModelInstance ObjectRecordID="1000291">
+                            <Model ObjectRecordID="1002796">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001026">
+                                    <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/1369C33D-86D6-408D-9587-50638B64D54F.gr2"</uid>
+                                <Geometry ObjectRecordID="1003255">
+                                    <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/20EE977F-CBB2-4AB4-907E-2573320D67C7"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001039">
+                                <SrcName href="/Effects/Characters/Footman/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/6C368D1B-E0CB-4FF2-8C17-A5E887243FFC.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="522">
+                    <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/3F997497-7B8A-47FD-8651-9EE09543D1E5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Footman/Clip/Footman.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Footman\FootmanIdle01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Sounds/59467EBD-95AB-4E85-9987-6A23EADCE985.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Castle/Footman.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Footman/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_0d92ed27-13b9-4983-b46f-231efc0df1c5">
+            <Win3DObj ObjectRecordID="10">
+                <Model ObjectRecordID="2898">
+                    <Item href="#n:inline(Material)" id="item_28a5e8bc-e3a0-40e2-b097-6dd9fb1d684d">
+                        <Material ObjectRecordID="7288">
+                            <Texture ObjectRecordID="1114">
+                                <SrcName href="/texture/Creatures/Castle/Footman_weapon.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman_LOD/Footman_weapon.tga.dds"/>
+                            <Texture ObjectRecordID="2117">
+                                <SrcName href="/texture/Creatures/Castle/Footman_weapon_Miror.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman_LOD/Footman_weapon_Miror.dds"/>
+                    <Item href="#n:inline(Material)" id="item_db387094-2aa8-4462-9cc3-b15bcb01cb65">
+                        <Material ObjectRecordID="7289">
+                            <Texture ObjectRecordID="1741">
+                                <SrcName href="/texture/Creatures/Castle/Footman.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman/Footman.tga.dds"/>
+                            <Texture ObjectRecordID="2116">
+                                <SrcName href="/texture/Creatures/Castle/Footman_Miror.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Footman/Textures/Creatures/Haven/Footman/Footman_Miror.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_9e85c033-cf43-424c-a673-1989e799a593">
+                        <Skeleton ObjectRecordID="141">
+                            <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Skeletons/E5856CB4-F3E3-44FD-9FBF-74639A66F72A.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_95f2acc3-22b8-40f7-aa47-890fea12f761">
+                        <Geometry ObjectRecordID="2355">
+                            <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/Geometries/044854ED-7D70-4D36-894C-853F853ECACC"</uid>
+                            <AIGeometry ObjectRecordID="25">
+                                <SrcName href="/models/Creatures/Castle/Footman.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Footman/bin/AIGeometries/3A17FDBC-3F86-49FA-9D02-9BBC4E8CB13F"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

@@ -1,0 +1,437 @@
+<Creature ObjectRecordID="1">
+    <AdvMapMonsterShared ObjectRecordID="1">
+        <Model ObjectRecordID="3760">
+            <Material ObjectRecordID="1012021">
+                <Texture ObjectRecordID="1008796">
+                    <SrcName href="/texture/Creatures/Castle/Griffin_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/_(Model)/Creatures/Haven/Griffin_LOD-Griffin_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_db3e7131-900b-45ab-8407-3af6f1a1b7f1">
+                <Skeleton ObjectRecordID="238">
+                    <SrcName href="/models/Creatures/Castle/Griffin_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/55C65E0F-05DA-496C-8B82-E07E3BEAE2BE.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_4c028a6a-c51b-4ecd-b170-a6bd7aa45b8a">
+                <Geometry ObjectRecordID="3203">
+                    <SrcName href="/models/Creatures/Castle/Griffin_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/4E048C4E-8B17-4A28-87D5-50F659228B5A"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_c37c7e2b-461d-4dde-b117-ce5e1e4e522e">
+                        <AIGeometry ObjectRecordID="106">
+                            <SrcName href="/models/Creatures/Castle/Griffin_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/AIGeometries/5503780F-F4AC-499F-9B0B-51236C073EC1"</uid>
+        <AnimSet ObjectRecordID="66">
+            <BasicSkelAnim ObjectRecordID="206">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/47034F21-804F-4838-928D-231DE316B1C8.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000643">
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/5E8024FB-E906-4D76-AFB4-216BFF7AF54E.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="207">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/72CE4409-E6B1-4E92-83C9-3C68E3D97E77.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000645">
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/F420557B-58E0-4C89-9369-CAC7FB2D9D12.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="208">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/E5FAFEDB-183F-470F-BA3C-6F4E1684809B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/D76BB224-AE31-4E7F-AE23-776BF636B908.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="209">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/EA70691C-DCEA-4C8F-B3E1-F2F866709B06.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000644">
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/65D6B125-78BE-4A02-9285-86B8ABC5407D.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="523">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/4733780C-6003-4AD0-ACA6-ED7942C8BF90.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000641">
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/06F5E0F6-E610-4E76-930F-81663048A111.wav"</uid>
+                <Effect ObjectRecordID="1000597">
+                    <ModelInstance ObjectRecordID="1000292">
+                        <Model ObjectRecordID="1002797">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001027">
+                                <SrcName href="/Effects/Characters/Haven/Griffin/GriffinAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/EE1FE98F-85E9-4BCB-9671-1126E7D0FB07.gr2"</uid>
+                            <Geometry ObjectRecordID="1003256">
+                                <SrcName href="/Effects/Characters/Haven/Griffin/GriffinAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/E96599C8-E801-408A-B90E-87536F20E57E"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001040">
+                            <SrcName href="/Effects/Characters/Haven/Griffin/GriffinAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/7BC11082-8DF1-4DCC-ADF5-447FEC256564.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000819">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/C4058A11-C617-4FA5-961C-0A97C481ED08.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.specability1.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="41">
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_spec1.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/B69B7483-31F6-4E7F-86BE-FBCE420BD055.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000820">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/A8EBA599-133B-4E31-B8BE-04BC7F7EAA39.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.specability2.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="42">
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_spec2.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/1D211CF3-2358-439F-89D8-85FADF57DE5F.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1001153">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/020EC158-7046-462E-A109-E0A9A3401B29.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_Stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/FEFE0C38-39D7-4D9C-8A86-32916C7DC7D5.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1001154">
+                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/ADD07966-DD9D-4857-8F75-26EA49A298B0.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_Happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/3E2C2025-AFE1-4784-98A0-3A24D78FBD9A.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Castle/Griffin.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Griffin/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Text/Game/Creatures/Haven/Griffin.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001230">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Text/Game/Creatures/Haven/Griffin.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Text/Game/Creatures/Haven/GriffinAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Text/Game/Creatures/Haven/GriffinDescription.txt"/>
+        <Texture ObjectRecordID="1552">
+            <SrcName href="/UI/Icons/Creatures/Haven/gryphon_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Interface/CombatArena/Faces/Heaven/ico_Griffin.dds"/>
+        <Texture ObjectRecordID="1003243">
+            <SrcName href="/UI/Icons/Creatures/Haven/gryphon_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Interface/CombatArena/Faces/Heaven/ico_Griffin_32.dds"/>
+        <Texture ObjectRecordID="1003242">
+            <SrcName href="/UI/Icons/Creatures/Haven/gryphon_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Interface/CombatArena/Faces/Heaven/ico_Griffin_64.dds"/>
+        <Texture ObjectRecordID="1003241">
+            <SrcName href="/UI/Icons/Creatures/Haven/gryphon_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Interface/CombatArena/Faces/Heaven/ico_Griffin_128.dds"/>
+        <Character ObjectRecordID="63">
+            <Model ObjectRecordID="3758">
+                <Material ObjectRecordID="5189">
+                    <Texture ObjectRecordID="1553">
+                        <SrcName href="/texture/Creatures/Castle/Griffin.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Creatures/Haven/Griffin/Griffin.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_56b398de-c243-4d38-bfa9-503633876b3f">
+                    <Skeleton ObjectRecordID="236">
+                        <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/010BFD49-7AC0-4F99-8C0D-758D2BF6DD70.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_bdfb8728-3385-436f-a56e-af9da0d7b507">
+                    <Geometry ObjectRecordID="3201">
+                        <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/3AE1AF80-AA86-4988-9785-E1728E871E8B"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_e70532d1-7791-4c18-9f50-397daf90128e">
+                            <AIGeometry ObjectRecordID="105">
+                                <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/AIGeometries/D166629F-C75B-4027-A724-C522F1F05FC3"</uid>
+            <AnimSet ObjectRecordID="66">
+                <BasicSkelAnim ObjectRecordID="206">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/47034F21-804F-4838-928D-231DE316B1C8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000643">
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/5E8024FB-E906-4D76-AFB4-216BFF7AF54E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="207">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/72CE4409-E6B1-4E92-83C9-3C68E3D97E77.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000645">
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/F420557B-58E0-4C89-9369-CAC7FB2D9D12.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="208">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/E5FAFEDB-183F-470F-BA3C-6F4E1684809B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/D76BB224-AE31-4E7F-AE23-776BF636B908.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="209">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/EA70691C-DCEA-4C8F-B3E1-F2F866709B06.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000644">
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/65D6B125-78BE-4A02-9285-86B8ABC5407D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="523">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/4733780C-6003-4AD0-ACA6-ED7942C8BF90.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000641">
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/06F5E0F6-E610-4E76-930F-81663048A111.wav"</uid>
+                    <Effect ObjectRecordID="1000597">
+                        <ModelInstance ObjectRecordID="1000292">
+                            <Model ObjectRecordID="1002797">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001027">
+                                    <SrcName href="/Effects/Characters/Haven/Griffin/GriffinAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/EE1FE98F-85E9-4BCB-9671-1126E7D0FB07.gr2"</uid>
+                                <Geometry ObjectRecordID="1003256">
+                                    <SrcName href="/Effects/Characters/Haven/Griffin/GriffinAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/E96599C8-E801-408A-B90E-87536F20E57E"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001040">
+                                <SrcName href="/Effects/Characters/Haven/Griffin/GriffinAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/7BC11082-8DF1-4DCC-ADF5-447FEC256564.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000819">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/C4058A11-C617-4FA5-961C-0A97C481ED08.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.specability1.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="41">
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_spec1.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/B69B7483-31F6-4E7F-86BE-FBCE420BD055.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000820">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/A8EBA599-133B-4E31-B8BE-04BC7F7EAA39.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.specability2.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="42">
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_spec2.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/1D211CF3-2358-439F-89D8-85FADF57DE5F.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001153">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/020EC158-7046-462E-A109-E0A9A3401B29.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_Stir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/FEFE0C38-39D7-4D9C-8A86-32916C7DC7D5.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001154">
+                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/ADD07966-DD9D-4857-8F75-26EA49A298B0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Griffin/Clip/Griffin.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Griffin\Griffin_Happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Sounds/3E2C2025-AFE1-4784-98A0-3A24D78FBD9A.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Castle/Griffin.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Griffin/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_5058e3ea-960e-4920-8f43-1b74fb82ccc5">
+            <Win3DObj ObjectRecordID="11">
+                <Model ObjectRecordID="3758">
+                    <Material ObjectRecordID="5189">
+                        <Texture ObjectRecordID="1553">
+                            <SrcName href="/texture/Creatures/Castle/Griffin.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Griffin/Textures/Creatures/Haven/Griffin/Griffin.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_56b398de-c243-4d38-bfa9-503633876b3f">
+                        <Skeleton ObjectRecordID="236">
+                            <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Skeletons/010BFD49-7AC0-4F99-8C0D-758D2BF6DD70.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_bdfb8728-3385-436f-a56e-af9da0d7b507">
+                        <Geometry ObjectRecordID="3201">
+                            <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/Geometries/3AE1AF80-AA86-4988-9785-E1728E871E8B"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_e70532d1-7791-4c18-9f50-397daf90128e">
+                                <AIGeometry ObjectRecordID="105">
+                                    <SrcName href="/models/Creatures/Castle/Griffin.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Griffin/bin/AIGeometries/D166629F-C75B-4027-A724-C522F1F05FC3"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

@@ -1,0 +1,217 @@
+<Creature ObjectRecordID="39">
+    <AdvMapMonsterShared ObjectRecordID="28">
+        <Model ObjectRecordID="5644">
+            <Material ObjectRecordID="1012041">
+                <Texture ObjectRecordID="1964">
+                    <SrcName href="/texture/Creatures/Inferno/HellHound_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Creatures/Inferno/HellHound/HellHound.tga.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_72666fed-4d70-42fd-80c0-5f12271bcaf8">
+                <Skeleton ObjectRecordID="467">
+                    <SrcName href="/models/Creatures/Inferno/HellHound_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Skeletons/964C6C92-3B62-45DC-99BA-0AAE3284D0D9.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_5e7d6cba-a597-4857-8a7f-d88f854de68d">
+                <Geometry ObjectRecordID="4835">
+                    <SrcName href="/models/Creatures/Inferno/HellHound_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Geometries/CA72C9D6-CCFB-47D6-9FC2-679FE9697D89"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_a9eed966-bd6e-4ff1-9c94-3e34a63c1f50">
+                        <AIGeometry ObjectRecordID="189">
+                            <SrcName href="/models/Creatures/Inferno/HellHound_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/AIGeometries/43D00ED1-0BFF-47CC-B63F-5F811C4DE071"</uid>
+        <AnimSet ObjectRecordID="144">
+            <BasicSkelAnim ObjectRecordID="317">
+                <SrcName href="/models/Creatures/Inferno/HellHound_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/3DBD8E6B-4029-4DA3-994F-28D541597217.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip_adventure/HellHound.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Inferno/HellHound_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/HellHound/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Text/Game/Creatures/Inferno/HellHound.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001170">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Text/Game/Creatures/Inferno/HellHound.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Text/Game/Creatures/Inferno/HellHoundAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Text/Game/Creatures/Inferno/HellHoundDescription.txt"/>
+        <Texture ObjectRecordID="2083">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_hellhound_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Interface/CombatArena/Faces/Inferno/ico_HellHound.dds"/>
+        <Texture ObjectRecordID="1003289">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_hellhound_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Interface/CombatArena/Faces/Inferno/ico_HellHound_32.dds"/>
+        <Texture ObjectRecordID="1003288">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_hellhound_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Interface/CombatArena/Faces/Inferno/ico_HellHound_64.dds"/>
+        <Texture ObjectRecordID="1003287">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_hellhound_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Interface/CombatArena/Faces/Inferno/ico_HellHound_128.dds"/>
+        <Character ObjectRecordID="110">
+            <Model ObjectRecordID="5643">
+                <Item href="#n:inline(Material)" id="item_87463519-324c-41b4-b28b-439905232b5c">
+                    <Material ObjectRecordID="8982">
+                        <Texture ObjectRecordID="1964">
+                            <SrcName href="/texture/Creatures/Inferno/HellHound_LOD.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Creatures/Inferno/HellHound/HellHound.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_63d93968-c1b7-48e5-8690-bc39db951190">
+                    <Skeleton ObjectRecordID="466">
+                        <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Skeletons/C2199FDC-6B38-4B81-8F48-2B342BA39E63.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_768348bd-31e6-4e71-919d-492e1cc1e691">
+                    <Geometry ObjectRecordID="4834">
+                        <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Geometries/F1361FCF-20F5-4064-A1D9-06960B2A049B"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_28341690-0fa4-4613-92e5-517b1ea1c152">
+                            <AIGeometry ObjectRecordID="188">
+                                <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/AIGeometries/D0ACD79B-BDAC-45C3-8557-332597BAC99C"</uid>
+            <AnimSet ObjectRecordID="143">
+                <BasicSkelAnim ObjectRecordID="313">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/BAAA5AEC-9E9D-4831-8528-6A093B3E982D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Hellhound\HellhoundDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/352C5A35-EAEB-4D1C-B185-D27FA97C5942.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="314">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/E57545E8-05C4-4E3D-851E-58575B08CCA4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001509">
+                        <SrcName>"Sounds\Creatures\Inferno\Hellhound\HellhoundHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/A76730F1-9ED0-4BBF-B596-C165A863E245.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="315">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/6B937EEC-96B9-4B38-B4D9-0B32DD07D66C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Hellhound\HellHound_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/D6909B64-9509-46E9-B301-2B0BD4162CBA.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="316">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/6866E207-97B5-48EB-B4C5-5B5ADFA26C77.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001510">
+                        <SrcName>"Sounds\Creatures\Inferno\Hellhound\HellhoundMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/41EABEDF-553A-4F7E-BAF9-709D1283BEDC.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="538">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/8745D594-E259-4B7C-92E8-1746BB3CA081.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001508">
+                        <SrcName>"Sounds\Creatures\Inferno\Hellhound\HellhoundAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/DDC92C45-103D-4A56-9A82-F640E49F2DE6.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="720">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/002132AF-64D7-4D91-BAA4-752C35924FCA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="214">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/18915CBE-2A0F-423C-90C0-4D106CDC8B3E.wav"</uid>
+                    <Effect ObjectRecordID="593">
+                        <Item href="#n:inline(ModelInstance)" id="item_21c4a8f6-973d-43e7-815b-0dc0b5832890">
+                            <ModelInstance ObjectRecordID="145">
+                                <Model ObjectRecordID="7486">
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_deabd6fb-7cca-4028-8b75-e162bbe35a92">
+                                        <Skeleton ObjectRecordID="1454">
+                                            <SrcName href="/Effects/Characters/Hellhound/Attack01.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Skeletons/E4176289-7C63-46DE-9223-2C5DC105C704.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_f40a52d2-a9a3-49b1-8851-4cc21a66f9f1">
+                                        <Geometry ObjectRecordID="6684">
+                                            <SrcName href="/Effects/Characters/Hellhound/Attack01.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Geometries/64C35105-5E3E-4CEE-A963-40D327494F20"</uid>
+                                <BasicSkelAnim ObjectRecordID="873">
+                                    <SrcName href="/Effects/Characters/Hellhound/Attack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/32A6029B-BD92-46B4-886E-D76220F3885F.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="721">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/81449807-AA9F-4B4A-944D-3FE9221E7F3D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Hellhound\HellhoundHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/6EF6B6F3-B8E2-45E2-8F53-0A00D99E4F8C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="722">
+                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/animations/D452D7EE-0078-4CF3-8EB6-1A10AF690E56.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Inferno/HellHound/Clip/HellHound.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="216">
+                        <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusStir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Sounds/BEF043FF-5C6E-4BBC-B61B-F71C03132A95.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Inferno/HellHound.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/HellHound/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_90c6b314-7218-4e3b-8a76-50f028d6aba9">
+            <Win3DObj ObjectRecordID="26">
+                <Model ObjectRecordID="5643">
+                    <Item href="#n:inline(Material)" id="item_87463519-324c-41b4-b28b-439905232b5c">
+                        <Material ObjectRecordID="8982">
+                            <Texture ObjectRecordID="1964">
+                                <SrcName href="/texture/Creatures/Inferno/HellHound_LOD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/HellHound/Textures/Creatures/Inferno/HellHound/HellHound.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_63d93968-c1b7-48e5-8690-bc39db951190">
+                        <Skeleton ObjectRecordID="466">
+                            <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Skeletons/C2199FDC-6B38-4B81-8F48-2B342BA39E63.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_768348bd-31e6-4e71-919d-492e1cc1e691">
+                        <Geometry ObjectRecordID="4834">
+                            <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/Geometries/F1361FCF-20F5-4064-A1D9-06960B2A049B"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_28341690-0fa4-4613-92e5-517b1ea1c152">
+                                <AIGeometry ObjectRecordID="188">
+                                    <SrcName href="/models/Creatures/Inferno/HellHound.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/HellHound/bin/AIGeometries/D0ACD79B-BDAC-45C3-8557-332597BAC99C"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

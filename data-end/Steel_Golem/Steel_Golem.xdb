@@ -1,0 +1,475 @@
+<Creature ObjectRecordID="1000042">
+    <AdvMapMonsterShared ObjectRecordID="1000027">
+        <Model ObjectRecordID="7644">
+            <Material ObjectRecordID="1011989">
+                <Texture ObjectRecordID="1008717">
+                    <SrcName href="/texture/Creatures/Academy/SteelGolem_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/_(Model)/Creatures/Academy/SteelGolem_LOD-SteelGolem_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011990">
+                <Texture ObjectRecordID="1008718">
+                    <SrcName href="/texture/Creatures/Academy/SteelGolem_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/_(Model)/Creatures/Academy/SteelGolem_LOD-SteelGolem_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_3d45cafc-2a1b-4459-a45d-979c34a7e9ff">
+                <Skeleton ObjectRecordID="1563">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Skeletons/C9A85AA6-FDC3-41CF-984F-15A0977D5215.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_00c0015a-d5f5-45cc-973e-a66a9cf4fcdc">
+                <Geometry ObjectRecordID="6813">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Geometries/D5F7D2F0-A7D2-4C4E-A9AF-9E4FFEB406AA"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_f9b3bd7c-d33f-4143-ad0e-302bdb4e7aa4">
+                        <AIGeometry ObjectRecordID="398">
+                            <SrcName href="/models/Creatures/Academy/SteelGolem_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/AIGeometries/920D32F8-F07C-4EBD-9277-2669C803FDCF"</uid>
+        <AnimSet ObjectRecordID="312">
+            <BasicSkelAnim ObjectRecordID="1000317">
+                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/C043B07C-5C69-47E8-A4D5-6D1146507D52.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000485">
+                    <SrcName>"Sounds\Creatures\Academy\SteelGolem\Upgr\SteelGolem_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/2E9CE9B9-43E3-4C91-AB29-2CC03E0D9340.wav"</uid>
+                <Effect ObjectRecordID="1000585">
+                    <ModelInstance ObjectRecordID="1000280">
+                        <Model ObjectRecordID="1002784">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001013">
+                                <SrcName href="/Effects/Characters/ACADEMY/IronGolem/AttackTrail/IronGolemAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Skeletons/29C7802A-532D-4E5C-A19E-D50C32CF97B7.gr2"</uid>
+                            <Geometry ObjectRecordID="1003243">
+                                <SrcName href="/Effects/Characters/ACADEMY/IronGolem/AttackTrail/IronGolemAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Geometries/E85DC4AE-0326-43B1-BAD8-623E655197CD"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001026">
+                            <SrcName href="/Effects/Characters/ACADEMY/IronGolem/AttackTrail/IronGolemAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/EEF35B5F-F46F-4A60-BD73-B3E2FB4DDFE2.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000319">
+                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/C34E2A50-9C33-4007-AB66-BB4AC88A3490.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000487">
+                    <SrcName>"Sounds\Creatures\Academy\SteelGolem\Upgr\SteelGolem_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/1AB6ACC5-EDBA-40AB-AC92-7E73856D8AEB.wav"</uid>
+                <Effect ObjectRecordID="1000303">
+                    <Item href="#n:inline(ParticleInstance)" id="item_ef91414b-2706-44fd-a03d-b5ba2a9ca9fd">
+                        <ParticleInstance ObjectRecordID="1000417">
+                            <Particle href="#n:inline(Particle)" id="item_b3fc8e30-9f62-4af1-91ac-f6854be4c0a7">
+                                <Particle ObjectRecordID="1000339">
+                                    <SrcName href="/Effects/Characters/ACADEMY/IronGolem/hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/effects/18AF36CE-90E4-4D31-8A78-DAEF32B1D472"</uid>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="599">
+                                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke01.dds"/>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke02.dds"/>
+                                <Texture ObjectRecordID="696">
+                                    <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Water/Water00.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000320">
+                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/4AD62B0C-EF92-4FBB-8185-7B733D4822AC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/29EB7EE2-75B6-4813-B4E8-7151F6221A46.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000321">
+                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/AACBB75A-A950-4C70-80F2-3F063D29016A.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000488">
+                    <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/2C433162-5982-4384-8B61-48D3135428A6.wav"</uid>
+                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/A780E5E6-761A-4574-93A0-1B1F9A9743C5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemStir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/E24C66FE-96E4-4D0D-9B6C-40DFF76E991A.wav"</uid>
+                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/0AD0B3F7-0E60-4215-B7D2-6ECF699A21BC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.happy.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Academy/SteelGolem.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Text/Game/Creatures/Academy/Steel_Golem.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001216">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Text/Game/Creatures/Academy/Steel_Golem.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Text/Game/Creatures/Academy/Steel_GolemAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Text/Game/Creatures/Academy/Steel_GolemDescription.txt"/>
+        <Texture ObjectRecordID="1003050">
+            <SrcName href="/UI/Icons/Creatures/Academy/steelgolem_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Interface/CombatArena/Faces/Academy/ico_Steelgolem.dds"/>
+        <Texture ObjectRecordID="1003173">
+            <SrcName href="/UI/Icons/Creatures/Academy/steelgolem_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Interface/CombatArena/Faces/Academy/ico_steelgolem_32.dds"/>
+        <Texture ObjectRecordID="1003172">
+            <SrcName href="/UI/Icons/Creatures/Academy/steelgolem_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Interface/CombatArena/Faces/Academy/ico_steelgolem_64.dds"/>
+        <Texture ObjectRecordID="1003171">
+            <SrcName href="/UI/Icons/Creatures/Academy/steelgolem_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Interface/CombatArena/Faces/Academy/ico_steelgolem_128.dds"/>
+        <Character ObjectRecordID="219">
+            <Model ObjectRecordID="7643">
+                <Item href="#n:inline(Material)" id="item_23566fae-9f34-41e9-acf5-4d309f7cbd6f">
+                    <Material ObjectRecordID="18984">
+                        <Texture ObjectRecordID="4531">
+                            <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_052b8d0c-17f4-4cff-a3bd-576814fa87c9">
+                    <Material ObjectRecordID="18985">
+                        <Texture ObjectRecordID="4532">
+                            <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_6f009e22-5580-44ea-a0fe-19d8298086ef">
+                    <Skeleton ObjectRecordID="1562">
+                        <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Skeletons/D84AF923-4A46-47F9-8648-5684CC8DCDDB.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_6b48a237-505f-4bc5-a2d0-3617c6e7962e">
+                    <Geometry ObjectRecordID="6812">
+                        <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Geometries/80794F37-5B07-4C08-91A1-B6D786301D18"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_309cd613-193a-4041-a722-bcfa1d6f1151">
+                            <AIGeometry ObjectRecordID="397">
+                                <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/AIGeometries/C5CA14B6-B3D3-4834-AEFF-E3BF0FB06554"</uid>
+            <AnimSet ObjectRecordID="312">
+                <BasicSkelAnim ObjectRecordID="1000317">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/C043B07C-5C69-47E8-A4D5-6D1146507D52.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000485">
+                        <SrcName>"Sounds\Creatures\Academy\SteelGolem\Upgr\SteelGolem_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/2E9CE9B9-43E3-4C91-AB29-2CC03E0D9340.wav"</uid>
+                    <Effect ObjectRecordID="1000585">
+                        <ModelInstance ObjectRecordID="1000280">
+                            <Model ObjectRecordID="1002784">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001013">
+                                    <SrcName href="/Effects/Characters/ACADEMY/IronGolem/AttackTrail/IronGolemAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Skeletons/29C7802A-532D-4E5C-A19E-D50C32CF97B7.gr2"</uid>
+                                <Geometry ObjectRecordID="1003243">
+                                    <SrcName href="/Effects/Characters/ACADEMY/IronGolem/AttackTrail/IronGolemAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Geometries/E85DC4AE-0326-43B1-BAD8-623E655197CD"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001026">
+                                <SrcName href="/Effects/Characters/ACADEMY/IronGolem/AttackTrail/IronGolemAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/EEF35B5F-F46F-4A60-BD73-B3E2FB4DDFE2.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000319">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/C34E2A50-9C33-4007-AB66-BB4AC88A3490.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000487">
+                        <SrcName>"Sounds\Creatures\Academy\SteelGolem\Upgr\SteelGolem_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/1AB6ACC5-EDBA-40AB-AC92-7E73856D8AEB.wav"</uid>
+                    <Effect ObjectRecordID="1000303">
+                        <Item href="#n:inline(ParticleInstance)" id="item_ef91414b-2706-44fd-a03d-b5ba2a9ca9fd">
+                            <ParticleInstance ObjectRecordID="1000417">
+                                <Particle href="#n:inline(Particle)" id="item_b3fc8e30-9f62-4af1-91ac-f6854be4c0a7">
+                                    <Particle ObjectRecordID="1000339">
+                                        <SrcName href="/Effects/Characters/ACADEMY/IronGolem/hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/effects/18AF36CE-90E4-4D31-8A78-DAEF32B1D472"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Texture ObjectRecordID="696">
+                                        <SrcName href="/Effects/Textures/Water/water0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Water/Water00.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000320">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/4AD62B0C-EF92-4FBB-8185-7B733D4822AC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/29EB7EE2-75B6-4813-B4E8-7151F6221A46.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000321">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/AACBB75A-A950-4C70-80F2-3F063D29016A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000488">
+                        <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/2C433162-5982-4384-8B61-48D3135428A6.wav"</uid>
+                    <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/A780E5E6-761A-4574-93A0-1B1F9A9743C5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/E24C66FE-96E4-4D0D-9B6C-40DFF76E991A.wav"</uid>
+                    <SrcName href="/models/Creatures/Academy/SteelGolem.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/0AD0B3F7-0E60-4215-B7D2-6ECF699A21BC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/SteelGolem.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Academy/SteelGolem.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/SteelGolem/Clip/"/>
+        <Character ObjectRecordID="1000117">
+            <Model ObjectRecordID="1001068">
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001899">
+                    <Texture ObjectRecordID="4531">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001899">
+                    <Texture ObjectRecordID="4531">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001899">
+                    <Texture ObjectRecordID="4531">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001899">
+                    <Texture ObjectRecordID="4531">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Material ObjectRecordID="1001898">
+                    <Texture ObjectRecordID="1001263">
+                        <SrcName href="/texture/Creatures/Academy/StoneGolem_crack.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Characters/Creatures/Academy/IronGolem_death-StoneGolem_crack.(Texture).dds"/>
+                <Material ObjectRecordID="1001897">
+                    <Texture ObjectRecordID="4532">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem.tga.dds"/>
+                <Material ObjectRecordID="1001899">
+                    <Texture ObjectRecordID="4531">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Material ObjectRecordID="1001899">
+                    <Texture ObjectRecordID="4531">
+                        <SrcName href="/texture/Creatures/Academy/SteelGolem_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/auto-imported_____19372/Creatures/Academy/SteelGolem/SteelGolem_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_135bb7d6-1081-459b-b7e6-6fec90473ca5">
+                    <Skeleton ObjectRecordID="1000246">
+                        <SrcName href="/models/Creatures/Academy/SteelGolem_death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Skeletons/5B8B42CB-8217-4BF2-AB79-30F58AE415D7.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_feecd31b-6c33-4a9b-8121-88ae43113053">
+                    <Geometry ObjectRecordID="1000851">
+                        <SrcName href="/models/Creatures/Academy/SteelGolem_death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Geometries/928E4234-B324-4292-B9E9-3B4CA3298D00"</uid>
+            <AnimSet ObjectRecordID="1000080">
+                <BasicSkelAnim ObjectRecordID="1000335">
+                    <SrcName href="/models/Creatures/Academy/SteelGolem_death.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/animations/7FC7C133-5E66-4EC2-B0A7-041224B0E2EF.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/SteelGolem/Clip_death/SteelGolem.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000486">
+                        <SrcName>"Sounds\Creatures\Academy\SteelGolem\SteelGolemDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/Sounds/5BF74B39-B0C4-4C3F-AF38-44419D78FBF9.wav"</uid>
+                    <Effect ObjectRecordID="1000301">
+                        <Item href="#n:inline(ParticleInstance)" id="item_37d387a6-bfc9-4d90-a88a-cf627e5db602">
+                            <ParticleInstance ObjectRecordID="1000410">
+                                <Particle href="#n:inline(Particle)" id="item_549948ca-4a96-4d08-9376-6b378254014f">
+                                    <Particle ObjectRecordID="1000335">
+                                        <SrcName href="/Effects/Characters/ACADEMY/IronGolem/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/effects/1CD04D5B-002D-4A9E-9586-F149BCB5FD9D"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke02.dds"/>
+                <ExpSrcScene href="/models/Creatures/Academy/SteelGolem_death.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/SteelGolem/Clip_death/"/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Steel_Golem/Textures/Effects/Spells/FlashGlow07.dds"/>

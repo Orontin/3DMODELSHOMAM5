@@ -1,0 +1,1007 @@
+<Creature ObjectRecordID="1000035">
+    <AdvMapMonsterShared ObjectRecordID="1000050">
+        <Model ObjectRecordID="7891">
+            <Material ObjectRecordID="1011992">
+                <Texture ObjectRecordID="1008779">
+                    <SrcName href="/texture/Creatures/Dungeon/BlackDragon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/_(Model)/Creatures/Dungeon/BlackDragon_LOD-BlackDragon_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_7e35112b-4f74-47ce-9fca-720d2cf270f0">
+                <Skeleton ObjectRecordID="1679">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Skeletons/BA087C0C-F524-4538-B30D-2BDCC305441F.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_74e94bb1-9f42-4b63-93fb-c73901cc90b5">
+                <Geometry ObjectRecordID="7050">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Geometries/AFB40C50-C48F-493B-8F1B-7317EE9F7DB9"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_d889f809-c5b1-4793-973f-9b3e58f117be">
+                        <AIGeometry ObjectRecordID="465">
+                            <SrcName href="/models/Creatures/Dungeon/BlackDragon_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/AIGeometries/2ED19EE6-210C-473D-990D-038E6529BBE1"</uid>
+        <AnimSet ObjectRecordID="333">
+            <BasicSkelAnim ObjectRecordID="1000524">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/675C4B5B-4677-4CCD-8541-4B2A88FF139D.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000500">
+                    <SrcName>"Sounds\Creatures\Dungeon\DungeonDragon\DungeonDragonAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/5DA7AA0C-0C83-47DF-990B-E95352535DAF.wav"</uid>
+                <Effect ObjectRecordID="1000279">
+                    <ParticleInstance ObjectRecordID="1000368">
+                        <Particle href="#n:inline(Particle)" id="item_3c0cce53-3d14-45a4-b010-d0286df09fe0">
+                            <Particle ObjectRecordID="1000296">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/41CDBADE-A7A4-4803-B928-C55B626E0E98"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="3816">
+                                <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                            <Texture ObjectRecordID="2657">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                            <Texture ObjectRecordID="2658">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                            <Texture ObjectRecordID="2659">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                            <Texture ObjectRecordID="2649">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                            <Texture ObjectRecordID="2650">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                            <Texture ObjectRecordID="2652">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                            <Texture ObjectRecordID="2653">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                            <Texture ObjectRecordID="2654">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                            <Texture ObjectRecordID="2655">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                            <Texture ObjectRecordID="2656">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                            <Texture ObjectRecordID="2651">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                            <Texture ObjectRecordID="2661">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                            <Texture ObjectRecordID="2662">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                            <Texture ObjectRecordID="2663">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                            <Texture ObjectRecordID="2664">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                            <Texture ObjectRecordID="2660">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud01.dds"/>
+                    <ParticleInstance ObjectRecordID="1000572">
+                        <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                            <Particle ObjectRecordID="1000477">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                    <LightInstance ObjectRecordID="1000096">
+                        <AnimLight ObjectRecordID="1000094">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Lights/84879114-9360-4EDB-A779-3413705D171F"</uid>
+            <BasicSkelAnim ObjectRecordID="1000515">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/FE1A8F69-34AA-429B-A35D-2ACD209E1D4F.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000226">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/BB520925-35C4-4947-BC66-9BE70CA91003.wav"</uid>
+                <Effect ObjectRecordID="1000283">
+                    <Item href="#n:inline(ParticleInstance)" id="item_c39ee400-a111-4a01-8416-a8fe67749aeb">
+                        <ParticleInstance ObjectRecordID="1000376">
+                            <Particle href="#n:inline(Particle)" id="item_598a21f2-ad0a-441f-ab1d-32a201564946">
+                                <Particle ObjectRecordID="1000305">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/CF0D43CC-2894-4D31-B7B0-EFF036DCA107"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000516">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/466F4C8F-D1B6-41E6-A7E1-47A8465033A3.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000225">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/1F564C89-19F8-4527-A7B8-5A1F111CD803.wav"</uid>
+                <Effect ObjectRecordID="1000280">
+                    <ParticleInstance ObjectRecordID="1000572">
+                        <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                            <Particle ObjectRecordID="1000477">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000344">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/E6888C03-656B-4A7D-BAA4-41B225BBABE0.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000529">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/E8699F4D-0C8E-41D9-A1D9-5D8F5C32D601.wav"</uid>
+                <Effect ObjectRecordID="1000281">
+                    <ParticleInstance ObjectRecordID="1000572">
+                        <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                            <Particle ObjectRecordID="1000477">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000345">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/CDA41552-7923-4C69-96A0-F4548CFE0377.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000531">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/8B223E19-9270-430E-A695-A8C5CDC33520.wav"</uid>
+                <Effect ObjectRecordID="1000282">
+                    <ParticleInstance ObjectRecordID="1000572">
+                        <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                            <Particle ObjectRecordID="1000477">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000774">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/63754E10-51BB-4E70-BD12-2B9C5E418D16.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.attack01.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonAttack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/2D7E8135-DB93-45EC-8748-02B1212A72EF.wav"</uid>
+                <Effect ObjectRecordID="1000506">
+                    <ParticleInstance ObjectRecordID="1000810">
+                        <Particle ObjectRecordID="1000618">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685740DA-5914-4927-BF1A-55DF1F395DE0"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="3816">
+                                <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                            <Texture ObjectRecordID="2657">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                            <Texture ObjectRecordID="2658">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                            <Texture ObjectRecordID="2659">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                            <Texture ObjectRecordID="2649">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                            <Texture ObjectRecordID="2650">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                            <Texture ObjectRecordID="2652">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                            <Texture ObjectRecordID="2653">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                            <Texture ObjectRecordID="2654">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                            <Texture ObjectRecordID="2655">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                            <Texture ObjectRecordID="2656">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                            <Texture ObjectRecordID="2651">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                            <Texture ObjectRecordID="2661">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                            <Texture ObjectRecordID="2662">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                            <Texture ObjectRecordID="2663">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                            <Texture ObjectRecordID="2664">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                            <Texture ObjectRecordID="2660">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Smoke00.dds"/>
+                    <ParticleInstance ObjectRecordID="1000572">
+                        <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                            <Particle ObjectRecordID="1000477">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                    <LightInstance ObjectRecordID="1000096">
+                        <AnimLight ObjectRecordID="1000094">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Lights/84879114-9360-4EDB-A779-3413705D171F"</uid>
+            <BasicSkelAnim ObjectRecordID="1000775">
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/D06EAB6C-1B0D-4FFF-976E-D0C4494510DE.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000528">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonHappy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/76BD5F76-86CD-415B-88D1-7C58BA2E0CBC.wav"</uid>
+                <Effect ObjectRecordID="1000507">
+                    <ParticleInstance ObjectRecordID="1000811">
+                        <Particle ObjectRecordID="1000619">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/happy.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/AB0FB5C9-E2EB-4213-8013-45A48D814C8C"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="3816">
+                                <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                            <Texture ObjectRecordID="2657">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                            <Texture ObjectRecordID="2658">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                            <Texture ObjectRecordID="2659">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                            <Texture ObjectRecordID="2649">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                            <Texture ObjectRecordID="2650">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                            <Texture ObjectRecordID="2652">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                            <Texture ObjectRecordID="2653">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                            <Texture ObjectRecordID="2654">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                            <Texture ObjectRecordID="2655">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                            <Texture ObjectRecordID="2656">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                            <Texture ObjectRecordID="2651">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                            <Texture ObjectRecordID="2661">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                            <Texture ObjectRecordID="2662">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                            <Texture ObjectRecordID="2663">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                            <Texture ObjectRecordID="2664">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                            <Texture ObjectRecordID="2660">
+                                <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud01.dds"/>
+                    <ParticleInstance ObjectRecordID="1000572">
+                        <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                            <Particle ObjectRecordID="1000477">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                    <LightInstance ObjectRecordID="1000097">
+                        <AnimLight ObjectRecordID="1000095">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/happy.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Lights/C728ADF1-86B5-4E1D-AABC-0DEEA56C81FC"</uid>
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/3794EB73-E942-4B19-AAD8-66930DA51986.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000530">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonIdle01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/523081E4-85D1-4365-B12E-88CA9B19723D.wav"</uid>
+                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/98A7339A-DC36-440C-88D1-CBFC1D35EB42.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1000529">
+                    <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/E8699F4D-0C8E-41D9-A1D9-5D8F5C32D601.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/BlackDragon/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Text/Game/Creatures/Dungeon/Black_Dragon.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Text/Visibility_Types/Units.txt"/>
+    <PatternAttack ObjectRecordID="1000020">
+    <CreatureVisual ObjectRecordID="1001243">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Text/Game/Creatures/Dungeon/Black_Dragon.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Text/Game/Creatures/Dungeon/Black_DragonAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Text/Game/Creatures/Dungeon/Black_DragonDescription.txt"/>
+        <Texture ObjectRecordID="1003066">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/blackdragon_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Interface/CombatArena/Faces/Dungeon/ico_Blackdragon.dds"/>
+        <Texture ObjectRecordID="1003182">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/blackdragon_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Interface/CombatArena/Faces/Dungeon/ico_Blackdragon_32.dds"/>
+        <Texture ObjectRecordID="1003181">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/blackdragon_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Interface/CombatArena/Faces/Dungeon/ico_Blackdragon_64.dds"/>
+        <Texture ObjectRecordID="1003180">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/blackdragon_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Interface/CombatArena/Faces/Dungeon/ico_Blackdragon_128.dds"/>
+        <Character ObjectRecordID="231">
+            <Model ObjectRecordID="7890">
+                <Item href="#n:inline(Material)" id="item_7de5d907-1371-4a9a-a0ab-c596a9b77124">
+                    <Material ObjectRecordID="20542">
+                        <Texture ObjectRecordID="4825">
+                            <SrcName href="/texture/Creatures/Dungeon/BlackDragon.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/auto-imported/Creatures/Dungeon/BlackDragon/BlackDragon.tga.dds"/>
+                        <Texture ObjectRecordID="1007972">
+                            <SrcName href="/texture/Creatures/Dungeon/BlackDragon_mirror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/auto-imported/Creatures/Dungeon/BlackDragon/BlackDragon_mirror.tga.(Texture).dds"/>
+                        <Texture ObjectRecordID="1007972">
+                            <SrcName href="/texture/Creatures/Dungeon/BlackDragon_mirror.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/auto-imported/Creatures/Dungeon/BlackDragon/BlackDragon_mirror.tga.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a1cc183f-fb73-4639-9608-7168308a3fd7">
+                    <Skeleton ObjectRecordID="1678">
+                        <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Skeletons/F02C268A-0147-4A4D-B8F3-D86AB88AE295.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_8fbc011c-2245-414e-b180-f781934348b5">
+                    <Geometry ObjectRecordID="7049">
+                        <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Geometries/1A228717-AD8F-4D65-A310-09747A467CA7"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_2d92600c-0290-44d4-9f21-5d7ee40f5d18">
+                            <AIGeometry ObjectRecordID="464">
+                                <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/AIGeometries/603141D1-5C1D-4805-9998-F1E01A9DE65B"</uid>
+            <AnimSet ObjectRecordID="333">
+                <BasicSkelAnim ObjectRecordID="1000524">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/675C4B5B-4677-4CCD-8541-4B2A88FF139D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000500">
+                        <SrcName>"Sounds\Creatures\Dungeon\DungeonDragon\DungeonDragonAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/5DA7AA0C-0C83-47DF-990B-E95352535DAF.wav"</uid>
+                    <Effect ObjectRecordID="1000279">
+                        <ParticleInstance ObjectRecordID="1000368">
+                            <Particle href="#n:inline(Particle)" id="item_3c0cce53-3d14-45a4-b010-d0286df09fe0">
+                                <Particle ObjectRecordID="1000296">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/41CDBADE-A7A4-4803-B928-C55B626E0E98"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="695">
+                                    <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                <Texture ObjectRecordID="3816">
+                                    <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                                <Texture ObjectRecordID="2657">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                                <Texture ObjectRecordID="2658">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                                <Texture ObjectRecordID="2659">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                                <Texture ObjectRecordID="2649">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                                <Texture ObjectRecordID="2650">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                                <Texture ObjectRecordID="2652">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                                <Texture ObjectRecordID="2653">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                                <Texture ObjectRecordID="2654">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                                <Texture ObjectRecordID="2655">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                                <Texture ObjectRecordID="2656">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                                <Texture ObjectRecordID="2651">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                                <Texture ObjectRecordID="2661">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                                <Texture ObjectRecordID="2662">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                                <Texture ObjectRecordID="2663">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                                <Texture ObjectRecordID="2664">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                                <Texture ObjectRecordID="2660">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <ParticleInstance ObjectRecordID="1000572">
+                            <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                                <Particle ObjectRecordID="1000477">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                        <LightInstance ObjectRecordID="1000096">
+                            <AnimLight ObjectRecordID="1000094">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Lights/84879114-9360-4EDB-A779-3413705D171F"</uid>
+                <BasicSkelAnim ObjectRecordID="1000515">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/FE1A8F69-34AA-429B-A35D-2ACD209E1D4F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000226">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/BB520925-35C4-4947-BC66-9BE70CA91003.wav"</uid>
+                    <Effect ObjectRecordID="1000283">
+                        <Item href="#n:inline(ParticleInstance)" id="item_c39ee400-a111-4a01-8416-a8fe67749aeb">
+                            <ParticleInstance ObjectRecordID="1000376">
+                                <Particle href="#n:inline(Particle)" id="item_598a21f2-ad0a-441f-ab1d-32a201564946">
+                                    <Particle ObjectRecordID="1000305">
+                                        <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/CF0D43CC-2894-4D31-B7B0-EFF036DCA107"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000516">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/466F4C8F-D1B6-41E6-A7E1-47A8465033A3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000225">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/1F564C89-19F8-4527-A7B8-5A1F111CD803.wav"</uid>
+                    <Effect ObjectRecordID="1000280">
+                        <ParticleInstance ObjectRecordID="1000572">
+                            <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                                <Particle ObjectRecordID="1000477">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000344">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/E6888C03-656B-4A7D-BAA4-41B225BBABE0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000529">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/E8699F4D-0C8E-41D9-A1D9-5D8F5C32D601.wav"</uid>
+                    <Effect ObjectRecordID="1000281">
+                        <ParticleInstance ObjectRecordID="1000572">
+                            <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                                <Particle ObjectRecordID="1000477">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000345">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/CDA41552-7923-4C69-96A0-F4548CFE0377.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000531">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/8B223E19-9270-430E-A695-A8C5CDC33520.wav"</uid>
+                    <Effect ObjectRecordID="1000282">
+                        <ParticleInstance ObjectRecordID="1000572">
+                            <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                                <Particle ObjectRecordID="1000477">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000774">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/63754E10-51BB-4E70-BD12-2B9C5E418D16.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.attack01.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonAttack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/2D7E8135-DB93-45EC-8748-02B1212A72EF.wav"</uid>
+                    <Effect ObjectRecordID="1000506">
+                        <ParticleInstance ObjectRecordID="1000810">
+                            <Particle ObjectRecordID="1000618">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685740DA-5914-4927-BF1A-55DF1F395DE0"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="695">
+                                    <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                <Texture ObjectRecordID="3816">
+                                    <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                                <Texture ObjectRecordID="2657">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                                <Texture ObjectRecordID="2658">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                                <Texture ObjectRecordID="2659">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                                <Texture ObjectRecordID="2649">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                                <Texture ObjectRecordID="2650">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                                <Texture ObjectRecordID="2652">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                                <Texture ObjectRecordID="2653">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                                <Texture ObjectRecordID="2654">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                                <Texture ObjectRecordID="2655">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                                <Texture ObjectRecordID="2656">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                                <Texture ObjectRecordID="2651">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                                <Texture ObjectRecordID="2661">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                                <Texture ObjectRecordID="2662">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                                <Texture ObjectRecordID="2663">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                                <Texture ObjectRecordID="2664">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                                <Texture ObjectRecordID="2660">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Smoke00.dds"/>
+                        <ParticleInstance ObjectRecordID="1000572">
+                            <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                                <Particle ObjectRecordID="1000477">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                        <LightInstance ObjectRecordID="1000096">
+                            <AnimLight ObjectRecordID="1000094">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Lights/84879114-9360-4EDB-A779-3413705D171F"</uid>
+                <BasicSkelAnim ObjectRecordID="1000775">
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/D06EAB6C-1B0D-4FFF-976E-D0C4494510DE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000528">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/76BD5F76-86CD-415B-88D1-7C58BA2E0CBC.wav"</uid>
+                    <Effect ObjectRecordID="1000507">
+                        <ParticleInstance ObjectRecordID="1000811">
+                            <Particle ObjectRecordID="1000619">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/happy.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/AB0FB5C9-E2EB-4213-8013-45A48D814C8C"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="695">
+                                    <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                <Texture ObjectRecordID="3816">
+                                    <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water06ADD.dds"/>
+                                <Texture ObjectRecordID="2657">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire00.dds"/>
+                                <Texture ObjectRecordID="2658">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire01.dds"/>
+                                <Texture ObjectRecordID="2659">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire02.dds"/>
+                                <Texture ObjectRecordID="2649">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire03.dds"/>
+                                <Texture ObjectRecordID="2650">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire04.dds"/>
+                                <Texture ObjectRecordID="2652">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire05.dds"/>
+                                <Texture ObjectRecordID="2653">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire06.dds"/>
+                                <Texture ObjectRecordID="2654">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire07.dds"/>
+                                <Texture ObjectRecordID="2655">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire08.dds"/>
+                                <Texture ObjectRecordID="2656">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire09.dds"/>
+                                <Texture ObjectRecordID="2651">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire10.dds"/>
+                                <Texture ObjectRecordID="2661">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire11.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire11.dds"/>
+                                <Texture ObjectRecordID="2662">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire12.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire12.dds"/>
+                                <Texture ObjectRecordID="2663">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire13.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire13.dds"/>
+                                <Texture ObjectRecordID="2664">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire14.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire14.dds"/>
+                                <Texture ObjectRecordID="2660">
+                                    <SrcName href="/Effects/Textures/FireSequence/Cloud/Fire15.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/FireSequence/Cloud/Fire15.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <ParticleInstance ObjectRecordID="1000572">
+                            <Particle href="#n:inline(Particle)" id="item_d8f6d9ea-4cbf-4d27-80e2-bcc1dc5627e3">
+                                <Particle ObjectRecordID="1000477">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/Bone/Heade_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/685430D8-0120-4061-958F-5137D7E41C7F"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Glow05.dds"/>
+                        <LightInstance ObjectRecordID="1000097">
+                            <AnimLight ObjectRecordID="1000095">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlackDragon/happy.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Lights/C728ADF1-86B5-4E1D-AABC-0DEEA56C81FC"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/3794EB73-E942-4B19-AAD8-66930DA51986.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000530">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonIdle01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/523081E4-85D1-4365-B12E-88CA9B19723D.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/animations/98A7339A-DC36-440C-88D1-CBFC1D35EB42.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/BlackDragon/Clip/BlackDragon.spneutral.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000529">
+                        <SrcName>"Sounds\Creatures\Dungeon\BlackDragon\BlackDragonIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/Sounds/E8699F4D-0C8E-41D9-A1D9-5D8F5C32D601.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Dungeon/BlackDragon.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/BlackDragon/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Black_Dragon/Textures/Effects/Spells/FlashGlow07.dds"/>

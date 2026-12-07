@@ -1,0 +1,469 @@
+<Creature ObjectRecordID="75">
+    <AdvMapMonsterShared ObjectRecordID="49">
+        <Model ObjectRecordID="7627">
+            <Material ObjectRecordID="1012062">
+                <Texture ObjectRecordID="1008827">
+                    <SrcName href="/texture/Creatures/Necropolis/DemiLich_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/_(Model)/Creatures/Necropolis/DemilLch_LOD-DemiLich_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012063">
+                <Texture ObjectRecordID="1008828">
+                    <SrcName href="/texture/Creatures/Necropolis/DemiLich_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/_(Model)/Creatures/Necropolis/DemilLch_LOD-DemiLich_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012062">
+                <Texture ObjectRecordID="1008827">
+                    <SrcName href="/texture/Creatures/Necropolis/DemiLich_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/_(Model)/Creatures/Necropolis/DemilLch_LOD-DemiLich_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012063">
+                <Texture ObjectRecordID="1008828">
+                    <SrcName href="/texture/Creatures/Necropolis/DemiLich_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/_(Model)/Creatures/Necropolis/DemilLch_LOD-DemiLich_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_f935bb8a-8f7a-4bef-9cd1-8f5e4d6312ec">
+                <Skeleton ObjectRecordID="1547">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Skeletons/232F42FC-9D25-4A06-9934-C9BF89CF5F15.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_db67e4da-a31f-4989-8c5b-3cdae3cc4a1d">
+                <Geometry ObjectRecordID="6797">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Geometries/3444BB1A-5D12-4BE6-BCDA-E1E5EF149F6D"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_c83267f8-8804-4355-86eb-4f623d7e1d46">
+                        <AIGeometry ObjectRecordID="391">
+                            <SrcName href="/models/Creatures/Necropolis/DemiLich_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/AIGeometries/95094A33-1F60-41DF-98C6-F52C91837756"</uid>
+        <AnimSet ObjectRecordID="306">
+            <BasicSkelAnim ObjectRecordID="950">
+                <SrcName href="/models/Creatures/Necropolis/DemiLich_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/7B797E7B-ADC8-4F8A-980A-5684E87CE799.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip_adventure/DemiLich.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/DemiLich_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Text/Game/Creatures/Necropolis/Demilich.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001160">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Text/Game/Creatures/Necropolis/Demilich.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Text/Game/Creatures/Necropolis/Demilich_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Text/Game/Creatures/Necropolis/Demilich_desc.txt"/>
+        <Texture ObjectRecordID="1002959">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/demilich_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Interface/CombatArena/Faces/Necropolis/ico_Demilich.dds"/>
+        <Texture ObjectRecordID="1003310">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/demilich_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Interface/CombatArena/Faces/Necropolis/Ico_Demilich_32.dds"/>
+        <Texture ObjectRecordID="1003309">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/demilich_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Interface/CombatArena/Faces/Necropolis/Ico_Demilich_64.dds"/>
+        <Texture ObjectRecordID="1003308">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/demilich_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Interface/CombatArena/Faces/Necropolis/Ico_Demilich_128.dds"/>
+        <Character ObjectRecordID="211">
+            <Model ObjectRecordID="7614">
+                <Item href="#n:inline(Material)" id="item_e7099e3d-14e2-4a91-b54c-ba8d9704a5c6">
+                    <Material ObjectRecordID="19033">
+                        <Texture ObjectRecordID="4495">
+                            <SrcName href="/texture/Creatures/Necropolis/DemiLich.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/auto-imported_____18951/Creatures/Necropolis/DemiLich/DemiLich.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_323a4f96-f2c6-470a-988f-2293e5d7db77">
+                    <Material ObjectRecordID="19034">
+                        <Texture ObjectRecordID="4496">
+                            <SrcName href="/texture/Creatures/Necropolis/DemiLich_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/auto-imported_____18951/Creatures/Necropolis/DemiLich/DemiLich_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_8a2a9823-ba03-4747-b463-f655d4c37584">
+                    <Material ObjectRecordID="19035">
+                        <Texture ObjectRecordID="4495">
+                            <SrcName href="/texture/Creatures/Necropolis/DemiLich.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/auto-imported_____18951/Creatures/Necropolis/DemiLich/DemiLich.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_01617f9b-7838-42dc-9859-dbe05bb0fd35">
+                    <Material ObjectRecordID="19036">
+                        <Texture ObjectRecordID="4496">
+                            <SrcName href="/texture/Creatures/Necropolis/DemiLich_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/auto-imported_____18951/Creatures/Necropolis/DemiLich/DemiLich_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_06c5b943-4955-4177-8714-b2b070c0d6cc">
+                    <Skeleton ObjectRecordID="1541">
+                        <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Skeletons/B654E71B-83A4-4F17-B47A-31C19465DD1E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_49cab6d5-37a2-48ed-9e4f-b4ba43bff3d6">
+                    <Geometry ObjectRecordID="6785">
+                        <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Geometries/56F65379-5CFA-473F-887B-AFAA8E908B68"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_6252d260-76e5-4332-923b-fcd80e284f3e">
+                            <AIGeometry ObjectRecordID="390">
+                                <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/AIGeometries/849C1835-4477-4AA0-9CE6-D3212210B928"</uid>
+            <AnimSet ObjectRecordID="304">
+                <BasicSkelAnim ObjectRecordID="915">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/E72B5C39-4818-45C4-8883-548797470173.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\Demilich_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/D06F61F7-DD67-4551-A915-00FD8CAA0419.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="944">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/B01A3842-14C3-4DA5-8C30-186123687418.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000132">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/436CB354-C316-4255-8241-53184A1085AD.wav"</uid>
+                    <Effect ObjectRecordID="1000600">
+                        <ModelInstance ObjectRecordID="1000295">
+                            <Model ObjectRecordID="1002800">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001030">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Skeletons/43827DDB-225E-44E2-84D4-06E891052286.gr2"</uid>
+                                <Geometry ObjectRecordID="1003259">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Geometries/E6509BFF-D49C-4876-9DE3-E69273758FD4"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001043">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/DB871E59-50C6-4AEB-90A1-9D24C14625CD.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="945">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/8A31741F-5680-42F5-A609-C30A40F4C1B3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.cast.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000758">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_cast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/85C24A46-F2C9-486B-B57E-1955A7CAE4ED.wav"</uid>
+                    <Effect ObjectRecordID="1000134">
+                        <Item href="#n:inline(ParticleInstance)" id="item_2689bbf1-183c-47e9-b23f-c1bd4fef1249">
+                            <ParticleInstance ObjectRecordID="1000130">
+                                <Particle href="#n:inline(Particle)" id="item_e8141326-6564-45ba-a0f5-a1f31e8bcd61">
+                                    <Particle ObjectRecordID="1000110">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/Cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/901E6039-A2C0-4443-9E70-997C6AC2C438"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="1273">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/SmokeADD00.dds"/>
+                                    <Texture ObjectRecordID="1274">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/SmokeADD01.dds"/>
+                                    <Texture ObjectRecordID="1274">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/SmokeADD01.dds"/>
+                                    <Texture ObjectRecordID="1450">
+                                        <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Texture ObjectRecordID="1385">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/ExplosionSequense/Blue/Explosion03.dds"/>
+                                    <Texture ObjectRecordID="1389">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/ExplosionSequense/Blue/Explosion05.dds"/>
+                                    <Texture ObjectRecordID="1388">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/ExplosionSequense/Blue/Explosion08.dds"/>
+                                    <Texture ObjectRecordID="1393">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell11.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/ExplosionSequense/Blue/Explosion11.dds"/>
+                                    <Texture ObjectRecordID="1383">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell13.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/ExplosionSequense/Blue/Explosion13.dds"/>
+                                    <Texture ObjectRecordID="4519">
+                                        <SrcName href="/Effects/Textures/Glow11.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Glow11.dds"/>
+                <BasicSkelAnim ObjectRecordID="946">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/61ED73B2-4561-4798-8D79-91ED3CAF4613.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000135">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/D72062F3-3B92-4D08-8C9D-542F65593129.wav"</uid>
+                    <Effect ObjectRecordID="1000139">
+                        <Item href="#n:inline(ParticleInstance)" id="item_d889397b-4e91-4d32-a918-210d34763257">
+                            <ParticleInstance ObjectRecordID="1000136">
+                                <Particle href="#n:inline(Particle)" id="item_39369005-6862-4921-8b64-fd784ad17ac5">
+                                    <Particle ObjectRecordID="1000114">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/Hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/92DCF514-F074-480C-86A5-F1E3D1C412A4"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke01.dds"/>
+                <BasicSkelAnim ObjectRecordID="947">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/ECA99749-C171-4EC4-B1E3-3FAF691685DC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.move.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000136">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/BFB124FC-EECA-4062-9550-6C132E974C40.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000213">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/4E781B5D-7ADA-4F7F-B193-63CCDCDFF15A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000134">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/6899184F-CBC0-4D4E-A322-BF114CE1FF6C.wav"</uid>
+                    <Effect ObjectRecordID="1000576">
+                        <ParticleInstance ObjectRecordID="1000932">
+                            <Particle ObjectRecordID="1000704">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Dead.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/8A142C36-1C01-46B7-9CC2-50EDF2C8B404"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1001048">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                                <Texture ObjectRecordID="1001049">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire01.dds"/>
+                                <Texture ObjectRecordID="1001050">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                                <Texture ObjectRecordID="1001040">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire03.dds"/>
+                                <Texture ObjectRecordID="1001041">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                                <Texture ObjectRecordID="1001043">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                                <Texture ObjectRecordID="1001044">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire06.dds"/>
+                                <Texture ObjectRecordID="1001045">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire07.dds"/>
+                                <Texture ObjectRecordID="1001046">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                                <Texture ObjectRecordID="1001047">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire09.dds"/>
+                                <Texture ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000214">
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/4D0ACB4A-A220-420E-B8B7-9E444CACDB9C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000759">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_rangeattack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/DBC5938C-6C25-4329-AA7C-7C2AD99BAE2D.wav"</uid>
+                    <Effect ObjectRecordID="1000130">
+                        <Item href="#n:inline(ParticleInstance)" id="item_a5793bd1-fb53-4e04-bca6-ce4076dfbcd9">
+                            <ParticleInstance ObjectRecordID="1000124">
+                                <Particle href="#n:inline(Particle)" id="item_e7af6da9-8fd7-4a8f-870d-64907748478b">
+                                    <Particle ObjectRecordID="1000109">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/372B50C9-615A-4242-BE61-C36C122599E5"</uid>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Glow04.dds"/>
+                                    <Texture ObjectRecordID="1001156">
+                                        <SrcName href="/Effects/Textures/Spells/ImplosionSpiral.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Spiral.dds"/>
+                                    <Texture ObjectRecordID="1001165">
+                                        <SrcName href="/Effects/Textures/Glow11_Violet.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Glow11_Violet.dds"/>
+                        <ParticleInstance ObjectRecordID="1000915">
+                            <Particle ObjectRecordID="1000694">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Lich/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/454D6956-6EB2-4B68-B066-F923AC70DE10"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1002352">
+                                    <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SparksGreen.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_7d769200-9576-4b06-a421-eaeacbb122a8">
+                            <ModelInstance ObjectRecordID="1000036">
+                                <Model ObjectRecordID="1000921">
+                                    <Item href="#n:inline(Material)" id="item_3654e323-33c1-48a7-a6e7-fa751c478f53">
+                                        <Material ObjectRecordID="1002114">
+                                            <Texture ObjectRecordID="1001164">
+                                                <SrcName href="/Effects/Textures/Spells/Wave_necromanser_Violet.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/Wave_Necromancer_Violet.dds"/>
+                                    <Skeleton ObjectRecordID="1000209">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Skeletons/ADEEB2D0-A707-46A2-9F0B-23CAAD4A3717.gr2"</uid>
+                                    <Geometry ObjectRecordID="1000702">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Geometries/F8BE0246-7081-4FA3-941F-15545FFF6FC6"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000220">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/8E7C1CEB-98A3-44BC-94CB-AE8D5C758990.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/E0A00CA9-E8FC-4AAF-A8D5-ADB5E1DF5AD0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/DemiLich.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/DemiLich.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/DemiLich/Clip/"/>
+        <Shot ObjectRecordID="7">
+            <Effect ObjectRecordID="1000091">
+                <Item href="#n:inline(ModelInstance)" id="item_920636e7-ae39-43e7-b17b-3d53be6d569b">
+                    <ModelInstance ObjectRecordID="1000032">
+                        <Model ObjectRecordID="1000895">
+                            <Item href="#n:inline(Material)" id="item_68690f65-96b7-478a-b04b-3678b7166537">
+                                <Material ObjectRecordID="1002070">
+                                    <Texture ObjectRecordID="1001141">
+                                        <SrcName href="/Effects/Textures/GreenLazer.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/_(Model)/Effects/Characters/Lich/Shot-GreenLazer.(Texture).dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_00919c74-e3fa-4f05-bdbb-b87980be2a51">
+                                <Skeleton ObjectRecordID="1000271">
+                                    <SrcName href="/H5A2/Creatures/Orcs/T7_Orc/T7a_Cyclop/Effects/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Skeletons/7D922C7E-F5A3-42A7-9750-04E8A8B79603.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_7046280a-2ba0-4612-b414-43545a3dfd56">
+                                <Geometry ObjectRecordID="1000683">
+                                    <SrcName href="/H5A2/Creatures/Orcs/T7_Orc/T7a_Cyclop/Effects/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Geometries/912724B7-6DF6-401F-86CB-1B89777A93E4"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000173">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/animations/E57BC9C6-A1F8-4929-BB54-DA86017F81B9.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000489">
+                <ParticleInstance ObjectRecordID="1000782">
+                    <Particle ObjectRecordID="1000593">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/Lich/DeathCloud.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/0D29B9E4-097D-4F96-98EF-69418ED7821D"</uid>
+                        <Texture ObjectRecordID="4534">
+                            <SrcName href="/Effects/Textures/SparkGreen.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SparkGreen00.dds"/>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Clouds/Cloud02.dds"/>
+                <ParticleInstance ObjectRecordID="1000783">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000784">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000785">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000786">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000787">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000779">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001159">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/FlashGlow08.dds"/>
+                <ParticleInstance ObjectRecordID="1000780">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001159">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/FlashGlow08.dds"/>
+                <ParticleInstance ObjectRecordID="1000781">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001159">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/FlashGlow08.dds"/>
+            <Sound ObjectRecordID="132">
+                <SrcName>"Sounds\Spells\DisruptingRay\DisruptingRay.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/Sounds/7BB1BDA8-3C25-4B18-9175-E8BBD90BEDD8.wav"</uid>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Demilich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Demilich/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_2c76b6a1-04b1-49e6-90f1-8eb8a99e18d9">
+            <Win3DObj ObjectRecordID="34">
+                <Win3DObjSizeDesc ObjectRecordID="5">

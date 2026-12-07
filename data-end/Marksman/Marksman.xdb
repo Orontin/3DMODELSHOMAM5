@@ -1,0 +1,532 @@
+<Creature ObjectRecordID="6">
+    <AdvMapMonsterShared ObjectRecordID="5">
+        <SrcName href="/texture/Creatures/Castle/Marksman_LOD.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/_(Model)/Creatures/Haven/Marksman_LOD-Marksman_LOD.(Texture).dds"/>
+        <SrcName href="/texture/Creatures/Castle/Marksman_LOD.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/_(Model)/Creatures/Haven/Marksman_LOD-Marksman_LOD.(Texture).dds"/>
+        <SrcName href="/texture/Creatures/Castle/Marksman_LOD.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/_(Model)/Creatures/Haven/Marksman_LOD-Marksman_LOD.(Texture).dds"/>
+        <SrcName href="/models/Creatures/Castle/Archer2_LOD.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/E4EDD7FB-9E43-4B09-B338-3178149040EA.gr2"</uid>
+        <SrcName href="/models/Creatures/Castle/Archer2_LOD.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/93BEE4D6-D8BD-48F5-A72E-6A421A61CE0B"</uid>
+            <SrcName href="/models/Creatures/Castle/Archer2_LOD.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/AIGeometries/E581B0A4-8EEE-4054-B606-01FC7111549B"</uid>
+        <AnimSet ObjectRecordID="56">
+            <BasicSkelAnim ObjectRecordID="174">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/EF6A41D6-17CE-4304-B03A-8434B1F5A033.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001479">
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/D85C941A-33E3-45F2-9112-5A935BC5C5EB.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="175">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/780712B9-3E74-4177-8AB5-51B978C144A6.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001481">
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/97B28AD0-0AC1-484B-934C-95149392A55A.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="176">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/79229F69-0ACA-44C4-BBB3-8E202DF9204D.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/57441AF2-E0C5-4FE7-BF67-65E636094126.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="177">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/F908553A-0893-4B35-A269-D6AD5150175A.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001482">
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/DB1E6F01-A211-4257-8D78-1DE0A785B643.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="178">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/EF097A3B-F4F8-4F2A-8B15-5207D9FD009C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.rangeattack.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_attack_.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/C077C24A-5613-4D96-813A-12CB41A3379E.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="179">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/B4D2EF3D-D532-498D-9689-A5E1727895D5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.rangeattack_wall.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_attack_.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/C077C24A-5613-4D96-813A-12CB41A3379E.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="524">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/4CEE9A9D-91C6-4271-86B0-977162364CE1.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\MarksmanAttack01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/19F8F8A1-F07E-4714-9FB6-A8E0060973D1.wav"</uid>
+                <Effect ObjectRecordID="583">
+                    <Item href="#n:inline(ModelInstance)" id="item_d56401eb-b624-478c-ba76-d3b428281d94">
+                        <ModelInstance ObjectRecordID="137">
+                            <Model ObjectRecordID="7453">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_86c1aa6e-e286-4e17-93d1-592b68348c07">
+                                    <Skeleton ObjectRecordID="1445">
+                                        <SrcName href="/Effects/Characters/Marksman/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/54F6CA0C-2051-480C-9C27-F05926EAAD4E.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_53923914-0197-4e44-8cb9-197e03a30632">
+                                    <Geometry ObjectRecordID="6651">
+                                        <SrcName href="/Effects/Characters/Marksman/Attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/125A416D-9F31-4391-85F1-DD8448566C35"</uid>
+                            <BasicSkelAnim ObjectRecordID="863">
+                                <SrcName href="/Effects/Characters/Marksman/Attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/CFD63362-CE84-442F-8F53-266B4A524E0B.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="735">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/E94CF3DE-252E-4B75-AA4B-71EE6202EACD.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.attack01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1001478">
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\MarksmanAttack02.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/A8B696A2-654C-45A3-8466-73A48C246070.wav"</uid>
+                <Effect ObjectRecordID="584">
+                    <Item href="#n:inline(ModelInstance)" id="item_5df184ba-f3a8-4f1e-a11e-c8281f462c23">
+                        <ModelInstance ObjectRecordID="138">
+                            <Model ObjectRecordID="7454">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_b57c7d57-c6b6-437c-8b88-458ac4a4b60d">
+                                    <Skeleton ObjectRecordID="1446">
+                                        <SrcName href="/Effects/Characters/Marksman/Attack01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/5308A60F-CBF3-4955-A25C-DFBAE00F3551.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_09b65fc5-4839-4d04-a191-a68bb1a2418c">
+                                    <Geometry ObjectRecordID="6652">
+                                        <SrcName href="/Effects/Characters/Marksman/Attack01.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/82721A71-9917-4A33-86AE-4EA237FA6A79"</uid>
+                            <BasicSkelAnim ObjectRecordID="864">
+                                <SrcName href="/Effects/Characters/Marksman/Attack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/41ACD19E-80ED-4C18-A6AB-84C655AF496D.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="736">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/4C278A56-CED9-441D-9FAD-19B2277E40F2.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001480">
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_Happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/A4DD7516-D5F6-4CEE-92BB-8C9F64BB9E7B.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="737">
+                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/82355B36-103D-4AD1-865A-DFD3A3A232CA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound ObjectRecordID="1001483">
+                    <SrcName>"Sounds\Creatures\Haven\Marksman\MarksmanStir.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/9CCBCA2D-1732-4B01-B28D-ADBFE9DCDE4B.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Castle/Marksman.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Marksman/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Text/Game/Creatures/Haven/Marksman.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001237">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Text/Game/Creatures/Haven/Marksman.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Text/Game/Creatures/Haven/MarksmanAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Text/Game/Creatures/Haven/MarksmanDescription.txt"/>
+        <Texture ObjectRecordID="1560">
+            <SrcName href="/UI/Icons/Creatures/Haven/t2_Marksman_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Interface/CombatArena/Faces/Heaven/ico_Marksman.dds"/>
+        <Texture ObjectRecordID="1003246">
+            <SrcName href="/UI/Icons/Creatures/Haven/t2_Marksman_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Interface/CombatArena/Faces/Heaven/ico_Marksman_32.dds"/>
+        <Texture ObjectRecordID="1003245">
+            <SrcName href="/UI/Icons/Creatures/Haven/t2_Marksman_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Interface/CombatArena/Faces/Heaven/ico_Marksman_64.dds"/>
+        <Texture ObjectRecordID="1003244">
+            <SrcName href="/UI/Icons/Creatures/Haven/t2_Marksman_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Interface/CombatArena/Faces/Heaven/ico_Marksman_128.dds"/>
+        <Character ObjectRecordID="49">
+            <Model ObjectRecordID="3259">
+                <Texture ObjectRecordID="1415">
+                    <SrcName href="/texture/Creatures/Castle/Marksman.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Creatures/Haven/Marksman/Marksman.tga.dds"/>
+                <Texture ObjectRecordID="1415">
+                    <SrcName href="/texture/Creatures/Castle/Marksman.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Creatures/Haven/Marksman/Marksman.tga.dds"/>
+                <Texture ObjectRecordID="1415">
+                    <SrcName href="/texture/Creatures/Castle/Marksman.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Creatures/Haven/Marksman/Marksman.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_2a2a5916-785d-48eb-9fd5-0b21692b31a7">
+                    <Skeleton ObjectRecordID="211">
+                        <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/247C5AA7-4A25-4C94-91B0-BA855C49A9DC.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_004e8ac0-bd2c-4d8d-a0e5-9994b39ef12c">
+                    <Geometry ObjectRecordID="2707">
+                        <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/582FB49E-2DB6-4DDA-971E-AEAB34224C22"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_eb104318-a9b2-4d5a-b68e-94b5e6d67494">
+                            <AIGeometry ObjectRecordID="65">
+                                <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/AIGeometries/808A737F-6B04-4E87-B723-CE2A9B359DF2"</uid>
+            <AnimSet ObjectRecordID="56">
+                <BasicSkelAnim ObjectRecordID="174">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/EF6A41D6-17CE-4304-B03A-8434B1F5A033.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001479">
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/D85C941A-33E3-45F2-9112-5A935BC5C5EB.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="175">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/780712B9-3E74-4177-8AB5-51B978C144A6.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001481">
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/97B28AD0-0AC1-484B-934C-95149392A55A.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="176">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/79229F69-0ACA-44C4-BBB3-8E202DF9204D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/57441AF2-E0C5-4FE7-BF67-65E636094126.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="177">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/F908553A-0893-4B35-A269-D6AD5150175A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.move.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001482">
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/DB1E6F01-A211-4257-8D78-1DE0A785B643.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="178">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/EF097A3B-F4F8-4F2A-8B15-5207D9FD009C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.rangeattack.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_attack_.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/C077C24A-5613-4D96-813A-12CB41A3379E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="179">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/B4D2EF3D-D532-498D-9689-A5E1727895D5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.rangeattack_wall.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_attack_.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/C077C24A-5613-4D96-813A-12CB41A3379E.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="524">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/4CEE9A9D-91C6-4271-86B0-977162364CE1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\MarksmanAttack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/19F8F8A1-F07E-4714-9FB6-A8E0060973D1.wav"</uid>
+                    <Effect ObjectRecordID="583">
+                        <Item href="#n:inline(ModelInstance)" id="item_d56401eb-b624-478c-ba76-d3b428281d94">
+                            <ModelInstance ObjectRecordID="137">
+                                <Model ObjectRecordID="7453">
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_86c1aa6e-e286-4e17-93d1-592b68348c07">
+                                        <Skeleton ObjectRecordID="1445">
+                                            <SrcName href="/Effects/Characters/Marksman/Attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/54F6CA0C-2051-480C-9C27-F05926EAAD4E.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_53923914-0197-4e44-8cb9-197e03a30632">
+                                        <Geometry ObjectRecordID="6651">
+                                            <SrcName href="/Effects/Characters/Marksman/Attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/125A416D-9F31-4391-85F1-DD8448566C35"</uid>
+                                <BasicSkelAnim ObjectRecordID="863">
+                                    <SrcName href="/Effects/Characters/Marksman/Attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/CFD63362-CE84-442F-8F53-266B4A524E0B.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="735">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/E94CF3DE-252E-4B75-AA4B-71EE6202EACD.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001478">
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\MarksmanAttack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/A8B696A2-654C-45A3-8466-73A48C246070.wav"</uid>
+                    <Effect ObjectRecordID="584">
+                        <Item href="#n:inline(ModelInstance)" id="item_5df184ba-f3a8-4f1e-a11e-c8281f462c23">
+                            <ModelInstance ObjectRecordID="138">
+                                <Model ObjectRecordID="7454">
+                                    <Material ObjectRecordID="18049">
+                                        <Texture ObjectRecordID="4374">
+                                            <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_b57c7d57-c6b6-437c-8b88-458ac4a4b60d">
+                                        <Skeleton ObjectRecordID="1446">
+                                            <SrcName href="/Effects/Characters/Marksman/Attack01.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/5308A60F-CBF3-4955-A25C-DFBAE00F3551.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_09b65fc5-4839-4d04-a191-a68bb1a2418c">
+                                        <Geometry ObjectRecordID="6652">
+                                            <SrcName href="/Effects/Characters/Marksman/Attack01.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/82721A71-9917-4A33-86AE-4EA237FA6A79"</uid>
+                                <BasicSkelAnim ObjectRecordID="864">
+                                    <SrcName href="/Effects/Characters/Marksman/Attack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/41ACD19E-80ED-4C18-A6AB-84C655AF496D.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="736">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/4C278A56-CED9-441D-9FAD-19B2277E40F2.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001480">
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\Marksman_Happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/A4DD7516-D5F6-4CEE-92BB-8C9F64BB9E7B.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="737">
+                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/82355B36-103D-4AD1-865A-DFD3A3A232CA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Marksman/Clip/Marksman.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001483">
+                        <SrcName>"Sounds\Creatures\Haven\Marksman\MarksmanStir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Sounds/9CCBCA2D-1732-4B01-B28D-ADBFE9DCDE4B.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Castle/Marksman.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Marksman/Clip/"/>
+            <AnimSet ObjectRecordID="55">
+                <SrcName href="/models/Creatures/Castle/Archer2_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/D307C166-D809-449E-A253-9D2D83BDD318.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Marksman/Clip_adventure/Archer2_char.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Castle/Archer2_LOD.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Marksman/Clip_adventure/"/>
+        <Shot ObjectRecordID="6">
+            <Model ObjectRecordID="2903">
+                <Item href="#n:inline(Material)" id="item_50316c75-524b-49c5-bef7-0e348468e893">
+                    <Material ObjectRecordID="8815">
+                        <Texture ObjectRecordID="378">
+                            <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                <Geometry href="#n:inline(Geometry)" id="item_23b88f85-3721-43be-8dbe-7d0037fd47fb">
+                    <Geometry ObjectRecordID="2359">
+                        <SrcName href="/models/Creatures/Prodgy/Marksman_bolt.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/7347AC28-951B-4606-85C8-3FB690120FF1"</uid>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_2c79f6bf-661c-4490-bd09-5b584851ca89">
+            <Win3DObj ObjectRecordID="12">
+                <Model ObjectRecordID="3259">
+                    <Texture ObjectRecordID="1415">
+                        <SrcName href="/texture/Creatures/Castle/Marksman.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Creatures/Haven/Marksman/Marksman.tga.dds"/>
+                    <Texture ObjectRecordID="1415">
+                        <SrcName href="/texture/Creatures/Castle/Marksman.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Creatures/Haven/Marksman/Marksman.tga.dds"/>
+                    <Texture ObjectRecordID="1415">
+                        <SrcName href="/texture/Creatures/Castle/Marksman.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Marksman/Textures/Creatures/Haven/Marksman/Marksman.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_2a2a5916-785d-48eb-9fd5-0b21692b31a7">
+                        <Skeleton ObjectRecordID="211">
+                            <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Skeletons/247C5AA7-4A25-4C94-91B0-BA855C49A9DC.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_004e8ac0-bd2c-4d8d-a0e5-9994b39ef12c">
+                        <Geometry ObjectRecordID="2707">
+                            <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/Geometries/582FB49E-2DB6-4DDA-971E-AEAB34224C22"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_eb104318-a9b2-4d5a-b68e-94b5e6d67494">
+                                <AIGeometry ObjectRecordID="65">
+                                    <SrcName href="/models/Creatures/Castle/Marksman.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Marksman/bin/AIGeometries/808A737F-6B04-4E87-B723-CE2A9B359DF2"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

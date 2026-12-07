@@ -1,0 +1,193 @@
+<Creature ObjectRecordID="43">
+    <AdvMapMonsterShared ObjectRecordID="34">
+        <Model ObjectRecordID="3898">
+            <Material ObjectRecordID="1012047">
+                <Texture ObjectRecordID="1008818">
+                    <SrcName href="/texture/Creatures/Inferno/nightmare_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/_(Model)/Creatures/Inferno/Nightmare__LOD-nightmare_LOD.(Texture).dds"/>
+            <Skeleton ObjectRecordID="247">
+                <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Skeletons/A5ED573F-F430-49A7-ADD4-2CDD46FA57F6.gr2"</uid>
+            <Geometry ObjectRecordID="3341">
+                <SrcName href="/models/Creatures/Inferno/Nightmare_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Geometries/2186B459-26E7-48BA-B9EF-8B21808FA43C"</uid>
+                <AIGeometry ObjectRecordID="110">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/AIGeometries/78D422A7-D1AE-429A-A62B-BADDFFE71561"</uid>
+        <AnimSet ObjectRecordID="147">
+            <BasicSkelAnim ObjectRecordID="330">
+                <SrcName href="/models/Creatures/Inferno/Nightmare_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/5E029EB0-9D84-4B03-9844-90A9A6FFC9FE.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip_adventure/Nightmare.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Inferno/Nightmare_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/INFERNO/Nightmare/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Text/Game/Creatures/Inferno/Nightmare.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001256">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Text/Game/Creatures/Inferno/Nightmare.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Text/Game/Creatures/Inferno/NightmareAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Text/Game/Creatures/Inferno/NightmareDescription.txt"/>
+        <Texture ObjectRecordID="2095">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t5_nightmare_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Interface/CombatArena/Faces/Inferno/ico_Nightmare.dds"/>
+        <Texture ObjectRecordID="1003301">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t5_nightmare_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Interface/CombatArena/Faces/Inferno/ico_Nightmare_32.dds"/>
+        <Texture ObjectRecordID="1003300">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t5_nightmare_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Interface/CombatArena/Faces/Inferno/ico_Nightmare_64.dds"/>
+        <Texture ObjectRecordID="1003299">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t5_nightmare_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Interface/CombatArena/Faces/Inferno/ico_Nightmar_128.dds"/>
+        <Character ObjectRecordID="68">
+            <Model ObjectRecordID="3897">
+                <Material ObjectRecordID="5483">
+                    <Texture ObjectRecordID="1577">
+                        <SrcName href="/texture/Creatures/Inferno/nightmare.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Creatures/Inferno/Nightmare/Nightmare.tga.dds"/>
+                <Skeleton ObjectRecordID="247">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Skeletons/A5ED573F-F430-49A7-ADD4-2CDD46FA57F6.gr2"</uid>
+                <Geometry ObjectRecordID="3340">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Geometries/5CCC940C-7420-4DB6-8D51-F1133FC79054"</uid>
+                    <AIGeometry ObjectRecordID="110">
+                        <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/AIGeometries/78D422A7-D1AE-429A-A62B-BADDFFE71561"</uid>
+            <AnimSet ObjectRecordID="71">
+                <BasicSkelAnim ObjectRecordID="326">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/D46BF48A-E66A-4734-BBBD-7B772CD35349.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="182">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightmareDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/F7DFC288-4840-4700-B9B6-BF31D651616B.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="327">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/E7124585-0CAF-4C0B-9939-C37DB61F169E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="181">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightmareHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/CDB4EC9F-6AE0-4749-8A38-C84C6A52E839.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="328">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/085DB37A-FB99-4E3E-A7EF-6148183C4DCC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\Nightmare_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/1B80EA91-DFDF-4E08-A886-A158D3460D27.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="329">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/B2875485-92A6-4D6E-ADAB-A9D8C9C2EA86.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001512">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightmareMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/32ACA083-A014-427A-A582-5FCD7BA65F6A.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="555">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/71D88F1E-62FE-4818-9BC0-F86119A88160.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001511">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightmareAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/4E3ACB3A-099B-409A-8FC4-3DEBA6F90504.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="730">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/2E2BB345-0C0C-4B9C-84B8-AEBE9D21A8CE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="220">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightMareattack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/C8BF1BBD-FD31-4105-A3ED-7C5513D959FE.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="731">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/4292FE71-A466-479A-BC00-91D93FCC7E3D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="221">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightmareHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/B45BD71D-4CEE-44E0-AC90-BEE29E081566.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="732">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/6ED0AB91-6259-4D97-8B71-1A921556AB4A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="222">
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightMareStir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/EB159303-50FF-43B9-AD0F-002B1D30E19F.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001161">
+                    <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/animations/74DCA649-4E7F-4CF7-A425-6C023DF228C3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/INFERNO/Nightmare/Clip/Nightmare.stir01.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Inferno\Nightmare\NightmareStir01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Sounds/D348220D-F32C-4393-BAD4-937B2D00AE28.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Inferno/Nightmare.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/INFERNO/Nightmare/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_ed7ee1fc-6fee-439a-88ef-ad94e1296483">
+            <Win3DObj ObjectRecordID="28">
+                <Model ObjectRecordID="3897">
+                    <Material ObjectRecordID="5483">
+                        <Texture ObjectRecordID="1577">
+                            <SrcName href="/texture/Creatures/Inferno/nightmare.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/Textures/Creatures/Inferno/Nightmare/Nightmare.tga.dds"/>
+                    <Skeleton ObjectRecordID="247">
+                        <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Skeletons/A5ED573F-F430-49A7-ADD4-2CDD46FA57F6.gr2"</uid>
+                    <Geometry ObjectRecordID="3340">
+                        <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/Geometries/5CCC940C-7420-4DB6-8D51-F1133FC79054"</uid>
+                        <AIGeometry ObjectRecordID="110">
+                            <SrcName href="/models/Creatures/Inferno/Nightmare.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Nightmare/bin/AIGeometries/78D422A7-D1AE-429A-A62B-BADDFFE71561"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

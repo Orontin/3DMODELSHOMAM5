@@ -1,0 +1,223 @@
+<Creature ObjectRecordID="2">
+    <CreatureVisual ObjectRecordID="1001241">
+        <CreatureNameFileRef href=""/>
+        <CreatureAbilitiesFileRef href=""/>
+        <DescriptionFileRef href=""/>
+            <SrcName href="/Effects/Textures/Dummy/dummy.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Dummy/Dummy_Root-dummy.(Texture).dds"/>
+            <SrcName href="/H5A2/Effects/Dummy/FX_Dummy_Crystal.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/9C7F447F-4F04-4A32-A9EF-9045D187914A.gr2"</uid>
+            <SrcName href="/H5A2/Effects/Dummy/FX_Dummy_Crystal.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/D3E18DFD-E91E-44B1-B4F2-891AC652BC05"</uid>
+                <SrcName href="/H5A2/Effects/Dummy/FX_Dummy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/62862103-A23A-42B6-9406-AC60301D8BD7.smd"</uid>
+                <ExpSrcClip href="/H5A2/Effects/Dummy/Clip/Dummy.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Spells\SummonHive_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Sounds/151BDA24-D8ED-4861-B4D2-3B11B4D506CB.wav"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/54B20D97-C77D-4F79-9278-5D7B1FFEB237"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/00880513-5F31-4D39-8B78-32154C0D2585"</uid>
+                            <SrcName href="/Effects/Textures/Spells/beeline.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Spells/beeline.(Texture).dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                                <SrcName href="/Effects/Textures/Spells/Beehive/beehive.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Spells/SummonHive/Beehive_Root-beehive.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/92547E26-6F87-45DF-AFE6-3B3987784E51.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/C25F0D45-547E-4EC7-9044-2FC9C798EAD1"</uid>
+                                <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/69ADC71B-B62D-42B7-A2C5-07B98DC415F3.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Effects/Spells/Summon Hive/Clip/Behive.Attack.ma"/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Effects/Dummy/FX_Dummy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/DA625731-1D56-4AFA-B3ED-53C13755F0E7.smd"</uid>
+                <ExpSrcClip href="/H5A2/Effects/Spells/Summon Hive/Clip/Dummy.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Spells\SummonHive_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Sounds/7E633E30-4306-450B-B3ED-BE2A91530087.wav"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/DF52F26B-6B10-4844-9656-FF2F7AE638A2"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/70FB3C0D-8859-4B56-82CD-2DECC2B681BB"</uid>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire00.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire01.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.3.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire02.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.4.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire03.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.5.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire04.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.6.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire05.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire06.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.8.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire07.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.9.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire08.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire09.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.11.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire10.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.12.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire11.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.13.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire12.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.14.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire13.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.15.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire14.dds"/>
+                            <SrcName href="/Effects/Textures/FireSequence/LongFireSequence/Flame.16.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/FireSequence/LongSequence/Fire15.dds"/>
+                            <SrcName href="/Effects/Textures/Dust01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Dust01.(Texture).dds"/>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <SrcName href="/Effects/Textures/Spells/Beehive/beehive.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Spells/SummonHive/Beehive_Root-beehive.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Death.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/F3157834-AEC4-40CB-84FF-5D87D7FF7343.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Death.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/CB4AFB59-EA8E-4B29-B4D4-809B78C0C2FA"</uid>
+                                <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Death.mb"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/237C85BA-44A6-42D5-B654-D2248915F1D7.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Effects/Spells/Summon Hive/Clip/Beehive_Crack_Set.Death.ma"/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Effects/Dummy/FX_Dummy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/7FAD13D0-C1BC-4117-8E62-15CED1182739.smd"</uid>
+                <ExpSrcClip href="/H5A2/Effects/Spells/Summon Hive/Clip/Dummy.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Spells\SummonHive_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Sounds/695AE726-0E76-4315-8486-0EF5240279A4.wav"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Hit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/F916B6EC-4780-4B02-B486-1C5D3BC42041"</uid>
+                            <SrcName href="/Effects/Textures/Spells/beeline.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Spells/beeline.(Texture).dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/54B20D97-C77D-4F79-9278-5D7B1FFEB237"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                                <SrcName href="/Effects/Textures/Spells/Beehive/beehive.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Spells/SummonHive/Beehive_Root-beehive.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/92547E26-6F87-45DF-AFE6-3B3987784E51.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/C25F0D45-547E-4EC7-9044-2FC9C798EAD1"</uid>
+                                <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/A2E6DE3D-B130-41CF-A7B3-35B37049E153.smd"</uid>
+                        <ExpSrcClip href="/H5A2/Effects/Spells/Summon Hive/Clip/Behive.Hit.ma"/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Effects/Dummy/FX_Dummy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/F7591632-714B-49F5-ACA9-952EAD227EDE.smd"</uid>
+                <ExpSrcClip href="/H5A2/Effects/Dummy/Clip/Dummy.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Spells\SummonHive_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Sounds/AEDD6301-4E6C-4C82-AA26-6CCD73A3F006.wav"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/54B20D97-C77D-4F79-9278-5D7B1FFEB237"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/0BEC7EEB-60D6-4374-9474-3F1700AC7153"</uid>
+                            <SrcName href="/Effects/Textures/Spells/beeline.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Spells/beeline.(Texture).dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                                <SrcName href="/Effects/Textures/Spells/Beehive/beehive.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Spells/SummonHive/Beehive_Root-beehive.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/BC703A4C-CD05-4845-BCEF-0D9CF5A9D243.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/949EF404-85EF-4295-A919-7E83E6F59D3E"</uid>
+                <SrcName href="/H5A2/Effects/Dummy/FX_Dummy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/8C55F8AB-FB5D-4AA3-B43C-D7071DD816F5.smd"</uid>
+                <ExpSrcClip href="/H5A2/Effects/Spells/Summon Hive/Clip/Dummy.start.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Spells\SummonHive_start.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Sounds/7A08D331-420F-4384-B8C2-6AE96F496628.wav"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/B316BD59-D287-4E6F-BD75-D0D2421A2496"</uid>
+                        <Texture ObjectRecordID="1002127">
+                            <SrcName href="/Effects/Textures/Spells/HolyWord_Halo.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Spells/HolyWord_Halo.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Idle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/54B20D97-C77D-4F79-9278-5D7B1FFEB237"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/B9D72284-88C7-4F96-9F03-950D5F51C554"</uid>
+                            <SrcName href="/Effects/Textures/Spells/beeline.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Spells/beeline.(Texture).dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/effects/5BBC2AD0-6BA3-46E1-B0C9-2FB23E73231F"</uid>
+                            <SrcName href="/Effects/Textures/Spells/beeline.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/Spells/beeline.(Texture).dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Lights/5F3F00DD-D494-464F-AA74-83504F820ABC"</uid>
+                            <SrcName href="/Effects/Textures/Balor_swordClot_red_CCW90.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Towns/Fortrest/BlackSmith/Face-Balor_swordClot_red_CCW90.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/CB8F5A64-59FD-4589-B285-92C77F730B77.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/E3245F62-37F3-41CD-B866-51BFAEA201AE"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/3DF6406F-71FE-42E8-ACBD-6D0129F0F478.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                            <SrcName href="/Effects/Textures/WhiteBox.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Spells/SummonHive/White_Root-WhiteBox.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/558356DD-82C1-4A7D-8A37-5E2C43B470B6.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/69A5CE6A-9593-49B9-9CE4-0ED43979B562"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/BFB7E719-7B05-435B-A362-4C0E1BB77E9A.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                            <SrcName href="/Effects/Textures/Spells/Beehive/beehive.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/None/_(Model)/Effects/Spells/SummonHive/Beehive_Root-beehive.(Texture).dds"/>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Skeletons/BC703A4C-CD05-4845-BCEF-0D9CF5A9D243.gr2"</uid>
+                            <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/Geometries/949EF404-85EF-4295-A919-7E83E6F59D3E"</uid>
+                        <SrcName href="/H5A2/Effects/Spells/Summon Hive/FX_SummonHive_Start.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/None/bin/animations/20B200D5-64DB-477F-A4CE-23B8281D8335.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/H5A2/Effects/Dummy/FX_Dummy.mb"/>
+            <ExpSrcClipFolder href="/H5A2/Effects/Dummy/Clip/"/>

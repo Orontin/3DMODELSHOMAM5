@@ -1,0 +1,412 @@
+<Creature ObjectRecordID="1000058">
+    <AdvMapMonsterShared ObjectRecordID="1000055">
+        <Model ObjectRecordID="1002282">
+            <Material ObjectRecordID="1011964">
+                <Texture ObjectRecordID="1008769">
+                    <SrcName href="/texture/Creatures/Neutral/Wind_elemental_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Characters/Creatures/Neutral/WindElemental_LOD-Wind_elemental_LOD.(Texture).dds"/>
+            <Skeleton ObjectRecordID="1000649">
+                <SrcName href="/models/Creatures/Neutral/WindElemental_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Skeletons/981FBA17-C093-4BC9-BF1F-85837319E35F.gr2"</uid>
+            <Geometry ObjectRecordID="1002044">
+                <SrcName href="/models/Creatures/Neutral/WindElemental_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Geometries/1C5D49BE-7057-4067-937D-31D45E2C1729"</uid>
+                <AIGeometry ObjectRecordID="1000929">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/AIGeometries/1119D008-85D0-481F-9314-2DF7F40E1DA8"</uid>
+        <AnimSet ObjectRecordID="1000162">
+            <BasicSkelAnim ObjectRecordID="1000786">
+                <SrcName href="/models/Creatures/Neutral/WindElemental_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/A330EAA6-84EA-43CF-97A8-6145EF766458.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WindElemental/Clip_adventure/WindElemental.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Effect ObjectRecordID="1000463">
+                    <ParticleInstance ObjectRecordID="1000742">
+                        <Particle ObjectRecordID="1000562">
+                            <SrcName href="/Effects/Characters/NEUTRAL/WindElemental/WindElemental_idle00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/E145A827-4902-4E62-839F-A10E289E7A3C"</uid>
+                            <Texture ObjectRecordID="1001711">
+                                <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1000921">
+                                <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf00.dds"/>
+                            <Texture ObjectRecordID="1000923">
+                                <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf01.dds"/>
+                            <Texture ObjectRecordID="1001739">
+                                <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                            <Texture ObjectRecordID="1880">
+                                <SrcName href="/Effects/Textures/Spells/DustStones.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/DustStones.dds"/>
+            <ExpSrcScene href="/models/Creatures/Neutral/WindElemental_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/WindElemental/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Text/Game/Creatures/Neutrals/Air_Elemental.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001257">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Text/Game/Creatures/Neutrals/Air_Elemental.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Text/Game/Creatures/Neutrals/Air_ElementalAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Text/Game/Creatures/Neutrals/Air_ElementalDescription.txt"/>
+        <Texture ObjectRecordID="1008204">
+            <SrcName href="/UI/Icons/Creatures/neutral/Air Elemental_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Air_Elemental.dds"/>
+        <Texture ObjectRecordID="1008205">
+            <SrcName href="/UI/Icons/Creatures/neutral/Air Elemental_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Air_Elemental_32.dds"/>
+        <Texture ObjectRecordID="1008206">
+            <SrcName href="/UI/Icons/Creatures/neutral/Air Elemental_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Air_Elemental_64.dds"/>
+        <Texture ObjectRecordID="1008207">
+            <SrcName href="/UI/Icons/Creatures/neutral/Air Elemental_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Air_Elemental_128.dds"/>
+        <Character ObjectRecordID="1000171">
+            <Model ObjectRecordID="1002281">
+                <Material ObjectRecordID="1006678">
+                    <Texture ObjectRecordID="1005697">
+                        <SrcName href="/texture/Creatures/Neutral/Wind_elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Characters/Creatures/Neutral/WindElemental_LOD-Wind_elemental.(Texture).dds"/>
+                <Skeleton ObjectRecordID="1000648">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Skeletons/26182590-32A1-4727-87DD-6DE29523F80F.gr2"</uid>
+                <Geometry ObjectRecordID="1002043">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Geometries/8B7875D9-8BFA-4439-9E3E-F824B60AE23B"</uid>
+                    <AIGeometry ObjectRecordID="1000928">
+                        <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/AIGeometries/53C81502-61AC-468C-9F4E-9B8BEB1D2972"</uid>
+            <AnimSet ObjectRecordID="1000161">
+                <BasicSkelAnim ObjectRecordID="1000787">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/1028B076-913C-454E-8682-43191EA728C9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WindElemental/Clip/WindElemental.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000654">
+                        <SrcName>"Sounds\Creatures\Neutral\WindElemental\WindElementalAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Sounds/782D4C2E-6203-49A8-B440-73378EEF5A36.wav"</uid>
+                    <Effect ObjectRecordID="1000465">
+                        <ParticleInstance ObjectRecordID="1000745">
+                            <Particle ObjectRecordID="1000565">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WindElemental/WindElemental_attack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/B54FFFBC-E3E5-4FB2-8F44-C768198C99C4"</uid>
+                                <Texture ObjectRecordID="1001711">
+                                    <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1000921">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf00.dds"/>
+                                <Texture ObjectRecordID="1000923">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf01.dds"/>
+                                <Texture ObjectRecordID="1001739">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                                <Texture ObjectRecordID="1880">
+                                    <SrcName href="/Effects/Textures/Spells/DustStones.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/DustStones.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000788">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/4741192C-9A8A-4D51-B7D2-7522740461BD.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WindElemental/Clip/WindElemental.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_camera_anim.ges"/>
+                    <Sound ObjectRecordID="1000655">
+                        <SrcName>"Sounds\Creatures\Neutral\WindElemental\WindElementalDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Sounds/A8247D0D-B8F6-422B-B696-E822BD16C406.wav"</uid>
+                    <Effect ObjectRecordID="1000466">
+                        <ParticleInstance ObjectRecordID="1000746">
+                            <Particle ObjectRecordID="1000566">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WindElemental/WindElemental_death.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/CC4D3713-F1DF-4F95-8756-CAB5BB2D162A"</uid>
+                                <Texture ObjectRecordID="1001711">
+                                    <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1000921">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf00.dds"/>
+                                <Texture ObjectRecordID="1000923">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf01.dds"/>
+                                <Texture ObjectRecordID="1001739">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                                <Texture ObjectRecordID="1880">
+                                    <SrcName href="/Effects/Textures/Spells/DustStones.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/DustStones.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000789">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/FA5EDC02-663C-4671-B1D0-76DFF2455A96.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WindElemental/Clip/WindElemental.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_cutscene_camera_anim.ges"/>
+                    <Sound ObjectRecordID="1000656">
+                        <SrcName>"Sounds\Creatures\Neutral\WindElemental\WindElementalHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Sounds/288F05EB-5D26-4A48-9619-EC838946033A.wav"</uid>
+                    <Effect ObjectRecordID="1000464">
+                        <ParticleInstance ObjectRecordID="1000744">
+                            <Particle ObjectRecordID="1000563">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WindElemental/WindElemental_hit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/C1F856D6-B818-429E-A72B-84E83F3000BE"</uid>
+                                <Texture ObjectRecordID="1001711">
+                                    <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1000921">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf00.dds"/>
+                                <Texture ObjectRecordID="1000923">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf01.dds"/>
+                                <Texture ObjectRecordID="1001739">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                                <Texture ObjectRecordID="1880">
+                                    <SrcName href="/Effects/Textures/Spells/DustStones.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/DustStones.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000790">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/9BD67D11-9448-4E6C-859E-C855842AF479.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WindElemental/Clip/WindElemental.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\WindElemental\Neutral_WindElemental_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Sounds/F02DF6FF-8A35-41BF-A935-C75BCE174D5C.wav"</uid>
+                    <Effect ObjectRecordID="1000463">
+                        <ParticleInstance ObjectRecordID="1000742">
+                            <Particle ObjectRecordID="1000562">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WindElemental/WindElemental_idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/E145A827-4902-4E62-839F-A10E289E7A3C"</uid>
+                                <Texture ObjectRecordID="1001711">
+                                    <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1000921">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf00.dds"/>
+                                <Texture ObjectRecordID="1000923">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf01.dds"/>
+                                <Texture ObjectRecordID="1001739">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                                <Texture ObjectRecordID="1880">
+                                    <SrcName href="/Effects/Textures/Spells/DustStones.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/DustStones.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000791">
+                    <SrcName href="/models/Creatures/Neutral/WindElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/16A976E1-D452-476A-B863-51B4EB3A73C9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/WindElemental/Clip/WindElemental.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000657">
+                        <SrcName>"Sounds\Creatures\Neutral\WindElemental\WindElementalMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Sounds/08A20BBE-5C99-4DDE-A1E0-E81D859CD8D0.wav"</uid>
+                    <Effect ObjectRecordID="1000467">
+                        <ParticleInstance ObjectRecordID="1000747">
+                            <Particle ObjectRecordID="1000567">
+                                <SrcName href="/Effects/Characters/NEUTRAL/WindElemental/WindElemental_move.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/4DDA3146-8F38-47F9-9334-D4AC5F104758"</uid>
+                                <Texture ObjectRecordID="1001711">
+                                    <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1000921">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf00.dds"/>
+                                <Texture ObjectRecordID="1000923">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf01.dds"/>
+                                <Texture ObjectRecordID="1001739">
+                                    <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                                <Texture ObjectRecordID="1880">
+                                    <SrcName href="/Effects/Textures/Spells/DustStones.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/DustStones.dds"/>
+                <ExpSrcScene href="/models/Creatures/Neutral/WindElemental.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/WindElemental/Clip/"/>
+            <Effect ObjectRecordID="1000293">
+                <Item href="#n:inline(ParticleInstance)" id="item_d9fb20de-4f56-40b6-917f-bdfd631d0a14">
+                    <ParticleInstance ObjectRecordID="1000401">
+                        <Particle href="#n:inline(Particle)" id="item_93644422-4e3f-46d8-94ba-843636e008d6">
+                            <Particle ObjectRecordID="1000325">
+                                <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/08186D87-421A-4BE8-9FFA-9D03C0953708"</uid>
+                            <Texture ObjectRecordID="1001739">
+                                <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                            <Texture ObjectRecordID="1001711">
+                                <SrcName href="/Effects/Textures/Spells/Branch00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Branch00.dds"/>
+                            <Texture ObjectRecordID="1001739">
+                                <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                            <Texture ObjectRecordID="1001739">
+                                <SrcName href="/Effects/Textures/Spells/Leaf03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/leaf03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="3239">
+                                <SrcName href="/Effects/Textures/SparkBlue03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/SparkBlue03.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_a03a205a-3f2b-46c7-99b0-d788653f2de8">
+                    <ModelInstance ObjectRecordID="1000105">
+                        <Model ObjectRecordID="1001812">
+                            <Material ObjectRecordID="1004671">
+                                <Texture ObjectRecordID="1001693">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbol.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbol.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004658">
+                                <Texture ObjectRecordID="1001695">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbolGlow.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbolGlow.(Texture).dds"/>
+                            <Material ObjectRecordID="1004674">
+                                <Texture ObjectRecordID="1001714">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_air.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Wind-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Material ObjectRecordID="1004674">
+                                <Texture ObjectRecordID="1001714">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_air.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Wind-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Material ObjectRecordID="1004674">
+                                <Texture ObjectRecordID="1001714">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_air.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Wind-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Material ObjectRecordID="1004660">
+                                <Texture ObjectRecordID="3592">
+                                    <SrcName href="/Effects/Textures/AngleRayNoADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/auto-imported_______320/Effects/Characters/AngelDeath_rays/AngelRayNoADD.tga.dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004674">
+                                <Texture ObjectRecordID="1001714">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_air.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/_(Model)/Effects/Spells/SummonElementals/Wind-SummonElementals_lineG_air.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1000412">
+                                <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Skeletons/FFFC2F9E-B68C-4E1A-976C-A0A691B1E33A.gr2"</uid>
+                            <Geometry ObjectRecordID="1001591">
+                                <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Geometries/BDF3B46E-5532-453F-9371-E4ED22E896C5"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000536">
+                            <SrcName href="/Effects/Spells/SummonElemental_wind.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/animations/0CF1472C-697E-4705-9EB4-0B9282650200.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Sound ObjectRecordID="1000552">
+                <SrcName>"Sounds\Spells\Summon-Wind\SummonWind.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/Sounds/0B3C069A-2F28-4B01-9B56-0000E3C04C9A.wav"</uid>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Air_Elemental/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DObj ObjectRecordID="1000017">
+            <Win3DObjSizeDesc ObjectRecordID="5">

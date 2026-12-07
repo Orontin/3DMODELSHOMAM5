@@ -1,0 +1,709 @@
+<Creature ObjectRecordID="72">
+    <AdvMapMonsterShared ObjectRecordID="42">
+        <Model ObjectRecordID="3942">
+            <Material ObjectRecordID="1012079">
+                <Texture ObjectRecordID="1008844">
+                    <SrcName href="/texture/Creatures/Necropolis/Zombie_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/_(Model)/Creatures/Necropolis/Zombie_LOD-Zombie_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_d88d95d9-2e0f-4558-9d60-f929278edbad">
+                <Skeleton ObjectRecordID="1315">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Skeletons/08F03144-F5C8-4BE9-9E9A-359907A2533F.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_5fe5596c-e297-40cc-b177-97afa45cab9d">
+                <Geometry ObjectRecordID="3382">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Geometries/7D12BF20-928D-49D7-A0B6-207317A348EE"</uid>
+                    <AIGeometry ObjectRecordID="116">
+                        <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/AIGeometries/78FB636C-5A51-4784-A5FE-79C5A167980D"</uid>
+        <AnimSet ObjectRecordID="266">
+            <BasicSkelAnim ObjectRecordID="807">
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/7F6D1DE3-80CE-4D44-B9B1-82C738F685EB.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_attack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/42D23506-0D71-4EF3-AF20-DAF1BE898888.wav"</uid>
+                <Effect ObjectRecordID="541">
+                    <Item href="#n:inline(ParticleInstance)" id="item_8425f9c1-a10d-4075-a055-e22264a1c63d">
+                        <ParticleInstance ObjectRecordID="728">
+                            <Particle href="#n:inline(Particle)" id="item_67f6c475-0482-44ee-b18e-4996168d4897">
+                                <Particle ObjectRecordID="378">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/C6174E09-3AB2-48DC-88A4-39AAE5EFB09D"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="732">
+                        <Particle href="#n:inline(Particle)" id="item_47ce7665-9b71-4786-9922-051db93e784c">
+                            <Particle ObjectRecordID="382">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/4FC66243-2D67-427F-B793-F3B452565314"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000589">
+                        <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                            <Particle ObjectRecordID="1000494">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ModelInstance ObjectRecordID="1000306">
+                        <Model ObjectRecordID="1002812">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="1011582">
+                                <Texture ObjectRecordID="1008613">
+                                    <SrcName href="/Effects/Textures/AttackTrail2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail2.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1001042">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Skeletons/55497849-FC5B-43FF-A18D-CBC17355F933.gr2"</uid>
+                            <Geometry ObjectRecordID="1003271">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Geometries/41C0A164-6338-4B74-9164-C541B495F567"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001056">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/3F44BC61-43CB-4604-B0B2-C2B784166897.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="808">
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/537320E5-6640-4BFB-9AA5-E5832003E5E3.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/88E07CA7-7BAC-49EB-A0D9-8D3B9D12BB90.wav"</uid>
+                <Effect ObjectRecordID="542">
+                    <Item href="#n:inline(ParticleInstance)" id="item_3240a570-c2c1-4da4-9573-516cef913036">
+                        <ParticleInstance ObjectRecordID="729">
+                            <Particle href="#n:inline(Particle)" id="item_a06f7ab7-2399-4456-8d72-306fb8fc68f7">
+                                <Particle ObjectRecordID="379">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/3EA40A38-48FD-411A-8924-6860558E9696"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="809">
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/FB863831-F14F-4EAC-B145-67D2C82498E5.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_basic_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/691437EF-A2A6-4388-89F4-0CF132A77EFF.wav"</uid>
+                <Effect ObjectRecordID="543">
+                    <Item href="#n:inline(ParticleInstance)" id="item_97f4d00a-5d4b-4029-89a8-c478143f722a">
+                        <ParticleInstance ObjectRecordID="730">
+                            <Particle href="#n:inline(Particle)" id="item_99d365f9-418a-4cdd-b4e0-03f0920f3393">
+                                <Particle ObjectRecordID="380">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/1E82FE94-4329-4327-B64C-D6339A7CAC09"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="732">
+                        <Particle href="#n:inline(Particle)" id="item_47ce7665-9b71-4786-9922-051db93e784c">
+                            <Particle ObjectRecordID="382">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/4FC66243-2D67-427F-B793-F3B452565314"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000589">
+                        <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                            <Particle ObjectRecordID="1000494">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="810">
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/22BE86FB-841D-4DC9-9F2B-293FF47B2C30.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/37B48DE3-EBAB-4A79-B05F-AC86C25B2BB7.wav"</uid>
+                <Effect ObjectRecordID="544">
+                    <Item href="#n:inline(ParticleInstance)" id="item_e98c308a-ee6b-4275-bba8-8b6f7e77067a">
+                        <ParticleInstance ObjectRecordID="731">
+                            <Particle href="#n:inline(Particle)" id="item_3b814cdc-9e76-40e2-935e-0aa873d4c11a">
+                                <Particle ObjectRecordID="381">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/AD99897F-394B-4371-B299-C347AE767F38"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000589">
+                        <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                            <Particle ObjectRecordID="1000494">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="811">
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/709EEC04-15FB-4941-969F-6B2302A41187.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/FE4B8253-8AD3-471B-98A4-1BD6987B5550.wav"</uid>
+                <Effect ObjectRecordID="545">
+                    <Item href="#n:inline(ParticleInstance)" id="item_0bfebf36-fa14-48ae-a63f-4c3443670bc3">
+                        <ParticleInstance ObjectRecordID="733">
+                            <Particle href="#n:inline(Particle)" id="item_e45e059a-7c49-499c-97c2-1423876ed941">
+                                <Particle ObjectRecordID="383">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/move.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/F7748AB4-3FC8-4FE7-801F-B1DC26AFCB5B"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="732">
+                        <Particle href="#n:inline(Particle)" id="item_47ce7665-9b71-4786-9922-051db93e784c">
+                            <Particle ObjectRecordID="382">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/4FC66243-2D67-427F-B793-F3B452565314"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1748">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                            <Texture ObjectRecordID="1749">
+                                <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000589">
+                        <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                            <Particle ObjectRecordID="1000494">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000798">
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/28B85965-B8B4-4C54-95B1-96C73243EA8D.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/6B171532-7864-41EF-A156-56DC31DF49D7.wav"</uid>
+                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/66A9D9C0-4E83-4AA3-9D60-6D2AA3C63DAF.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+                <Effect ObjectRecordID="544">
+                    <Item href="#n:inline(ParticleInstance)" id="item_e98c308a-ee6b-4275-bba8-8b6f7e77067a">
+                        <ParticleInstance ObjectRecordID="731">
+                            <Particle href="#n:inline(Particle)" id="item_3b814cdc-9e76-40e2-935e-0aa873d4c11a">
+                                <Particle ObjectRecordID="381">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/AD99897F-394B-4371-B299-C347AE767F38"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000589">
+                        <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                            <Particle ObjectRecordID="1000494">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Zombie.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/Zombie/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Text/Game/Creatures/Necropolis/Zombie.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001251">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Text/Game/Creatures/Necropolis/Zombie.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Text/Game/Creatures/Necropolis/Zombie_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Text/Game/Creatures/Necropolis/Zombie_desc.txt"/>
+        <Texture ObjectRecordID="4232">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/zombie_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Interface/CombatArena/Faces/Necropolis/ico_Zombie.dds"/>
+        <Texture ObjectRecordID="1003349">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/zombie_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Interface/CombatArena/Faces/Necropolis/ico_Zombie_32.dds"/>
+        <Texture ObjectRecordID="1003348">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/zombie_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Interface/CombatArena/Faces/Necropolis/ico_Zombie_64.dds"/>
+        <Texture ObjectRecordID="1003347">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/zombie_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Interface/CombatArena/Faces/Necropolis/ico_Zombie_128.dds"/>
+        <Character ObjectRecordID="80">
+            <Model ObjectRecordID="3941">
+                <Item href="#n:inline(Material)" id="item_57acf405-1afb-4a62-9fa2-857db29c7c6f">
+                    <Material ObjectRecordID="5640">
+                        <Texture ObjectRecordID="1620">
+                            <SrcName href="/texture/Creatures/Necropolis/Zombie.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Creatures/Necropolis/Zombie/Zombie.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_fe6ee273-82cc-47eb-aee3-e2c35f0cb033">
+                    <Skeleton ObjectRecordID="277">
+                        <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Skeletons/0CFD3962-FB13-43F8-B194-EFA1B53E5004.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ddd195e5-2063-4354-8c88-c4406b090f09">
+                    <Geometry ObjectRecordID="3381">
+                        <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Geometries/F8B6E9F5-0045-4930-A6A3-2D32C71366D6"</uid>
+                        <AIGeometry ObjectRecordID="116">
+                            <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/AIGeometries/78FB636C-5A51-4784-A5FE-79C5A167980D"</uid>
+            <AnimSet ObjectRecordID="266">
+                <BasicSkelAnim ObjectRecordID="807">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/7F6D1DE3-80CE-4D44-B9B1-82C738F685EB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/42D23506-0D71-4EF3-AF20-DAF1BE898888.wav"</uid>
+                    <Effect ObjectRecordID="541">
+                        <Item href="#n:inline(ParticleInstance)" id="item_8425f9c1-a10d-4075-a055-e22264a1c63d">
+                            <ParticleInstance ObjectRecordID="728">
+                                <Particle href="#n:inline(Particle)" id="item_67f6c475-0482-44ee-b18e-4996168d4897">
+                                    <Particle ObjectRecordID="378">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/C6174E09-3AB2-48DC-88A4-39AAE5EFB09D"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="732">
+                            <Particle href="#n:inline(Particle)" id="item_47ce7665-9b71-4786-9922-051db93e784c">
+                                <Particle ObjectRecordID="382">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/4FC66243-2D67-427F-B793-F3B452565314"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000589">
+                            <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                                <Particle ObjectRecordID="1000494">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000306">
+                            <Model ObjectRecordID="1002812">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="1011582">
+                                    <Texture ObjectRecordID="1008613">
+                                        <SrcName href="/Effects/Textures/AttackTrail2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail2.(Texture).dds"/>
+                                <Skeleton ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Skeletons/55497849-FC5B-43FF-A18D-CBC17355F933.gr2"</uid>
+                                <Geometry ObjectRecordID="1003271">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Geometries/41C0A164-6338-4B74-9164-C541B495F567"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001056">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/AttackTrail/ZombieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/3F44BC61-43CB-4604-B0B2-C2B784166897.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="808">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/537320E5-6640-4BFB-9AA5-E5832003E5E3.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.death.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/88E07CA7-7BAC-49EB-A0D9-8D3B9D12BB90.wav"</uid>
+                    <Effect ObjectRecordID="542">
+                        <Item href="#n:inline(ParticleInstance)" id="item_3240a570-c2c1-4da4-9573-516cef913036">
+                            <ParticleInstance ObjectRecordID="729">
+                                <Particle href="#n:inline(Particle)" id="item_a06f7ab7-2399-4456-8d72-306fb8fc68f7">
+                                    <Particle ObjectRecordID="379">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/3EA40A38-48FD-411A-8924-6860558E9696"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="809">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/FB863831-F14F-4EAC-B145-67D2C82498E5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_basic_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/691437EF-A2A6-4388-89F4-0CF132A77EFF.wav"</uid>
+                    <Effect ObjectRecordID="543">
+                        <Item href="#n:inline(ParticleInstance)" id="item_97f4d00a-5d4b-4029-89a8-c478143f722a">
+                            <ParticleInstance ObjectRecordID="730">
+                                <Particle href="#n:inline(Particle)" id="item_99d365f9-418a-4cdd-b4e0-03f0920f3393">
+                                    <Particle ObjectRecordID="380">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/1E82FE94-4329-4327-B64C-D6339A7CAC09"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="732">
+                            <Particle href="#n:inline(Particle)" id="item_47ce7665-9b71-4786-9922-051db93e784c">
+                                <Particle ObjectRecordID="382">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/4FC66243-2D67-427F-B793-F3B452565314"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000589">
+                            <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                                <Particle ObjectRecordID="1000494">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="810">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/22BE86FB-841D-4DC9-9F2B-293FF47B2C30.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/37B48DE3-EBAB-4A79-B05F-AC86C25B2BB7.wav"</uid>
+                    <Effect ObjectRecordID="544">
+                        <Item href="#n:inline(ParticleInstance)" id="item_e98c308a-ee6b-4275-bba8-8b6f7e77067a">
+                            <ParticleInstance ObjectRecordID="731">
+                                <Particle href="#n:inline(Particle)" id="item_3b814cdc-9e76-40e2-935e-0aa873d4c11a">
+                                    <Particle ObjectRecordID="381">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/AD99897F-394B-4371-B299-C347AE767F38"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000589">
+                            <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                                <Particle ObjectRecordID="1000494">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="811">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/709EEC04-15FB-4941-969F-6B2302A41187.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/FE4B8253-8AD3-471B-98A4-1BD6987B5550.wav"</uid>
+                    <Effect ObjectRecordID="545">
+                        <Item href="#n:inline(ParticleInstance)" id="item_0bfebf36-fa14-48ae-a63f-4c3443670bc3">
+                            <ParticleInstance ObjectRecordID="733">
+                                <Particle href="#n:inline(Particle)" id="item_e45e059a-7c49-499c-97c2-1423876ed941">
+                                    <Particle ObjectRecordID="383">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/move.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/F7748AB4-3FC8-4FE7-801F-B1DC26AFCB5B"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="732">
+                            <Particle href="#n:inline(Particle)" id="item_47ce7665-9b71-4786-9922-051db93e784c">
+                                <Particle ObjectRecordID="382">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/4FC66243-2D67-427F-B793-F3B452565314"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000589">
+                            <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                                <Particle ObjectRecordID="1000494">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000798">
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/28B85965-B8B4-4C54-95B1-96C73243EA8D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Zombie\Zombie_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Sounds/6B171532-7864-41EF-A156-56DC31DF49D7.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/animations/66A9D9C0-4E83-4AA3-9D60-6D2AA3C63DAF.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Necropolis/Zombie/Clip/Zombie.spneutral.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Effect ObjectRecordID="544">
+                        <Item href="#n:inline(ParticleInstance)" id="item_e98c308a-ee6b-4275-bba8-8b6f7e77067a">
+                            <ParticleInstance ObjectRecordID="731">
+                                <Particle href="#n:inline(Particle)" id="item_3b814cdc-9e76-40e2-935e-0aa873d4c11a">
+                                    <Particle ObjectRecordID="381">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/AD99897F-394B-4371-B299-C347AE767F38"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1748">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud01.dds"/>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Clouds/Cloud02.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000589">
+                            <Particle href="#n:inline(Particle)" id="item_6d9d8161-020f-488b-b7a9-994970b9ad2b">
+                                <Particle ObjectRecordID="1000494">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Zombie/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/48645353-DF44-44BE-ADEF-9829FC6F5445"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Glow05.dds"/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Zombie.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Necropolis/Zombie/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_4bb82c0e-810d-4f78-9f56-c173895512c3">
+            <Win3DObj ObjectRecordID="43">
+                <Model ObjectRecordID="3941">
+                    <Item href="#n:inline(Material)" id="item_57acf405-1afb-4a62-9fa2-857db29c7c6f">
+                        <Material ObjectRecordID="5640">
+                            <Texture ObjectRecordID="1620">
+                                <SrcName href="/texture/Creatures/Necropolis/Zombie.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Zombie/Textures/Creatures/Necropolis/Zombie/Zombie.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_fe6ee273-82cc-47eb-aee3-e2c35f0cb033">
+                        <Skeleton ObjectRecordID="277">
+                            <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Skeletons/0CFD3962-FB13-43F8-B194-EFA1B53E5004.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_ddd195e5-2063-4354-8c88-c4406b090f09">
+                        <Geometry ObjectRecordID="3381">
+                            <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/Geometries/F8B6E9F5-0045-4930-A6A3-2D32C71366D6"</uid>
+                            <AIGeometry ObjectRecordID="116">
+                                <SrcName href="/models/Creatures/Necropolis/Zombie.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Zombie/bin/AIGeometries/78FB636C-5A51-4784-A5FE-79C5A167980D"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

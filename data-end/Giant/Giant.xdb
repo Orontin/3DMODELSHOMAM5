@@ -1,0 +1,411 @@
+<Creature ObjectRecordID="1000049">
+    <AdvMapMonsterShared ObjectRecordID="1000034">
+        <Model ObjectRecordID="7444">
+            <Material ObjectRecordID="18087">
+                <Texture ObjectRecordID="4385">
+                    <SrcName href="/texture/Creatures/Academy/Giant.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Giant/Giant.tga.dds"/>
+                <Texture ObjectRecordID="1001528">
+                    <SrcName href="/texture/Creatures/Academy/Titan_Miror.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Titan/Titan_miror.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_2fc601d6-9192-4c2d-bf65-2f20599139f6">
+                <Skeleton ObjectRecordID="1436">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/87B71C0A-93B6-4398-980C-50FA9B4F1BF7.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_2e4ac5c8-a463-446a-bcb9-a538e7a153ce">
+                <Geometry ObjectRecordID="6642">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/D2991035-4575-47E8-88F8-321E802F4618"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_e27ebcfc-370c-4997-8da6-7034131b9abf">
+                        <AIGeometry ObjectRecordID="380">
+                            <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/AIGeometries/03980452-781A-43E5-8B6A-77387A0F0701"</uid>
+        <AnimSet ObjectRecordID="294">
+            <BasicSkelAnim ObjectRecordID="1000035">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/A6D35D44-DF1B-4B2C-8CDF-72C4A2CB2DD4.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000403">
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B771140E-A8F1-48FA-8D81-66B595048C48.wav"</uid>
+                <Effect ObjectRecordID="1000591">
+                    <ModelInstance ObjectRecordID="1000286">
+                        <Model ObjectRecordID="1002792">
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Material ObjectRecordID="18049">
+                                <Texture ObjectRecordID="4374">
+                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                            <Skeleton ObjectRecordID="1001021">
+                                <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/4896BD0B-DB88-4FCD-BF86-257C94403503.gr2"</uid>
+                            <Geometry ObjectRecordID="1003251">
+                                <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/2029EB07-E5FC-49FA-BBF8-89672AF9B190"</uid>
+                        <BasicSkelAnim ObjectRecordID="1001031">
+                            <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/0D44FCE8-D48E-45DA-8D12-E0E2FE745202.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000036">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B12F2366-D3EA-41A3-BDC6-DD7257B906F1.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000536">
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/F447B97C-5220-4AF2-9FD4-716E669427EA.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000037">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/593246A2-31EE-4242-B249-E1A00E3CEEA0.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000404">
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/BE32D07A-D561-4A4F-B56E-F0A610C8F073.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000038">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/804EADD3-9FB5-485A-B13C-05B62F3FE6A1.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000405">
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantIdle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/8FC92F7A-31BE-42E8-9991-20794D8CAAE3.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000039">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/7589A661-BFEE-43A0-935E-1E1BC2F47F73.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000406">
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/002E18AE-FA08-47BE-8435-564B6F42FBB5.wav"</uid>
+            <BasicSkelAnim ObjectRecordID="1000040">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B0663CE6-7F31-4A52-B06D-EB7DE939754A.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.rangeattack.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantRangeAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/C2C2D77F-7DEA-4FB3-8E76-F338A5622946.wav"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/D4C04E07-26C0-45E7-91B3-DC7B4BB7770B"</uid>
+                        <Texture ObjectRecordID="587">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                        <Texture ObjectRecordID="588">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                        <Texture ObjectRecordID="589">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                        <Texture ObjectRecordID="590">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                        <Texture ObjectRecordID="591">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                        <Texture ObjectRecordID="592">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                        <Texture ObjectRecordID="593">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                        <Texture ObjectRecordID="594">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                        <Texture ObjectRecordID="595">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                        <Texture ObjectRecordID="596">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                        <Texture ObjectRecordID="597">
+                            <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow05.dds"/>
+                        <Texture ObjectRecordID="695">
+                            <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/WindowGlow00.dds"/>
+                        <Texture ObjectRecordID="2398">
+                            <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/SparksRed.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2428">
+                            <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke03.dds"/>
+                        <Texture ObjectRecordID="3816">
+                            <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water06ADD.dds"/>
+                        <ParticleInstance ObjectRecordID="1000571">
+                            <Particle href="#n:inline(Particle)" id="item_6f2ef5c8-20b7-42e8-a75f-0156647443c3">
+                                <Particle ObjectRecordID="1000476">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Titan/Bone/Head_Bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/4466BBC1-BE8F-4EFA-8BE9-745686A22592"</uid>
+                                <Texture ObjectRecordID="911">
+                                    <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow04.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000796">
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/FF2AB962-4E03-4868-99AE-4FDF837AA8EA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.happy.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000535">
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantHappy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B39D67EB-4AB8-4A49-B2E6-CEC9DD6C95CF.wav"</uid>
+                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/CF69DB9A-5A9B-434C-AF9B-4F1A1076847B.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Academy\Giant\GiantStir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/D91DB5B5-28FC-4FBD-BDF3-3D0AA11D365B.wav"</uid>
+            <ExpSrcScene href="/models/Creatures/Academy/Giant.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/Giant/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/Giant.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001228">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/Giant.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/GiantAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Text/Game/Creatures/Academy/GiantDescription.txt"/>
+        <Texture ObjectRecordID="1003041">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_Giant.dds"/>
+        <Texture ObjectRecordID="1003144">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_giant_32.dds"/>
+        <Texture ObjectRecordID="1003145">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_giant_64.dds"/>
+        <Texture ObjectRecordID="1003143">
+            <SrcName href="/UI/Icons/Creatures/Academy/giant_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Interface/CombatArena/Faces/Academy/ico_giant_128.dds"/>
+        <Character ObjectRecordID="201">
+            <Model ObjectRecordID="7444">
+                <Material ObjectRecordID="18087">
+                    <Texture ObjectRecordID="4385">
+                        <SrcName href="/texture/Creatures/Academy/Giant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Giant/Giant.tga.dds"/>
+                    <Texture ObjectRecordID="1001528">
+                        <SrcName href="/texture/Creatures/Academy/Titan_Miror.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Creatures/Academy/Titan/Titan_miror.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_2fc601d6-9192-4c2d-bf65-2f20599139f6">
+                    <Skeleton ObjectRecordID="1436">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/87B71C0A-93B6-4398-980C-50FA9B4F1BF7.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_2e4ac5c8-a463-446a-bcb9-a538e7a153ce">
+                    <Geometry ObjectRecordID="6642">
+                        <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/D2991035-4575-47E8-88F8-321E802F4618"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_e27ebcfc-370c-4997-8da6-7034131b9abf">
+                            <AIGeometry ObjectRecordID="380">
+                                <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/AIGeometries/03980452-781A-43E5-8B6A-77387A0F0701"</uid>
+            <AnimSet ObjectRecordID="294">
+                <BasicSkelAnim ObjectRecordID="1000035">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/A6D35D44-DF1B-4B2C-8CDF-72C4A2CB2DD4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000403">
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B771140E-A8F1-48FA-8D81-66B595048C48.wav"</uid>
+                    <Effect ObjectRecordID="1000591">
+                        <ModelInstance ObjectRecordID="1000286">
+                            <Model ObjectRecordID="1002792">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001021">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Skeletons/4896BD0B-DB88-4FCD-BF86-257C94403503.gr2"</uid>
+                                <Geometry ObjectRecordID="1003251">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Geometries/2029EB07-E5FC-49FA-BBF8-89672AF9B190"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001031">
+                                <SrcName href="/Effects/Characters/ACADEMY/Titan/AttackTrail/TitanAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/0D44FCE8-D48E-45DA-8D12-E0E2FE745202.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000036">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B12F2366-D3EA-41A3-BDC6-DD7257B906F1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000536">
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/F447B97C-5220-4AF2-9FD4-716E669427EA.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000037">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/593246A2-31EE-4242-B249-E1A00E3CEEA0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000404">
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/BE32D07A-D561-4A4F-B56E-F0A610C8F073.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000038">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/804EADD3-9FB5-485A-B13C-05B62F3FE6A1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000405">
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/8FC92F7A-31BE-42E8-9991-20794D8CAAE3.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000039">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/7589A661-BFEE-43A0-935E-1E1BC2F47F73.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000406">
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/002E18AE-FA08-47BE-8435-564B6F42FBB5.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000040">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/B0663CE6-7F31-4A52-B06D-EB7DE939754A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantRangeAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/C2C2D77F-7DEA-4FB3-8E76-F338A5622946.wav"</uid>
+                            <SrcName href="/H5A1/Effects/Creatures/Dwarves/FlameMage/castFireShot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/D4C04E07-26C0-45E7-91B3-DC7B4BB7770B"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow05.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="2398">
+                                <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/SparksRed.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke03.dds"/>
+                            <Texture ObjectRecordID="3816">
+                                <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water06ADD.dds"/>
+                            <ParticleInstance ObjectRecordID="1000571">
+                                <Particle href="#n:inline(Particle)" id="item_6f2ef5c8-20b7-42e8-a75f-0156647443c3">
+                                    <Particle ObjectRecordID="1000476">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Titan/Bone/Head_Bone.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/4466BBC1-BE8F-4EFA-8BE9-745686A22592"</uid>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Glow04.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000796">
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/FF2AB962-4E03-4868-99AE-4FDF837AA8EA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000535">
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantHappy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/B39D67EB-4AB8-4A49-B2E6-CEC9DD6C95CF.wav"</uid>
+                    <SrcName href="/models/Creatures/Academy/Giant.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/animations/CF69DB9A-5A9B-434C-AF9B-4F1A1076847B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/Giant/Clip/Giant.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\Giant\GiantStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/Sounds/D91DB5B5-28FC-4FBD-BDF3-3D0AA11D365B.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Academy/Giant.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/Giant/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Giant/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Giant/Textures/Effects/Spells/FlashGlow07.dds"/>

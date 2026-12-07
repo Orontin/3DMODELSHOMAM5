@@ -1,0 +1,531 @@
+<Creature ObjectRecordID="69">
+    <AdvMapMonsterShared ObjectRecordID="47">
+        <Model ObjectRecordID="7628">
+            <Material ObjectRecordID="1012066">
+                <Texture ObjectRecordID="1008831">
+                    <SrcName href="/texture/Creatures/Necropolis/Lich_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/_(Model)/Creatures/Necropolis/Lich_LOD-Lich_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012067">
+                <Texture ObjectRecordID="1008832">
+                    <SrcName href="/texture/Creatures/Necropolis/Lich_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/_(Model)/Creatures/Necropolis/Lich_LOD-Lich_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012066">
+                <Texture ObjectRecordID="1008831">
+                    <SrcName href="/texture/Creatures/Necropolis/Lich_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/_(Model)/Creatures/Necropolis/Lich_LOD-Lich_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012067">
+                <Texture ObjectRecordID="1008832">
+                    <SrcName href="/texture/Creatures/Necropolis/Lich_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/_(Model)/Creatures/Necropolis/Lich_LOD-Lich_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_4ff96f82-7bee-476e-96a6-2dffa3ce5f33">
+                <Skeleton ObjectRecordID="1548">
+                    <SrcName href="/models/Creatures/Necropolis/Lich_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Skeletons/CC467AE9-E885-4F49-81CB-EB12870DE3FC.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_d305a0cd-f13e-4ce8-b52e-36c7ea413314">
+                <Geometry ObjectRecordID="6798">
+                    <SrcName href="/models/Creatures/Necropolis/Lich_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Geometries/568F0F10-42B2-422C-85CB-F7959581D3CD"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_62a101e0-447a-48f2-a028-c55da1e37a7b">
+                        <AIGeometry ObjectRecordID="392">
+                            <SrcName href="/models/Creatures/Necropolis/Lich_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/AIGeometries/8A1E8B16-652F-4840-AF72-9FE12EF76A42"</uid>
+        <AnimSet ObjectRecordID="307">
+            <BasicSkelAnim ObjectRecordID="949">
+                <SrcName href="/models/Creatures/Necropolis/Lich_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/CCAB9D70-73BE-4BEE-91BD-A7642A6E6DD4.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip_adventure/Lich.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Lich_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Lich/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Text/Game/Creatures/Necropolis/Lich.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001242">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Text/Game/Creatures/Necropolis/Lich.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Text/Game/Creatures/Necropolis/Lich_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Text/Game/Creatures/Necropolis/Lich_desc.txt"/>
+        <Texture ObjectRecordID="1002960">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/lich_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Interface/CombatArena/Faces/Necropolis/ico_Lich.dds"/>
+        <Texture ObjectRecordID="1003319">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/lich_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Interface/CombatArena/Faces/Necropolis/ico_Lich_32.dds"/>
+        <Texture ObjectRecordID="1003318">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/lich_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Interface/CombatArena/Faces/Necropolis/ico_Lich_64.dds"/>
+        <Texture ObjectRecordID="1003317">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/lich_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Interface/CombatArena/Faces/Necropolis/ico_Lich_128.dds"/>
+        <Character ObjectRecordID="210">
+            <Model ObjectRecordID="7612">
+                <Item href="#n:inline(Material)" id="item_a53681cf-8c67-4eaf-9aa8-89f6bbb4ff31">
+                    <Material ObjectRecordID="19051">
+                        <Texture ObjectRecordID="4497">
+                            <SrcName href="/texture/Creatures/Necropolis/Lich_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_____18951/Creatures/Necropolis/Lich/Lich_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_bf916b6a-126c-47cf-abd7-48ea94324cbe">
+                    <Material ObjectRecordID="19052">
+                        <Texture ObjectRecordID="4498">
+                            <SrcName href="/texture/Creatures/Necropolis/Lich.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_____18951/Creatures/Necropolis/Lich/Lich.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_8f9be9c7-e03d-4068-8f36-d4a079772fa1">
+                    <Material ObjectRecordID="19053">
+                        <Texture ObjectRecordID="4497">
+                            <SrcName href="/texture/Creatures/Necropolis/Lich_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_____18951/Creatures/Necropolis/Lich/Lich_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_55a68b35-dc1f-421c-a6c5-8edae0ac579f">
+                    <Material ObjectRecordID="19054">
+                        <Texture ObjectRecordID="4498">
+                            <SrcName href="/texture/Creatures/Necropolis/Lich.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_____18951/Creatures/Necropolis/Lich/Lich.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_d765830f-d240-49e5-899e-6c224eab3462">
+                    <Skeleton ObjectRecordID="1540">
+                        <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Skeletons/87947AE7-280C-47D0-AF55-AF0ACBA3521F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_395c8840-562d-49f7-aa61-701167e57a6c">
+                    <Geometry ObjectRecordID="6784">
+                        <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Geometries/DEC74747-0B18-4E5C-93FE-65004C6C1E16"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_e1405141-c25a-46db-96f8-441ffb56dbe1">
+                            <AIGeometry ObjectRecordID="389">
+                                <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/AIGeometries/F4A5DD78-53B2-451D-AA85-B9A4063575FE"</uid>
+            <AnimSet ObjectRecordID="303">
+                <BasicSkelAnim ObjectRecordID="917">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/039AB670-1D9C-4588-A23D-6F5E0A635DD1.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Lich\Lich_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/9E964375-C3E0-456C-9A56-935767790CCB.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="948">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/7824602E-0244-4F87-BDDF-A590E09B0D1C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Lich\Lich_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/67F600AB-A97E-4B88-97B0-C02153A485D0.wav"</uid>
+                    <Effect ObjectRecordID="1000123">
+                        <Item href="#n:inline(ParticleInstance)" id="item_4cbb391f-aa8f-4c2b-a6c3-506bfd1fa847">
+                            <ParticleInstance ObjectRecordID="1000119">
+                                <Particle href="#n:inline(Particle)" id="item_1b24025d-13f6-4eca-9bf7-e20881371cc7">
+                                    <Particle ObjectRecordID="1000105">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/0BFF59E9-CAC9-4022-92A0-5F158A240543"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke01.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000082">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/BBB68AA2-63D4-4846-A09E-7CE2F6B7DF2E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Lich\Lich_cast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/77FC2F95-4E77-4CB6-8C5D-3D55CCBF9520.wav"</uid>
+                    <Effect ObjectRecordID="1000086">
+                        <Item href="#n:inline(ParticleInstance)" id="item_d8915491-b96e-45bd-a635-66230b5fa6f9">
+                            <ParticleInstance ObjectRecordID="1000096">
+                                <Particle href="#n:inline(Particle)" id="item_d4777ee7-382d-4dce-9e4b-2e1bf51caac5">
+                                    <Particle ObjectRecordID="1000096">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/72CA3C39-C858-40EC-BA59-456701C2F39C"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke01.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000083">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/79DC549F-CABE-4D8A-8F7D-CB7FAF2FBA64.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000136">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/BFB124FC-EECA-4062-9550-6C132E974C40.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000171">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/1D1BF171-9E74-4EE0-B179-F2FB00A12D7B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Lich\Lich_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/1CA0F723-4586-4A7B-8CEE-A7B80D01E178.wav"</uid>
+                    <Effect ObjectRecordID="1000576">
+                        <ParticleInstance ObjectRecordID="1000932">
+                            <Particle ObjectRecordID="1000704">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Dead.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/8A142C36-1C01-46B7-9CC2-50EDF2C8B404"</uid>
+                                <Texture ObjectRecordID="1748">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Clouds/Cloud01.dds"/>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Clouds/Cloud02.dds"/>
+                                <Texture ObjectRecordID="1001048">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                                <Texture ObjectRecordID="1001049">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire01.dds"/>
+                                <Texture ObjectRecordID="1001050">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                                <Texture ObjectRecordID="1001040">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire03.dds"/>
+                                <Texture ObjectRecordID="1001041">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                                <Texture ObjectRecordID="1001043">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                                <Texture ObjectRecordID="1001044">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire06.dds"/>
+                                <Texture ObjectRecordID="1001045">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire07.dds"/>
+                                <Texture ObjectRecordID="1001046">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                                <Texture ObjectRecordID="1001047">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire09.dds"/>
+                                <Texture ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000172">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/4A744D7F-1E43-43B4-9CBB-8091DC283D69.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Lich\Lich_rangeattack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/B5F8C422-816E-4708-A3A6-056A0E142892.wav"</uid>
+                    <Effect ObjectRecordID="1000090">
+                        <Item href="#n:inline(ParticleInstance)" id="item_49a17b0b-0a12-42fa-9631-8b34eedb3d92">
+                            <ParticleInstance ObjectRecordID="1000097">
+                                <Particle href="#n:inline(Particle)" id="item_7c35efff-aa82-4575-b57d-98d1a0753845">
+                                    <Particle ObjectRecordID="1000097">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/Lich/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/A57DC92D-8C58-4436-924A-09476C2E7F00"</uid>
+                                    <Texture ObjectRecordID="1001159">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow08.dds"/>
+                                    <Texture ObjectRecordID="1001156">
+                                        <SrcName href="/Effects/Textures/Spells/ImplosionSpiral.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Spiral.dds"/>
+                                    <Texture ObjectRecordID="4519">
+                                        <SrcName href="/Effects/Textures/Glow11.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Glow11.dds"/>
+                        <ParticleInstance ObjectRecordID="1000915">
+                            <Particle ObjectRecordID="1000694">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/Lich/RangeAttack.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/454D6956-6EB2-4B68-B066-F923AC70DE10"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1002352">
+                                    <SrcName href="/Effects/Textures/SparksGreen.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SparksGreen.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_eeb1b751-be67-4139-afd6-4aaa15bdd307">
+                            <ModelInstance ObjectRecordID="1000034">
+                                <Model ObjectRecordID="1000918">
+                                    <Material ObjectRecordID="18971">
+                                        <Texture ObjectRecordID="4520">
+                                            <SrcName href="/Effects/Textures/Spells/Wave_necromanser.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_____18951/Effects/Characters/Necromanser/buff/Wave_necromanser.tga.dds"/>
+                                    <Skeleton ObjectRecordID="1000209">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Skeletons/ADEEB2D0-A707-46A2-9F0B-23CAAD4A3717.gr2"</uid>
+                                    <Geometry ObjectRecordID="1000702">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Geometries/F8BE0246-7081-4FA3-941F-15545FFF6FC6"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000212">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/Lich/RangeAttack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/48152B28-BC23-45F4-A917-520B816F627F.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000081">
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/FE51ECD7-9FFA-4DB6-B797-856F235962B4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000132">
+                        <SrcName>"Sounds\Creatures\Necropolis\DemiLich\DemiLich_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/436CB354-C316-4255-8241-53184A1085AD.wav"</uid>
+                    <Effect ObjectRecordID="1000600">
+                        <ModelInstance ObjectRecordID="1000295">
+                            <Model ObjectRecordID="1002800">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001030">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Skeletons/43827DDB-225E-44E2-84D4-06E891052286.gr2"</uid>
+                                <Geometry ObjectRecordID="1003259">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Geometries/E6509BFF-D49C-4876-9DE3-E69273758FD4"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001043">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/DemiLich/DemiLichAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/DB871E59-50C6-4AEB-90A1-9D24C14625CD.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Necropolis/Lich.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/57AE626C-8A98-4407-BB76-C4C570F28FC8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Lich/Clip/Lich.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Lich.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Lich/Clip/"/>
+        <Shot ObjectRecordID="7">
+            <Effect ObjectRecordID="1000091">
+                <Item href="#n:inline(ModelInstance)" id="item_920636e7-ae39-43e7-b17b-3d53be6d569b">
+                    <ModelInstance ObjectRecordID="1000032">
+                        <Model ObjectRecordID="1000895">
+                            <Item href="#n:inline(Material)" id="item_68690f65-96b7-478a-b04b-3678b7166537">
+                                <Material ObjectRecordID="1002070">
+                                    <Texture ObjectRecordID="1001141">
+                                        <SrcName href="/Effects/Textures/GreenLazer.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/_(Model)/Effects/Characters/Lich/Shot-GreenLazer.(Texture).dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_00919c74-e3fa-4f05-bdbb-b87980be2a51">
+                                <Skeleton ObjectRecordID="1000271">
+                                    <SrcName href="/H5A2/Creatures/Orcs/T7_Orc/T7a_Cyclop/Effects/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Skeletons/7D922C7E-F5A3-42A7-9750-04E8A8B79603.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_7046280a-2ba0-4612-b414-43545a3dfd56">
+                                <Geometry ObjectRecordID="1000683">
+                                    <SrcName href="/H5A2/Creatures/Orcs/T7_Orc/T7a_Cyclop/Effects/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Geometries/912724B7-6DF6-401F-86CB-1B89777A93E4"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000173">
+                            <SrcName href="/Effects/Characters/NECROPOLIS/Lich/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/E57BC9C6-A1F8-4929-BB54-DA86017F81B9.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000489">
+                <ParticleInstance ObjectRecordID="1000782">
+                    <Particle ObjectRecordID="1000593">
+                        <SrcName href="/Effects/Characters/NECROPOLIS/Lich/DeathCloud.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/0D29B9E4-097D-4F96-98EF-69418ED7821D"</uid>
+                        <Texture ObjectRecordID="4534">
+                            <SrcName href="/Effects/Textures/SparkGreen.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SparkGreen00.dds"/>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Clouds/Cloud02.dds"/>
+                <ParticleInstance ObjectRecordID="1000783">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000784">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000785">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000786">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000787">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4814">
+                            <SrcName href="/Effects/Textures/SmokeColored.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SmokeColored00.dds"/>
+                <ParticleInstance ObjectRecordID="1000779">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001159">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow08.dds"/>
+                <ParticleInstance ObjectRecordID="1000780">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001159">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow08.dds"/>
+                <ParticleInstance ObjectRecordID="1000781">
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001159">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow08.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow08.dds"/>
+            <Sound ObjectRecordID="132">
+                <SrcName>"Sounds\Spells\DisruptingRay\DisruptingRay.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Sounds/7BB1BDA8-3C25-4B18-9175-E8BBD90BEDD8.wav"</uid>
+        <SpellVisual ObjectRecordID="1000000">
+            <Effect ObjectRecordID="514">
+                <Item href="#n:inline(ParticleInstance)" id="item_1d17e165-384e-4941-bcf1-624496b20140">
+                    <ParticleInstance ObjectRecordID="683">
+                        <Particle href="#n:inline(Particle)" id="item_c29b3da8-1525-48a4-8050-8b3313c5fba2">
+                            <Particle ObjectRecordID="344">
+                                <SrcName href="/Effects/Characters/Gating.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/44CA9B3F-5C9B-4D0F-9F66-5A2BBD484804"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="818">
+                                <SrcName href="/Effects/Textures/GlowOrange01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/GlowOrange01.dds"/>
+                            <Texture ObjectRecordID="695">
+                                <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/WindowGlow00.dds"/>
+                            <Texture ObjectRecordID="2398">
+                                <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/SparksRed.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke03.dds"/>
+                            <Texture ObjectRecordID="2631">
+                                <SrcName href="/Effects/Textures/Glow07.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Glow07.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_49ee750a-3913-4f04-a3e7-e252731add83">
+                    <ModelInstance ObjectRecordID="106">
+                        <Model ObjectRecordID="7221">
+                            <Material ObjectRecordID="16125">
+                                <Texture ObjectRecordID="3610">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow03NoADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow03NoADD.dds"/>
+                            <Item href="#n:inline(Material)" id="item_f7763310-374d-4e08-85a3-a8b549cbc265">
+                                <Material ObjectRecordID="16126">
+                                    <Texture ObjectRecordID="3940">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeVortex.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_______320/Effects/Characters/Gating/SmokeVortex.tga.dds"/>
+                            <Item href="#n:inline(Material)" id="item_0b5813b7-09ee-47c3-856b-41dfec346cc2">
+                                <Material ObjectRecordID="16127">
+                                    <Texture ObjectRecordID="3940">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeVortex.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/auto-imported_______320/Effects/Characters/Gating/SmokeVortex.tga.dds"/>
+                            <Material ObjectRecordID="16125">
+                                <Texture ObjectRecordID="3610">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow03NoADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow03NoADD.dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_e1b1da45-6af8-4be5-ac67-7e32c90266fc">
+                                <Skeleton ObjectRecordID="1301">
+                                    <SrcName href="/Effects/Characters/Gating.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Skeletons/BF21C6E8-4434-47C3-A727-B38905B81CDC.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_4f65e8b8-6dbb-469d-90ee-6616a9e1c36b">
+                                <Geometry ObjectRecordID="6422">
+                                    <SrcName href="/Effects/Characters/Gating.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/Geometries/9D0C0CF3-7BE3-41BB-808D-3258AC8E6853"</uid>
+                        <BasicSkelAnim ObjectRecordID="802">
+                            <SrcName href="/Effects/Characters/Gating.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/animations/7CBD233E-A03C-4435-B165-FE4315DDE35E.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Lich/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Lich/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_a74e1b9d-2fbb-4ca3-95e7-c23037dd8e51">
+            <Win3DObj ObjectRecordID="35">
+                <Win3DObjSizeDesc ObjectRecordID="5">

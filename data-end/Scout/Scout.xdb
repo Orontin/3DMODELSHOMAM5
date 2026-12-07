@@ -1,0 +1,220 @@
+<Creature ObjectRecordID="1000054">
+    <AdvMapMonsterShared ObjectRecordID="1000037">
+        <Model ObjectRecordID="7592">
+            <Material ObjectRecordID="1011995">
+                <Texture ObjectRecordID="1008782">
+                    <SrcName href="/texture/Creatures/Dungeon/DarkWarrior_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/_(Model)/Creatures/Dungeon/DarkWarrior_LOD-DarkWarrior_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011996">
+                <Texture ObjectRecordID="1008783">
+                    <SrcName href="/texture/Creatures/Dungeon/DarkWarrior_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/_(Model)/Creatures/Dungeon/DarkWarrior_LOD-DarkWarrior_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_52894144-f820-43ba-b42a-dbbdf5956744">
+                <Skeleton ObjectRecordID="1522">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Skeletons/90E31A1C-EED7-45C6-8B6E-8961F1C8C48B.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_bf18e7b8-6e4c-47a7-83a9-d9a7e1df2bac">
+                <Geometry ObjectRecordID="6766">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/5578C124-E3C8-4749-BB8A-91F668C7EF9C"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_89ecf246-c66f-456f-94c2-bc0d0b4ad580">
+                        <AIGeometry ObjectRecordID="385">
+                            <SrcName href="/models/Creatures/Dungeon/DarkAssassin_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/AIGeometries/39D49AD5-CDE5-4AA7-81C3-F1AD052E61A7"</uid>
+        <AnimSet ObjectRecordID="299">
+            <BasicSkelAnim ObjectRecordID="1000354">
+                <SrcName href="/models/Creatures/Dungeon/DarkAssassin_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/166993CD-847A-4358-9AE9-510B24EB6E57.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip_adventure/DarkWarrior.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Dungeon/DarkAssassin_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/DarkWarrior/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/Scout.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001158">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/Scout.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/ScoutAbilites.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Text/Game/Creatures/Dungeon/ScoutDescription.txt"/>
+        <Texture ObjectRecordID="1003070">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior.dds"/>
+        <Texture ObjectRecordID="1003195">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior_32.dds"/>
+        <Texture ObjectRecordID="1003193">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior_64.dds"/>
+        <Texture ObjectRecordID="1003192">
+            <SrcName href="/UI/Icons/Creatures/Dungeon/darkwarrior_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Interface/CombatArena/Faces/Dungeon/ico_Darkwarrior_128.dds"/>
+        <Character ObjectRecordID="203">
+            <Model ObjectRecordID="7553">
+                <Item href="#n:inline(Material)" id="item_8ed7e96d-e2b6-40d5-b48b-b5d48f0c721c">
+                    <Material ObjectRecordID="18560">
+                        <Texture ObjectRecordID="4439">
+                            <SrcName href="/texture/Creatures/Dungeon/DarkWarrior.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Creatures/Dungeon/DarkWarrior/DarkWarrior.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_1c453eaa-9155-4b07-9fd1-5d8b0d8ff9c4">
+                    <Material ObjectRecordID="18561">
+                        <Texture ObjectRecordID="4440">
+                            <SrcName href="/texture/Creatures/Dungeon/DarkWarrior_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Creatures/Dungeon/DarkWarrior/DarkWarrior_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_ef919d47-570a-4bca-89e1-6a19c7116faa">
+                    <Skeleton ObjectRecordID="1511">
+                        <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Skeletons/A0E2381F-1838-4F41-A96B-B3C63FC2176F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_edb3c0c8-eac1-44bf-a295-5b285af7a880">
+                    <Geometry ObjectRecordID="6747">
+                        <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/0DA4A78A-E6D2-4FC9-AB29-CBFFB9DFDE8C"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_5e78bed2-40b2-4f41-bb6a-14981267baa0">
+                            <AIGeometry ObjectRecordID="382">
+                                <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/AIGeometries/F9DD30D4-FA6F-4B91-8492-6615DF0CF2E0"</uid>
+            <AnimSet ObjectRecordID="296">
+                <BasicSkelAnim ObjectRecordID="892">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/E1ADDC94-0E4C-44AA-BCAE-39E143038459.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/056B2D04-9D9A-4765-8B90-962A1613D215.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000349">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/7622B6DC-1462-4127-97A1-D0E762980303.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000495">
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/2A24770B-8452-43BB-BEEF-6D5FEEA5246E.wav"</uid>
+                    <Effect ObjectRecordID="1000589">
+                        <ModelInstance ObjectRecordID="1000284">
+                            <Model ObjectRecordID="1002788">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001017">
+                                    <SrcName href="/Effects/Characters/DUNGEON/DarkAssassin/AttackTrail/DarkAssassinAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Skeletons/4F6451CE-3F29-4846-825F-418DAEBBC402.gr2"</uid>
+                                <Geometry ObjectRecordID="1003247">
+                                    <SrcName href="/Effects/Characters/DUNGEON/DarkAssassin/DarkAssassinAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/6E07C9E5-CA5F-415F-89C7-1A5F03889EF9"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001030">
+                                <SrcName href="/Effects/Characters/DUNGEON/DarkAssassin/DarkAssassinAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/F041ED09-AA8F-4C33-8DF9-3CAF1A97F121.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000350">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/7422AB63-A64A-4D85-A7E9-D700A2B1E49D.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000496">
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/F9EC5A9E-66D6-4C16-9638-BB313E4DC3E7.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000351">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/CD4FF281-3866-4D15-94D3-A20AC4D4CFBD.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000497">
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/BD1697AD-E188-4868-B2FB-5EA21016FCFA.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000352">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/9E579152-C0F6-4722-A88F-29F68D2F707C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000498">
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/26A671E7-75CF-47C7-AF50-D318835AF0BB.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000353">
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/DED488B3-494F-4CAF-AF90-855F399AACBF.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000499">
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\Upgr\DarkWarrior_rangeattack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/74795694-2AFE-437B-8CCF-291E06421459.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/4AEBD356-C674-424C-B949-69F4447006C5.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Dungeon\DarkWarrior\DarkWarriorStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Sounds/6A0EA67B-6157-4914-B070-022E0FF84F7A.wav"</uid>
+                    <SrcName href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/animations/9FE06ACD-B838-49F8-A7F5-B04EFAE3F8AE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/DarkWarrior.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Dungeon/DarkWarrior.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Dungeon/DarkWarrior/Clip/"/>
+        <Shot ObjectRecordID="1000002">
+            <Model ObjectRecordID="2903">
+                <Item href="#n:inline(Material)" id="item_50316c75-524b-49c5-bef7-0e348468e893">
+                    <Material ObjectRecordID="8815">
+                        <Texture ObjectRecordID="378">
+                            <SrcName href="/texture/Creatures/Castle/Archer.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/auto-imported_______320/dev/wood/Archer.tga.dds"/>
+                <Geometry href="#n:inline(Geometry)" id="item_23b88f85-3721-43be-8dbe-7d0037fd47fb">
+                    <Geometry ObjectRecordID="2359">
+                        <SrcName href="/models/Creatures/Prodgy/Marksman_bolt.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/Geometries/7347AC28-951B-4606-85C8-3FB690120FF1"</uid>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Scout/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Scout/Textures/Effects/Spells/FlashGlow07.dds"/>

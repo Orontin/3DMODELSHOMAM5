@@ -1,0 +1,1565 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="40">
+    <AttackSkill>4</AttackSkill>
+    <DefenceSkill>2</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>4</MinDamage>
+    <MaxDamage>6</MaxDamage>
+    <Speed>8</Speed>
+    <Initiative>13</Initiative>
+    <Flying>false</Flying>
+    <Health>15</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>1</SpellPoints2>
+    <Exp>33</Exp>
+    <Power>370</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>3</CreatureTier>
+    <Upgrade>true</Upgrade>
+    <PairCreature>CREATURE_HELL_HOUND</PairCreature>
+    <CreatureTown>TOWN_INFERNO</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_WATER</Second>
+    </MagicElement>
+    <WeeklyGrowth>8</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>160</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="31">
+        <Model ObjectRecordID="5640">
+            <Materials>
+                <Material ObjectRecordID="1012036">
+                    <Texture ObjectRecordID="1008811">
+                        <SrcName href="/texture/Creatures/Inferno/Cerberius_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/_(Model)/Creatures/Inferno/Cerberius_LOD-Cerberius_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-79619045</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_8408590b-0cee-4188-8bcd-934337c7dc44">
+                <Skeleton ObjectRecordID="463">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Skeletons/3B018F67-A791-4F0C-81A1-ABB1B265FADC.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_d8e717c4-6fc5-46f8-a945-633d16396d14">
+                <Geometry ObjectRecordID="4831">
+                    <SrcName href="/models/Creatures/Inferno/Cerberius_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Geometries/DC3BA721-0127-4442-AD8D-E26E3313FEF4"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.14451</x>
+                        <y>4.21718</y>
+                        <z>1.25261</z>
+                    </Size>
+                    <Center>
+                        <x>0</x>
+                        <y>0.872785</y>
+                        <z>0.626306</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>-0.011811</x>
+                        <y>-0.791623</y>
+                        <z>1.11567</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_b5768468-6b7a-4bf9-87a4-fadccd82d742">
+                        <AIGeometry ObjectRecordID="185">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0.00258809</x>
+                                <y>-0.145741</y>
+                                <z>0.693413</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.894784</x>
+                                <y>1.10309</y>
+                                <z>0.692197</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/AIGeometries/FE6D628D-B2F5-448A-87CA-F763C8F6B3D7"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="139">
+            <animations>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim ObjectRecordID="301">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/2E61B89D-B959-419A-8429-A2404FB89C5C.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001494">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_death.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/A616CEF4-2F02-4ADC-B29D-490A82A87C08.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim ObjectRecordID="302">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/903D01CD-C97D-4FF8-B5EB-97E9AE60BE5D.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001495">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_hit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/692FA1A9-1794-4DF1-9906-56E76DAAEC9C.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="303">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/B378BFE2-1116-4833-8888-4BABC61F53D5.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberius_Idle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/85A63AF2-AC8E-436E-9D71-7BC6F2018DD8.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim ObjectRecordID="304">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/3AEFAD63-9863-4DA3-8279-595534B0DA23.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>7.23496</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001496">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_move.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/74CD6CEE-2587-41DC-B5ED-FC4497DB38E8.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim ObjectRecordID="530">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AADEBF36-E718-486B-90B4-C270738674B2.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001493">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack01.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/C14B2FCA-DD6E-4A46-848F-946B3F4551FF.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack01</Kind>
+                    <BasicSkelAnim ObjectRecordID="713">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/C22265A1-B82F-4C91-962F-A59C9088A363.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack01.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="214">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack02.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/18915CBE-2A0F-423C-90C0-4D106CDC8B3E.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim ObjectRecordID="714">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/A25DD436-4BAE-4160-91AA-B2A2A87DD224.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="215">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusHappy.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/8F47C231-042C-48F3-824C-B190207C4FC2.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>stir01</Kind>
+                    <BasicSkelAnim ObjectRecordID="715">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AD21C9AE-4A17-4D1A-901B-1BC2382D5A91.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.stir01.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="216">
+                            <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusStir.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/BEF043FF-5C6E-4BBC-B61B-F71C03132A95.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Inferno/Cerberius.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Cerberius/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/Cerberi.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_CERBERI</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack href="#n:inline(PatternAttack)" id="item_3e5e2c5b-3241-44bd-9310-cd2acaea5443">
+        <PatternAttack ObjectRecordID="1000015">
+            <Patterns>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>1</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>0</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>0</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>1</x>
+                            <y>0</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>0</x>
+                            <y>1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>45</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>1</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>0</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>90</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>0</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>0</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>135</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>-1</x>
+                            <y>1</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>0</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>-1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>180</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>-1</x>
+                            <y>0</y>
+                        </Item>
+                        <Item>
+                            <x>-1</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>0</x>
+                            <y>-1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>225</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>-1</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>0</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>-1</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>270</AngleRotateTo>
+                </Item>
+                <Item>
+                    <cells>
+                        <Item>
+                            <x>0</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>-1</y>
+                        </Item>
+                        <Item>
+                            <x>1</x>
+                            <y>0</y>
+                        </Item>
+                    </cells>
+                    <AngleRotateTo>315</AngleRotateTo>
+                </Item>
+            </Patterns>
+            <RotateToMainTarget>false</RotateToMainTarget>
+            <DamageToMainTargetCoefficient>1</DamageToMainTargetCoefficient>
+            <DamageToOtherTargetsCoefficient>1</DamageToOtherTargetsCoefficient>
+            <DamageAll>false</DamageAll>
+        </PatternAttack>
+    </PatternAttack>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001244">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/Cerberi.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/CerberiAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Text/Game/Creatures/Inferno/CerberiDescription.txt"/>
+        <Texture ObjectRecordID="2091">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1624567280</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003274">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1624501744</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003273">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1624567280</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003272">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t3_cerberus_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Interface/CombatArena/Faces/Inferno/ico_Cerberi_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1624567280</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="106">
+            <Model ObjectRecordID="5639">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_b018e603-e71f-4b29-a2b2-b08563b7e8d5">
+                        <Material ObjectRecordID="8978">
+                            <Texture ObjectRecordID="1962">
+                                <SrcName href="/texture/Creatures/Inferno/Cerberius.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Creatures/Inferno/Cerberius/Cerberius.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>4267035</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_2c15d9bb-aff6-49de-b8da-d8136b96d4a6">
+                    <Skeleton ObjectRecordID="462">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Skeletons/05F439D7-6824-4236-A0D4-E497E3D98B75.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_a3c5ad1d-4ff0-427a-93a2-832b4af2d752">
+                    <Geometry ObjectRecordID="4830">
+                        <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Geometries/EEF19070-5D3C-42BB-A00D-825B4900966F"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>1.14451</x>
+                            <y>4.22266</y>
+                            <z>1.25376</z>
+                        </Size>
+                        <Center>
+                            <x>0</x>
+                            <y>0.870047</y>
+                            <z>0.625732</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.00784533</x>
+                            <y>-0.838725</y>
+                            <z>1.10291</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_3f23ffa3-76f2-42e5-9ea3-fde101e56f56">
+                            <AIGeometry ObjectRecordID="184">
+                                <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0.00258809</x>
+                                    <y>-0.145741</y>
+                                    <z>0.693413</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.894784</x>
+                                    <y>1.10309</y>
+                                    <z>0.692197</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/AIGeometries/CE1A98CD-F71C-47DE-B6E2-76B0F4478FD3"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="139">
+                <animations>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="301">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/2E61B89D-B959-419A-8429-A2404FB89C5C.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001494">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/A616CEF4-2F02-4ADC-B29D-490A82A87C08.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="302">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/903D01CD-C97D-4FF8-B5EB-97E9AE60BE5D.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001495">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/692FA1A9-1794-4DF1-9906-56E76DAAEC9C.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="303">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/B378BFE2-1116-4833-8888-4BABC61F53D5.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberius_Idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/85A63AF2-AC8E-436E-9D71-7BC6F2018DD8.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="304">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/3AEFAD63-9863-4DA3-8279-595534B0DA23.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>7.23496</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001496">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\Cerberus_move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/74CD6CEE-2587-41DC-B5ED-FC4497DB38E8.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="530">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AADEBF36-E718-486B-90B4-C270738674B2.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001493">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack01.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/C14B2FCA-DD6E-4A46-848F-946B3F4551FF.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack01</Kind>
+                        <BasicSkelAnim ObjectRecordID="713">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/C22265A1-B82F-4C91-962F-A59C9088A363.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.attack01.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="214">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusAttack02.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/18915CBE-2A0F-423C-90C0-4D106CDC8B3E.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim ObjectRecordID="714">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/A25DD436-4BAE-4160-91AA-B2A2A87DD224.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="215">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusHappy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/8F47C231-042C-48F3-824C-B190207C4FC2.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir01</Kind>
+                        <BasicSkelAnim ObjectRecordID="715">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/animations/AD21C9AE-4A17-4D1A-901B-1BC2382D5A91.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Cerberius/Clip/Cerberius.stir01.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="216">
+                                <SrcName>"Sounds\Creatures\Inferno\Cerberus\CerberusStir.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Sounds/BEF043FF-5C6E-4BBC-B61B-F71C03132A95.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Inferno/Cerberius.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Cerberius/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_f2fa9288-cbb3-472c-b000-eed992184130">
+            <Win3DObj ObjectRecordID="21">
+                <Model ObjectRecordID="5639">
+                    <Materials>
+                        <Item href="#n:inline(Material)" id="item_b018e603-e71f-4b29-a2b2-b08563b7e8d5">
+                            <Material ObjectRecordID="8978">
+                                <Texture ObjectRecordID="1962">
+                                    <SrcName href="/texture/Creatures/Inferno/Cerberius.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/Textures/Creatures/Inferno/Cerberius/Cerberius.tga.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_DXT3</Format>
+                                    <Width>512</Width>
+                                    <Height>512</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>4267035</AverageColor>
+                                    <InstantLoad>false</InstantLoad>
+                                    <IsDXT>true</IsDXT>
+                                    <FlipY>false</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Bump/>
+                                <SpecFactor>0</SpecFactor>
+                                <SpecColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </SpecColor>
+                                <Gloss/>
+                                <MetalMirror>0</MetalMirror>
+                                <DielMirror>0</DielMirror>
+                                <Mirror/>
+                                <CastShadow>true</CastShadow>
+                                <ReceiveShadow>true</ReceiveShadow>
+                                <Priority>0</Priority>
+                                <TranslucentColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </TranslucentColor>
+                                <FloatParam>0</FloatParam>
+                                <DetailTexture/>
+                                <DetailScale>5</DetailScale>
+                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                <LightingMode>L_NORMAL</LightingMode>
+                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                <Is2Sided>false</Is2Sided>
+                                <Effect>M_GENERIC</Effect>
+                                <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                <AffectedByFog>true</AffectedByFog>
+                                <AddPlaced>false</AddPlaced>
+                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                            </Material>
+                        </Item>
+                    </Materials>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_2c15d9bb-aff6-49de-b8da-d8136b96d4a6">
+                        <Skeleton ObjectRecordID="462">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <RootJoint>Global</RootJoint>
+                            <MSRFormat>true</MSRFormat>
+                            <Animations/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Skeletons/05F439D7-6824-4236-A0D4-E497E3D98B75.gr2"</uid>
+                        </Skeleton>
+                    </Skeleton>
+                    <Geometry href="#n:inline(Geometry)" id="item_a3c5ad1d-4ff0-427a-93a2-832b4af2d752">
+                        <Geometry ObjectRecordID="4830">
+                            <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/Geometries/EEF19070-5D3C-42BB-A00D-825B4900966F"</uid>
+                            <RootMesh/>
+                            <RootJoint>Global</RootJoint>
+                            <Size>
+                                <x>1.14451</x>
+                                <y>4.22266</y>
+                                <z>1.25376</z>
+                            </Size>
+                            <Center>
+                                <x>0</x>
+                                <y>0.870047</y>
+                                <z>0.625732</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>-0.00784533</x>
+                                <y>-0.838725</y>
+                                <z>1.10291</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_3f23ffa3-76f2-42e5-9ea3-fde101e56f56">
+                                <AIGeometry ObjectRecordID="184">
+                                    <SrcName href="/models/Creatures/Inferno/Cerberius.mb"/>
+                                    <RootMesh>AI</RootMesh>
+                                    <RootJoint/>
+                                    <Volume>0</Volume>
+                                    <SolidPart>0</SolidPart>
+                                    <AABBCenter>
+                                        <x>0.00258809</x>
+                                        <y>-0.145741</y>
+                                        <z>0.693413</z>
+                                    </AABBCenter>
+                                    <AABBHalfSize>
+                                        <x>0.894784</x>
+                                        <y>1.10309</y>
+                                        <z>0.692197</z>
+                                    </AABBHalfSize>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Cerberius/bin/AIGeometries/CE1A98CD-F71C-47DE-B6E2-76B0F4478FD3"</uid>
+                                </AIGeometry>
+                            </AIGeometry>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>BodyShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <placements>
+                    <Item>
+                        <Win3DObjSizeDesc ObjectRecordID="5">
+                            <Width>103</Width>
+                            <Height>133</Height>
+                        </Win3DObjSizeDesc>
+                        <Matrix>00917a3f2edb51be000000326c12833d02f8053e20f51f3f420c453f138340bfb68721be94dd40bf1e6d233f000000000000000000000000000000000000803f</Matrix>
+                        <Shift>
+                            <x>0.064</x>
+                            <y>-0.752</y>
+                        </Shift>
+                        <RollY>0.2064</RollY>
+                        <RollX>-0.8784</RollX>
+                        <Scale>1</Scale>
+                    </Item>
+                </placements>
+            </Win3DObj>
+        </Win3DView>
+        <MountPoint>
+            <x>0.12938</x>
+            <y>-0.389504</y>
+            <z>0.795934</z>
+        </MountPoint>
+        <MountBone>C_Neck1</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_HELL_HOUND</BaseCreature>
+    <Upgrades/>
+    <Abilities>
+        <Item>ABILITY_NO_ENEMY_RETALIATION</Item>
+        <Item>ABILITY_DEMONIC</Item>
+        <Item>ABILITY_THREE_HEADED_ATTACK</Item>
+    </Abilities>
+</Creature>

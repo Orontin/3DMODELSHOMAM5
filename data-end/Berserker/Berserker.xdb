@@ -1,0 +1,377 @@
+<SrcName href="/H5A1/Textures/Creatures/Dwarves/T4_Dwarf/Berserker_Metall.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Characters/Creatures/Dwarves/T4_Dwarf/Berserker_LOD-Berserker_Metall.(Texture).dds"/>
+<SrcName href="/H5A1/Textures/Creatures/Dwarves/T4_Dwarf/Berserker_Body.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Characters/Creatures/Dwarves/T4_Dwarf/Berserker-Berserker_Body.(Texture).dds"/>
+<SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Skeletons/5C706366-617D-453E-868D-7B45BB98B366.gr2"</uid>
+<SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker_LOD.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Geometries/322AA462-6559-4CB0-8B49-5B9EA6533D85"</uid>
+    <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker_LOD.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/AIGeometries/5BC8242B-6B4F-447C-9EB2-A35656A5FC52"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/A549010D-14BF-494B-A0FE-42389A6F7108.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.attack00.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/45BD6837-D6D7-4DA4-8A43-6EC8E3CAA145.wav"</uid>
+                <Material ObjectRecordID="18049">
+                    <Texture ObjectRecordID="4374">
+                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                <Material ObjectRecordID="18049">
+                    <Texture ObjectRecordID="4374">
+                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                <Material ObjectRecordID="18049">
+                    <Texture ObjectRecordID="4374">
+                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Berserker/attackTrail.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Skeletons/797A2396-FC00-4468-9B9D-465FE6D4977A.gr2"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Berserker/attackTrail.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Geometries/4BDFCE19-D217-433E-A275-9E8EF6D73D0F"</uid>
+                <SrcName href="/H5A1/Effects/Creatures/Dwarves/Berserker/attackTrail.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/7D54622E-437A-4278-B3A7-11124266C936.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/EBE3491E-5C44-43B4-AC98-46959863A19D.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/5BC5ED2A-D859-4074-A2EB-219110846226.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/8C4B7CA8-91BF-49E8-90E5-8EB1CEDF6984.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.hit.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/73BC220C-1B63-49C5-8515-819DFA8C3B75.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/E90E8093-F592-4A11-ACD8-C2E5710C7DCE.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_Idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/1AE746FC-57DC-4EF8-B9A8-C74C482D7410.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/93FA9A0D-BEA5-4CC7-9613-67469843B57B.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.move.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/E92A9737-8EE9-4C31-8A79-E0BCF2DEDF62.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/A376045B-A614-4729-8DB5-51FA8B6B6C05.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.idle01.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_idle01.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/C60D40A0-779F-42E8-A731-5C3B4D9D3E7F.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/6A72E97E-E796-43AF-8162-7CB5F6749978.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.spneutral.ma"/>
+        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/6B92C50E-77CE-40A3-A5AD-F7137A7D9174.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.sporator.ma"/>
+        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/47EA9B3F-0A45-42C8-961C-6E900D7802E5.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/0CEBC976-8B12-49F5-8B96-0EA9296EB4BB.wav"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/6D86D5F7-8BAB-4227-9FFD-DDC485C1A402.smd"</uid>
+        <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/A8B3514A-B603-4079-A319-BBC5E787424D.wav"</uid>
+<ExpSrcScene href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+<ExpSrcClipFolder href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Text/Game/Creatures/Dwarf/Berserker.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Text/Game/Creatures/Dwarf/Berserker.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Text/Game/Creatures/Dwarf/BerserkerAbilites.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Text/Game/Creatures/Dwarf/BerserkerDiscription.txt"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Dwarven/64x64/Berserker.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/UI/H5A1/Icons/Creatures/Dwarven/64x64/Berserker.(Texture).dds"/>
+    <SrcName href="/H5A1/UI/Icons/Creatures/Dwarven/128x128/Berserker.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/UI/H5A1/Icons/Creatures/Dwarven/128x128/Berserker.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Dwarves/T4_Dwarf/Berserker_Metall.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Characters/Creatures/Dwarves/T4_Dwarf/Berserker_LOD-Berserker_Metall.(Texture).dds"/>
+        <SrcName href="/H5A1/Textures/Creatures/Dwarves/T4_Dwarf/Berserker_Body.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Characters/Creatures/Dwarves/T4_Dwarf/Berserker-Berserker_Body.(Texture).dds"/>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Skeletons/02C127BB-EC21-4BE8-B471-0E924DE89A04.gr2"</uid>
+        <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Geometries/2BBC362D-88B4-4D5F-A23A-B9C745CBC7E4"</uid>
+            <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/AIGeometries/2521606C-35FA-45A1-9E0A-CCA6D272860E"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/A549010D-14BF-494B-A0FE-42389A6F7108.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/45BD6837-D6D7-4DA4-8A43-6EC8E3CAA145.wav"</uid>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Berserker/attackTrail.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Skeletons/797A2396-FC00-4468-9B9D-465FE6D4977A.gr2"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Berserker/attackTrail.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Geometries/4BDFCE19-D217-433E-A275-9E8EF6D73D0F"</uid>
+                        <SrcName href="/H5A1/Effects/Creatures/Dwarves/Berserker/attackTrail.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/7D54622E-437A-4278-B3A7-11124266C936.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/EBE3491E-5C44-43B4-AC98-46959863A19D.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/5BC5ED2A-D859-4074-A2EB-219110846226.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/8C4B7CA8-91BF-49E8-90E5-8EB1CEDF6984.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/73BC220C-1B63-49C5-8515-819DFA8C3B75.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/E90E8093-F592-4A11-ACD8-C2E5710C7DCE.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_Idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/1AE746FC-57DC-4EF8-B9A8-C74C482D7410.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/93FA9A0D-BEA5-4CC7-9613-67469843B57B.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\t4_dwarfberserker_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/E92A9737-8EE9-4C31-8A79-E0BCF2DEDF62.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/A376045B-A614-4729-8DB5-51FA8B6B6C05.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.idle01.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_idle01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/C60D40A0-779F-42E8-A731-5C3B4D9D3E7F.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/6A72E97E-E796-43AF-8162-7CB5F6749978.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/6B92C50E-77CE-40A3-A5AD-F7137A7D9174.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.sporator.ma"/>
+                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/47EA9B3F-0A45-42C8-961C-6E900D7802E5.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/0CEBC976-8B12-49F5-8B96-0EA9296EB4BB.wav"</uid>
+                <SrcName href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/6D86D5F7-8BAB-4227-9FFD-DDC485C1A402.smd"</uid>
+                <ExpSrcClip href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/Berserker.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A1\Sounds\SFX\T4_DwarfBerserker_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Sounds/A8B3514A-B603-4079-A319-BBC5E787424D.wav"</uid>
+        <ExpSrcScene href="/H5A1/Models/Creatures/Dwarves/T4_Dwarf/Berserker.mb"/>
+        <ExpSrcClipFolder href="/H5A1/Animations/Creatures/Dwarves/T4_Dwarf/Berserker/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Berserker/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Berserker/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

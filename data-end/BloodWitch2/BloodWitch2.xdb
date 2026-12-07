@@ -1,0 +1,537 @@
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/bloody_witch_add.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Characters/Creatures/Dungeon/AlternativeUpgrade/T2_Bloodwitch/T1_BloodWitch-bloody_witch_add.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/bloody_witch.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Characters/Creatures/Dungeon/AlternativeUpgrade/T2_Bloodwitch/T1_BloodWitch-bloody_witch.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Skeletons/12663CA2-0C53-4E9A-8A41-64BF9CFA058F.gr2"</uid>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Geometries/FE8A273C-DC65-4A7D-94C9-9BD536FF4FFA"</uid>
+    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/AIGeometries/BB98BD85-A4BD-456E-AC11-826E8D937AA3"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/3C696622-9314-4118-B1CA-164A7D89CD91.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/C7658537-B842-4BEF-9D43-54E010A9E3A4.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <ModelInstance ObjectRecordID="1000299">
+                    <Model ObjectRecordID="1002804">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton ObjectRecordID="1001034">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlodyWitch/AttackTrail/BlodyWitchAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Skeletons/C7BB7D8C-AE3B-40D8-9D98-DD82BFBCA990.gr2"</uid>
+                        <Geometry ObjectRecordID="1003263">
+                            <SrcName href="/Effects/Characters/DUNGEON/BlodyWitch/AttackTrail/BlodyWitchAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Geometries/C8DB040A-4630-4983-ABBE-0DB32DE2E3D7"</uid>
+                    <BasicSkelAnim ObjectRecordID="1001047">
+                        <SrcName href="/Effects/Characters/DUNGEON/BlodyWitch/AttackTrail/BlodyWitchAttack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/AB97B5B5-6538-4BF6-9104-75E43CDD454F.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/15C79D41-1850-40FA-BEDA-E689EB4B9BD1.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.death.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/D5395730-D52C-46EE-9F31-47CCB2976779.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/7171291A-694A-4C7C-82EF-42B3F3110F29"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/C048E94D-6612-49F9-A2FB-FA862857EE35.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/CEA4D35F-F6D9-4992-AC9A-7EB2A5DF0FE4.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Happy.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/EECE12B3-B258-4185-88C6-BBEFCA020DCB"</uid>
+                <Texture ObjectRecordID="809">
+                    <SrcName href="/Effects/Textures/SparkYellow.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/SparkYellow00.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/C208D6B1-3A93-4168-8AD8-E13F31F72633.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/16B232E4-4D2E-4379-89A0-D61E83AAE8CA.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/4E7ADB27-71E9-4B91-8634-735D5A43BCCC.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/95E51C78-A133-4AAB-B767-D6CC80BDACD8.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/C4C8F2B5-F063-4E84-9D2B-737883280E1E.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.move.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/5BAC09E6-B8C5-419C-85A5-A1DD4E02598E.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/56DEECF6-924D-4435-A830-60FA89413D75.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.spneutral.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_spneutral.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/B398536F-0520-4450-8FED-A128A1636DA9.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/690B60BB-08CA-44E3-80B3-2760B3153AF8.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/10A448FF-60FC-48E1-8B47-8FC0A91D766F.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+<ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Text/Game/Creatures/Dungeon/3rd/BloodWitch2_Name.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Text/Game/Creatures/Dungeon/3rd/BloodWitch2_Name.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Text/Game/Creatures/Dungeon/3rd/BloodWitch2_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Text/Game/Creatures/Dungeon/3rd/BloodWitch2_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Dungon_second_upd/Blood Witch.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/UI/H5A2/Icons/Creatures/Dungeon_second_upd/Blood_Witch.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/bloody_witch_add.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Characters/Creatures/Dungeon/AlternativeUpgrade/T2_Bloodwitch/T1_BloodWitch-bloody_witch_add.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/bloody_witch.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Characters/Creatures/Dungeon/AlternativeUpgrade/T2_Bloodwitch/T1_BloodWitch-bloody_witch.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Skeletons/12663CA2-0C53-4E9A-8A41-64BF9CFA058F.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Geometries/FE8A273C-DC65-4A7D-94C9-9BD536FF4FFA"</uid>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/AIGeometries/BB98BD85-A4BD-456E-AC11-826E8D937AA3"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/3C696622-9314-4118-B1CA-164A7D89CD91.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/C7658537-B842-4BEF-9D43-54E010A9E3A4.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000299">
+                            <Model ObjectRecordID="1002804">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001034">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlodyWitch/AttackTrail/BlodyWitchAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Skeletons/C7BB7D8C-AE3B-40D8-9D98-DD82BFBCA990.gr2"</uid>
+                                <Geometry ObjectRecordID="1003263">
+                                    <SrcName href="/Effects/Characters/DUNGEON/BlodyWitch/AttackTrail/BlodyWitchAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Geometries/C8DB040A-4630-4983-ABBE-0DB32DE2E3D7"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001047">
+                                <SrcName href="/Effects/Characters/DUNGEON/BlodyWitch/AttackTrail/BlodyWitchAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/AB97B5B5-6538-4BF6-9104-75E43CDD454F.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/15C79D41-1850-40FA-BEDA-E689EB4B9BD1.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/D5395730-D52C-46EE-9F31-47CCB2976779.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/7171291A-694A-4C7C-82EF-42B3F3110F29"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/C048E94D-6612-49F9-A2FB-FA862857EE35.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/CEA4D35F-F6D9-4992-AC9A-7EB2A5DF0FE4.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Happy.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/EECE12B3-B258-4185-88C6-BBEFCA020DCB"</uid>
+                        <Texture ObjectRecordID="809">
+                            <SrcName href="/Effects/Textures/SparkYellow.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/SparkYellow00.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/C208D6B1-3A93-4168-8AD8-E13F31F72633.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/16B232E4-4D2E-4379-89A0-D61E83AAE8CA.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/4E7ADB27-71E9-4B91-8634-735D5A43BCCC.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/95E51C78-A133-4AAB-B767-D6CC80BDACD8.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/C4C8F2B5-F063-4E84-9D2B-737883280E1E.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/5BAC09E6-B8C5-419C-85A5-A1DD4E02598E.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/56DEECF6-924D-4435-A830-60FA89413D75.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.spneutral.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_spneutral.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/B398536F-0520-4450-8FED-A128A1636DA9.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/690B60BB-08CA-44E3-80B3-2760B3153AF8.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/BloodyWitch.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Dungeon\T2\Dungeon_T2_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Sounds/10A448FF-60FC-48E1-8B47-8FC0A91D766F.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/L_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/082C59D7-1DB9-418F-BA7E-12C2FF6EFBEB"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Effect/Bone/R_Sabre_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/100226A2-5C97-4B93-B606-5C8048A36517"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Glow05.dds"/>
+        <ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/BloodyWitch.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Dangeon/T2_BloodWitch/Animations/Clip/"/>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/BloodWitch2/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

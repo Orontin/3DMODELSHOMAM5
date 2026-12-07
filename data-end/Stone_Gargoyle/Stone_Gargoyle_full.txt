@@ -1,0 +1,1492 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="1000039">
+    <AttackSkill>3</AttackSkill>
+    <DefenceSkill>4</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>1</MinDamage>
+    <MaxDamage>1</MaxDamage>
+    <Speed>6</Speed>
+    <Initiative>9</Initiative>
+    <Flying>true</Flying>
+    <Health>15</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>0</SpellPoints1>
+    <SpellPoints2>0</SpellPoints2>
+    <Exp>10</Exp>
+    <Power>113</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>2</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_OBSIDIAN_GARGOYLE</PairCreature>
+    <CreatureTown>TOWN_ACADEMY</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_EARTH</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>14</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>45</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="1000024">
+        <Model ObjectRecordID="7596">
+            <Materials>
+                <Item href="#n:inline(Material)" id="item_21082b6e-3b08-4d17-b7fa-7e758fb63eaa">
+                    <Material ObjectRecordID="18800">
+                        <Texture ObjectRecordID="4483">
+                            <SrcName href="/texture/Creatures/Academy/StoneGargoyle.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT1</Format>
+                            <Width>512</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-13945832</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Item>
+                <Item href="#n:inline(Material)" id="item_d8c0104a-dcfc-4181-94bd-8b9ab228f249">
+                    <Material ObjectRecordID="18801">
+                        <Texture ObjectRecordID="4484">
+                            <SrcName href="/texture/Creatures/Academy/StoneGargoyle_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle_add.tga.dds"/>
+                            <Type>REGULAR</Type>
+                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                            <AddrType>CLAMP</AddrType>
+                            <Format>TF_DXT1</Format>
+                            <Width>256</Width>
+                            <Height>512</Height>
+                            <MappingSize>0</MappingSize>
+                            <NMips>0</NMips>
+                            <Gain>0</Gain>
+                            <AverageColor>-13616868</AverageColor>
+                            <InstantLoad>false</InstantLoad>
+                            <IsDXT>true</IsDXT>
+                            <FlipY>false</FlipY>
+                            <StandardExport>true</StandardExport>
+                            <UseS3TC>false</UseS3TC>
+                        </Texture>
+                        <Bump/>
+                        <SpecFactor>0</SpecFactor>
+                        <SpecColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </SpecColor>
+                        <Gloss/>
+                        <MetalMirror>0</MetalMirror>
+                        <DielMirror>0</DielMirror>
+                        <Mirror/>
+                        <CastShadow>true</CastShadow>
+                        <ReceiveShadow>true</ReceiveShadow>
+                        <Priority>0</Priority>
+                        <TranslucentColor>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                        </TranslucentColor>
+                        <FloatParam>0</FloatParam>
+                        <DetailTexture/>
+                        <DetailScale>5</DetailScale>
+                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                        <LightingMode>L_NORMAL</LightingMode>
+                        <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                        <Is2Sided>false</Is2Sided>
+                        <Effect>M_GENERIC</Effect>
+                        <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                        <AffectedByFog>true</AffectedByFog>
+                        <AddPlaced>false</AddPlaced>
+                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                    </Material>
+                </Item>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_afa988e8-3b14-4a9e-a338-d4605632a8fc">
+                <Skeleton ObjectRecordID="1526">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/4DFF2915-66A2-4E2E-BAB6-E847AEA87EAD.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_c1ecc370-2682-49bd-9062-5b92bb2d9fb1">
+                <Geometry ObjectRecordID="6770">
+                    <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/42F470AA-F7C7-4486-8A90-8F5CD3665236"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>0.65503</x>
+                        <y>1.06315</y>
+                        <z>0.973062</z>
+                    </Size>
+                    <Center>
+                        <x>-0.00405061</x>
+                        <y>0.0644063</y>
+                        <z>0.48285</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>-0.0217477</x>
+                        <y>0.0239171</y>
+                        <z>0.8489</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_1d9d27f2-5f62-441b-9bdc-ab4f4312e3f3">
+                        <AIGeometry ObjectRecordID="387">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>0.0717425</y>
+                                <z>0.491473</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.408771</x>
+                                <y>0.541342</y>
+                                <z>0.491556</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/AIGeometries/3A3AFFEE-4958-4403-83D2-1F72AD158A1D"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>2</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>BodyShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="301">
+            <animations>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000281">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/51C22473-9E7E-4955-BC8E-CC3E0CCC0DC8.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001345">
+                            <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleDeath.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/FE518031-BAD9-4F61-B9DB-F7D8B0FDD37D.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000282">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/D85465EB-965D-4C8B-8367-348808B15F4F.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001346">
+                            <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleHit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/D81CD70E-8709-42F4-A044-E0581AB36367.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000283">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/1D9F05A9-CFED-481C-B66B-7DA3A9717D39.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000284">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/44C5765B-048B-4749-8BCB-3027EE32D363.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>1.48357</MovementSpeed>
+                        <SpeedFactor>1.5</SpeedFactor>
+                        <Sound ObjectRecordID="1001347">
+                            <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleMove.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/544C5195-3BD9-4170-9294-12D189892943.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim ObjectRecordID="1000828">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/243BADB5-4E4D-49EE-8942-253F3EA263B1.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001344">
+                            <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleAttack.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/52595D22-A2D6-4551-BC1F-819161C81533.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect ObjectRecordID="1000586">
+                            <Instances/>
+                            <Lights/>
+                            <Models>
+                                <ModelInstance ObjectRecordID="1000281">
+                                    <Model ObjectRecordID="1002785">
+                                        <Materials>
+                                            <Material ObjectRecordID="18049">
+                                                <Texture ObjectRecordID="4374">
+                                                    <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                    <AddrType>WRAP_X</AddrType>
+                                                    <Format>TF_DXT3</Format>
+                                                    <Width>64</Width>
+                                                    <Height>128</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>733617156</AverageColor>
+                                                    <InstantLoad>false</InstantLoad>
+                                                    <IsDXT>true</IsDXT>
+                                                    <FlipY>false</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Bump/>
+                                                <SpecFactor>0</SpecFactor>
+                                                <SpecColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </SpecColor>
+                                                <Gloss/>
+                                                <MetalMirror>0</MetalMirror>
+                                                <DielMirror>0</DielMirror>
+                                                <Mirror/>
+                                                <CastShadow>false</CastShadow>
+                                                <ReceiveShadow>false</ReceiveShadow>
+                                                <Priority>0</Priority>
+                                                <TranslucentColor>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                </TranslucentColor>
+                                                <FloatParam>0</FloatParam>
+                                                <DetailTexture/>
+                                                <DetailScale>5</DetailScale>
+                                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                <LightingMode>L_SELFILLUM</LightingMode>
+                                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                <Is2Sided>true</Is2Sided>
+                                                <Effect>M_GENERIC</Effect>
+                                                <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                <AffectedByFog>true</AffectedByFog>
+                                                <AddPlaced>true</AddPlaced>
+                                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                                            </Material>
+                                        </Materials>
+                                        <Skeleton ObjectRecordID="1001014">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                            <RootJoint>Global</RootJoint>
+                                            <MSRFormat>true</MSRFormat>
+                                            <Animations/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                                        </Skeleton>
+                                        <Geometry ObjectRecordID="1003244">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                                            <RootMesh>Global</RootMesh>
+                                            <RootJoint>Global</RootJoint>
+                                            <Size>
+                                                <x>1.68361</x>
+                                                <y>1.67269</y>
+                                                <z>1.2332</z>
+                                            </Size>
+                                            <Center>
+                                                <x>-0.352415</x>
+                                                <y>-1.03571</y>
+                                                <z>1.01162</z>
+                                            </Center>
+                                            <BestFitPoint>
+                                                <x>-0.911952</x>
+                                                <y>-0.959601</y>
+                                                <z>1.58929</z>
+                                            </BestFitPoint>
+                                            <Dir>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>0</w>
+                                            </Dir>
+                                            <AIGeometry/>
+                                            <NumMeshes>1</NumMeshes>
+                                            <MaterialQuantities>
+                                                <Item>1</Item>
+                                            </MaterialQuantities>
+                                            <MeshNames>
+                                                <Item>Trail04Shape</Item>
+                                            </MeshNames>
+                                            <MeshAnimated/>
+                                            <MeshWindAffected/>
+                                        </Geometry>
+                                        <Animations/>
+                                        <WindPower>1</WindPower>
+                                    </Model>
+                                    <BasicSkelAnim ObjectRecordID="1001027">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                                        <ExpSrcClip href=""/>
+                                        <ExpRootTransform>Global</ExpRootTransform>
+                                        <ExpFrameFirst>0</ExpFrameFirst>
+                                        <ExpFrameLast>0</ExpFrameLast>
+                                        <ExpSettingsFile href=""/>
+                                        <MovementSpeed>0</MovementSpeed>
+                                        <SpeedFactor>1</SpeedFactor>
+                                        <Sound/>
+                                        <Effect/>
+                                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                                        <SpeedLineMaterial/>
+                                    </BasicSkelAnim>
+                                    <Position>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                    </Position>
+                                    <Rotation>
+                                        <x>0</x>
+                                        <y>0</y>
+                                        <z>0</z>
+                                        <w>1</w>
+                                    </Rotation>
+                                    <Scale>1</Scale>
+                                    <Offset>0</Offset>
+                                    <CycleLength>0</CycleLength>
+                                    <CycleCount>1</CycleCount>
+                                    <GlueToBone>0</GlueToBone>
+                                </ModelInstance>
+                            </Models>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim>
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/99CAA48D-B1D1-4F19-901D-624C872A0E72.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href=""/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound/>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_Gargoyle.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_STONE_GARGOYLE</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence/>
+    <CreatureVisual ObjectRecordID="1001177">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_Gargoyle.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_GargoyleAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Text/Game/Creatures/Academy/Stone_GargoyleDescription.txt"/>
+        <Texture ObjectRecordID="1003051">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1573831141</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003176">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1573831141</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003175">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1573765605</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003174">
+            <SrcName href="/UI/Icons/Creatures/Academy/stonegargoyle_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Stonegargoyle_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1573765605</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="208">
+            <Model ObjectRecordID="7596">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_21082b6e-3b08-4d17-b7fa-7e758fb63eaa">
+                        <Material ObjectRecordID="18800">
+                            <Texture ObjectRecordID="4483">
+                                <SrcName href="/texture/Creatures/Academy/StoneGargoyle.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT1</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>-13945832</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                    <Item href="#n:inline(Material)" id="item_d8c0104a-dcfc-4181-94bd-8b9ab228f249">
+                        <Material ObjectRecordID="18801">
+                            <Texture ObjectRecordID="4484">
+                                <SrcName href="/texture/Creatures/Academy/StoneGargoyle_add.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/StoneGargoyle/StoneGargoyle_add.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT1</Format>
+                                <Width>256</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>-13616868</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_FORCE_DYNAMIC</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_afa988e8-3b14-4a9e-a338-d4605632a8fc">
+                    <Skeleton ObjectRecordID="1526">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/4DFF2915-66A2-4E2E-BAB6-E847AEA87EAD.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_c1ecc370-2682-49bd-9062-5b92bb2d9fb1">
+                    <Geometry ObjectRecordID="6770">
+                        <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/42F470AA-F7C7-4486-8A90-8F5CD3665236"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>0.65503</x>
+                            <y>1.06315</y>
+                            <z>0.973062</z>
+                        </Size>
+                        <Center>
+                            <x>-0.00405061</x>
+                            <y>0.0644063</y>
+                            <z>0.48285</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.0217477</x>
+                            <y>0.0239171</y>
+                            <z>0.8489</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_1d9d27f2-5f62-441b-9bdc-ab4f4312e3f3">
+                            <AIGeometry ObjectRecordID="387">
+                                <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>0.0717425</y>
+                                    <z>0.491473</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.408771</x>
+                                    <y>0.541342</y>
+                                    <z>0.491556</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/AIGeometries/3A3AFFEE-4958-4403-83D2-1F72AD158A1D"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>2</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="301">
+                <animations>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000281">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/51C22473-9E7E-4955-BC8E-CC3E0CCC0DC8.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001345">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleDeath.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/FE518031-BAD9-4F61-B9DB-F7D8B0FDD37D.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000282">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/D85465EB-965D-4C8B-8367-348808B15F4F.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001346">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleHit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/D81CD70E-8709-42F4-A044-E0581AB36367.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000283">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/1D9F05A9-CFED-481C-B66B-7DA3A9717D39.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000284">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/44C5765B-048B-4749-8BCB-3027EE32D363.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>1.48357</MovementSpeed>
+                            <SpeedFactor>1.5</SpeedFactor>
+                            <Sound ObjectRecordID="1001347">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleMove.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/544C5195-3BD9-4170-9294-12D189892943.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="1000828">
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/243BADB5-4E4D-49EE-8942-253F3EA263B1.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001344">
+                                <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleAttack.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Sounds/52595D22-A2D6-4551-BC1F-819161C81533.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="1000586">
+                                <Instances/>
+                                <Lights/>
+                                <Models>
+                                    <ModelInstance ObjectRecordID="1000281">
+                                        <Model ObjectRecordID="1002785">
+                                            <Materials>
+                                                <Material ObjectRecordID="18049">
+                                                    <Texture ObjectRecordID="4374">
+                                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>WRAP_X</AddrType>
+                                                        <Format>TF_DXT3</Format>
+                                                        <Width>64</Width>
+                                                        <Height>128</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>733617156</AverageColor>
+                                                        <InstantLoad>false</InstantLoad>
+                                                        <IsDXT>true</IsDXT>
+                                                        <FlipY>false</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>false</ReceiveShadow>
+                                                    <Priority>0</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>true</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton ObjectRecordID="1001014">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                                <RootJoint>Global</RootJoint>
+                                                <MSRFormat>true</MSRFormat>
+                                                <Animations/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                                            </Skeleton>
+                                            <Geometry ObjectRecordID="1003244">
+                                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                                                <RootMesh>Global</RootMesh>
+                                                <RootJoint>Global</RootJoint>
+                                                <Size>
+                                                    <x>1.68361</x>
+                                                    <y>1.67269</y>
+                                                    <z>1.2332</z>
+                                                </Size>
+                                                <Center>
+                                                    <x>-0.352415</x>
+                                                    <y>-1.03571</y>
+                                                    <z>1.01162</z>
+                                                </Center>
+                                                <BestFitPoint>
+                                                    <x>-0.911952</x>
+                                                    <y>-0.959601</y>
+                                                    <z>1.58929</z>
+                                                </BestFitPoint>
+                                                <Dir>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                    <z>0</z>
+                                                    <w>0</w>
+                                                </Dir>
+                                                <AIGeometry/>
+                                                <NumMeshes>1</NumMeshes>
+                                                <MaterialQuantities>
+                                                    <Item>1</Item>
+                                                </MaterialQuantities>
+                                                <MeshNames>
+                                                    <Item>Trail04Shape</Item>
+                                                </MeshNames>
+                                                <MeshAnimated/>
+                                                <MeshWindAffected/>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="1001027">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim>
+                            <SrcName href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/animations/99CAA48D-B1D1-4F19-901D-624C872A0E72.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/StoneGargoyle.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href=""/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound/>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Academy/StoneGargoyle.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/StoneGargoyle/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Stone_Gargoyle/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView/>
+        <MountPoint>
+            <x>-2.08167e-017</x>
+            <y>-0.00682404</y>
+            <z>0.536985</z>
+        </MountPoint>
+        <MountBone>Chest</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades>
+        <Item>CREATURE_OBSIDIAN_GARGOYLE</Item>
+        <Item>CREATURE_MARBLE_GARGOYLE</Item>
+    </Upgrades>
+    <Abilities>
+        <Item>ABILITY_ELEMENTAL</Item>
+        <Item>ABILITY_ENRAGED</Item>
+        <Item>ABILITY_IMMUNITY_TO_AIR</Item>
+    </Abilities>
+</Creature>

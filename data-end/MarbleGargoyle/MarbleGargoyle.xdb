@@ -1,0 +1,277 @@
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Characters/Creatures/Academy/Alternative Upgrade/T2_Marble_Gargoyle-Marble_Gargoyle.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle_add.TGA"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Characters/Creatures/Academy/Alternative Upgrade/T2_Marble_Gargoyle-Marble_Gargoyle_add.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Skeletons/C63F0C2F-5B27-4A54-B94D-95D9CB448AAE.gr2"</uid>
+<SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Geometries/59372044-B50E-4A57-9376-0509FC4FC1A0"</uid>
+    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/AIGeometries/18C0198D-3028-4EE3-AB88-009E1C8FE065"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/26CDAC68-CA74-4D71-8E96-E69A61A3BF34.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.attack00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/7F4966D1-A6A4-486E-919A-E457E0A9F6FE.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <ModelInstance ObjectRecordID="1000281">
+                    <Model ObjectRecordID="1002785">
+                        <Material ObjectRecordID="18049">
+                            <Texture ObjectRecordID="4374">
+                                <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                        <Skeleton ObjectRecordID="1001014">
+                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                        <Geometry ObjectRecordID="1003244">
+                            <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                    <BasicSkelAnim ObjectRecordID="1001027">
+                        <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/9775D1EC-8AC5-4C6E-AD8E-1C479B7CD7F1.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.death.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/70A680D4-2E59-4409-961E-1B6BA55D9561.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/C3121791-CEF1-4316-A9F1-0FD968B4A24A"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/9329CF0D-2D88-48CD-B99D-CB7FDE6E907A.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/CB7A946E-DA59-47F0-A4CE-8931AAC09F87.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/hit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/82FAF158-148A-456F-8F20-E2BF0E329DF8"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <Texture ObjectRecordID="598">
+                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                <Texture ObjectRecordID="599">
+                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/6A38B224-5818-43D0-89E5-70B2875E4C1A.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+            <Texture ObjectRecordID="1098">
+                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/943943D7-604F-4002-95A1-C8C23DCDE7CC.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.move.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/D1D5981D-775D-4141-8FB5-78E55BCAEB99.wav"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                <Texture ObjectRecordID="1098">
+                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/EA3945FC-C5D5-46A0-8B06-DFB1DC73A101.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.happy.ma"/>
+        <ExpSettingsFile href=""/>
+<ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Text/Game/Creatures/Academy/3rd/MarbleGargoyle_Name.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Text/Game/Creatures/Academy/3rd/MarbleGargoyle_Name.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Text/Game/Creatures/Academy/3rd/MarbleGargoyle_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Text/Game/Creatures/Academy/3rd/MarbleGargoyle_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Academia_second_upg/Marble Gargoyle.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/UI/H5A2/Icons/Creatures/Academy_second_upg/Marble_Gargoyle.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Characters/Creatures/Academy/Alternative Upgrade/T2_Marble_Gargoyle-Marble_Gargoyle.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle_add.TGA"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Characters/Creatures/Academy/Alternative Upgrade/T2_Marble_Gargoyle-Marble_Gargoyle_add.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Skeletons/C63F0C2F-5B27-4A54-B94D-95D9CB448AAE.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Geometries/59372044-B50E-4A57-9376-0509FC4FC1A0"</uid>
+            <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/AIGeometries/18C0198D-3028-4EE3-AB88-009E1C8FE065"</uid>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/26CDAC68-CA74-4D71-8E96-E69A61A3BF34.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.attack00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/7F4966D1-A6A4-486E-919A-E457E0A9F6FE.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000281">
+                            <Model ObjectRecordID="1002785">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001014">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                                <Geometry ObjectRecordID="1003244">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001027">
+                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/9775D1EC-8AC5-4C6E-AD8E-1C479B7CD7F1.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.death.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/70A680D4-2E59-4409-961E-1B6BA55D9561.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/C3121791-CEF1-4316-A9F1-0FD968B4A24A"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/9329CF0D-2D88-48CD-B99D-CB7FDE6E907A.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/CB7A946E-DA59-47F0-A4CE-8931AAC09F87.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/hit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/82FAF158-148A-456F-8F20-E2BF0E329DF8"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                        <Texture ObjectRecordID="598">
+                            <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                        <Texture ObjectRecordID="599">
+                            <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/6A38B224-5818-43D0-89E5-70B2875E4C1A.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                    <Texture ObjectRecordID="1098">
+                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/943943D7-604F-4002-95A1-C8C23DCDE7CC.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.move.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Alt_Upgrade\Academy\T2\Academy_T2_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/Sounds/D1D5981D-775D-4141-8FB5-78E55BCAEB99.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/10A50EF7-CD5C-4FA1-BC07-542A2CF67B4A"</uid>
+                        <Texture ObjectRecordID="1098">
+                            <SrcName href="/Effects/Textures/Glow05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/animations/EA3945FC-C5D5-46A0-8B06-DFB1DC73A101.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/ObsidianGargoyle.happy.ma"/>
+                <ExpSettingsFile href=""/>
+        <ExpSrcScene href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Marble_Gargoyle.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Animations/Clip/"/>
+<CreatureDamage ObjectRecordID="1000002">
+    <Effect ObjectRecordID="1000120">
+        <ParticleInstance ObjectRecordID="768">
+            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                <Particle ObjectRecordID="413">
+                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                <Texture ObjectRecordID="697">
+                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Water/Water01.dds"/>
+                <Texture ObjectRecordID="698">
+                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Water/Water02.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="2355">
+                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Spells/WaveFire.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/MarbleGargoyle/Textures/Effects/Spells/FlashGlow07.dds"/>

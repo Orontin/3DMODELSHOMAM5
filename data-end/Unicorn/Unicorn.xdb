@@ -1,0 +1,330 @@
+<Creature ObjectRecordID="1000011">
+    <AdvMapMonsterShared ObjectRecordID="1000010">
+        <Model ObjectRecordID="1000889">
+            <Material ObjectRecordID="1011969">
+                <Texture ObjectRecordID="1008773">
+                    <SrcName href="/texture/Creatures/Preserve/Unicorn_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Characters/Creatures/Preserve/Unicorn_LOD-Unicorn_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_6973fe9c-975b-46e3-b7a2-a8023a8747fd">
+                <Skeleton ObjectRecordID="1000267">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Skeletons/F358E17A-5254-444C-80C5-7E460065E0FE.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_d8f8dd86-61f2-4fa6-aaf5-debe028021c5">
+                <Geometry ObjectRecordID="1000677">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Geometries/D93904E0-D57D-4FF5-A881-2E90348C1E8F"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_e996fc9a-00a6-4fdf-9e63-5ec1d7028cdc">
+                        <AIGeometry ObjectRecordID="1000476">
+                            <SrcName href="/models/Creatures/Preserve/Unicorn_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/AIGeometries/9B9F951C-0D02-46A0-80C6-3645BE720805"</uid>
+        <AnimSet ObjectRecordID="1000036">
+            <BasicSkelAnim ObjectRecordID="1000159">
+                <SrcName href="/models/Creatures/Preserve/Unicorn_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/5EB64CAC-0E65-4B33-9404-0D300A59F0BF.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip_adventure/Unicorn.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Preserve/Unicorn_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/Unicorn/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Text/Game/Creatures/Preserve/Unicorn.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001222">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Text/Game/Creatures/Preserve/Unicorn.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Text/Game/Creatures/Preserve/Unicorn_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Text/Game/Creatures/Preserve/Unicorn_desc.txt"/>
+        <Texture ObjectRecordID="1003064">
+            <SrcName href="/UI/Icons/Creatures/Preseve/unicorn_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Interface/CombatArena/Faces/Preseve/ico_Unicorn.dds"/>
+        <Texture ObjectRecordID="1003388">
+            <SrcName href="/UI/Icons/Creatures/Preseve/unicorn_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Interface/CombatArena/Faces/Preseve/ico_Unicorn_32.dds"/>
+        <Texture ObjectRecordID="1003387">
+            <SrcName href="/UI/Icons/Creatures/Preseve/unicorn_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Interface/CombatArena/Faces/Preseve/ico_Unicorn_64.dds"/>
+        <Texture ObjectRecordID="1003386">
+            <SrcName href="/UI/Icons/Creatures/Preseve/unicorn_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Interface/CombatArena/Faces/Preseve/ico_Unicorn_128.dds"/>
+        <Character ObjectRecordID="236">
+            <Model ObjectRecordID="7905">
+                <Item href="#n:inline(Material)" id="item_7f12f8ea-14af-46de-ae2f-6df6f4879cb7">
+                    <Material ObjectRecordID="20636">
+                        <Texture ObjectRecordID="3182">
+                            <SrcName href="/texture/Creatures/Preserve/Unicorn.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Preserve_____11264/Unicorn_LOD_____13396/Unicorn.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_5500ed2c-bfe8-4bc0-a942-688fef69c9ae">
+                    <Skeleton ObjectRecordID="1688">
+                        <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Skeletons/E231330D-8A58-4222-A805-7D4FD5AC3847.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_885dc5b0-890a-454b-97e6-df9956832919">
+                    <Geometry ObjectRecordID="7064">
+                        <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Geometries/769AE0AC-2BB8-45EF-9802-CBFA94FE39A9"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_518c5b95-7807-4ef8-a06c-ba5476d490d5">
+                            <AIGeometry ObjectRecordID="469">
+                                <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/AIGeometries/3744D8F7-AB2E-4B7F-B606-71A7216497DF"</uid>
+            <AnimSet ObjectRecordID="339">
+                <BasicSkelAnim ObjectRecordID="989">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/E720E6E3-D15D-47BF-B600-EA6E94D94267.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000083">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_attack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/CD371ACA-32EF-45D9-968C-F50DC0EFFE14.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="990">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/3BC5482F-89ED-48B1-8C78-DCBB1B009C72.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000084">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/2F010792-D4AB-41BD-B615-3C8289EE7E24.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="991">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/7B7C9FD4-1E79-4163-9812-C972BE40D29F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001515">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/00F88833-1BE9-4E3F-BB9B-796464E2C0AF.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="992">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/D0577C9B-B4A1-4A59-9901-4197FCCEF809.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.hit.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000086">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/1000A5AE-9D66-4AAD-B2FB-9CEF7C858B53.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="993">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/BF1AAEE0-F96C-4CCA-B54D-E62FE484F093.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/7E6D910E-C483-4408-A7D0-CADCE8811F64.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="994">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/9CB40266-12CF-4484-99DC-AB27E1B2200A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000088">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/A02B17FA-7862-40F7-87E4-407E3DD498B6.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="995">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/F657B6E4-9282-4EFA-BCA9-55D21E42E976.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.stir01.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1001517">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_stir.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/AF30A98A-6C3D-4C1F-8BB6-C6AF709ABF82.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001171">
+                    <SrcName href="/models/Creatures/Preserve/Unicorn.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/534AB1F1-09D9-4B73-B419-0B4F7C0D4CE4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/PRESERVE/Unicorn/Clip/Unicorn.attack00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000082">
+                        <SrcName>"Sounds\Creatures\Sylvan\Unicorn\Unicorn_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Sounds/F1FD7EC3-8C20-4C37-B2EA-6F1C4B2ABE64.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Preserve/Unicorn.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/PRESERVE/Unicorn/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+        <Win3DObj ObjectRecordID="15">
+            <Model ObjectRecordID="2178">
+                <Material ObjectRecordID="4213">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Material ObjectRecordID="4214">
+                    <Texture ObjectRecordID="511">
+                        <SrcName href="/texture/Creatures/Castle/Peasant.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/Textures/auto-imported_______320/dev/Test/TMPcharacters/Peasant/Peasant.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_a13be278-48ab-412d-ab7b-0f270f4575d8">
+                    <Skeleton ObjectRecordID="207">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Skeletons/419E6DD3-4C1B-460A-9BEF-4B918E33281E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_4914cc04-6773-4c46-af19-badea144a004">
+                    <Geometry ObjectRecordID="2703">
+                        <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/Geometries/B609BA27-66B2-4F26-B681-EF5F7F3A4601"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_54431b81-a878-405e-ba1e-3c7c2302d749">
+                            <AIGeometry ObjectRecordID="62">
+                                <SrcName href="/models/Creatures/Castle/Peasant.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Unicorn/bin/AIGeometries/AEC49067-9649-45F1-923F-6FFBEB0B7C0E"</uid>
+                    <Win3DObjSizeDesc ObjectRecordID="5">

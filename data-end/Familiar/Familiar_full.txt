@@ -1,0 +1,2176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Creature ObjectRecordID="35">
+    <AttackSkill>2</AttackSkill>
+    <DefenceSkill>1</DefenceSkill>
+    <Shots>0</Shots>
+    <MinDamage>1</MinDamage>
+    <MaxDamage>2</MaxDamage>
+    <Speed>5</Speed>
+    <Initiative>13</Initiative>
+    <Flying>false</Flying>
+    <Health>4</Health>
+    <KnownSpells/>
+    <SpellPoints>0</SpellPoints>
+    <SpellPoints1>1</SpellPoints1>
+    <SpellPoints2>1</SpellPoints2>
+    <Exp>7</Exp>
+    <Power>75</Power>
+    <TimeToCommand>10</TimeToCommand>
+    <CreatureTier>1</CreatureTier>
+    <Upgrade>false</Upgrade>
+    <PairCreature>CREATURE_IMP</PairCreature>
+    <CreatureTown>TOWN_INFERNO</CreatureTown>
+    <MagicElement>
+        <First>ELEMENT_AIR</First>
+        <Second>ELEMENT_NONE</Second>
+    </MagicElement>
+    <WeeklyGrowth>16</WeeklyGrowth>
+    <Cost>
+        <Wood>0</Wood>
+        <Ore>0</Ore>
+        <Mercury>0</Mercury>
+        <Crystal>0</Crystal>
+        <Sulfur>0</Sulfur>
+        <Gem>0</Gem>
+        <Gold>25</Gold>
+    </Cost>
+    <SubjectOfRandomGeneration>true</SubjectOfRandomGeneration>
+    <AdvMapMonsterShared ObjectRecordID="29">
+        <Model ObjectRecordID="5581">
+            <Materials>
+                <Material ObjectRecordID="1012040">
+                    <Texture ObjectRecordID="1008815">
+                        <SrcName href="/texture/Creatures/Inferno/Familiar_LOD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/_(Model)/Creatures/Inferno/Familiar_LOD-Familiar_LOD.(Texture).dds"/>
+                        <Type>REGULAR</Type>
+                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                        <AddrType>CLAMP</AddrType>
+                        <Format>TF_DXT3</Format>
+                        <Width>256</Width>
+                        <Height>256</Height>
+                        <MappingSize>0</MappingSize>
+                        <NMips>0</NMips>
+                        <Gain>0</Gain>
+                        <AverageColor>-229498843</AverageColor>
+                        <InstantLoad>false</InstantLoad>
+                        <IsDXT>true</IsDXT>
+                        <FlipY>false</FlipY>
+                        <StandardExport>true</StandardExport>
+                        <UseS3TC>false</UseS3TC>
+                    </Texture>
+                    <Bump/>
+                    <SpecFactor>0</SpecFactor>
+                    <SpecColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </SpecColor>
+                    <Gloss/>
+                    <MetalMirror>0</MetalMirror>
+                    <DielMirror>0</DielMirror>
+                    <Mirror/>
+                    <CastShadow>true</CastShadow>
+                    <ReceiveShadow>true</ReceiveShadow>
+                    <Priority>0</Priority>
+                    <TranslucentColor>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                    </TranslucentColor>
+                    <FloatParam>0</FloatParam>
+                    <DetailTexture/>
+                    <DetailScale>5</DetailScale>
+                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                    <LightingMode>L_NORMAL</LightingMode>
+                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                    <Is2Sided>false</Is2Sided>
+                    <Effect>M_GENERIC</Effect>
+                    <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                    <AffectedByFog>true</AffectedByFog>
+                    <AddPlaced>false</AddPlaced>
+                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                </Material>
+            </Materials>
+            <Skeleton href="#n:inline(Skeleton)" id="item_9567a3b6-4d68-403b-ba5a-e0154a58f796">
+                <Skeleton ObjectRecordID="454">
+                    <SrcName href="/models/Creatures/Inferno/Familiar_LOD.mb"/>
+                    <RootJoint>Global</RootJoint>
+                    <MSRFormat>true</MSRFormat>
+                    <Animations/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/7D588F4D-D763-43EE-BB03-DB18C2EAEAA9.gr2"</uid>
+                </Skeleton>
+            </Skeleton>
+            <Geometry href="#n:inline(Geometry)" id="item_73d7dc8a-255b-4bf8-a7de-0acd8d14c4d9">
+                <Geometry ObjectRecordID="4772">
+                    <SrcName href="/models/Creatures/Inferno/Familiar_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/835709E2-07D7-47DB-8BF1-07A5A6BD553B"</uid>
+                    <RootMesh/>
+                    <RootJoint>Global</RootJoint>
+                    <Size>
+                        <x>1.51631</x>
+                        <y>1.7581</y>
+                        <z>1.88976</z>
+                    </Size>
+                    <Center>
+                        <x>0</x>
+                        <y>0.549122</y>
+                        <z>0.944882</z>
+                    </Center>
+                    <BestFitPoint>
+                        <x>-0.00383193</x>
+                        <y>0.660537</y>
+                        <z>1.81235</z>
+                    </BestFitPoint>
+                    <Dir>
+                        <x>0</x>
+                        <y>0</y>
+                        <z>0</z>
+                        <w>0</w>
+                    </Dir>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_4df99b8d-5f91-4fe1-ab3b-ac7845854ead">
+                        <AIGeometry ObjectRecordID="142">
+                            <SrcName href="/models/Creatures/Inferno/Familiar_LOD.mb"/>
+                            <RootMesh>AI</RootMesh>
+                            <RootJoint/>
+                            <Volume>0</Volume>
+                            <SolidPart>0</SolidPart>
+                            <AABBCenter>
+                                <x>0</x>
+                                <y>-0.0758203</y>
+                                <z>0.536565</z>
+                            </AABBCenter>
+                            <AABBHalfSize>
+                                <x>0.514681</x>
+                                <y>0.437174</y>
+                                <z>0.515223</z>
+                            </AABBHalfSize>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/AIGeometries/A671E61C-FBC4-4B29-8DA1-4582FC847C41"</uid>
+                        </AIGeometry>
+                    </AIGeometry>
+                    <NumMeshes>1</NumMeshes>
+                    <MaterialQuantities>
+                        <Item>1</Item>
+                    </MaterialQuantities>
+                    <MeshNames>
+                        <Item>modelShape</Item>
+                    </MeshNames>
+                    <MeshAnimated/>
+                    <MeshWindAffected/>
+                </Geometry>
+            </Geometry>
+            <Animations/>
+            <WindPower>1</WindPower>
+        </Model>
+        <AnimSet ObjectRecordID="127">
+            <animations>
+                <Item>
+                    <Kind>death</Kind>
+                    <BasicSkelAnim ObjectRecordID="281">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/5F6E9A2E-8922-4D16-9093-551FF836BBD9.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.death.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001451">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_death.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/ABF9463B-68E2-40AC-AD1E-C9B0E3DBE935.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>hit</Kind>
+                    <BasicSkelAnim ObjectRecordID="282">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/2E7EA3C0-4271-40C2-BD96-31A8FE0771FA.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.hit.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001450">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_hit.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/57B12DB3-6143-4587-8685-61E1D31594C9.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>idle00</Kind>
+                    <BasicSkelAnim ObjectRecordID="283">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/3748A0A8-1D0C-4CBD-9178-9A4B0AD5C571.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.idle00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound>
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_Idle00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/9CF4EE33-6F46-4280-8F87-80D99DAADE7C.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>move</Kind>
+                    <BasicSkelAnim ObjectRecordID="284">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/C73F01B6-0A87-451B-8D30-5C6BD03EC3C7.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.move.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>5.45435</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001452">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_move.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/89D92534-4187-4BFC-9952-550FD0453089.wav"</uid>
+                            <Loop>true</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>specability</Kind>
+                    <BasicSkelAnim ObjectRecordID="440">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/72799A93-F4BA-4A69-BA50-FC0184930C8B.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.specability.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001454">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_specability.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/D94D2843-B5B2-452F-91C3-452F1078AA5B.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect ObjectRecordID="343">
+                            <Instances>
+                                <Item href="#n:inline(ParticleInstance)" id="item_1fcfe1d5-cb70-4489-b762-66042f863c30">
+                                    <ParticleInstance ObjectRecordID="418">
+                                        <SrcName/>
+                                        <Light>L_NORMAL</Light>
+                                        <Particle href="#n:inline(Particle)" id="item_4814928e-6ed2-49e5-95b2-81fe2376ebe8">
+                                            <Particle ObjectRecordID="181">
+                                                <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                <ExportPrefix>Sparks</ExportPrefix>
+                                                <WrapSize>
+                                                    <x>0</x>
+                                                    <y>0</y>
+                                                </WrapSize>
+                                                <Bound>401cdfbd00cf9a3cc99da43f9acddc4008977b404e79884007346f40</Bound>
+                                                <PerParticleFog>false</PerParticleFog>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/54FC50DE-5BDA-45EB-B322-A4E927A17420"</uid>
+                                            </Particle>
+                                        </Particle>
+                                        <Position>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Speed>1</Speed>
+                                        <Offset>0</Offset>
+                                        <EndCycle>3.5</EndCycle>
+                                        <CycleCount>1</CycleCount>
+                                        <Pivot>
+                                            <x>0</x>
+                                            <y>0</y>
+                                        </Pivot>
+                                        <Textures>
+                                            <Item/>
+                                            <Texture ObjectRecordID="2455">
+                                                <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>32</Width>
+                                                <Height>32</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>554588147</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Item/>
+                                            <Texture ObjectRecordID="2455">
+                                                <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>32</Width>
+                                                <Height>32</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>554588147</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="3197">
+                                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Glow08.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>64</Width>
+                                                <Height>64</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>687865855</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                            <Texture ObjectRecordID="2455">
+                                                <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                                <Type>REGULAR</Type>
+                                                <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                <AddrType>WRAP</AddrType>
+                                                <Format>TF_8888</Format>
+                                                <Width>32</Width>
+                                                <Height>32</Height>
+                                                <MappingSize>0</MappingSize>
+                                                <NMips>0</NMips>
+                                                <Gain>0</Gain>
+                                                <AverageColor>554588147</AverageColor>
+                                                <InstantLoad>true</InstantLoad>
+                                                <IsDXT>false</IsDXT>
+                                                <FlipY>true</FlipY>
+                                                <StandardExport>true</StandardExport>
+                                                <UseS3TC>false</UseS3TC>
+                                            </Texture>
+                                        </Textures>
+                                        <IsCrown>false</IsCrown>
+                                        <Static>P_STATIC</Static>
+                                        <DoesCastShadow>false</DoesCastShadow>
+                                        <GlueToBone>0</GlueToBone>
+                                        <GlueToNamedBone/>
+                                        <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                        <Priority>0</Priority>
+                                    </ParticleInstance>
+                                </Item>
+                            </Instances>
+                            <Lights/>
+                            <Models>
+                                <Item href="#n:inline(ModelInstance)" id="item_181c74cc-d0fd-4ff0-bf65-34e7eb4c3ad8">
+                                    <ModelInstance ObjectRecordID="67">
+                                        <Model ObjectRecordID="6620">
+                                            <Materials>
+                                                <Material ObjectRecordID="13241">
+                                                    <Texture ObjectRecordID="3598">
+                                                        <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>CLAMP</AddrType>
+                                                        <Format>TF_8888</Format>
+                                                        <Width>64</Width>
+                                                        <Height>64</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>1077887192</AverageColor>
+                                                        <InstantLoad>true</InstantLoad>
+                                                        <IsDXT>false</IsDXT>
+                                                        <FlipY>true</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>true</ReceiveShadow>
+                                                    <Priority>10</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>false</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                                <Material ObjectRecordID="13241">
+                                                    <Texture ObjectRecordID="3598">
+                                                        <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                                        <Type>REGULAR</Type>
+                                                        <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                        <AddrType>CLAMP</AddrType>
+                                                        <Format>TF_8888</Format>
+                                                        <Width>64</Width>
+                                                        <Height>64</Height>
+                                                        <MappingSize>0</MappingSize>
+                                                        <NMips>0</NMips>
+                                                        <Gain>0</Gain>
+                                                        <AverageColor>1077887192</AverageColor>
+                                                        <InstantLoad>true</InstantLoad>
+                                                        <IsDXT>false</IsDXT>
+                                                        <FlipY>true</FlipY>
+                                                        <StandardExport>true</StandardExport>
+                                                        <UseS3TC>false</UseS3TC>
+                                                    </Texture>
+                                                    <Bump/>
+                                                    <SpecFactor>0</SpecFactor>
+                                                    <SpecColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </SpecColor>
+                                                    <Gloss/>
+                                                    <MetalMirror>0</MetalMirror>
+                                                    <DielMirror>0</DielMirror>
+                                                    <Mirror/>
+                                                    <CastShadow>false</CastShadow>
+                                                    <ReceiveShadow>true</ReceiveShadow>
+                                                    <Priority>10</Priority>
+                                                    <TranslucentColor>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                    </TranslucentColor>
+                                                    <FloatParam>0</FloatParam>
+                                                    <DetailTexture/>
+                                                    <DetailScale>5</DetailScale>
+                                                    <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                    <LightingMode>L_SELFILLUM</LightingMode>
+                                                    <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                    <Is2Sided>false</Is2Sided>
+                                                    <Effect>M_GENERIC</Effect>
+                                                    <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                    <AffectedByFog>true</AffectedByFog>
+                                                    <AddPlaced>true</AddPlaced>
+                                                    <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                    <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                </Material>
+                                            </Materials>
+                                            <Skeleton href="#n:inline(Skeleton)" id="item_c28eb7fa-7f64-4675-9ab3-47a42e7f87af">
+                                                <Skeleton ObjectRecordID="981">
+                                                    <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                    <RootJoint>Global</RootJoint>
+                                                    <MSRFormat>true</MSRFormat>
+                                                    <Animations/>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/43D17D6E-7C6D-448D-B008-AE25FC07A9A7.gr2"</uid>
+                                                </Skeleton>
+                                            </Skeleton>
+                                            <Geometry href="#n:inline(Geometry)" id="item_4120998e-54a0-40f9-a8fe-2a5b0fd8ec0e">
+                                                <Geometry ObjectRecordID="5809">
+                                                    <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/644C4FD6-DFF0-4438-ADF8-0421CABA124F"</uid>
+                                                    <RootMesh>Global</RootMesh>
+                                                    <RootJoint>Global</RootJoint>
+                                                    <Size>
+                                                        <x>0.25</x>
+                                                        <y>0.25</y>
+                                                        <z>7.82225e-008</z>
+                                                    </Size>
+                                                    <Center>
+                                                        <x>7.45058e-009</x>
+                                                        <y>0</y>
+                                                        <z>-9.61699e-009</z>
+                                                    </Center>
+                                                    <BestFitPoint>
+                                                        <x>-6.01778e-009</x>
+                                                        <y>-1.46146e-008</y>
+                                                        <z>-9.05055e-009</z>
+                                                    </BestFitPoint>
+                                                    <Dir>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                        <z>0</z>
+                                                        <w>0</w>
+                                                    </Dir>
+                                                    <AIGeometry/>
+                                                    <NumMeshes>2</NumMeshes>
+                                                    <MaterialQuantities>
+                                                        <Item>1</Item>
+                                                        <Item>1</Item>
+                                                    </MaterialQuantities>
+                                                    <MeshNames>
+                                                        <Item>pPlaneShape1</Item>
+                                                        <Item>pPlaneShape2</Item>
+                                                    </MeshNames>
+                                                    <MeshAnimated/>
+                                                    <MeshWindAffected/>
+                                                </Geometry>
+                                            </Geometry>
+                                            <Animations/>
+                                            <WindPower>1</WindPower>
+                                        </Model>
+                                        <BasicSkelAnim ObjectRecordID="441">
+                                            <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/336500D6-1725-4809-B920-38A9CAA5EC27.smd"</uid>
+                                            <ExpSrcClip href=""/>
+                                            <ExpRootTransform>Global</ExpRootTransform>
+                                            <ExpFrameFirst>0</ExpFrameFirst>
+                                            <ExpFrameLast>0</ExpFrameLast>
+                                            <ExpSettingsFile href=""/>
+                                            <MovementSpeed>0</MovementSpeed>
+                                            <SpeedFactor>1</SpeedFactor>
+                                            <Sound/>
+                                            <Effect/>
+                                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                                            <SpeedLineMaterial/>
+                                        </BasicSkelAnim>
+                                        <Position>
+                                            <x>0.1</x>
+                                            <y>-0.319</y>
+                                            <z>0.7</z>
+                                        </Position>
+                                        <Rotation>
+                                            <x>0</x>
+                                            <y>0</y>
+                                            <z>0</z>
+                                            <w>1</w>
+                                        </Rotation>
+                                        <Scale>1</Scale>
+                                        <Offset>0</Offset>
+                                        <CycleLength>0</CycleLength>
+                                        <CycleCount>1</CycleCount>
+                                        <GlueToBone>0</GlueToBone>
+                                    </ModelInstance>
+                                </Item>
+                            </Models>
+                            <WindAffected>false</WindAffected>
+                            <WindPower>1</WindPower>
+                            <Duration>2.5</Duration>
+                        </Effect>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>happy</Kind>
+                    <BasicSkelAnim ObjectRecordID="465">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/120BC11B-4351-4E72-A13E-561576ABB500.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.happy.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001455">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_happy.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/C43F3A91-D3A4-4D44-9DDA-ADFA73326256.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack00</Kind>
+                    <BasicSkelAnim ObjectRecordID="535">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FBC2B045-89AB-443C-9655-CC5FDBF2C566.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001448">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack00.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/F409C07D-0BA0-44A5-909D-88E797FA2EF9.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>attack01</Kind>
+                    <BasicSkelAnim ObjectRecordID="536">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FD94F96F-31BC-4B02-A9CA-855FBE67C24F.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack01.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001449">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack01.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/01123EC1-5875-49F7-A897-E942F7126DEA.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+                <Item>
+                    <Kind>stir00</Kind>
+                    <BasicSkelAnim ObjectRecordID="537">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/9815B892-4777-4F54-96BC-F1556DF054AC.smd"</uid>
+                        <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.stir00.ma"/>
+                        <ExpRootTransform>Global</ExpRootTransform>
+                        <ExpFrameFirst>0</ExpFrameFirst>
+                        <ExpFrameLast>0</ExpFrameLast>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                        <MovementSpeed>0</MovementSpeed>
+                        <SpeedFactor>1</SpeedFactor>
+                        <Sound ObjectRecordID="1001453">
+                            <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_stir.wav"</SrcName>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/B62032E4-4FDD-45B3-8E9D-C893D0BFEE5B.wav"</uid>
+                            <Loop>false</Loop>
+                            <Is3D>true</Is3D>
+                            <MinDistance>30</MinDistance>
+                            <MaxDistance>10000</MaxDistance>
+                            <Priority>0</Priority>
+                            <EndingSamples>0</EndingSamples>
+                            <StartSamples>0</StartSamples>
+                            <FrequencyVar>0</FrequencyVar>
+                            <VolumeBase>1</VolumeBase>
+                            <VolumeVar>0</VolumeVar>
+                            <FinalSound/>
+                        </Sound>
+                        <Effect/>
+                        <SpeedLineFallTime>250</SpeedLineFallTime>
+                        <SpeedLineMaterial/>
+                    </BasicSkelAnim>
+                </Item>
+            </animations>
+            <ExpSrcScene href="/models/Creatures/Inferno/Familiar.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Familiar/Clip/"/>
+            <ExpRootTransform>Global</ExpRootTransform>
+        </AnimSet>
+        <blockedTiles/>
+        <holeTiles/>
+        <activeTiles>
+            <Item>
+                <x>0</x>
+                <y>0</y>
+            </Item>
+        </activeTiles>
+        <passableTiles/>
+        <PossessionMarkerTile>
+            <x>0</x>
+            <y>0</y>
+        </PossessionMarkerTile>
+        <Effect/>
+        <EffectWhenOwned/>
+        <messagesFileRef>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/Familiar.txt"/>
+        </messagesFileRef>
+        <WaterBased>false</WaterBased>
+        <ApplyHeroTrace>false</ApplyHeroTrace>
+        <SoundEffect/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Visibility_Types/Units.txt"/>
+        <TerrainAligned>false</TerrainAligned>
+        <FlyPassable>true</FlyPassable>
+        <AdventureSoundEffect/>
+        <RazedStatic/>
+        <Icon128/>
+        <Type>MONSTER_SPECIFIC</Type>
+        <Creature>CREATURE_FAMILIAR</Creature>
+    </AdvMapMonsterShared>
+    <CombatSize>1</CombatSize>
+    <PatternAttack/>
+    <flybySequence>
+        <Item>
+            <Name>first</Name>
+            <Script href="#n:inline(Script)" id="item_d3dbb688-2892-4728-8f6d-66842cbb39d9">
+                <Script ObjectRecordID="1">
+                    <FileName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/scripts/creature-tutorials/Inferno/familiar-first.lua"/>
+                    <ScriptText/>
+                </Script>
+            </Script>
+        </Item>
+    </flybySequence>
+    <CreatureVisual ObjectRecordID="1001199">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/Familiar.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/FamiliarAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Text/Game/Creatures/Inferno/FamiliarDescription.txt"/>
+        <Texture ObjectRecordID="2087">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>55</Width>
+            <Height>55</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1168235487</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003283">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar_32.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>32</Width>
+            <Height>32</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1185078239</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003282">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar_64.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>64</Width>
+            <Height>64</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1168235487</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Texture ObjectRecordID="1003281">
+            <SrcName href="/UI/Icons/Creatures/Inferno/t1_familiar_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Interface/CombatArena/Faces/Inferno/ico_Familiar_128.dds"/>
+            <Type>TEXTURE_2D</Type>
+            <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+            <AddrType>CLAMP</AddrType>
+            <Format>TF_8888</Format>
+            <Width>128</Width>
+            <Height>128</Height>
+            <MappingSize>0</MappingSize>
+            <NMips>1</NMips>
+            <Gain>0</Gain>
+            <AverageColor>-1168235487</AverageColor>
+            <InstantLoad>false</InstantLoad>
+            <IsDXT>false</IsDXT>
+            <FlipY>false</FlipY>
+            <StandardExport>true</StandardExport>
+            <UseS3TC>false</UseS3TC>
+        </Texture>
+        <Character ObjectRecordID="99">
+            <Model ObjectRecordID="5580">
+                <Materials>
+                    <Item href="#n:inline(Material)" id="item_bdec21db-6fb6-44a5-99b6-f06368ca6622">
+                        <Material ObjectRecordID="8942">
+                            <Texture ObjectRecordID="1940">
+                                <SrcName href="/texture/Creatures/Inferno/Familiar.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Creatures/Inferno/Familiar/Familiar.tga.dds"/>
+                                <Type>REGULAR</Type>
+                                <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                <AddrType>CLAMP</AddrType>
+                                <Format>TF_DXT3</Format>
+                                <Width>512</Width>
+                                <Height>512</Height>
+                                <MappingSize>0</MappingSize>
+                                <NMips>0</NMips>
+                                <Gain>0</Gain>
+                                <AverageColor>5382181</AverageColor>
+                                <InstantLoad>false</InstantLoad>
+                                <IsDXT>true</IsDXT>
+                                <FlipY>false</FlipY>
+                                <StandardExport>true</StandardExport>
+                                <UseS3TC>false</UseS3TC>
+                            </Texture>
+                            <Bump/>
+                            <SpecFactor>0</SpecFactor>
+                            <SpecColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </SpecColor>
+                            <Gloss/>
+                            <MetalMirror>0</MetalMirror>
+                            <DielMirror>0</DielMirror>
+                            <Mirror/>
+                            <CastShadow>true</CastShadow>
+                            <ReceiveShadow>true</ReceiveShadow>
+                            <Priority>0</Priority>
+                            <TranslucentColor>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                            </TranslucentColor>
+                            <FloatParam>0</FloatParam>
+                            <DetailTexture/>
+                            <DetailScale>5</DetailScale>
+                            <ProjectOnTerrain>false</ProjectOnTerrain>
+                            <LightingMode>L_NORMAL</LightingMode>
+                            <DynamicMode>DM_DONT_CARE</DynamicMode>
+                            <Is2Sided>false</Is2Sided>
+                            <Effect>M_GENERIC</Effect>
+                            <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                            <AffectedByFog>true</AffectedByFog>
+                            <AddPlaced>false</AddPlaced>
+                            <IgnoreZBuffer>false</IgnoreZBuffer>
+                            <BackFaceCastShadow>false</BackFaceCastShadow>
+                        </Material>
+                    </Item>
+                </Materials>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7c26c500-462c-498d-ad43-afcd5033f67b">
+                    <Skeleton ObjectRecordID="453">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <RootJoint>Global</RootJoint>
+                        <MSRFormat>true</MSRFormat>
+                        <Animations/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/C8723FCD-26AA-4F12-885B-6EEBE2DED493.gr2"</uid>
+                    </Skeleton>
+                </Skeleton>
+                <Geometry href="#n:inline(Geometry)" id="item_550cd9f6-287d-4f05-b08a-1701d92c9057">
+                    <Geometry ObjectRecordID="4771">
+                        <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/E404DFA3-541F-48AF-BB96-6F6BC0DFBE1C"</uid>
+                        <RootMesh/>
+                        <RootJoint>Global</RootJoint>
+                        <Size>
+                            <x>1.55255</x>
+                            <y>1.80456</y>
+                            <z>1.88976</z>
+                        </Size>
+                        <Center>
+                            <x>0</x>
+                            <y>0.564269</y>
+                            <z>0.944882</z>
+                        </Center>
+                        <BestFitPoint>
+                            <x>-0.00276972</x>
+                            <y>0.642416</y>
+                            <z>1.78742</z>
+                        </BestFitPoint>
+                        <Dir>
+                            <x>0</x>
+                            <y>0</y>
+                            <z>0</z>
+                            <w>0</w>
+                        </Dir>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_db873f16-b41c-427c-ae36-1a31c593b7df">
+                            <AIGeometry ObjectRecordID="141">
+                                <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                                <RootMesh>AI</RootMesh>
+                                <RootJoint/>
+                                <Volume>0</Volume>
+                                <SolidPart>0</SolidPart>
+                                <AABBCenter>
+                                    <x>0</x>
+                                    <y>-0.0758203</y>
+                                    <z>0.536565</z>
+                                </AABBCenter>
+                                <AABBHalfSize>
+                                    <x>0.514681</x>
+                                    <y>0.437174</y>
+                                    <z>0.515223</z>
+                                </AABBHalfSize>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/AIGeometries/080A1E0E-3DCE-4A0C-B9C5-652328EA0830"</uid>
+                            </AIGeometry>
+                        </AIGeometry>
+                        <NumMeshes>1</NumMeshes>
+                        <MaterialQuantities>
+                            <Item>1</Item>
+                        </MaterialQuantities>
+                        <MeshNames>
+                            <Item>BodyShape</Item>
+                        </MeshNames>
+                        <MeshAnimated/>
+                        <MeshWindAffected/>
+                    </Geometry>
+                </Geometry>
+                <Animations/>
+                <WindPower>1</WindPower>
+            </Model>
+            <AnimSet ObjectRecordID="127">
+                <animations>
+                    <Item>
+                        <Kind>death</Kind>
+                        <BasicSkelAnim ObjectRecordID="281">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/5F6E9A2E-8922-4D16-9093-551FF836BBD9.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.death.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001451">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_death.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/ABF9463B-68E2-40AC-AD1E-C9B0E3DBE935.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>hit</Kind>
+                        <BasicSkelAnim ObjectRecordID="282">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/2E7EA3C0-4271-40C2-BD96-31A8FE0771FA.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.hit.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001450">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_hit.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/57B12DB3-6143-4587-8685-61E1D31594C9.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>idle00</Kind>
+                        <BasicSkelAnim ObjectRecordID="283">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/3748A0A8-1D0C-4CBD-9178-9A4B0AD5C571.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.idle00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound>
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_Idle00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/9CF4EE33-6F46-4280-8F87-80D99DAADE7C.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>move</Kind>
+                        <BasicSkelAnim ObjectRecordID="284">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/C73F01B6-0A87-451B-8D30-5C6BD03EC3C7.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.move.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>5.45435</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001452">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_move.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/89D92534-4187-4BFC-9952-550FD0453089.wav"</uid>
+                                <Loop>true</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>specability</Kind>
+                        <BasicSkelAnim ObjectRecordID="440">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/72799A93-F4BA-4A69-BA50-FC0184930C8B.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.specability.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001454">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_specability.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/D94D2843-B5B2-452F-91C3-452F1078AA5B.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect ObjectRecordID="343">
+                                <Instances>
+                                    <Item href="#n:inline(ParticleInstance)" id="item_1fcfe1d5-cb70-4489-b762-66042f863c30">
+                                        <ParticleInstance ObjectRecordID="418">
+                                            <SrcName/>
+                                            <Light>L_NORMAL</Light>
+                                            <Particle href="#n:inline(Particle)" id="item_4814928e-6ed2-49e5-95b2-81fe2376ebe8">
+                                                <Particle ObjectRecordID="181">
+                                                    <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                    <ExportPrefix>Sparks</ExportPrefix>
+                                                    <WrapSize>
+                                                        <x>0</x>
+                                                        <y>0</y>
+                                                    </WrapSize>
+                                                    <Bound>401cdfbd00cf9a3cc99da43f9acddc4008977b404e79884007346f40</Bound>
+                                                    <PerParticleFog>false</PerParticleFog>
+                                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/54FC50DE-5BDA-45EB-B322-A4E927A17420"</uid>
+                                                </Particle>
+                                            </Particle>
+                                            <Position>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                            </Position>
+                                            <Rotation>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>1</w>
+                                            </Rotation>
+                                            <Scale>1</Scale>
+                                            <Speed>1</Speed>
+                                            <Offset>0</Offset>
+                                            <EndCycle>3.5</EndCycle>
+                                            <CycleCount>1</CycleCount>
+                                            <Pivot>
+                                                <x>0</x>
+                                                <y>0</y>
+                                            </Pivot>
+                                            <Textures>
+                                                <Item/>
+                                                <Texture ObjectRecordID="2455">
+                                                    <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                    <AddrType>WRAP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>32</Width>
+                                                    <Height>32</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>554588147</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Item/>
+                                                <Texture ObjectRecordID="2455">
+                                                    <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                    <AddrType>WRAP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>32</Width>
+                                                    <Height>32</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>554588147</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="3197">
+                                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Glow08.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                    <AddrType>WRAP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>64</Width>
+                                                    <Height>64</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>687865855</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                                <Texture ObjectRecordID="2455">
+                                                    <SrcName href="/Effects/Textures/SparkBlue01.tga"/>
+                                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/SparkBlue01.dds"/>
+                                                    <Type>REGULAR</Type>
+                                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                                    <AddrType>WRAP</AddrType>
+                                                    <Format>TF_8888</Format>
+                                                    <Width>32</Width>
+                                                    <Height>32</Height>
+                                                    <MappingSize>0</MappingSize>
+                                                    <NMips>0</NMips>
+                                                    <Gain>0</Gain>
+                                                    <AverageColor>554588147</AverageColor>
+                                                    <InstantLoad>true</InstantLoad>
+                                                    <IsDXT>false</IsDXT>
+                                                    <FlipY>true</FlipY>
+                                                    <StandardExport>true</StandardExport>
+                                                    <UseS3TC>false</UseS3TC>
+                                                </Texture>
+                                            </Textures>
+                                            <IsCrown>false</IsCrown>
+                                            <Static>P_STATIC</Static>
+                                            <DoesCastShadow>false</DoesCastShadow>
+                                            <GlueToBone>0</GlueToBone>
+                                            <GlueToNamedBone/>
+                                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                                            <Priority>0</Priority>
+                                        </ParticleInstance>
+                                    </Item>
+                                </Instances>
+                                <Lights/>
+                                <Models>
+                                    <Item href="#n:inline(ModelInstance)" id="item_181c74cc-d0fd-4ff0-bf65-34e7eb4c3ad8">
+                                        <ModelInstance ObjectRecordID="67">
+                                            <Model ObjectRecordID="6620">
+                                                <Materials>
+                                                    <Material ObjectRecordID="13241">
+                                                        <Texture ObjectRecordID="3598">
+                                                            <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                                            <Type>REGULAR</Type>
+                                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                            <AddrType>CLAMP</AddrType>
+                                                            <Format>TF_8888</Format>
+                                                            <Width>64</Width>
+                                                            <Height>64</Height>
+                                                            <MappingSize>0</MappingSize>
+                                                            <NMips>0</NMips>
+                                                            <Gain>0</Gain>
+                                                            <AverageColor>1077887192</AverageColor>
+                                                            <InstantLoad>true</InstantLoad>
+                                                            <IsDXT>false</IsDXT>
+                                                            <FlipY>true</FlipY>
+                                                            <StandardExport>true</StandardExport>
+                                                            <UseS3TC>false</UseS3TC>
+                                                        </Texture>
+                                                        <Bump/>
+                                                        <SpecFactor>0</SpecFactor>
+                                                        <SpecColor>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                        </SpecColor>
+                                                        <Gloss/>
+                                                        <MetalMirror>0</MetalMirror>
+                                                        <DielMirror>0</DielMirror>
+                                                        <Mirror/>
+                                                        <CastShadow>false</CastShadow>
+                                                        <ReceiveShadow>true</ReceiveShadow>
+                                                        <Priority>10</Priority>
+                                                        <TranslucentColor>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                        </TranslucentColor>
+                                                        <FloatParam>0</FloatParam>
+                                                        <DetailTexture/>
+                                                        <DetailScale>5</DetailScale>
+                                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                        <LightingMode>L_SELFILLUM</LightingMode>
+                                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                        <Is2Sided>false</Is2Sided>
+                                                        <Effect>M_GENERIC</Effect>
+                                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                        <AffectedByFog>true</AffectedByFog>
+                                                        <AddPlaced>true</AddPlaced>
+                                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                    </Material>
+                                                    <Material ObjectRecordID="13241">
+                                                        <Texture ObjectRecordID="3598">
+                                                            <SrcName href="/Effects/Textures/Spells/FlashGlow01NoADD.tga"/>
+                                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow01NoADD.dds"/>
+                                                            <Type>REGULAR</Type>
+                                                            <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                                            <AddrType>CLAMP</AddrType>
+                                                            <Format>TF_8888</Format>
+                                                            <Width>64</Width>
+                                                            <Height>64</Height>
+                                                            <MappingSize>0</MappingSize>
+                                                            <NMips>0</NMips>
+                                                            <Gain>0</Gain>
+                                                            <AverageColor>1077887192</AverageColor>
+                                                            <InstantLoad>true</InstantLoad>
+                                                            <IsDXT>false</IsDXT>
+                                                            <FlipY>true</FlipY>
+                                                            <StandardExport>true</StandardExport>
+                                                            <UseS3TC>false</UseS3TC>
+                                                        </Texture>
+                                                        <Bump/>
+                                                        <SpecFactor>0</SpecFactor>
+                                                        <SpecColor>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                        </SpecColor>
+                                                        <Gloss/>
+                                                        <MetalMirror>0</MetalMirror>
+                                                        <DielMirror>0</DielMirror>
+                                                        <Mirror/>
+                                                        <CastShadow>false</CastShadow>
+                                                        <ReceiveShadow>true</ReceiveShadow>
+                                                        <Priority>10</Priority>
+                                                        <TranslucentColor>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                        </TranslucentColor>
+                                                        <FloatParam>0</FloatParam>
+                                                        <DetailTexture/>
+                                                        <DetailScale>5</DetailScale>
+                                                        <ProjectOnTerrain>false</ProjectOnTerrain>
+                                                        <LightingMode>L_SELFILLUM</LightingMode>
+                                                        <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                                        <Is2Sided>false</Is2Sided>
+                                                        <Effect>M_GENERIC</Effect>
+                                                        <AlphaMode>AM_TRANSPARENT</AlphaMode>
+                                                        <AffectedByFog>true</AffectedByFog>
+                                                        <AddPlaced>true</AddPlaced>
+                                                        <IgnoreZBuffer>false</IgnoreZBuffer>
+                                                        <BackFaceCastShadow>false</BackFaceCastShadow>
+                                                    </Material>
+                                                </Materials>
+                                                <Skeleton href="#n:inline(Skeleton)" id="item_c28eb7fa-7f64-4675-9ab3-47a42e7f87af">
+                                                    <Skeleton ObjectRecordID="981">
+                                                        <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                        <RootJoint>Global</RootJoint>
+                                                        <MSRFormat>true</MSRFormat>
+                                                        <Animations/>
+                                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/43D17D6E-7C6D-448D-B008-AE25FC07A9A7.gr2"</uid>
+                                                    </Skeleton>
+                                                </Skeleton>
+                                                <Geometry href="#n:inline(Geometry)" id="item_4120998e-54a0-40f9-a8fe-2a5b0fd8ec0e">
+                                                    <Geometry ObjectRecordID="5809">
+                                                        <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/644C4FD6-DFF0-4438-ADF8-0421CABA124F"</uid>
+                                                        <RootMesh>Global</RootMesh>
+                                                        <RootJoint>Global</RootJoint>
+                                                        <Size>
+                                                            <x>0.25</x>
+                                                            <y>0.25</y>
+                                                            <z>7.82225e-008</z>
+                                                        </Size>
+                                                        <Center>
+                                                            <x>7.45058e-009</x>
+                                                            <y>0</y>
+                                                            <z>-9.61699e-009</z>
+                                                        </Center>
+                                                        <BestFitPoint>
+                                                            <x>-6.01778e-009</x>
+                                                            <y>-1.46146e-008</y>
+                                                            <z>-9.05055e-009</z>
+                                                        </BestFitPoint>
+                                                        <Dir>
+                                                            <x>0</x>
+                                                            <y>0</y>
+                                                            <z>0</z>
+                                                            <w>0</w>
+                                                        </Dir>
+                                                        <AIGeometry/>
+                                                        <NumMeshes>2</NumMeshes>
+                                                        <MaterialQuantities>
+                                                            <Item>1</Item>
+                                                            <Item>1</Item>
+                                                        </MaterialQuantities>
+                                                        <MeshNames>
+                                                            <Item>pPlaneShape1</Item>
+                                                            <Item>pPlaneShape2</Item>
+                                                        </MeshNames>
+                                                        <MeshAnimated/>
+                                                        <MeshWindAffected/>
+                                                    </Geometry>
+                                                </Geometry>
+                                                <Animations/>
+                                                <WindPower>1</WindPower>
+                                            </Model>
+                                            <BasicSkelAnim ObjectRecordID="441">
+                                                <SrcName href="/Effects/Characters/FamiliarSpecability.mb"/>
+                                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/336500D6-1725-4809-B920-38A9CAA5EC27.smd"</uid>
+                                                <ExpSrcClip href=""/>
+                                                <ExpRootTransform>Global</ExpRootTransform>
+                                                <ExpFrameFirst>0</ExpFrameFirst>
+                                                <ExpFrameLast>0</ExpFrameLast>
+                                                <ExpSettingsFile href=""/>
+                                                <MovementSpeed>0</MovementSpeed>
+                                                <SpeedFactor>1</SpeedFactor>
+                                                <Sound/>
+                                                <Effect/>
+                                                <SpeedLineFallTime>250</SpeedLineFallTime>
+                                                <SpeedLineMaterial/>
+                                            </BasicSkelAnim>
+                                            <Position>
+                                                <x>0.1</x>
+                                                <y>-0.319</y>
+                                                <z>0.7</z>
+                                            </Position>
+                                            <Rotation>
+                                                <x>0</x>
+                                                <y>0</y>
+                                                <z>0</z>
+                                                <w>1</w>
+                                            </Rotation>
+                                            <Scale>1</Scale>
+                                            <Offset>0</Offset>
+                                            <CycleLength>0</CycleLength>
+                                            <CycleCount>1</CycleCount>
+                                            <GlueToBone>0</GlueToBone>
+                                        </ModelInstance>
+                                    </Item>
+                                </Models>
+                                <WindAffected>false</WindAffected>
+                                <WindPower>1</WindPower>
+                                <Duration>2.5</Duration>
+                            </Effect>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>happy</Kind>
+                        <BasicSkelAnim ObjectRecordID="465">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/120BC11B-4351-4E72-A13E-561576ABB500.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.happy.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001455">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_happy.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/C43F3A91-D3A4-4D44-9DDA-ADFA73326256.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack00</Kind>
+                        <BasicSkelAnim ObjectRecordID="535">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FBC2B045-89AB-443C-9655-CC5FDBF2C566.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001448">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack00.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/F409C07D-0BA0-44A5-909D-88E797FA2EF9.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>attack01</Kind>
+                        <BasicSkelAnim ObjectRecordID="536">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/FD94F96F-31BC-4B02-A9CA-855FBE67C24F.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.attack01.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001449">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_attack01.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/01123EC1-5875-49F7-A897-E942F7126DEA.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                    <Item>
+                        <Kind>stir00</Kind>
+                        <BasicSkelAnim ObjectRecordID="537">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/animations/9815B892-4777-4F54-96BC-F1556DF054AC.smd"</uid>
+                            <ExpSrcClip href="/Animations/Creatures/Inferno/Familiar/Clip/Familiar.stir00.ma"/>
+                            <ExpRootTransform>Global</ExpRootTransform>
+                            <ExpFrameFirst>0</ExpFrameFirst>
+                            <ExpFrameLast>0</ExpFrameLast>
+                            <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                            <MovementSpeed>0</MovementSpeed>
+                            <SpeedFactor>1</SpeedFactor>
+                            <Sound ObjectRecordID="1001453">
+                                <SrcName>"Sounds\Creatures\Inferno\Imp\Familiar\Familiar_stir.wav"</SrcName>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Sounds/B62032E4-4FDD-45B3-8E9D-C893D0BFEE5B.wav"</uid>
+                                <Loop>false</Loop>
+                                <Is3D>true</Is3D>
+                                <MinDistance>30</MinDistance>
+                                <MaxDistance>10000</MaxDistance>
+                                <Priority>0</Priority>
+                                <EndingSamples>0</EndingSamples>
+                                <StartSamples>0</StartSamples>
+                                <FrequencyVar>0</FrequencyVar>
+                                <VolumeBase>1</VolumeBase>
+                                <VolumeVar>0</VolumeVar>
+                                <FinalSound/>
+                            </Sound>
+                            <Effect/>
+                            <SpeedLineFallTime>250</SpeedLineFallTime>
+                            <SpeedLineMaterial/>
+                        </BasicSkelAnim>
+                    </Item>
+                </animations>
+                <ExpSrcScene href="/models/Creatures/Inferno/Familiar.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/Inferno/Familiar/Clip/"/>
+                <ExpRootTransform>Global</ExpRootTransform>
+            </AnimSet>
+            <AdvMapAnimSet/>
+            <ColourModels/>
+        </Character>
+        <DeadCharacter/>
+        <AnimShot/>
+        <SummoningEffect/>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effects>
+                <Effect ObjectRecordID="1000120">
+                    <Instances>
+                        <ParticleInstance ObjectRecordID="768">
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                                <Particle ObjectRecordID="413">
+                                    <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                                    <ExportPrefix>CloseCombatHit</ExportPrefix>
+                                    <WrapSize>
+                                        <x>0</x>
+                                        <y>0</y>
+                                    </WrapSize>
+                                    <Bound>b05241be38c2c43e18429a3ef6ce2c41f881c5402aa0cb40e86dc540</Bound>
+                                    <PerParticleFog>false</PerParticleFog>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                                </Particle>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>-0.5</y>
+                                <z>0</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>1</Scale>
+                            <Speed>1</Speed>
+                            <Offset>0</Offset>
+                            <EndCycle>1.5</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="697">
+                                    <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Water/Water01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>1121968095</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="698">
+                                    <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Water/Water02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>502197998</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="3784">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow06.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>696556203</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2355">
+                                    <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/WaveFire.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>970042731</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="813">
+                                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Rays01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>WRAP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>704643071</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1451">
+                                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/Flash02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>904584191</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="1450">
+                                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>432269311</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Texture ObjectRecordID="2427">
+                                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/_Various/Smoke02.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>64</Width>
+                                    <Height>64</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>0</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                        <ParticleInstance>
+                            <SrcName/>
+                            <Light>L_NORMAL</Light>
+                            <Particle ObjectRecordID="1000569">
+                                <SrcName href="/Effects/Spells/Flash.mb"/>
+                                <ExportPrefix>FX</ExportPrefix>
+                                <WrapSize>
+                                    <x>0</x>
+                                    <y>0</y>
+                                </WrapSize>
+                                <Bound>00cf41bd80b236bd00bc353c28fa934121f02a410e4f2b411d5c2a41</Bound>
+                                <PerParticleFog>false</PerParticleFog>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                            </Particle>
+                            <Position>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0.2</z>
+                            </Position>
+                            <Rotation>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>1</w>
+                            </Rotation>
+                            <Scale>0.3</Scale>
+                            <Speed>1.5</Speed>
+                            <Offset>-0.03</Offset>
+                            <EndCycle>0.3</EndCycle>
+                            <CycleCount>1</CycleCount>
+                            <Pivot>
+                                <x>0</x>
+                                <y>0</y>
+                            </Pivot>
+                            <Textures>
+                                <Texture ObjectRecordID="4518">
+                                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Effects/Spells/FlashGlow07.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_TRANSPARENT_ADD</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_8888</Format>
+                                    <Width>128</Width>
+                                    <Height>128</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>728989295</AverageColor>
+                                    <InstantLoad>true</InstantLoad>
+                                    <IsDXT>false</IsDXT>
+                                    <FlipY>true</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                            </Textures>
+                            <IsCrown>false</IsCrown>
+                            <Static>P_STATIC</Static>
+                            <DoesCastShadow>false</DoesCastShadow>
+                            <GlueToBone>0</GlueToBone>
+                            <GlueToNamedBone/>
+                            <LeaveParticlesWhereStarted>false</LeaveParticlesWhereStarted>
+                            <Priority>0</Priority>
+                        </ParticleInstance>
+                    </Instances>
+                    <Lights/>
+                    <Models/>
+                    <WindAffected>false</WindAffected>
+                    <WindPower>1</WindPower>
+                    <Duration>2.5</Duration>
+                </Effect>
+            </Effects>
+        </CreatureDamage>
+        <TeleportingMove>
+            <Use>false</Use>
+            <StartEffect/>
+            <FinishEffect/>
+        </TeleportingMove>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_beef0e5d-6e53-4394-a032-45323e5b45c0">
+            <Win3DObj ObjectRecordID="24">
+                <Model ObjectRecordID="5580">
+                    <Materials>
+                        <Item href="#n:inline(Material)" id="item_bdec21db-6fb6-44a5-99b6-f06368ca6622">
+                            <Material ObjectRecordID="8942">
+                                <Texture ObjectRecordID="1940">
+                                    <SrcName href="/texture/Creatures/Inferno/Familiar.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Familiar/Textures/Creatures/Inferno/Familiar/Familiar.tga.dds"/>
+                                    <Type>REGULAR</Type>
+                                    <ConversionType>CONVERT_ORDINARY</ConversionType>
+                                    <AddrType>CLAMP</AddrType>
+                                    <Format>TF_DXT3</Format>
+                                    <Width>512</Width>
+                                    <Height>512</Height>
+                                    <MappingSize>0</MappingSize>
+                                    <NMips>0</NMips>
+                                    <Gain>0</Gain>
+                                    <AverageColor>5382181</AverageColor>
+                                    <InstantLoad>false</InstantLoad>
+                                    <IsDXT>true</IsDXT>
+                                    <FlipY>false</FlipY>
+                                    <StandardExport>true</StandardExport>
+                                    <UseS3TC>false</UseS3TC>
+                                </Texture>
+                                <Bump/>
+                                <SpecFactor>0</SpecFactor>
+                                <SpecColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </SpecColor>
+                                <Gloss/>
+                                <MetalMirror>0</MetalMirror>
+                                <DielMirror>0</DielMirror>
+                                <Mirror/>
+                                <CastShadow>true</CastShadow>
+                                <ReceiveShadow>true</ReceiveShadow>
+                                <Priority>0</Priority>
+                                <TranslucentColor>
+                                    <x>0</x>
+                                    <y>0</y>
+                                    <z>0</z>
+                                </TranslucentColor>
+                                <FloatParam>0</FloatParam>
+                                <DetailTexture/>
+                                <DetailScale>5</DetailScale>
+                                <ProjectOnTerrain>false</ProjectOnTerrain>
+                                <LightingMode>L_NORMAL</LightingMode>
+                                <DynamicMode>DM_DONT_CARE</DynamicMode>
+                                <Is2Sided>false</Is2Sided>
+                                <Effect>M_GENERIC</Effect>
+                                <AlphaMode>AM_ALPHA_TEST</AlphaMode>
+                                <AffectedByFog>true</AffectedByFog>
+                                <AddPlaced>false</AddPlaced>
+                                <IgnoreZBuffer>false</IgnoreZBuffer>
+                                <BackFaceCastShadow>false</BackFaceCastShadow>
+                            </Material>
+                        </Item>
+                    </Materials>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_7c26c500-462c-498d-ad43-afcd5033f67b">
+                        <Skeleton ObjectRecordID="453">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <RootJoint>Global</RootJoint>
+                            <MSRFormat>true</MSRFormat>
+                            <Animations/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Skeletons/C8723FCD-26AA-4F12-885B-6EEBE2DED493.gr2"</uid>
+                        </Skeleton>
+                    </Skeleton>
+                    <Geometry href="#n:inline(Geometry)" id="item_550cd9f6-287d-4f05-b08a-1701d92c9057">
+                        <Geometry ObjectRecordID="4771">
+                            <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/Geometries/E404DFA3-541F-48AF-BB96-6F6BC0DFBE1C"</uid>
+                            <RootMesh/>
+                            <RootJoint>Global</RootJoint>
+                            <Size>
+                                <x>1.55255</x>
+                                <y>1.80456</y>
+                                <z>1.88976</z>
+                            </Size>
+                            <Center>
+                                <x>0</x>
+                                <y>0.564269</y>
+                                <z>0.944882</z>
+                            </Center>
+                            <BestFitPoint>
+                                <x>-0.00276972</x>
+                                <y>0.642416</y>
+                                <z>1.78742</z>
+                            </BestFitPoint>
+                            <Dir>
+                                <x>0</x>
+                                <y>0</y>
+                                <z>0</z>
+                                <w>0</w>
+                            </Dir>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_db873f16-b41c-427c-ae36-1a31c593b7df">
+                                <AIGeometry ObjectRecordID="141">
+                                    <SrcName href="/models/Creatures/Inferno/Familiar.mb"/>
+                                    <RootMesh>AI</RootMesh>
+                                    <RootJoint/>
+                                    <Volume>0</Volume>
+                                    <SolidPart>0</SolidPart>
+                                    <AABBCenter>
+                                        <x>0</x>
+                                        <y>-0.0758203</y>
+                                        <z>0.536565</z>
+                                    </AABBCenter>
+                                    <AABBHalfSize>
+                                        <x>0.514681</x>
+                                        <y>0.437174</y>
+                                        <z>0.515223</z>
+                                    </AABBHalfSize>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Familiar/bin/AIGeometries/080A1E0E-3DCE-4A0C-B9C5-652328EA0830"</uid>
+                                </AIGeometry>
+                            </AIGeometry>
+                            <NumMeshes>1</NumMeshes>
+                            <MaterialQuantities>
+                                <Item>1</Item>
+                            </MaterialQuantities>
+                            <MeshNames>
+                                <Item>BodyShape</Item>
+                            </MeshNames>
+                            <MeshAnimated/>
+                            <MeshWindAffected/>
+                        </Geometry>
+                    </Geometry>
+                    <Animations/>
+                    <WindPower>1</WindPower>
+                </Model>
+                <placements>
+                    <Item>
+                        <Win3DObjSizeDesc ObjectRecordID="5">
+                            <Width>103</Width>
+                            <Height>133</Height>
+                        </Win3DObjSizeDesc>
+                        <Matrix>a67dd73f417880bf00000000b8f3fd3d4e3739be70569bbec0c5f63f4e6290bf94bb7cbf73f6d3bf18d9b4be000000000000000000000080000000000000803f</Matrix>
+                        <Shift>
+                            <x>0.124</x>
+                            <y>-1.128</y>
+                        </Shift>
+                        <RollY>0.537601</RollY>
+                        <RollX>-1.752</RollX>
+                        <Scale>1.96</Scale>
+                    </Item>
+                </placements>
+            </Win3DObj>
+        </Win3DView>
+        <MountPoint>
+            <x>-0.00961146</x>
+            <y>-0.127935</y>
+            <z>0.583788</z>
+        </MountPoint>
+        <MountBone>Neck</MountBone>
+    </CreatureVisual>
+    <Range>0</Range>
+    <BaseCreature>CREATURE_UNKNOWN</BaseCreature>
+    <Upgrades>
+        <Item>CREATURE_IMP</Item>
+        <Item>CREATURE_QUASIT</Item>
+    </Upgrades>
+    <Abilities>
+        <Item>ABILITY_DEMONIC</Item>
+        <Item>ABILITY_MANA_DESTROYER</Item>
+    </Abilities>
+</Creature>

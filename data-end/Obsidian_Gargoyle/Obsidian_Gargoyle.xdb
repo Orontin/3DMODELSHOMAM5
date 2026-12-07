@@ -1,0 +1,260 @@
+<Creature ObjectRecordID="1000040">
+    <AdvMapMonsterShared ObjectRecordID="1000025">
+        <Model ObjectRecordID="1001067">
+            <Material ObjectRecordID="1011933">
+                <Texture ObjectRecordID="1008738">
+                    <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Characters/Creatures/Academy/ObsidianGargoyle_LOD-ObsidianGargoyle_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011934">
+                <Texture ObjectRecordID="1008739">
+                    <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Characters/Creatures/Academy/ObsidianGargoyle_LOD-ObsidianGargoyle_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_d6524571-495c-4055-acab-650aaa45adbd">
+                <Skeleton ObjectRecordID="1000245">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Skeletons/B5ECC2D2-08DE-405B-A4C7-806EBAFF1565.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_83c87ecc-6b64-43d1-83a3-f498e2172045">
+                <Geometry ObjectRecordID="1000850">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Geometries/D54373E5-B354-46CF-A629-114A35CEC4C1"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_7557ce40-f9bd-4324-a9a4-4f60e9fd8f47">
+                        <AIGeometry ObjectRecordID="1000458">
+                            <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/AIGeometries/B60DADA7-A2AF-4592-AACB-A3B6E288119C"</uid>
+        <AnimSet ObjectRecordID="1000079">
+            <BasicSkelAnim ObjectRecordID="1000285">
+                <SrcName href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/D34EB83A-E6DB-47EF-A8AE-644B52FF87BA.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip_adventure/ObsidianGargoyle.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Effect ObjectRecordID="1000305">
+                    <ParticleInstance ObjectRecordID="1000570">
+                        <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                            <Particle ObjectRecordID="1000475">
+                                <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+            <ExpSrcScene href="/models/Creatures/Academy/ObsidianGargoyle_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_Gargoyle.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001217">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_Gargoyle.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_GargoyleAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Text/Game/Creatures/Academy/Obsidian_GargoyleDescription.txt"/>
+        <Texture ObjectRecordID="1003047">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_Obsidiangargoyle.dds"/>
+        <Texture ObjectRecordID="1003164">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_obsidiangargoyle_32.dds"/>
+        <Texture ObjectRecordID="1003163">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_obsidiangargoyle_64.dds"/>
+        <Texture ObjectRecordID="1003162">
+            <SrcName href="/UI/Icons/Creatures/Academy/obsidiangargoyle_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Interface/CombatArena/Faces/Academy/ico_obsidiangargoyle_128.dds"/>
+        <Character ObjectRecordID="209">
+            <Model ObjectRecordID="7597">
+                <Item href="#n:inline(Material)" id="item_4a67a0ab-971d-47e4-928a-42227c1dc020">
+                    <Material ObjectRecordID="18798">
+                        <Texture ObjectRecordID="4481">
+                            <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/ObsidianGargoyle/ObsidianGargoyle.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_f7e86741-57f3-4f52-918b-d5fc456d0db2">
+                    <Material ObjectRecordID="18799">
+                        <Texture ObjectRecordID="4482">
+                            <SrcName href="/texture/Creatures/Academy/ObsidianGargoyle_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/auto-imported_______320/Creatures/Academy/ObsidianGargoyle/ObsidianGargoyle_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_abdf3326-63f9-4da8-8f74-0a1aba97d9ad">
+                    <Skeleton ObjectRecordID="1527">
+                        <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Skeletons/C2C2572A-FE60-40E4-857A-78C2E1E3AFC7.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_6bbc2d61-bf51-461a-878e-0544d77471e9">
+                    <Geometry ObjectRecordID="6771">
+                        <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Geometries/78830DEE-6C4C-4C5B-9430-3AD26D8418EB"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_c1893952-6cc3-4f10-b911-52917d79d52d">
+                            <AIGeometry ObjectRecordID="388">
+                                <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/AIGeometries/55D4B021-CAC9-4007-9CBB-78A8F5F0156F"</uid>
+            <AnimSet ObjectRecordID="302">
+                <BasicSkelAnim ObjectRecordID="1000287">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/8334FE78-C68B-4528-AAB8-B7223F6AB1F2.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001345">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/FE518031-BAD9-4F61-B9DB-F7D8B0FDD37D.wav"</uid>
+                    <Effect ObjectRecordID="1000308">
+                        <Item href="#n:inline(ParticleInstance)" id="item_f7fbe0ae-235b-4060-af2e-026c8c4df41d">
+                            <ParticleInstance ObjectRecordID="1000428">
+                                <Particle href="#n:inline(Particle)" id="item_a865bd3b-dadb-414e-9af0-3f19373562f4">
+                                    <Particle ObjectRecordID="1000345">
+                                        <SrcName href="/Effects/Characters/ACADEMY/ObsidianGargoyle/death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/14DD21D6-1186-4BFB-8B06-1447B9508D85"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000288">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/79772CE5-6ABF-4FA7-ADDE-2546F082C5B8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001349">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\Upgr\ObsidianGargoyle_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/3B88F535-DC64-467E-B320-38CDE7987260.wav"</uid>
+                    <Effect ObjectRecordID="1000307">
+                        <Item href="#n:inline(ParticleInstance)" id="item_d03ef1f9-6b69-4999-9f0d-f764c5b13794">
+                            <ParticleInstance ObjectRecordID="1000422">
+                                <Particle href="#n:inline(Particle)" id="item_f9407cfc-6f13-4176-81c7-a45cb90f80fb">
+                                    <Particle ObjectRecordID="1000344">
+                                        <SrcName href="/Effects/Characters/ACADEMY/ObsidianGargoyle/hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/EE5E6290-DC70-4BC1-A923-AEBD93B61677"</uid>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="2427">
+                                        <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                        <ParticleInstance ObjectRecordID="1000570">
+                            <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                <Particle ObjectRecordID="1000475">
+                                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000289">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/872CC5C6-0978-4043-9764-34527B0801ED.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Effect ObjectRecordID="1000305">
+                        <ParticleInstance ObjectRecordID="1000570">
+                            <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                <Particle ObjectRecordID="1000475">
+                                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000290">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/04B878F0-76F1-4A80-B60A-12375C3CC74C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001347">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\ObsidianGorguleMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/544C5195-3BD9-4170-9294-12D189892943.wav"</uid>
+                    <Effect ObjectRecordID="1000309">
+                        <ParticleInstance ObjectRecordID="1000570">
+                            <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                <Particle ObjectRecordID="1000475">
+                                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000827">
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/B07869A8-36ED-4398-AE1F-65F05B7FE472.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001348">
+                        <SrcName>"Sounds\Creatures\Academy\ObsidianGorgule\Upgr\ObsidianGargoyle_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Sounds/58BDCD91-31E4-4D12-A776-3CB2F8C0C258.wav"</uid>
+                    <Effect ObjectRecordID="1000306">
+                        <ParticleInstance ObjectRecordID="1000570">
+                            <Particle href="#n:inline(Particle)" id="item_79336f31-5201-4d9f-b80d-d4a01abba225">
+                                <Particle ObjectRecordID="1000475">
+                                    <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T2_Marble_Gargoyle/Effects/Bone/Head_bone.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/E1833B50-0D8D-4B9B-A225-3852801959F1"</uid>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Glow05.dds"/>
+                        <ModelInstance ObjectRecordID="1000281">
+                            <Model ObjectRecordID="1002785">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001014">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Skeletons/1E88D976-075B-46A0-AA08-443A0BD5E2DF.gr2"</uid>
+                                <Geometry ObjectRecordID="1003244">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/Geometries/03095BF5-2E51-4EF3-9F9E-B5B76224D54E"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001027">
+                                <SrcName href="/Effects/Characters/ACADEMY/Gargoyle/AttackTrail/GargoyleAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/EBAD4610-E373-4715-B247-4FC65FDB65B4.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/animations/9440D769-5E74-4F16-B2F0-3915F75EB8AD.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/ObsidianGargoyle.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Academy/ObsidianGargoyle.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/ObsidianGargoyle/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000002">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Obsidian_Gargoyle/Textures/Effects/Spells/FlashGlow07.dds"/>

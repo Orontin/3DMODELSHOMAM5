@@ -1,0 +1,526 @@
+<SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Sword.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Characters/Creatures/Orcs/T1_Orc/T1a_Goblin-Sword.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Goblin.tga"/>
+<DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Characters/Creatures/Orcs/T1_Orc/T1a_Goblin-Goblin.(Texture).dds"/>
+<SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/2B80B0BC-BEAF-4E0E-823D-27B559601AA6.gr2"</uid>
+<SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+<uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/86265D63-0DC0-4400-9AFF-59E8C85456EE"</uid>
+    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/AIGeometries/5E8D45BD-B6A2-4C67-B6A5-A4F0E1072B17"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/0585F099-C617-48C2-9F85-DC4822460596.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.attack00.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_attack00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/9F33F89F-7094-427D-89D2-DCCD27E44D93.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/6A318BE8-BCDA-4502-9D6F-3071CFD2FCCF"</uid>
+                <Texture ObjectRecordID="2398">
+                    <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/SparksRed.dds"/>
+                        <SrcName href="/Effects/Textures/AttackTrail_old.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Characters/Creatures/Orcs/T1a_Goblin/attack_trail-AttackTrail_old.(Texture).dds"/>
+                    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/F8764892-10D8-4E9B-86CD-EA7AC65F63DA.gr2"</uid>
+                    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/BC039E86-762D-43D0-86D6-7BC96451DB54"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/DD03B590-ECE2-4B1E-91E2-B4F3C3680E25.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_basic_anim.ges"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/91D86A04-05D7-4656-A2B7-736742C21C78.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.death.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_death.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/A4D62060-975C-4E66-9C56-6297D9DE3A12.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1c_GoblinDefiler/effects/death.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/DBE479E8-5D1C-4FC8-BB2B-8CE6E4A21875"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1775">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/C3339AA8-07FF-4C53-B79E-0DCB611681EC.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.happy.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_happy.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/1F6CE3F8-F841-4B80-BBB0-A0C964FF75B4.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/happy_poof.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/CFAEA9D9-EC6E-4052-935F-5E6DBE388BAB"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1775">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/A26ACC0B-052A-4B48-A55A-E96A6B57615C.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.hit.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_hit.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/6CF6F17D-9AB6-49AD-BD07-C4E64897C6D4.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/3D9D63D8-BE72-43A7-B80D-297143AE61CF.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.idle00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_idle00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/CDB6C3FB-1BDF-4162-9DCF-28AE5B748FC1.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/E0B44E1A-4F83-451F-803B-7D50006E1828.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.move.ma"/>
+        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_move.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/226289B0-A76B-498B-90ED-56E4C9D681ED.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/move.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/5E8A2AAF-C82A-420E-8EC9-A5769717422C"</uid>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <Texture ObjectRecordID="1749">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud02.dds"/>
+                <Texture ObjectRecordID="1748">
+                    <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/D0704934-B0DE-48E3-A6AF-C9D94E8E21B0.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.stir00.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_stir00.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/56649D7C-BF62-4413-BB01-BE1A58FAE547.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/97FF8575-1A08-4638-A4F0-6BB2C8B9F674.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.idle01.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_idle01.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/A1140FB2-17BB-4A8C-9CEF-CF51E9FC698B.wav"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/3D7F01B7-41E7-4785-A0B3-0A8001A60CEA.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.rangeattack.ma"/>
+        <ExpSettingsFile href=""/>
+        <Sound>
+            <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_rangeattack.wav"</SrcName>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/3C2EDA22-41DC-4DBD-B5DC-FB5C04DB40B5.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/F1C09284-1654-406C-8A37-BF1F2EBA804D"</uid>
+                <Texture ObjectRecordID="1671">
+                    <SrcName href="/Effects/Textures/Dust.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust00.dds"/>
+                    <SrcName href="/Effects/Textures/Dust02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust02.(Texture).dds"/>
+                <Texture ObjectRecordID="1671">
+                    <SrcName href="/Effects/Textures/Dust.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust00.dds"/>
+                <Texture ObjectRecordID="1671">
+                    <SrcName href="/Effects/Textures/Dust.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust00.dds"/>
+                <Texture ObjectRecordID="3429">
+                    <SrcName href="/Effects/Textures/Sulfur.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Sulfur00.dds"/>
+                <Texture ObjectRecordID="704">
+                    <SrcName href="/Effects/Textures/Wood00.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Wood00.dds"/>
+                        <SrcName href="/Effects/Textures/AttackTrail_brwn.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/AttackTrail_brwn.(Texture).dds"/>
+                    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/2C477407-AF93-415D-A78A-CB9029AB03C3.gr2"</uid>
+                    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/1D49F21B-9E55-4425-B919-BDF3CF1D7368"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/6A48D3DF-3488-4123-80DF-444A77717DD3.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+                    <SrcName href="/Effects/Textures/AttackTrail_brwn.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/AttackTrail_brwn.(Texture).dds"/>
+                    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/2C477407-AF93-415D-A78A-CB9029AB03C3.gr2"</uid>
+                    <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/1D49F21B-9E55-4425-B919-BDF3CF1D7368"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/6A48D3DF-3488-4123-80DF-444A77717DD3.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/DB03F773-C752-4BB1-998F-62270E1BCD93.smd"</uid>
+        <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.speech_neutral.ma"/>
+        <ExpSettingsFile href=""/>
+<ExpSrcScene href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+<ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/"/>
+<Item href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Text/Game/Creatures/Orcs/Goblin.txt"/>
+<flybyMessageFileRef href=""/>
+<ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Text/Visibility_Types/Units.txt"/>
+<CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Text/Game/Creatures/Orcs/Goblin1.txt"/>
+<CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Text/Game/Creatures/Orcs/Goblin1_Abils.txt"/>
+<DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Text/Game/Creatures/Orcs/Goblin1_Desc.txt"/>
+    <SrcName href="/H5A2/UI/Icons/Creatures/Orc Creatures/Goblins.tga"/>
+    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/UI/H5A2/Icons/Creatures/Orcs/Goblins.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Sword.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Characters/Creatures/Orcs/T1_Orc/T1a_Goblin-Sword.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Goblin.tga"/>
+        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Characters/Creatures/Orcs/T1_Orc/T1a_Goblin-Goblin.(Texture).dds"/>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/2B80B0BC-BEAF-4E0E-823D-27B559601AA6.gr2"</uid>
+        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/86265D63-0DC0-4400-9AFF-59E8C85456EE"</uid>
+            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/AIGeometries/5E8D45BD-B6A2-4C67-B6A5-A4F0E1072B17"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/0585F099-C617-48C2-9F85-DC4822460596.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_attack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/9F33F89F-7094-427D-89D2-DCCD27E44D93.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/6A318BE8-BCDA-4502-9D6F-3071CFD2FCCF"</uid>
+                        <Texture ObjectRecordID="2398">
+                            <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/SparksRed.dds"/>
+                                <SrcName href="/Effects/Textures/AttackTrail_old.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Characters/Creatures/Orcs/T1a_Goblin/attack_trail-AttackTrail_old.(Texture).dds"/>
+                            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/F8764892-10D8-4E9B-86CD-EA7AC65F63DA.gr2"</uid>
+                            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/BC039E86-762D-43D0-86D6-7BC96451DB54"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/attack00.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/DD03B590-ECE2-4B1E-91E2-B4F3C3680E25.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_basic_anim.ges"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/91D86A04-05D7-4656-A2B7-736742C21C78.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_death.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/A4D62060-975C-4E66-9C56-6297D9DE3A12.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1c_GoblinDefiler/effects/death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/DBE479E8-5D1C-4FC8-BB2B-8CE6E4A21875"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1775">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/C3339AA8-07FF-4C53-B79E-0DCB611681EC.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.happy.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_happy.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/1F6CE3F8-F841-4B80-BBB0-A0C964FF75B4.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/happy_poof.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/CFAEA9D9-EC6E-4052-935F-5E6DBE388BAB"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1775">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud03.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud03ADD.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/A26ACC0B-052A-4B48-A55A-E96A6B57615C.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.hit.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_hit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/6CF6F17D-9AB6-49AD-BD07-C4E64897C6D4.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/3D9D63D8-BE72-43A7-B80D-297143AE61CF.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/CDB6C3FB-1BDF-4162-9DCF-28AE5B748FC1.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/E0B44E1A-4F83-451F-803B-7D50006E1828.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_move.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/226289B0-A76B-498B-90ED-56E4C9D681ED.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/move.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/5E8A2AAF-C82A-420E-8EC9-A5769717422C"</uid>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Texture ObjectRecordID="1748">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Clouds/Cloud01.dds"/>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/D0704934-B0DE-48E3-A6AF-C9D94E8E21B0.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.stir00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_stir00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/56649D7C-BF62-4413-BB01-BE1A58FAE547.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/97FF8575-1A08-4638-A4F0-6BB2C8B9F674.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.idle01.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_idle01.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/A1140FB2-17BB-4A8C-9CEF-CF51E9FC698B.wav"</uid>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/3D7F01B7-41E7-4785-A0B3-0A8001A60CEA.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.rangeattack.ma"/>
+                <ExpSettingsFile href=""/>
+                <Sound>
+                    <SrcName>"H5A2\Sounds\Creatures\Orcs\T1\Orc_T1a_rangeattack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Sounds/3C2EDA22-41DC-4DBD-B5DC-FB5C04DB40B5.wav"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/F1C09284-1654-406C-8A37-BF1F2EBA804D"</uid>
+                        <Texture ObjectRecordID="1671">
+                            <SrcName href="/Effects/Textures/Dust.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust00.dds"/>
+                            <SrcName href="/Effects/Textures/Dust02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust02.(Texture).dds"/>
+                        <Texture ObjectRecordID="1671">
+                            <SrcName href="/Effects/Textures/Dust.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust00.dds"/>
+                        <Texture ObjectRecordID="1671">
+                            <SrcName href="/Effects/Textures/Dust.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Dust00.dds"/>
+                        <Texture ObjectRecordID="3429">
+                            <SrcName href="/Effects/Textures/Sulfur.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Sulfur00.dds"/>
+                        <Texture ObjectRecordID="704">
+                            <SrcName href="/Effects/Textures/Wood00.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Wood00.dds"/>
+                                <SrcName href="/Effects/Textures/AttackTrail_brwn.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/AttackTrail_brwn.(Texture).dds"/>
+                            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/2C477407-AF93-415D-A78A-CB9029AB03C3.gr2"</uid>
+                            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/1D49F21B-9E55-4425-B919-BDF3CF1D7368"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/6A48D3DF-3488-4123-80DF-444A77717DD3.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                            <SrcName href="/Effects/Textures/AttackTrail_brwn.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/AttackTrail_brwn.(Texture).dds"/>
+                            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/2C477407-AF93-415D-A78A-CB9029AB03C3.gr2"</uid>
+                            <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/1D49F21B-9E55-4425-B919-BDF3CF1D7368"</uid>
+                        <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Effects/range_attack.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/6A48D3DF-3488-4123-80DF-444A77717DD3.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+                <SrcName href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/DB03F773-C752-4BB1-998F-62270E1BCD93.smd"</uid>
+                <ExpSrcClip href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/Goblin_Character.speech_neutral.ma"/>
+                <ExpSettingsFile href=""/>
+        <ExpSrcScene href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/T1_Goblin.mb"/>
+        <ExpSrcClipFolder href="/H5A2/Creatures/Orcs/T1_Orc/T1a_Goblin/Animations/Clip/"/>
+<Shot ObjectRecordID="1000007">
+    <Model ObjectRecordID="1001880">
+        <Item href="#n:inline(Material)" id="item_7132d6ac-7c36-4e89-84bc-4301a1290758">
+            <Material ObjectRecordID="1004840">
+                <Texture ObjectRecordID="4369">
+                    <SrcName href="/texture/Creatures/Academy/Gremlin.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/auto-imported_______320/Creatures/Academy/Gremlin_LOD/Gremlin.tga.dds"/>
+        <Geometry href="#n:inline(Geometry)" id="item_36b72d97-1439-4051-9e51-d8884a1ecce0">
+            <Geometry ObjectRecordID="1001658">
+                <SrcName href="/models/Creatures/Prodgy/Gremlin_CannonBall.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/E51FC31B-7E6D-403A-B7F3-C5B90437B4CE"</uid>
+<CreatureDamage ObjectRecordID="3">
+    <Effect ObjectRecordID="574">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/FlashGlow07.dds"/>
+    <Effect ObjectRecordID="231">
+        <ParticleInstance ObjectRecordID="249">
+            <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                <Particle ObjectRecordID="55">
+                    <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="1001218">
+                    <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/SparkWhite.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Smoke02.dds"/>
+            <Particle ObjectRecordID="1000569">
+                <SrcName href="/Effects/Spells/Flash.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                <Texture ObjectRecordID="4518">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <ModelInstance ObjectRecordID="126">
+            <Model ObjectRecordID="7429">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                    <Skeleton ObjectRecordID="1422">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                    <Geometry ObjectRecordID="6627">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+            <BasicSkelAnim ObjectRecordID="854">
+                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>
+    <Effect ObjectRecordID="1000119">
+        <ParticleInstance ObjectRecordID="767">
+            <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                <Particle ObjectRecordID="412">
+                    <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="3784">
+                    <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/FlashGlow06.dds"/>
+                <Texture ObjectRecordID="1399">
+                    <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Wave00.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="4488">
+                    <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Water/Water07.dds"/>
+                <Texture ObjectRecordID="813">
+                    <SrcName href="/Effects/Textures/Rays.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Rays01.dds"/>
+                <Texture ObjectRecordID="1451">
+                    <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash02.dds"/>
+                <Texture ObjectRecordID="1450">
+                    <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash01.dds"/>
+                <Texture ObjectRecordID="2427">
+                    <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/_Various/Smoke02.dds"/>
+        <ModelInstance ObjectRecordID="127">
+            <Model ObjectRecordID="7430">
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Material ObjectRecordID="10349">
+                    <Texture ObjectRecordID="3596">
+                        <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                <Material ObjectRecordID="10347">
+                    <Texture ObjectRecordID="1008332">
+                        <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                    <Skeleton ObjectRecordID="1423">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                    <Geometry ObjectRecordID="6628">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+            <BasicSkelAnim ObjectRecordID="855">
+                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Goblin1/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                <ExpSrcClip href=""/>
+                <ExpSettingsFile href=""/>

@@ -1,0 +1,325 @@
+<Creature ObjectRecordID="68">
+    <AdvMapMonsterShared ObjectRecordID="45">
+        <Model ObjectRecordID="7136">
+            <Material ObjectRecordID="1012072">
+                <Texture ObjectRecordID="1008837">
+                    <SrcName href="/texture/Creatures/Necropolis/Vampire_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire_LOD-Vampire_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012072">
+                <Texture ObjectRecordID="1008837">
+                    <SrcName href="/texture/Creatures/Necropolis/Vampire_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire_LOD-Vampire_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012073">
+                <Texture ObjectRecordID="1008838">
+                    <SrcName href="/texture/Creatures/Necropolis/Vampire_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire_LOD-Vampire_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_22a84e44-1444-4a03-9ed7-69169787835b">
+                <Skeleton ObjectRecordID="1282">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/B8112061-10AA-43DE-A679-EDEAEBD36E1D.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_ab690975-7625-40f8-9995-876ed2700bae">
+                <Geometry ObjectRecordID="6338">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/C9AC6254-19AC-48E2-B812-1D040852C6DD"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_98b42590-042e-49c3-a320-c7172c2e4563">
+                        <AIGeometry ObjectRecordID="340">
+                            <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/AIGeometries/C69779F5-0607-4583-8DB1-8C790C04E86F"</uid>
+        <AnimSet ObjectRecordID="256">
+            <BasicSkelAnim ObjectRecordID="784">
+                <SrcName href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/92AB5932-943F-47E3-B97A-ACC5FC6E44E3.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip_adventure/Vampire.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/Vampire_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Vampire/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001207">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Text/Game/Creatures/Necropolis/Vampire_desc.txt"/>
+        <Texture ObjectRecordID="1002962">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire.dds"/>
+        <Texture ObjectRecordID="1003334">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire_32.dds"/>
+        <Texture ObjectRecordID="1003333">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire_64.dds"/>
+        <Texture ObjectRecordID="1003332">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/vampire_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Interface/CombatArena/Faces/Necropolis/ico_Vampire_128.dds"/>
+        <Character ObjectRecordID="174">
+            <Model ObjectRecordID="7135">
+                <Material ObjectRecordID="1007273">
+                    <Texture ObjectRecordID="3863">
+                        <SrcName href="/texture/Creatures/Necropolis/vampire.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire/vampire.tga.dds"/>
+                <Material ObjectRecordID="1007273">
+                    <Texture ObjectRecordID="3863">
+                        <SrcName href="/texture/Creatures/Necropolis/vampire.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire/vampire.tga.dds"/>
+                <Material ObjectRecordID="1007274">
+                    <Texture ObjectRecordID="3864">
+                        <SrcName href="/texture/Creatures/Necropolis/vampire_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire_LOD/vampire_add.tga.dds"/>
+                <Material ObjectRecordID="1007275">
+                    <Texture ObjectRecordID="1007901">
+                        <SrcName href="/texture/Creatures/Necropolis/Vampire_mouth.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire-Vampire_mouth.(Texture).dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_6fe2807e-edc6-4369-8155-cd8a617da454">
+                    <Skeleton ObjectRecordID="1281">
+                        <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/993A7C02-AC8D-4AB1-9386-69B508AC9BC4.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_004b7936-5a37-46a2-b796-b677d6f0296f">
+                    <Geometry ObjectRecordID="6337">
+                        <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/A7671A3C-E1A3-4A4D-B386-A07E7698BE00"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_fe071c67-029a-4662-b626-b18b400fbb54">
+                            <AIGeometry ObjectRecordID="339">
+                                <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/AIGeometries/26B068AC-1DE1-4D96-AC96-396EF5B9D136"</uid>
+            <AnimSet ObjectRecordID="255">
+                <BasicSkelAnim ObjectRecordID="779">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/F51E4B61-C648-4EA5-A7AC-0CF369697D8F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000144">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/10E495ED-1308-4CA2-8872-07486B009E14.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="780">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/7D0C487B-2E24-45FE-8458-3DBED9A71AA9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000146">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/D9385F39-D53A-42BC-AAF5-4969A83C783D.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="781">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/0F76D34E-0A08-4CE5-9E81-43D82E2A8D18.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000147">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_Idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/DE6F9A64-D42C-40D2-A8DB-97A293DE3771.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="881">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/D8E23D06-725A-45B8-A7F9-F0A85ECD7754.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000776">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/01CA59FC-9276-46A2-A502-968B94A5C87C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000032">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/845E0FF6-9DD9-4D99-8021-A54C27BC3720.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000145">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/30CD9F92-BFED-4DCA-BBB2-8A6A49B59063.wav"</uid>
+                    <Effect ObjectRecordID="1000041">
+                        <ParticleInstance ObjectRecordID="1000046">
+                            <Particle href="#n:inline(Particle)" id="item_983a0ce1-027f-4d2f-b4ad-603052657ce4">
+                                <Particle ObjectRecordID="1000056">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_FX.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/89017322-96B3-4042-9E39-66CD40F5B5B1"</uid>
+                                <Texture ObjectRecordID="1001048">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire00.dds"/>
+                                <Texture ObjectRecordID="1001049">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire01.dds"/>
+                                <Texture ObjectRecordID="1001050">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire02.dds"/>
+                                <Texture ObjectRecordID="1001040">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.03.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire03.dds"/>
+                                <Texture ObjectRecordID="1001041">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.04.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire04.dds"/>
+                                <Texture ObjectRecordID="1001043">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                                <Texture ObjectRecordID="1001044">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.06.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire06.dds"/>
+                                <Texture ObjectRecordID="1001045">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.07.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire07.dds"/>
+                                <Texture ObjectRecordID="1001046">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire08.dds"/>
+                                <Texture ObjectRecordID="1001047">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire09.dds"/>
+                                <Texture ObjectRecordID="1001042">
+                                    <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire10.dds"/>
+                        <ParticleInstance ObjectRecordID="1000045">
+                            <Particle href="#n:inline(Particle)" id="item_7d806023-eba0-4471-a27f-996c93a878c6">
+                                <Particle ObjectRecordID="1000055">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_FX.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/DB769DE9-4A37-4DA1-8F11-A45238FDB32D"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_b77322ad-0d19-46bc-b4fd-60f17cdf9459">
+                            <ModelInstance ObjectRecordID="1000007">
+                                <Model ObjectRecordID="1000747">
+                                    <Item href="#n:inline(Material)" id="item_51771f57-7c6d-4fc3-ba65-5864b7a13697">
+                                        <Material ObjectRecordID="1000910">
+                                            <Texture ObjectRecordID="3863">
+                                                <SrcName href="/texture/Creatures/Necropolis/vampire.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire/vampire.tga.dds"/>
+                                    <Item href="#n:inline(Material)" id="item_406ca9dc-b322-435a-8251-578600536ce4">
+                                        <Material ObjectRecordID="1000911">
+                                            <Texture ObjectRecordID="3864">
+                                                <SrcName href="/texture/Creatures/Necropolis/vampire_add.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Creatures/Necropolis/Vampire_LOD/vampire_add.tga.dds"/>
+                                    <Material ObjectRecordID="1007275">
+                                        <Texture ObjectRecordID="1007901">
+                                            <SrcName href="/texture/Creatures/Necropolis/Vampire_mouth.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/_(Model)/Creatures/Necropolis/Vampire-Vampire_mouth.(Texture).dds"/>
+                                    <Skeleton ObjectRecordID="1000118">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_anim.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/6B901FC4-CD73-4823-B3DB-7A4A8675D2B7.gr2"</uid>
+                                    <Geometry ObjectRecordID="1000539">
+                                        <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_anim.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/2F02B1E6-BD4B-4744-814D-73409D753116"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000053">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/death_anim.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/CC5BCB68-2820-45F1-A943-165AF9BFD372.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <BasicSkelAnim ObjectRecordID="1000542">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/79517A87-80F2-4B25-8EC4-4F7079867D86.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001114">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_attack02.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/7B676E60-BE4E-4278-BFDE-D496804972D5.wav"</uid>
+                    <Effect ObjectRecordID="1000608">
+                        <ModelInstance ObjectRecordID="1000304">
+                            <Model ObjectRecordID="1002810">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001040">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/AttackTrail/VampireAttack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Skeletons/4AB66CE1-920B-45BE-9EB0-BC96D32DB755.gr2"</uid>
+                                <Geometry ObjectRecordID="1003269">
+                                    <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/AttackTrail/VampireAttack01.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Geometries/C7E814D0-E564-48E1-82E6-779733AFEE46"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001054">
+                                <SrcName href="/Effects/Characters/NECROPOLIS/VampireLord/AttackTrail/VampireAttack01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/B5903DBC-276B-4DB5-9A73-205667D837D4.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000543">
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/E14D3E15-B85E-4C24-B3BD-665E36FEEE92.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.happy.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001115">
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/396D0576-8E29-4B07-BBC3-0A3FE8692D38.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/Vampire.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/animations/117BD190-9403-419C-AAED-A6D92AE09806.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/Vampire.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\Vampire\Vampire_idle.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/Sounds/6BD391A0-CC18-48C6-97B1-D1E35419F98B.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Necropolis/Vampire.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/Vampire/Clip/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Vampire/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Vampire/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_0e026476-b182-457f-8b0b-fa38fbc7b00e">
+            <Win3DObj ObjectRecordID="38">
+                <Win3DObjSizeDesc ObjectRecordID="5">

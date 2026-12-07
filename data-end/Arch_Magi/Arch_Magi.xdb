@@ -1,0 +1,593 @@
+<Creature ObjectRecordID="1000044">
+    <AdvMapMonsterShared ObjectRecordID="1000029">
+        <Model ObjectRecordID="7334">
+            <Material ObjectRecordID="1011975">
+                <Texture ObjectRecordID="1008704">
+                    <SrcName href="/texture/Creatures/Academy/ArchMagi_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/_(Model)/Creatures/Academy/ArchMagi_LOD-ArchMagi_add_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011976">
+                <Texture ObjectRecordID="1008705">
+                    <SrcName href="/texture/Creatures/Academy/ArchMagi_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/_(Model)/Creatures/Academy/ArchMagi_LOD-ArchMagi_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_f66dda0f-d29f-4e36-b43a-bcde8ca67fb6">
+                <Skeleton ObjectRecordID="1346">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Skeletons/FD9AB462-D5FB-47AD-98EA-DB47C5238299.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_62b926cb-a3b0-4006-9601-3c749b00c7d9">
+                <Geometry ObjectRecordID="6532">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Geometries/03670BE6-CB4C-4775-849B-441BDF6FD387"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_adbdf2fa-98ec-4195-a583-6e4d6215e605">
+                        <AIGeometry ObjectRecordID="370">
+                            <SrcName href="/models/Creatures/Academy/ArchMagi_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/AIGeometries/1972FD9B-CAAD-4112-83A2-03E248C4357F"</uid>
+        <AnimSet ObjectRecordID="284">
+            <BasicSkelAnim ObjectRecordID="1000297">
+                <SrcName href="/models/Creatures/Academy/ArchMagi_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/AAB36F82-5352-49FC-B39D-EFA5237A8F6C.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip_adventure/ArchMagi.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+            <ExpSrcScene href="/models/Creatures/Academy/ArchMagi_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/ArchMagi/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Text/Game/Creatures/Academy/Arch_Magi.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001253">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Text/Game/Creatures/Academy/Arch_Magi.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Text/Game/Creatures/Academy/Arch_MagiAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Text/Game/Creatures/Academy/Arch_MagiDescription.txt"/>
+        <Texture ObjectRecordID="1003039">
+            <SrcName href="/UI/Icons/Creatures/Academy/archmagi_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Interface/CombatArena/Faces/Academy/ico_Archmagi.dds"/>
+        <Texture ObjectRecordID="1003138">
+            <SrcName href="/UI/Icons/Creatures/Academy/archmagi_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Interface/CombatArena/Faces/Academy/ico_archmagi_32.dds"/>
+        <Texture ObjectRecordID="1003139">
+            <SrcName href="/UI/Icons/Creatures/Academy/archmagi_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Interface/CombatArena/Faces/Academy/ico_archmagi_64.dds"/>
+        <Texture ObjectRecordID="1003137">
+            <SrcName href="/UI/Icons/Creatures/Academy/archmagi_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Interface/CombatArena/Faces/Academy/ico_archmagi_128.dds"/>
+        <Character ObjectRecordID="196">
+            <Model ObjectRecordID="7333">
+                <Item href="#n:inline(Material)" id="item_e6bd945b-8f6d-48f3-9625-ae5d5d8433f1">
+                    <Material ObjectRecordID="17576">
+                        <Texture ObjectRecordID="4307">
+                            <SrcName href="/texture/Creatures/Academy/ArchMagi.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/auto-imported_______320/Creatures/Academy/ArchMagi/ArchMagi.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_4e9edb49-5e3b-4216-8caf-939ea76b9c6e">
+                    <Material ObjectRecordID="17577">
+                        <Texture ObjectRecordID="4308">
+                            <SrcName href="/texture/Creatures/Academy/ArchMagi_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/auto-imported_______320/Creatures/Academy/ArchMagi/ArchMagi_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_771879d0-1c1a-40c7-a0a4-4c63d8ccfe1b">
+                    <Skeleton ObjectRecordID="1345">
+                        <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Skeletons/B5B1C719-F04D-4F9F-B49E-3DCA9668C3A6.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_8bb10bec-2e1b-4b6f-8712-b063747d6fa5">
+                    <Geometry ObjectRecordID="6531">
+                        <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Geometries/A325B23C-3C57-4CD7-A2BC-00A41F547C83"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_3a4c00be-5f1c-4c70-aed2-cb4b5e8e65af">
+                            <AIGeometry ObjectRecordID="369">
+                                <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/AIGeometries/760C7096-A60A-44DD-9A55-032BB492B764"</uid>
+            <AnimSet ObjectRecordID="283">
+                <BasicSkelAnim ObjectRecordID="1000292">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/AFAAA20A-D04B-4EA4-B3D1-CEB538835867.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000189">
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\ArchMagiCast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/A10BBDE7-B04B-416D-B0F2-419B7CADA9F4.wav"</uid>
+                    <Effect ObjectRecordID="1000286">
+                        <Item href="#n:inline(ParticleInstance)" id="item_a3ccdff9-5dc8-4fb6-9539-96af7355bc28">
+                            <ParticleInstance ObjectRecordID="1000383">
+                                <Particle href="#n:inline(Particle)" id="item_f16b0bdd-7d70-4ec1-a3f8-60a96de71a98">
+                                    <Particle ObjectRecordID="1000310">
+                                        <SrcName href="/Effects/Characters/ACADEMY/ArchMagi/cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/C2FC6976-A944-49F0-8E2B-8E3ADE475597"</uid>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow08.dds"/>
+                                    <Texture ObjectRecordID="913">
+                                        <SrcName href="/Effects/Textures/Spells/Figure01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Figure01.dds"/>
+                                    <Texture ObjectRecordID="914">
+                                        <SrcName href="/Effects/Textures/Spells/Figure02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Figure02.dds"/>
+                                    <Texture ObjectRecordID="915">
+                                        <SrcName href="/Effects/Textures/Spells/Figure03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Figure03.dds"/>
+                                    <Texture ObjectRecordID="1001059">
+                                        <SrcName href="/Effects/Textures/IceFire.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/IceFire.dds"/>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                    <Texture ObjectRecordID="731">
+                                        <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow02.dds"/>
+                                    <Texture ObjectRecordID="1001480">
+                                        <SrcName href="/Effects/Textures/Spells/RaysBlue00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/RaysBlue00.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_4bc651e7-d34e-4fb2-a46c-e7639391eb9a">
+                            <ParticleInstance ObjectRecordID="1000385">
+                                <Particle ObjectRecordID="280">
+                                    <SrcName href="/Effects/Spells/CelestialShield.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/B8E99348-818D-424A-B219-E20E9A420088"</uid>
+                                    <Texture ObjectRecordID="1425">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1426">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                    <Texture ObjectRecordID="1427">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                    <Texture ObjectRecordID="1428">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                    <Texture ObjectRecordID="1429">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                    <Texture ObjectRecordID="1430">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                    <Texture ObjectRecordID="1431">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                    <Texture ObjectRecordID="1432">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                    <Texture ObjectRecordID="1433">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                    <Texture ObjectRecordID="1434">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                    <Texture ObjectRecordID="1435">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow04.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_ad1a16f9-8260-467d-9f62-bd7876be61ef">
+                            <ParticleInstance ObjectRecordID="1000386">
+                                <Particle ObjectRecordID="280">
+                                    <SrcName href="/Effects/Spells/CelestialShield.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/B8E99348-818D-424A-B219-E20E9A420088"</uid>
+                                    <Texture ObjectRecordID="1425">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1426">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                    <Texture ObjectRecordID="1427">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                    <Texture ObjectRecordID="1428">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                    <Texture ObjectRecordID="1429">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                    <Texture ObjectRecordID="1430">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                    <Texture ObjectRecordID="1431">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                    <Texture ObjectRecordID="1432">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                    <Texture ObjectRecordID="1433">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                    <Texture ObjectRecordID="1434">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                    <Texture ObjectRecordID="1435">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow04.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000293">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/263253AB-28AF-4D42-AE55-FE35E600DBB9.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000187">
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\ArchMagiDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/BB554814-20DC-44BA-BA02-8DEA99B2591B.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000294">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/8D9D2FFA-198C-4B9A-A43A-7B57FE7F7E13.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001335">
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\Upgr\ArchMagi_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/E94ADFB7-6078-401B-AD15-FD646735F21C.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000295">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/C2562851-0F27-47C7-B5CA-4F9922D11EBE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\ArchMagiIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/02D735C3-1D77-4223-8ED7-8F235F618D32.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000296">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/2B307A69-DA33-4414-A717-DB7E8F0DC9B0.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000190">
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\ArchMagiMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/8B935DA9-6E6C-485E-AE82-3DEDFB1FEA19.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1000532">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/4BBC22F5-7ED7-4328-B05D-2058B880E1CA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000186">
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\ArchMagiAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/49E1AEC5-C82A-4349-AD51-DB5F8695EC06.wav"</uid>
+                    <Effect ObjectRecordID="1000580">
+                        <ModelInstance ObjectRecordID="1000276">
+                            <Model ObjectRecordID="1002782">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001011">
+                                    <SrcName href="/Effects/Characters/ACADEMY/ArchMagi/AttackTrail/ArcMagiAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Skeletons/D6BD6CA0-230F-4615-8C05-A2EEFFC917EF.gr2"</uid>
+                                <Geometry ObjectRecordID="1003241">
+                                    <SrcName href="/Effects/Characters/ACADEMY/ArchMagi/AttackTrail/ArcMagiAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Geometries/A27904F8-685E-4F63-BF60-9B1E7A1BFCA7"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001023">
+                                <SrcName href="/Effects/Characters/ACADEMY/ArchMagi/AttackTrail/ArcMagiAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/033817EB-6D1F-4A8D-8257-C519193C5FA2.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000533">
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/AA20E759-84F9-4671-AD53-2159319F8393.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1001336">
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\Upgr\ArchMagi_rangeattack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/2F303440-C9B8-456E-BA66-42623719FCFF.wav"</uid>
+                    <Effect ObjectRecordID="1000354">
+                        <Item href="#n:inline(ParticleInstance)" id="item_fb70d88b-9ff3-4146-91e3-406d1d616217">
+                            <ParticleInstance ObjectRecordID="1000489">
+                                <Particle href="#n:inline(Particle)" id="item_f59a88b2-905d-48e7-bc18-0a30ebbf355e">
+                                    <Particle ObjectRecordID="1000403">
+                                        <SrcName href="/Effects/Characters/ACADEMY/ArchMagi/RangeAttack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/76197906-3027-4AE7-A12F-3C90AF668F1C"</uid>
+                                    <Texture ObjectRecordID="701">
+                                        <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/SparkBlue00.dds"/>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow08.dds"/>
+                                    <Texture ObjectRecordID="731">
+                                        <SrcName href="/Effects/Textures/Glow02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow02.dds"/>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow04.dds"/>
+                                    <Texture ObjectRecordID="1425">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1426">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                    <Texture ObjectRecordID="1425">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1426">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire01.dds"/>
+                                    <Texture ObjectRecordID="1427">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire02.dds"/>
+                                    <Texture ObjectRecordID="1428">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire03.dds"/>
+                                    <Texture ObjectRecordID="1429">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire04.dds"/>
+                                    <Texture ObjectRecordID="1430">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire05.dds"/>
+                                    <Texture ObjectRecordID="1431">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire06.dds"/>
+                                    <Texture ObjectRecordID="1432">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire07.dds"/>
+                                    <Texture ObjectRecordID="1433">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire08.dds"/>
+                                    <Texture ObjectRecordID="1434">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire09.dds"/>
+                                    <Texture ObjectRecordID="1435">
+                                        <SrcName href="/Effects/Textures/FireSequence/BlueFireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Blue/Fire10.dds"/>
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/4CE8D2E2-7EBE-4F20-B62E-886079795CAE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\ArchMagi\ArchMagiStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Sounds/60784C7A-2E65-41E2-98D5-D6ED4C9D3B13.wav"</uid>
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/C160740A-4B95-4D48-9DDC-6B8CDD51382B.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.spneutral.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/E934AF31-2B1C-4ACD-8DE3-50D04568D08F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.sporator.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <SrcName href="/models/Creatures/Academy/ArchMagi.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/0501B86F-0B99-4BDA-8C5B-B03A43019809.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/ArchMagi.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                <ExpSrcScene href="/models/Creatures/Academy/ArchMagi.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/ArchMagi/Clip/"/>
+        <Shot ObjectRecordID="1000010">
+            <Effect ObjectRecordID="1000358">
+                <Item href="#n:inline(ParticleInstance)" id="item_164e326a-dbc7-494c-898e-c877663a03eb">
+                    <ParticleInstance ObjectRecordID="1000491">
+                        <Particle href="#n:inline(Particle)" id="item_80cd2f4e-e827-4a97-983a-25044ffe8928">
+                            <Particle ObjectRecordID="1000405">
+                                <SrcName href="/Effects/Characters/ACADEMY/ArchMagi/RangeAttackSho2t.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/3B6772AD-6439-40D4-970A-D39BCE462312"</uid>
+                            <Texture ObjectRecordID="1002755">
+                                <SrcName href="/Effects/Textures/Spells/FlashGlow09.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow09.dds"/>
+                            <Texture ObjectRecordID="1802">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/BlueFireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/NoADD/Blue/Fire00.dds"/>
+                            <Texture ObjectRecordID="1803">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/BlueFireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/NoADD/Blue/Fire01.dds"/>
+                            <Texture ObjectRecordID="1804">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/BlueFireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/NoADD/Blue/Fire02.dds"/>
+                            <Texture ObjectRecordID="1805">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/BlueFireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/NoADD/Blue/Fire03.dds"/>
+                            <Texture ObjectRecordID="1806">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/BlueFireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/NoADD/Blue/Fire04.dds"/>
+                            <Texture ObjectRecordID="1808">
+                                <SrcName href="/Effects/Textures/FireSequence/NoADD/BlueFireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/NoADD/Blue/Fire05.dds"/>
+                            <Texture ObjectRecordID="3167">
+                                <SrcName href="/Effects/Textures/SparkBlue02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/SparkBlue02.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow08.dds"/>
+                            <Texture ObjectRecordID="818">
+                                <SrcName href="/Effects/Textures/GlowOrange01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/GlowOrange01.dds"/>
+                            <Texture ObjectRecordID="2427">
+                                <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Smoke02.dds"/>
+                            <Texture ObjectRecordID="2428">
+                                <SrcName href="/Effects/Textures/Smoke03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Smoke03.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1001162">
+                            <SrcName href="/Effects/Textures/Glow11_Blue.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Glow11_Blue.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="1002755">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow09.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow09.dds"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Arch_Magi/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>

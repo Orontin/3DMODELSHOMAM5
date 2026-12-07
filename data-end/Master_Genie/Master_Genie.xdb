@@ -1,0 +1,596 @@
+<Creature ObjectRecordID="1000046">
+    <AdvMapMonsterShared ObjectRecordID="1000031">
+        <Model ObjectRecordID="7289">
+            <Material ObjectRecordID="1011984">
+                <Texture ObjectRecordID="1008713">
+                    <SrcName href="/texture/Creatures/Academy/MasterGenie_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/_(Model)/Creatures/Academy/MasterGenie_LOD-MasterGenie_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1011985">
+                <Texture ObjectRecordID="1008714">
+                    <SrcName href="/texture/Creatures/Academy/MasterGenie_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/_(Model)/Creatures/Academy/MasterGenie_LOD-MasterGenie_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_ba238c94-e506-4cbf-a814-9a8e80f18f94">
+                <Skeleton ObjectRecordID="1320">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Skeletons/1EFC7306-46EC-499F-A465-48A50AE55E9C.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_73904201-beb7-4bc3-8ae6-3f0e3651ebb7">
+                <Geometry ObjectRecordID="6488">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Geometries/088FBA3D-F5BF-406E-8A4A-0DC9047B8FED"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_0a56140b-f885-45fc-bc66-608b5b8a5bc1">
+                        <AIGeometry ObjectRecordID="359">
+                            <SrcName href="/models/Creatures/Academy/MasterGenie_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/AIGeometries/94BF7EB7-16D2-4BE0-9436-D8CD4863C608"</uid>
+        <AnimSet ObjectRecordID="275">
+            <BasicSkelAnim ObjectRecordID="1000316">
+                <SrcName href="/models/Creatures/Academy/MasterGenie_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/7B466FF9-1238-44F3-B65A-898F1B32FAB9.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip_adventure/MasterGenie.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+                <Effect ObjectRecordID="1000275">
+                    <Item href="#n:inline(ParticleInstance)" id="item_b2350803-1333-44b4-ba00-99bc17080b3d">
+                        <ParticleInstance ObjectRecordID="1000369">
+                            <Particle href="#n:inline(Particle)" id="item_61c9b25b-0afb-4002-98d5-886010c3834e">
+                                <Particle ObjectRecordID="1000297">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/79CE5C3B-4098-4877-9CA7-91DDC31E32C2"</uid>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_71dcc28f-ac7f-4df9-8044-11c8f7c0ef54">
+                        <ParticleInstance ObjectRecordID="1000380">
+                            <Particle href="#n:inline(Particle)" id="item_163f6f73-1b5f-4b88-8178-b20ae5a60329">
+                                <Particle ObjectRecordID="1000307">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Genie/IS_idle.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/6B17CDE0-30D8-4894-85E5-2AB34400B851"</uid>
+                                <Texture ObjectRecordID="1749">
+                                    <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+            <ExpSrcScene href="/models/Creatures/Academy/MasterGenie_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/MasterGenie/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Text/Game/Creatures/Academy/Master_Genie.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001215">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Text/Game/Creatures/Academy/Master_Genie.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Text/Game/Creatures/Academy/Master_GenieAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Text/Game/Creatures/Academy/Master_GenieDescription.txt"/>
+        <Texture ObjectRecordID="1003045">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergenie_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Interface/CombatArena/Faces/Academy/ico_Mastergenie.dds"/>
+        <Texture ObjectRecordID="1003157">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergenie_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Interface/CombatArena/Faces/Academy/ico_mastergenie_32.dds"/>
+        <Texture ObjectRecordID="1003158">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergenie_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Interface/CombatArena/Faces/Academy/ico_mastergenie_64.dds"/>
+        <Texture ObjectRecordID="1003156">
+            <SrcName href="/UI/Icons/Creatures/Academy/mastergenie_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Interface/CombatArena/Faces/Academy/ico_mastergenie_128.dds"/>
+        <Character ObjectRecordID="186">
+            <Model ObjectRecordID="7287">
+                <Item href="#n:inline(Material)" id="item_7bd4e5c8-0695-4e81-9aa7-66e08f4cb327">
+                    <Material ObjectRecordID="16375">
+                        <Texture ObjectRecordID="4252">
+                            <SrcName href="/texture/Creatures/Academy/MasterGenie_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/auto-imported_______320/Creatures/Academy/MasterGenie/MasterGenie_add.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_ea8874ae-f573-4a2f-8742-08825ded8540">
+                    <Material ObjectRecordID="16376">
+                        <Texture ObjectRecordID="4253">
+                            <SrcName href="/texture/Creatures/Academy/MasterGenie.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/auto-imported_______320/Creatures/Academy/MasterGenie/MasterGenie.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_bc98855c-ad96-4a99-82f3-59bba611676b">
+                    <Skeleton ObjectRecordID="1318">
+                        <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Skeletons/5E0A5D17-88E4-4FDA-9ABE-D6E08B235710.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_4c539388-f191-4b8c-a4b6-94973f4146a2">
+                    <Geometry ObjectRecordID="6486">
+                        <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Geometries/3A0EE4A1-DF67-4A1B-ACD6-84B55823B788"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_9539373e-5e64-4d66-8797-3eb3e6ef861c">
+                            <AIGeometry ObjectRecordID="357">
+                                <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/AIGeometries/513F713B-54EA-4B73-96C6-85E5BE44D2A3"</uid>
+            <AnimSet ObjectRecordID="273">
+                <BasicSkelAnim ObjectRecordID="1000310">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/7B8EBFDE-BA4E-4964-AC05-D52A3359067F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\MasterGenie\MasterGenieAttack00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/B81A7DC8-3BC5-4392-A043-B3E623CC7AAA.wav"</uid>
+                    <Effect ObjectRecordID="1000276">
+                        <Item href="#n:inline(ParticleInstance)" id="item_8a3657c4-be1c-4c72-a169-4ebdb837933c">
+                            <ParticleInstance ObjectRecordID="1000370">
+                                <Particle href="#n:inline(Particle)" id="item_ac5610cb-2628-47dd-8a4c-7495ac2f4e9c">
+                                    <Particle ObjectRecordID="1000298">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/FB6AFDA3-1CF8-4404-A732-FF250852D299"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <ModelInstance ObjectRecordID="1000277">
+                            <Model ObjectRecordID="1002783">
+                                <Material ObjectRecordID="18049">
+                                    <Texture ObjectRecordID="4374">
+                                        <SrcName href="/Effects/Textures/AttackTrail.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/auto-imported_______320/Effects/Characters/Footman/Attack00/AttackTrail.tga.dds"/>
+                                <Skeleton ObjectRecordID="1001012">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Genie/AttackTrail/GenieAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Skeletons/FF44CE61-12C1-457E-A54E-743F69B2FAFF.gr2"</uid>
+                                <Geometry ObjectRecordID="1003242">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Genie/AttackTrail/GenieAttack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Geometries/FF15AA8A-9FC9-49A8-BF4D-F4CAC83FD8BA"</uid>
+                            <BasicSkelAnim ObjectRecordID="1001024">
+                                <SrcName href="/Effects/Characters/ACADEMY/Genie/AttackTrail/GenieAttack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/314089B3-2419-42BB-AF3C-383ECBFDAA56.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000311">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/E05B09E1-809D-4967-BDEA-A5B0A2489A8F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.cast.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\MasterGenie\MasterGenieCast.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/955D46F8-2298-4380-91CE-B7E4B9229ACD.wav"</uid>
+                    <Effect ObjectRecordID="1000290">
+                        <Item href="#n:inline(ParticleInstance)" id="item_c072c3d4-d84d-44c4-870a-ce7d663f40ce">
+                            <ParticleInstance ObjectRecordID="1000394">
+                                <Particle href="#n:inline(Particle)" id="item_8e11e92e-764b-45d3-97e8-c7cf2b62c873">
+                                    <Particle ObjectRecordID="1000319">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/73551842-A0C7-4056-A25A-D231A79CE850"</uid>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="1273">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeADD00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/SmokeADD00.dds"/>
+                                    <Texture ObjectRecordID="1274">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/SmokeADD01.dds"/>
+                                    <Texture ObjectRecordID="1274">
+                                        <SrcName href="/Effects/Textures/Spells/SmokeADD01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/SmokeADD01.dds"/>
+                                    <Texture ObjectRecordID="1450">
+                                        <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash01.dds"/>
+                                    <Texture ObjectRecordID="1385">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/ExplosionSequense/Blue/Explosion03.dds"/>
+                                    <Texture ObjectRecordID="1389">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/ExplosionSequense/Blue/Explosion05.dds"/>
+                                    <Texture ObjectRecordID="1388">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/ExplosionSequense/Blue/Explosion08.dds"/>
+                                    <Texture ObjectRecordID="1393">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell11.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/ExplosionSequense/Blue/Explosion11.dds"/>
+                                    <Texture ObjectRecordID="1383">
+                                        <SrcName href="/Effects/Textures/ExplosionSequence/AACGShell13.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/ExplosionSequense/Blue/Explosion13.dds"/>
+                                    <Texture ObjectRecordID="4519">
+                                        <SrcName href="/Effects/Textures/Glow11.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Glow11.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_a08b9759-2ac2-45bc-9378-4eb38e3b86c6">
+                            <ParticleInstance ObjectRecordID="1000395">
+                                <Particle href="#n:inline(Particle)" id="item_2ec8f7f5-7657-47ea-8967-cb630b9215fc">
+                                    <Particle ObjectRecordID="1000320">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/11FBA8EE-8177-48FB-820C-6AC39370210E"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_89b51fd8-e784-4c0e-913d-8a6e99cb9084">
+                            <ParticleInstance ObjectRecordID="1000396">
+                                <Particle href="#n:inline(Particle)" id="item_95cd3dcc-e6f5-459b-8519-b67a9a26781e">
+                                    <Particle ObjectRecordID="1000321">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/87DA1FAA-B915-4548-97D1-2D6823D53FF2"</uid>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Glow04.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="911">
+                                        <SrcName href="/Effects/Textures/Glow04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Glow04.dds"/>
+                                    <Texture ObjectRecordID="2200">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Lightning02.dds"/>
+                                    <Texture ObjectRecordID="1001536">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning03.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Lightning03.dds"/>
+                                    <Texture ObjectRecordID="2198">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Lightning00.dds"/>
+                                    <Texture ObjectRecordID="2199">
+                                        <SrcName href="/Effects/Textures/Spells/Lightning01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Lightning01.dds"/>
+                                    <Texture ObjectRecordID="1001532">
+                                        <SrcName href="/Effects/Textures/SparkBlue04.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/SparkBlue04.dds"/>
+                                    <Texture ObjectRecordID="1001697">
+                                        <SrcName href="/Effects/Textures/Spells/RaysMagenta00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/RaysMagenta00.dds"/>
+                                    <Texture ObjectRecordID="1001699">
+                                        <SrcName href="/Effects/Textures/Spells/FlashGlowMagenta.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/FlashGlowMagenta.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_527caff3-2374-454b-8f1d-2b1017850758">
+                            <ParticleInstance ObjectRecordID="1000398">
+                                <Particle href="#n:inline(Particle)" id="item_71fc3176-3988-46f7-b640-216342ee1261">
+                                    <Particle ObjectRecordID="1000323">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_cast.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/D3C394E1-78EA-4515-9969-A77946C6E891"</uid>
+                                    <Texture ObjectRecordID="1001698">
+                                        <SrcName href="/Effects/Textures/SparkMagenta01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/SparkMagenta01.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000312">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/E9CDB616-FC8B-460B-BC5D-D869A896DC20.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\MasterGenie\MasterGenieDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/E7B8CD9A-E87D-41A9-B1E5-43184B559892.wav"</uid>
+                    <Effect ObjectRecordID="1000289">
+                        <Item href="#n:inline(ParticleInstance)" id="item_e21941be-3817-45a0-ad19-1f22a4077b2c">
+                            <ParticleInstance ObjectRecordID="1000390">
+                                <Particle href="#n:inline(Particle)" id="item_3b29a222-2fd2-478b-8110-46bff0e79879">
+                                    <Particle ObjectRecordID="1000315">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/2A84C689-4DA8-4EE1-AB0E-011CDEFF2643"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_9927c6f9-5f2d-48d0-92fd-6f5df6f9ca9e">
+                            <ParticleInstance ObjectRecordID="1000391">
+                                <Particle href="#n:inline(Particle)" id="item_77ed3ae3-2eb9-4c51-ab7d-45ec1ce4b3d4">
+                                    <Particle ObjectRecordID="1000316">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/FFE5C833-D8B4-4CB2-A127-4B8223B760F5"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_5bb008f8-e0b1-4994-ad80-41e79088298d">
+                            <ParticleInstance ObjectRecordID="1000392">
+                                <Particle href="#n:inline(Particle)" id="item_1a585c31-d4e3-40bf-bc10-ad80390036e5">
+                                    <Particle ObjectRecordID="1000317">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/15795ED7-9A2E-4748-A393-154BA4C5D571"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_bc0ee9ac-201e-4006-8468-59c913167e2f">
+                            <ParticleInstance ObjectRecordID="1000393">
+                                <Particle href="#n:inline(Particle)" id="item_70ac1e7c-b879-41f3-b750-193f93c1630c">
+                                    <Particle ObjectRecordID="1000318">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/7BE85676-F129-44D7-B385-C2D03E5A47E4"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_0e6563bb-c5fb-4989-8918-754edc12ade2">
+                            <ModelInstance ObjectRecordID="1000103">
+                                <Model ObjectRecordID="1001761">
+                                    <Item href="#n:inline(Material)" id="item_cfb79319-a014-4acd-8fe3-7c7a087f37fe">
+                                        <Material ObjectRecordID="1004373">
+                                            <Texture ObjectRecordID="1001658">
+                                                <SrcName href="/Effects/Characters/Genie/lampa.tga"/>
+                                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/_(Model)/Effects/Characters/Genie/lamp-lampa.(Texture).dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_fcc0fefd-3be6-43cd-8b86-2f8c5858bdba">
+                                        <Skeleton ObjectRecordID="1000403">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Skeletons/D8354CCF-2ABD-4965-BA7F-5BC8E96E2359.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_b9843f0e-040b-4876-9a21-12873334bb76">
+                                        <Geometry ObjectRecordID="1001541">
+                                            <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Geometries/A3189868-B940-4424-846F-7CFFBE418F76"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000517">
+                                    <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_dead.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/F6396F26-4524-4D93-99E1-1FC3E40A4BD7.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000313">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/35449B7C-0585-4564-9639-5C2EE2E2B4AE.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\MasterGenie\MasterGenieHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/09B1566B-1738-4924-9279-30E9E895DD15.wav"</uid>
+                    <Effect ObjectRecordID="1000277">
+                        <Item href="#n:inline(ParticleInstance)" id="item_ad9ffb37-6f2b-41ba-99b3-d8b0fc8b34d5">
+                            <ParticleInstance ObjectRecordID="1000371">
+                                <Particle href="#n:inline(Particle)" id="item_49a12f1f-3015-48b3-927a-9b963906f7de">
+                                    <Particle ObjectRecordID="1000299">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/743D2D2D-89DB-4BE0-ACC5-364E70E88664"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000314">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/7ED395CE-BC7D-4159-9981-1BCA31462F86.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000607">
+                        <SrcName>"Sounds\Creatures\Academy\Genie\GenieIdle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/A474DDE7-2C34-4271-894E-C240F8E901E8.wav"</uid>
+                    <Effect ObjectRecordID="1000275">
+                        <Item href="#n:inline(ParticleInstance)" id="item_b2350803-1333-44b4-ba00-99bc17080b3d">
+                            <ParticleInstance ObjectRecordID="1000369">
+                                <Particle href="#n:inline(Particle)" id="item_61c9b25b-0afb-4002-98d5-886010c3834e">
+                                    <Particle ObjectRecordID="1000297">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/79CE5C3B-4098-4877-9CA7-91DDC31E32C2"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_71dcc28f-ac7f-4df9-8044-11c8f7c0ef54">
+                            <ParticleInstance ObjectRecordID="1000380">
+                                <Particle href="#n:inline(Particle)" id="item_163f6f73-1b5f-4b88-8178-b20ae5a60329">
+                                    <Particle ObjectRecordID="1000307">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/IS_idle.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/6B17CDE0-30D8-4894-85E5-2AB34400B851"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000315">
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/E936EE21-486E-4DBE-9910-1CF7DC301657.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\MasterGenie\MasterGenieMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/B8A45FCB-5BDA-49BC-9A32-36A7DAAA3FDC.wav"</uid>
+                    <Effect ObjectRecordID="1000285">
+                        <Item href="#n:inline(ParticleInstance)" id="item_24f1c626-87d7-425d-bfdd-c0d20b3a9100">
+                            <ParticleInstance ObjectRecordID="1000382">
+                                <Particle href="#n:inline(Particle)" id="item_6e8e0a42-f23e-47a1-b3e9-94fa8727522d">
+                                    <Particle ObjectRecordID="1000309">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_move.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/1E737E88-9455-4BD7-83D2-E46A71C55D66"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_63a266ef-ebd0-4e95-999a-4ddc65ae2894">
+                            <ParticleInstance ObjectRecordID="1000384">
+                                <Particle href="#n:inline(Particle)" id="item_e40a417d-777e-4e40-9d07-dcc77304df0b">
+                                    <Particle ObjectRecordID="1000311">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_move_IS.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/413BC103-C00D-4C59-A981-EC2A0737E425"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/B36C9E5F-12E0-4992-AE75-70B907CD0BD8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Academy\Genie\GinieStir00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Sounds/F2FC63BC-E53C-4827-9C0B-DA5783CEF5FB.wav"</uid>
+                    <Effect ObjectRecordID="1000275">
+                        <Item href="#n:inline(ParticleInstance)" id="item_b2350803-1333-44b4-ba00-99bc17080b3d">
+                            <ParticleInstance ObjectRecordID="1000369">
+                                <Particle href="#n:inline(Particle)" id="item_61c9b25b-0afb-4002-98d5-886010c3834e">
+                                    <Particle ObjectRecordID="1000297">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/Genie_idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/79CE5C3B-4098-4877-9CA7-91DDC31E32C2"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_71dcc28f-ac7f-4df9-8044-11c8f7c0ef54">
+                            <ParticleInstance ObjectRecordID="1000380">
+                                <Particle href="#n:inline(Particle)" id="item_163f6f73-1b5f-4b88-8178-b20ae5a60329">
+                                    <Particle ObjectRecordID="1000307">
+                                        <SrcName href="/Effects/Characters/ACADEMY/Genie/IS_idle.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/6B17CDE0-30D8-4894-85E5-2AB34400B851"</uid>
+                                    <Texture ObjectRecordID="1749">
+                                        <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                    <SrcName href="/models/Creatures/Academy/MasterGenie.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/D60C7020-9D01-4F45-BD64-6E875A72CCDA.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/MasterGenie.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                        <SrcName href="/H5A2/Creatures/AlternativeUpgrades/Academy/T5_Djinn_Vizier/Effects/Djinn_happy.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/808817FB-2AD5-4E27-B025-A73365B03238"</uid>
+                        <Texture ObjectRecordID="1749">
+                            <SrcName href="/Effects/Textures/Clouds/Cloud02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Clouds/Cloud02.dds"/>
+                <ExpSrcScene href="/models/Creatures/Academy/MasterGenie.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/ACADEMY/MasterGenie/Clip/"/>
+        <CreatureDamage ObjectRecordID="3">
+            <Effect ObjectRecordID="574">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/FlashGlow07.dds"/>
+            <Effect ObjectRecordID="231">
+                <ParticleInstance ObjectRecordID="249">
+                    <Particle href="#n:inline(Particle)" id="item_253f6a16-6f91-4eba-8e24-5f1637915a8d">
+                        <Particle ObjectRecordID="55">
+                            <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/5105F58A-6B62-45FB-A9AD-468077291F3D"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="1001218">
+                            <SrcName href="/Effects/Textures/SparkWhite01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/SparkWhite.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/FlashGlow07.dds"/>
+                <ModelInstance ObjectRecordID="126">
+                    <Model ObjectRecordID="7429">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_7fc83b63-8a13-4b86-a3b3-21a3266db6e1">
+                            <Skeleton ObjectRecordID="1422">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Skeletons/26605E25-A1A0-45B1-93A4-A95BDBC2F53D.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_ccfab818-d8fc-4586-9328-1805de4e4e74">
+                            <Geometry ObjectRecordID="6627">
+                                <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Geometries/F2399B3D-7EBA-466D-8305-258F48B1D2B2"</uid>
+                    <BasicSkelAnim ObjectRecordID="854">
+                        <SrcName href="/Effects/Characters/CloseCombatHit.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/A39EC5FA-C9E8-47BA-AFC8-68AA1FB41298.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000119">
+                <ParticleInstance ObjectRecordID="767">
+                    <Particle href="#n:inline(Particle)" id="item_51ad6f1e-9f07-4f91-bfee-256c01b0c0c4">
+                        <Particle ObjectRecordID="412">
+                            <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/effects/6CED8108-2CFD-4B16-837B-02916919A403"</uid>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="1399">
+                            <SrcName href="/Effects/Textures/Spells/Wave.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Wave00.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="4488">
+                            <SrcName href="/Effects/Textures/Water/water7.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Water/Water07.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/_Various/Smoke02.dds"/>
+                <ModelInstance ObjectRecordID="127">
+                    <Model ObjectRecordID="7430">
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Material ObjectRecordID="10349">
+                            <Texture ObjectRecordID="3596">
+                                <SrcName href="/Effects/Textures/Spells/WaveFireNoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/WaveFireNoADD.dds"/>
+                        <Material ObjectRecordID="10347">
+                            <Texture ObjectRecordID="1008332">
+                                <SrcName href="/Effects/Textures/Spells/Flash03_NoADD.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/Textures/Effects/Spells/Flash03_NoADD.(Texture).dds"/>
+                        <Skeleton href="#n:inline(Skeleton)" id="item_1b79908f-61f5-4bb6-acf6-80e9109f087e">
+                            <Skeleton ObjectRecordID="1423">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Skeletons/3CF784CC-7337-48F4-B46E-88D2BE5F743F.gr2"</uid>
+                        <Geometry href="#n:inline(Geometry)" id="item_00e076e7-6a08-4b96-94f8-5aeba1931731">
+                            <Geometry ObjectRecordID="6628">
+                                <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/Geometries/2F994CF7-AB83-4EC7-9045-262B13F474C4"</uid>
+                    <BasicSkelAnim ObjectRecordID="855">
+                        <SrcName href="/Effects/Characters/CloseCombatHit01.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Master_Genie/bin/animations/5D78AAAF-9F6C-43F8-8679-1A254C3E2B9E.smd"</uid>
+                        <ExpSrcClip href=""/>
+                        <ExpSettingsFile href=""/>

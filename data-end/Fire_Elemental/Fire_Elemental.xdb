@@ -1,0 +1,1547 @@
+<Creature ObjectRecordID="1000055">
+    <AdvMapMonsterShared ObjectRecordID="1000052">
+        <Model ObjectRecordID="7631">
+            <Item href="#n:inline(Material)" id="item_dcbf3eab-d348-469d-8a2e-f3785c143597">
+                <Material ObjectRecordID="18958">
+                    <Texture ObjectRecordID="4517">
+                        <SrcName href="/texture/Creatures/Neutral/Fire_Elemental.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/FireElemental/Fire_Elemental.tga.dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_f2150112-9712-4bfb-a091-d219a3dfb20b">
+                <Skeleton ObjectRecordID="1551">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/3D3DAA8A-10C0-4667-A1A7-72B34FE3EF4E.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_f8be2a37-ed4d-40c9-9d5d-72e31e8eecaa">
+                <Geometry ObjectRecordID="6801">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/27B643E5-8C97-4BB6-BF1B-033CD89EA66C"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_67dd58bc-8a7d-436e-af5d-c42f7fa1dae5">
+                        <AIGeometry ObjectRecordID="395">
+                            <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/AIGeometries/23E63F78-C71B-47DD-83DA-61D699EEE987"</uid>
+        <AnimSet ObjectRecordID="310">
+            <BasicSkelAnim ObjectRecordID="1000431">
+                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/10759C8B-543F-4638-B98D-F2D118B23E59.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.attack00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000662">
+                    <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalAttack00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/06F0112B-A22D-4234-84B6-140D82BA3935.wav"</uid>
+                <Effect ObjectRecordID="1000236">
+                    <Item href="#n:inline(ParticleInstance)" id="item_6c192287-1b3f-492d-86bb-ba0a894146e5">
+                        <ParticleInstance ObjectRecordID="1000284">
+                            <Particle href="#n:inline(Particle)" id="item_f2a83d1d-dddb-4b59-a80c-53792f6a2156">
+                                <Particle ObjectRecordID="1000231">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/2FDD820F-6BC0-4584-A528-A9AD590EE742"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000281">
+                        <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                            <Particle ObjectRecordID="1000228">
+                                <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                    <Item href="#n:inline(ParticleInstance)" id="item_648f2196-1635-4369-8923-350e6fecdc57">
+                        <ParticleInstance ObjectRecordID="1000343">
+                            <Particle ObjectRecordID="182">
+                                <SrcName href="/Effects/Characters/FireHit.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/2989792D-F502-4E49-91D0-A75D9DF2EEAD"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="3197">
+                                    <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                                <Texture ObjectRecordID="695">
+                                    <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                <Texture ObjectRecordID="2398">
+                                    <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/SparksRed.dds"/>
+                                <Texture ObjectRecordID="598">
+                                    <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke00.dds"/>
+                                <Texture ObjectRecordID="599">
+                                    <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                                <Texture ObjectRecordID="3816">
+                                    <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Water/Water06ADD.dds"/>
+                    <Item href="#n:inline(ModelInstance)" id="item_48d6be2b-432a-47df-91db-1f74247a5e70">
+                        <ModelInstance ObjectRecordID="1000089">
+                            <Model ObjectRecordID="1001707">
+                                <Material ObjectRecordID="1007281">
+                                    <Texture ObjectRecordID="1007910">
+                                        <SrcName href="/Effects/Textures/FireElementalGroundGlow.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Characters/FireElemental/FireElementalFireTerrain-FireElementalGroundGlow.(Texture).dds"/>
+                                <Skeleton href="#n:inline(Skeleton)" id="item_a8c08387-0be6-404c-8c64-b64928e52e8d">
+                                    <Skeleton ObjectRecordID="1000349">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/19EB7A6D-8B97-4CC7-97B6-7499E4C5FE37.gr2"</uid>
+                                <Geometry href="#n:inline(Geometry)" id="item_036893d0-57f7-4a6d-9a6f-9f029a3fac23">
+                                    <Geometry ObjectRecordID="1001487">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/6EACC26D-FACB-4269-91F3-9874782BCA2C"</uid>
+                            <BasicSkelAnim ObjectRecordID="1000480">
+                                <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/1A6AFE29-2AA1-404E-9E68-4D43CAB6D682.smd"</uid>
+                                <ExpSrcClip href=""/>
+                                <ExpSettingsFile href=""/>
+            <BasicSkelAnim ObjectRecordID="1000432">
+                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/1AAF68B5-BD4D-41CB-A89A-B8CEA6E35ED8.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.death.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000663">
+                    <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalDeath.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/33F0FF3A-C920-4FAC-9C5B-73C832674D5F.wav"</uid>
+                <Effect ObjectRecordID="1000234">
+                    <Item href="#n:inline(ParticleInstance)" id="item_98e5b0d3-2f0c-4e57-b912-b0cb2c454c32">
+                        <ParticleInstance ObjectRecordID="1000280">
+                            <Particle href="#n:inline(Particle)" id="item_9fb09c1e-cf13-4fc4-89e2-fe43a17db07a">
+                                <Particle ObjectRecordID="1000227">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_death.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/191CF5BC-95FE-4CAF-8BC1-31F06A47979B"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000433">
+                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/9FFC44B7-309E-453A-AC74-BDE3034643EC.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.hit.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000664">
+                    <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalHit.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/7499C25B-ECFE-4C7B-8FB6-FE164F536908.wav"</uid>
+                <Effect ObjectRecordID="1000233">
+                    <Item href="#n:inline(ParticleInstance)" id="item_e0cd70c4-9bda-4e52-b68f-ad6cb8113324">
+                        <ParticleInstance ObjectRecordID="1000278">
+                            <Particle href="#n:inline(Particle)" id="item_4b6b3d10-b9f3-4c94-b2b9-698e0414be62">
+                                <Particle ObjectRecordID="1000226">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_hit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/F9B301D0-13AC-4152-9455-5C338F36559F"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000434">
+                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/50F181DB-F9F9-4281-B0E4-D4F7B2C4BE06.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.idle00.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound>
+                    <SrcName>"Sounds\Creatures\Neutral\FireElemental\Neutral_FireElemental_idle00.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/39E19718-4191-4ADC-915F-971561947318.wav"</uid>
+                <Effect ObjectRecordID="1000231">
+                    <Item href="#n:inline(ParticleInstance)" id="item_180f75b9-ead7-4447-8752-db14173d004c">
+                        <ParticleInstance ObjectRecordID="1000274">
+                            <Particle href="#n:inline(Particle)" id="item_c0e056ce-9eb7-433f-9c0f-85a259a03b5b">
+                                <Particle ObjectRecordID="1000222">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_idle00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/62A83D0B-009F-4C7E-A916-0D818B9BACF7"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000281">
+                        <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                            <Particle ObjectRecordID="1000228">
+                                <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000435">
+                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/63797BE3-0CE8-4C21-B70E-850F21E486A4.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.move.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000665">
+                    <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalMove.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/5233369B-297F-4E5D-9A50-E8705E887067.wav"</uid>
+                <Effect ObjectRecordID="1000239">
+                    <Item href="#n:inline(ParticleInstance)" id="item_f8861f36-c3aa-4b4f-ba67-57f717041d61">
+                        <ParticleInstance ObjectRecordID="1000287">
+                            <Particle href="#n:inline(Particle)" id="item_df1d09e3-f24b-472e-b95f-791e523b7f6a">
+                                <Particle ObjectRecordID="1000234">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_move.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/2FA9D144-F652-4BC3-8DE2-D5ADB666D795"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000281">
+                        <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                            <Particle ObjectRecordID="1000228">
+                                <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+            <BasicSkelAnim ObjectRecordID="1000436">
+                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/8507EB7D-C119-4A1F-AAA3-AF6ED1CC929E.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.rangeattack.ma"/>
+                <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                <Sound ObjectRecordID="1000667">
+                    <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalRangeAttack.wav"</SrcName>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/A85EA3EF-9CDD-41DD-8F32-99DBA205A852.wav"</uid>
+                <Effect ObjectRecordID="1000237">
+                    <Item href="#n:inline(ParticleInstance)" id="item_4f1b2e0d-b0d8-4607-9e2f-f75dcb1404e9">
+                        <ParticleInstance ObjectRecordID="1000285">
+                            <Particle href="#n:inline(Particle)" id="item_3cbb2b4d-fdf8-4b06-8bfc-d31e4e1b9bb8">
+                                <Particle ObjectRecordID="1000232">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_rangeattack.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/033409AA-C50B-456E-AA2B-53E29DA6DD11"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                    <ParticleInstance ObjectRecordID="1000281">
+                        <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                            <Particle ObjectRecordID="1000228">
+                                <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+            <ExpSrcScene href="/models/Creatures/Neutral/FireElemental.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Text/Game/Creatures/Neutrals/Fire_Elemental.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001197">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Text/Game/Creatures/Neutrals/Fire_Elemental.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Text/Game/Creatures/Neutrals/Fire_ElementalAbilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Text/Game/Creatures/Neutrals/Fire_ElementalDescription.txt"/>
+        <Texture ObjectRecordID="1008188">
+            <SrcName href="/UI/Icons/Creatures/neutral/Fire Elemental_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Fire_Elemental.dds"/>
+        <Texture ObjectRecordID="1008189">
+            <SrcName href="/UI/Icons/Creatures/neutral/Fire Elemental_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Fire_Elemental_32.dds"/>
+        <Texture ObjectRecordID="1008191">
+            <SrcName href="/UI/Icons/Creatures/neutral/Fire Elemental_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Fire_Elemental_64.dds"/>
+        <Texture ObjectRecordID="1008192">
+            <SrcName href="/UI/Icons/Creatures/neutral/Fire Elemental_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Interface/CombatArena/Faces/Neutral/ico_Fire_Elemental_128.dds"/>
+        <Character ObjectRecordID="217">
+            <Model ObjectRecordID="7631">
+                <Item href="#n:inline(Material)" id="item_dcbf3eab-d348-469d-8a2e-f3785c143597">
+                    <Material ObjectRecordID="18958">
+                        <Texture ObjectRecordID="4517">
+                            <SrcName href="/texture/Creatures/Neutral/Fire_Elemental.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/FireElemental/Fire_Elemental.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_f2150112-9712-4bfb-a091-d219a3dfb20b">
+                    <Skeleton ObjectRecordID="1551">
+                        <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/3D3DAA8A-10C0-4667-A1A7-72B34FE3EF4E.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_f8be2a37-ed4d-40c9-9d5d-72e31e8eecaa">
+                    <Geometry ObjectRecordID="6801">
+                        <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/27B643E5-8C97-4BB6-BF1B-033CD89EA66C"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_67dd58bc-8a7d-436e-af5d-c42f7fa1dae5">
+                            <AIGeometry ObjectRecordID="395">
+                                <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/AIGeometries/23E63F78-C71B-47DD-83DA-61D699EEE987"</uid>
+            <AnimSet ObjectRecordID="310">
+                <BasicSkelAnim ObjectRecordID="1000431">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/10759C8B-543F-4638-B98D-F2D118B23E59.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000662">
+                        <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalAttack00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/06F0112B-A22D-4234-84B6-140D82BA3935.wav"</uid>
+                    <Effect ObjectRecordID="1000236">
+                        <Item href="#n:inline(ParticleInstance)" id="item_6c192287-1b3f-492d-86bb-ba0a894146e5">
+                            <ParticleInstance ObjectRecordID="1000284">
+                                <Particle href="#n:inline(Particle)" id="item_f2a83d1d-dddb-4b59-a80c-53792f6a2156">
+                                    <Particle ObjectRecordID="1000231">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/2FDD820F-6BC0-4584-A528-A9AD590EE742"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="588">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                    <Texture ObjectRecordID="589">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                    <Texture ObjectRecordID="590">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                    <Texture ObjectRecordID="591">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                    <Texture ObjectRecordID="592">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                    <Texture ObjectRecordID="593">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                    <Texture ObjectRecordID="594">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                    <Texture ObjectRecordID="595">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                    <Texture ObjectRecordID="596">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                    <Texture ObjectRecordID="597">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000281">
+                            <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                                <Particle ObjectRecordID="1000228">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <Item href="#n:inline(ParticleInstance)" id="item_648f2196-1635-4369-8923-350e6fecdc57">
+                            <ParticleInstance ObjectRecordID="1000343">
+                                <Particle ObjectRecordID="182">
+                                    <SrcName href="/Effects/Characters/FireHit.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/2989792D-F502-4E49-91D0-A75D9DF2EEAD"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="588">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                    <Texture ObjectRecordID="589">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                    <Texture ObjectRecordID="590">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                    <Texture ObjectRecordID="591">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                    <Texture ObjectRecordID="592">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                    <Texture ObjectRecordID="593">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                    <Texture ObjectRecordID="594">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                    <Texture ObjectRecordID="595">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                    <Texture ObjectRecordID="596">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                    <Texture ObjectRecordID="597">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                    <Texture ObjectRecordID="3197">
+                                        <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                                    <Texture ObjectRecordID="695">
+                                        <SrcName href="/Effects/Textures/WindowGlow00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/WindowGlow00.dds"/>
+                                    <Texture ObjectRecordID="2398">
+                                        <SrcName href="/Effects/Textures/SparksRed.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/SparksRed.dds"/>
+                                    <Texture ObjectRecordID="598">
+                                        <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke00.dds"/>
+                                    <Texture ObjectRecordID="599">
+                                        <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                                    <Texture ObjectRecordID="3816">
+                                        <SrcName href="/Effects/Textures/Water/water6ADD.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Water/Water06ADD.dds"/>
+                        <Item href="#n:inline(ModelInstance)" id="item_48d6be2b-432a-47df-91db-1f74247a5e70">
+                            <ModelInstance ObjectRecordID="1000089">
+                                <Model ObjectRecordID="1001707">
+                                    <Material ObjectRecordID="1007281">
+                                        <Texture ObjectRecordID="1007910">
+                                            <SrcName href="/Effects/Textures/FireElementalGroundGlow.tga"/>
+                                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Characters/FireElemental/FireElementalFireTerrain-FireElementalGroundGlow.(Texture).dds"/>
+                                    <Skeleton href="#n:inline(Skeleton)" id="item_a8c08387-0be6-404c-8c64-b64928e52e8d">
+                                        <Skeleton ObjectRecordID="1000349">
+                                            <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/19EB7A6D-8B97-4CC7-97B6-7499E4C5FE37.gr2"</uid>
+                                    <Geometry href="#n:inline(Geometry)" id="item_036893d0-57f7-4a6d-9a6f-9f029a3fac23">
+                                        <Geometry ObjectRecordID="1001487">
+                                            <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/6EACC26D-FACB-4269-91F3-9874782BCA2C"</uid>
+                                <BasicSkelAnim ObjectRecordID="1000480">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_attack00.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/1A6AFE29-2AA1-404E-9E68-4D43CAB6D682.smd"</uid>
+                                    <ExpSrcClip href=""/>
+                                    <ExpSettingsFile href=""/>
+                <BasicSkelAnim ObjectRecordID="1000432">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/1AAF68B5-BD4D-41CB-A89A-B8CEA6E35ED8.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000663">
+                        <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalDeath.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/33F0FF3A-C920-4FAC-9C5B-73C832674D5F.wav"</uid>
+                    <Effect ObjectRecordID="1000234">
+                        <Item href="#n:inline(ParticleInstance)" id="item_98e5b0d3-2f0c-4e57-b912-b0cb2c454c32">
+                            <ParticleInstance ObjectRecordID="1000280">
+                                <Particle href="#n:inline(Particle)" id="item_9fb09c1e-cf13-4fc4-89e2-fe43a17db07a">
+                                    <Particle ObjectRecordID="1000227">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_death.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/191CF5BC-95FE-4CAF-8BC1-31F06A47979B"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="588">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                    <Texture ObjectRecordID="589">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                    <Texture ObjectRecordID="590">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                    <Texture ObjectRecordID="591">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                    <Texture ObjectRecordID="592">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                    <Texture ObjectRecordID="593">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                    <Texture ObjectRecordID="594">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                    <Texture ObjectRecordID="595">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                    <Texture ObjectRecordID="596">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                    <Texture ObjectRecordID="597">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000433">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/9FFC44B7-309E-453A-AC74-BDE3034643EC.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000664">
+                        <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalHit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/7499C25B-ECFE-4C7B-8FB6-FE164F536908.wav"</uid>
+                    <Effect ObjectRecordID="1000233">
+                        <Item href="#n:inline(ParticleInstance)" id="item_e0cd70c4-9bda-4e52-b68f-ad6cb8113324">
+                            <ParticleInstance ObjectRecordID="1000278">
+                                <Particle href="#n:inline(Particle)" id="item_4b6b3d10-b9f3-4c94-b2b9-698e0414be62">
+                                    <Particle ObjectRecordID="1000226">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_hit.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/F9B301D0-13AC-4152-9455-5C338F36559F"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="588">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                    <Texture ObjectRecordID="589">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                    <Texture ObjectRecordID="590">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                    <Texture ObjectRecordID="591">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                    <Texture ObjectRecordID="592">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                    <Texture ObjectRecordID="593">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                    <Texture ObjectRecordID="594">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                    <Texture ObjectRecordID="595">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                    <Texture ObjectRecordID="596">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                    <Texture ObjectRecordID="597">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000434">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/50F181DB-F9F9-4281-B0E4-D4F7B2C4BE06.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.idle00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Neutral\FireElemental\Neutral_FireElemental_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/39E19718-4191-4ADC-915F-971561947318.wav"</uid>
+                    <Effect ObjectRecordID="1000231">
+                        <Item href="#n:inline(ParticleInstance)" id="item_180f75b9-ead7-4447-8752-db14173d004c">
+                            <ParticleInstance ObjectRecordID="1000274">
+                                <Particle href="#n:inline(Particle)" id="item_c0e056ce-9eb7-433f-9c0f-85a259a03b5b">
+                                    <Particle ObjectRecordID="1000222">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_idle00.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/62A83D0B-009F-4C7E-A916-0D818B9BACF7"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="588">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                    <Texture ObjectRecordID="589">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                    <Texture ObjectRecordID="590">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                    <Texture ObjectRecordID="591">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                    <Texture ObjectRecordID="592">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                    <Texture ObjectRecordID="593">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                    <Texture ObjectRecordID="594">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                    <Texture ObjectRecordID="595">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                    <Texture ObjectRecordID="596">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                    <Texture ObjectRecordID="597">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000281">
+                            <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                                <Particle ObjectRecordID="1000228">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000435">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/63797BE3-0CE8-4C21-B70E-850F21E486A4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000665">
+                        <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalMove.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/5233369B-297F-4E5D-9A50-E8705E887067.wav"</uid>
+                    <Effect ObjectRecordID="1000239">
+                        <Item href="#n:inline(ParticleInstance)" id="item_f8861f36-c3aa-4b4f-ba67-57f717041d61">
+                            <ParticleInstance ObjectRecordID="1000287">
+                                <Particle href="#n:inline(Particle)" id="item_df1d09e3-f24b-472e-b95f-791e523b7f6a">
+                                    <Particle ObjectRecordID="1000234">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_move.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/2FA9D144-F652-4BC3-8DE2-D5ADB666D795"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000281">
+                            <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                                <Particle ObjectRecordID="1000228">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <BasicSkelAnim ObjectRecordID="1000436">
+                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/8507EB7D-C119-4A1F-AAA3-AF6ED1CC929E.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/FireElemental.rangeattack.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000667">
+                        <SrcName>"Sounds\Creatures\Neutral\FireElemental\FireElementalRangeAttack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/A85EA3EF-9CDD-41DD-8F32-99DBA205A852.wav"</uid>
+                    <Effect ObjectRecordID="1000237">
+                        <Item href="#n:inline(ParticleInstance)" id="item_4f1b2e0d-b0d8-4607-9e2f-f75dcb1404e9">
+                            <ParticleInstance ObjectRecordID="1000285">
+                                <Particle href="#n:inline(Particle)" id="item_3cbb2b4d-fdf8-4b06-8bfc-d31e4e1b9bb8">
+                                    <Particle ObjectRecordID="1000232">
+                                        <SrcName href="/Effects/Characters/NEUTRAL/FireElemental_rangeattack.mb"/>
+                                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/033409AA-C50B-456E-AA2B-53E29DA6DD11"</uid>
+                                    <Texture ObjectRecordID="587">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                    <Texture ObjectRecordID="588">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                    <Texture ObjectRecordID="589">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                    <Texture ObjectRecordID="590">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                    <Texture ObjectRecordID="591">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                    <Texture ObjectRecordID="592">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                    <Texture ObjectRecordID="593">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                    <Texture ObjectRecordID="594">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                    <Texture ObjectRecordID="595">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                    <Texture ObjectRecordID="596">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                    <Texture ObjectRecordID="597">
+                                        <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                    <Texture ObjectRecordID="1098">
+                                        <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                        <ParticleInstance ObjectRecordID="1000281">
+                            <Particle href="#n:inline(Particle)" id="item_f9afc2bb-60ce-4192-bedb-f343829160f4">
+                                <Particle ObjectRecordID="1000228">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/InitialState.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/27B605D2-8C49-488D-8DCE-65E205E1E921"</uid>
+                                <Texture ObjectRecordID="587">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                                <Texture ObjectRecordID="588">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                                <Texture ObjectRecordID="589">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                                <Texture ObjectRecordID="590">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                                <Texture ObjectRecordID="591">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                                <Texture ObjectRecordID="592">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                                <Texture ObjectRecordID="593">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                                <Texture ObjectRecordID="594">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                                <Texture ObjectRecordID="595">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                                <Texture ObjectRecordID="596">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                                <Texture ObjectRecordID="597">
+                                    <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                                <Texture ObjectRecordID="1098">
+                                    <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <ExpSrcScene href="/models/Creatures/Neutral/FireElemental.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NEUTRAL/FireElemental/Clip/"/>
+        <Shot ObjectRecordID="1000012">
+            <Effect ObjectRecordID="1000240">
+                <Item href="#n:inline(ParticleInstance)" id="item_c4f2ab59-5132-46d5-8784-cb55814f99f0">
+                    <ParticleInstance ObjectRecordID="1000288">
+                        <Particle ObjectRecordID="1000235">
+                            <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/C1B79808-3CD7-414D-B047-AA5AF6EA37DD"</uid>
+                            <Texture ObjectRecordID="1001412">
+                                <SrcName href="/Effects/Textures/Spells/RedFire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire01.dds"/>
+                            <Texture ObjectRecordID="1001413">
+                                <SrcName href="/Effects/Textures/Spells/RedFire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire02.dds"/>
+                            <Texture ObjectRecordID="1001414">
+                                <SrcName href="/Effects/Textures/Spells/RedFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire03.dds"/>
+                            <Texture ObjectRecordID="1001414">
+                                <SrcName href="/Effects/Textures/Spells/RedFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_64f55a88-ce92-4561-b76d-1aafd1e8ab0c">
+                    <ParticleInstance ObjectRecordID="1000318">
+                        <Particle ObjectRecordID="1000235">
+                            <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/C1B79808-3CD7-414D-B047-AA5AF6EA37DD"</uid>
+                            <Texture ObjectRecordID="1001412">
+                                <SrcName href="/Effects/Textures/Spells/RedFire01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire01.dds"/>
+                            <Texture ObjectRecordID="1001413">
+                                <SrcName href="/Effects/Textures/Spells/RedFire02.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire02.dds"/>
+                            <Texture ObjectRecordID="1001414">
+                                <SrcName href="/Effects/Textures/Spells/RedFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire03.dds"/>
+                            <Texture ObjectRecordID="1001414">
+                                <SrcName href="/Effects/Textures/Spells/RedFire03.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/RedFire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_e1901919-2e67-481c-9b91-5fe4b15b7afb">
+                    <ParticleInstance ObjectRecordID="1000324">
+                        <Particle ObjectRecordID="1000269">
+                            <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/CC211E39-42B4-4FAD-A745-2A523FD1FBC9"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <Item href="#n:inline(ParticleInstance)" id="item_77369058-da84-484a-84db-26ee63c5895a">
+                    <ParticleInstance ObjectRecordID="1000325">
+                        <Particle ObjectRecordID="1000269">
+                            <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/CC211E39-42B4-4FAD-A745-2A523FD1FBC9"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="1098">
+                                <SrcName href="/Effects/Textures/Glow05.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow05.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_cb42d296-4c94-4beb-a12d-4e75026f7c70">
+                    <ModelInstance ObjectRecordID="1000097">
+                        <Model ObjectRecordID="1001717">
+                            <Item href="#n:inline(Material)" id="item_25c5074f-8071-4ae9-9975-3af8ddf68cf4">
+                                <Material ObjectRecordID="1004332">
+                                    <Texture ObjectRecordID="1001559">
+                                        <SrcName href="/Effects/Textures/FlameCenter.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Characters/FireElemental/FlameCenter-FlameCenter.(Texture).dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_3f9b761b-19f2-433e-86c2-9feb4e24d2fa">
+                                <Skeleton ObjectRecordID="1000359">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/955CD72D-F27E-463E-91A1-0B83432072AB.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_54b2faa0-6769-488b-a191-02421a978e8b">
+                                <Geometry ObjectRecordID="1001497">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/C13BC328-62BC-4F86-8CB4-C01133274E76"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000506">
+                            <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/F28351B3-3E03-477A-95FB-E8A52601C32F.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+                <Item href="#n:inline(ModelInstance)" id="item_48c5ba32-e768-4258-a6bb-0879c528617a">
+                    <ModelInstance ObjectRecordID="1000096">
+                        <Model ObjectRecordID="1001717">
+                            <Item href="#n:inline(Material)" id="item_25c5074f-8071-4ae9-9975-3af8ddf68cf4">
+                                <Material ObjectRecordID="1004332">
+                                    <Texture ObjectRecordID="1001559">
+                                        <SrcName href="/Effects/Textures/FlameCenter.tga"/>
+                                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Characters/FireElemental/FlameCenter-FlameCenter.(Texture).dds"/>
+                            <Skeleton href="#n:inline(Skeleton)" id="item_3f9b761b-19f2-433e-86c2-9feb4e24d2fa">
+                                <Skeleton ObjectRecordID="1000359">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/955CD72D-F27E-463E-91A1-0B83432072AB.gr2"</uid>
+                            <Geometry href="#n:inline(Geometry)" id="item_54b2faa0-6769-488b-a191-02421a978e8b">
+                                <Geometry ObjectRecordID="1001497">
+                                    <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/C13BC328-62BC-4F86-8CB4-C01133274E76"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000506">
+                            <SrcName href="/Effects/Characters/NEUTRAL/Shot.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/F28351B3-3E03-477A-95FB-E8A52601C32F.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Effect ObjectRecordID="1000291">
+                <Item href="#n:inline(ParticleInstance)" id="item_440e1d7b-6e70-4c08-8e3e-62030cefe1f2">
+                    <ParticleInstance ObjectRecordID="1000400">
+                        <Particle ObjectRecordID="1000322">
+                            <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/FF0AC30F-0CDC-4366-A08E-CD45F36CDA52"</uid>
+                            <Texture ObjectRecordID="587">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic0.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire00.dds"/>
+                            <Texture ObjectRecordID="588">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic1.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire01.dds"/>
+                            <Texture ObjectRecordID="589">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic2.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire02.dds"/>
+                            <Texture ObjectRecordID="590">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic3.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire03.dds"/>
+                            <Texture ObjectRecordID="591">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic4.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire04.dds"/>
+                            <Texture ObjectRecordID="592">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic5.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire05.dds"/>
+                            <Texture ObjectRecordID="593">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic6.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire06.dds"/>
+                            <Texture ObjectRecordID="594">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic7.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire07.dds"/>
+                            <Texture ObjectRecordID="595">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic8.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire08.dds"/>
+                            <Texture ObjectRecordID="596">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic9.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire09.dds"/>
+                            <Texture ObjectRecordID="597">
+                                <SrcName href="/Effects/Textures/FireSequence/FireSic10.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/FireSequence/Red/Fire10.dds"/>
+                            <Texture ObjectRecordID="3197">
+                                <SrcName href="/Effects/Textures/Glow08.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Glow08.dds"/>
+                            <Texture ObjectRecordID="701">
+                                <SrcName href="/Effects/Textures/SparkBlue.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/SparkBlue00.dds"/>
+                            <Texture ObjectRecordID="3244">
+                                <SrcName href="/Effects/Textures/SparkRed01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/SparkRed01.dds"/>
+                            <Texture ObjectRecordID="598">
+                                <SrcName href="/Effects/Textures/Smoke00.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke00.dds"/>
+                            <Texture ObjectRecordID="599">
+                                <SrcName href="/Effects/Textures/Smoke01.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke01.dds"/>
+                <Item href="#n:inline(ModelInstance)" id="item_9450b2e4-99ef-491b-9d27-14a8181f275e">
+                    <ModelInstance ObjectRecordID="1000104">
+                        <Model ObjectRecordID="1001805">
+                            <Material ObjectRecordID="1004656">
+                                <Texture ObjectRecordID="1001693">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbol.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbol.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004657">
+                                <Texture ObjectRecordID="1001694">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_line.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_line.(Texture).dds"/>
+                            <Material ObjectRecordID="1004658">
+                                <Texture ObjectRecordID="1001695">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_symbolGlow.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_symbolGlow.(Texture).dds"/>
+                            <Material ObjectRecordID="1004659">
+                                <Texture ObjectRecordID="1001696">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_fire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_lineG_fire.(Texture).dds"/>
+                            <Material ObjectRecordID="1004659">
+                                <Texture ObjectRecordID="1001696">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_fire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_lineG_fire.(Texture).dds"/>
+                            <Material ObjectRecordID="1004659">
+                                <Texture ObjectRecordID="1001696">
+                                    <SrcName href="/Effects/Textures/Spells/SummonElementals_lineG_fire.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/SummonElementals/Fire-SummonElementals_lineG_fire.(Texture).dds"/>
+                            <Material ObjectRecordID="1004660">
+                                <Texture ObjectRecordID="3592">
+                                    <SrcName href="/Effects/Textures/AngleRayNoADD.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/auto-imported_______320/Effects/Characters/AngelDeath_rays/AngelRayNoADD.tga.dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Material ObjectRecordID="1004661">
+                                <Texture ObjectRecordID="1001461">
+                                    <SrcName href="/Effects/Textures/Spells/Wave09.tga"/>
+                                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/_(Model)/Effects/Spells/TownPortal-Wave09.(Texture).dds"/>
+                            <Skeleton ObjectRecordID="1000406">
+                                <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/D8B50BBE-C9AE-4BE1-9687-1BABBE81E526.gr2"</uid>
+                            <Geometry ObjectRecordID="1001585">
+                                <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/2BD2C538-F12E-4171-B2A4-E1940E029EC4"</uid>
+                        <BasicSkelAnim ObjectRecordID="1000531">
+                            <SrcName href="/Effects/Spells/SummonElemental_fire.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/animations/38FEA41D-2B25-4256-8CF3-B42AC5F54BDF.smd"</uid>
+                            <ExpSrcClip href=""/>
+                            <ExpSettingsFile href=""/>
+            <Sound ObjectRecordID="1000550">
+                <SrcName>"Sounds\Spells\Summon-Fire\SummonFire.wav"</SrcName>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Sounds/76F4D22E-D145-4C33-9DF4-078ABBAD2BDF.wav"</uid>
+        <CreatureDamage ObjectRecordID="1000001">
+            <Effect ObjectRecordID="1000120">
+                <ParticleInstance ObjectRecordID="768">
+                    <Particle href="#n:inline(Particle)" id="item_7543aa9f-b4e1-46fa-8edf-034da94db40c">
+                        <Particle ObjectRecordID="413">
+                            <SrcName href="/Effects/Characters/WarMachineHit.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/D0E3ECAC-D4C1-4A0A-814E-BC8B1E795C73"</uid>
+                        <Texture ObjectRecordID="697">
+                            <SrcName href="/Effects/Textures/Water/water1.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Water/Water01.dds"/>
+                        <Texture ObjectRecordID="698">
+                            <SrcName href="/Effects/Textures/Water/water2.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Water/Water02.dds"/>
+                        <Texture ObjectRecordID="3784">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow06.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/FlashGlow06.dds"/>
+                        <Texture ObjectRecordID="2355">
+                            <SrcName href="/Effects/Textures/Spells/WaveFire.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/WaveFire.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="813">
+                            <SrcName href="/Effects/Textures/Rays.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Rays01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/Effects/Spells/FlashGlow07.dds"/>
+        <Win3DView href="#n:inline(Win3DObj)" id="item_b7b618a4-0022-45c1-ba68-4b14313dadd1">
+            <Win3DObj ObjectRecordID="1000014">
+                <Model ObjectRecordID="7631">
+                    <Item href="#n:inline(Material)" id="item_dcbf3eab-d348-469d-8a2e-f3785c143597">
+                        <Material ObjectRecordID="18958">
+                            <Texture ObjectRecordID="4517">
+                                <SrcName href="/texture/Creatures/Neutral/Fire_Elemental.tga"/>
+                                <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/Textures/auto-imported_____18951/Creatures/Neutral/FireElemental/Fire_Elemental.tga.dds"/>
+                    <Skeleton href="#n:inline(Skeleton)" id="item_f2150112-9712-4bfb-a091-d219a3dfb20b">
+                        <Skeleton ObjectRecordID="1551">
+                            <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Skeletons/3D3DAA8A-10C0-4667-A1A7-72B34FE3EF4E.gr2"</uid>
+                    <Geometry href="#n:inline(Geometry)" id="item_f8be2a37-ed4d-40c9-9d5d-72e31e8eecaa">
+                        <Geometry ObjectRecordID="6801">
+                            <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/Geometries/27B643E5-8C97-4BB6-BF1B-033CD89EA66C"</uid>
+                            <AIGeometry href="#n:inline(AIGeometry)" id="item_67dd58bc-8a7d-436e-af5d-c42f7fa1dae5">
+                                <AIGeometry ObjectRecordID="395">
+                                    <SrcName href="/models/Creatures/Neutral/FireElemental.mb"/>
+                                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Fire_Elemental/bin/AIGeometries/23E63F78-C71B-47DD-83DA-61D699EEE987"</uid>
+                        <Win3DObjSizeDesc ObjectRecordID="5">

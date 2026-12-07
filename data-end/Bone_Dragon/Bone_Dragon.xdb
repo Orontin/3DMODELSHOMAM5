@@ -1,0 +1,415 @@
+<Creature ObjectRecordID="71">
+    <AdvMapMonsterShared ObjectRecordID="52">
+        <Model ObjectRecordID="7302">
+            <Material ObjectRecordID="1012057">
+                <Texture ObjectRecordID="1008822">
+                    <SrcName href="/texture/Creatures/Necropolis/BoneDragon_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/_(Model)/Creatures/Necropolis/BoneDragon_LOD-BoneDragon_LOD.(Texture).dds"/>
+            <Material ObjectRecordID="1012058">
+                <Texture ObjectRecordID="1008823">
+                    <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add_LOD.tga"/>
+                    <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/_(Model)/Creatures/Necropolis/BoneDragon_LOD-BoneDragon_add_LOD.(Texture).dds"/>
+            <Skeleton href="#n:inline(Skeleton)" id="item_844ab76e-a9c6-4f78-9d30-0ef2d7881fbd">
+                <Skeleton ObjectRecordID="1324">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Skeletons/85ABD03D-6727-40AC-9A01-D687454D2585.gr2"</uid>
+            <Geometry href="#n:inline(Geometry)" id="item_6ab0d405-f6f0-4081-a6be-e45f06c20571">
+                <Geometry ObjectRecordID="6501">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon_LOD.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Geometries/6DF01114-9B1A-4A1F-B6D4-46F31C9BA420"</uid>
+                    <AIGeometry href="#n:inline(AIGeometry)" id="item_3c59b856-9730-4cd8-aba5-7d447124e0fb">
+                        <AIGeometry ObjectRecordID="361">
+                            <SrcName href="/models/Creatures/Necropolis/BoneDragon_LOD.mb"/>
+                            <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/AIGeometries/42385E0C-1E5A-4D43-88B9-00892FA698FD"</uid>
+        <AnimSet ObjectRecordID="277">
+            <BasicSkelAnim ObjectRecordID="839">
+                <SrcName href="/models/Creatures/Necropolis/BoneDragon_LOD.mb"/>
+                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/9F891703-CA46-4117-9C41-0A0AB6D061F4.smd"</uid>
+                <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip_adventure/Dragon.idle00.ma"/>
+                <ExpSettingsFile href=""/>
+            <ExpSrcScene href="/models/Creatures/Necropolis/BoneDragon_LOD.mb"/>
+            <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip_adventure/"/>
+            <Item href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Text/Game/Creatures/Necropolis/Bone_Dragon.txt"/>
+        <flybyMessageFileRef href=""/>
+        <ObjectTypeFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Text/Visibility_Types/Units.txt"/>
+    <CreatureVisual ObjectRecordID="1001205">
+        <CreatureNameFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Text/Game/Creatures/Necropolis/Bone_Dragon.txt"/>
+        <CreatureAbilitiesFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Text/Game/Creatures/Necropolis/Bone_Dragon_Abilities.txt"/>
+        <DescriptionFileRef href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Text/Game/Creatures/Necropolis/Bone_Dragon_desc.txt"/>
+        <Texture ObjectRecordID="1002957">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/bonedragon_55.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Interface/CombatArena/Faces/Necropolis/ico_BoneDragon.dds"/>
+        <Texture ObjectRecordID="1003313">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/bonedragon_32.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Interface/CombatArena/Faces/Necropolis/ico_BoneDragon_32.dds"/>
+        <Texture ObjectRecordID="1003312">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/bonedragon_64.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Interface/CombatArena/Faces/Necropolis/ico_BoneDragon_64.dds"/>
+        <Texture ObjectRecordID="1003311">
+            <SrcName href="/UI/Icons/Creatures/Necropolis/bonedragon_128.tga"/>
+            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Interface/CombatArena/Faces/Necropolis/ico_BoneDragon_128.dds"/>
+        <Character ObjectRecordID="189">
+            <Model ObjectRecordID="7301">
+                <Item href="#n:inline(Material)" id="item_b377ab14-6404-4c9b-b6d4-0981a3225f13">
+                    <Material ObjectRecordID="17441">
+                        <Texture ObjectRecordID="4272">
+                            <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Item href="#n:inline(Material)" id="item_82599f41-5da0-4ebf-a0d5-a8b76cc46042">
+                    <Material ObjectRecordID="17442">
+                        <Texture ObjectRecordID="4273">
+                            <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_0306b2e3-401f-46ef-b63b-0f8874f97bae">
+                    <Skeleton ObjectRecordID="1323">
+                        <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Skeletons/8CBA1141-D6FC-4EAE-A7BA-D7FB5AB80A72.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_d7371f82-95be-47cb-be02-f509c5c3d6ae">
+                    <Geometry ObjectRecordID="6500">
+                        <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Geometries/1404EFF0-D8DA-47B4-89E7-3BBA32C80619"</uid>
+                        <AIGeometry href="#n:inline(AIGeometry)" id="item_7552f572-f56a-46cf-b0c3-23f3c86e7afc">
+                            <AIGeometry ObjectRecordID="360">
+                                <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                                <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/AIGeometries/4E81A62F-434E-4DCC-B998-D66769B7A28B"</uid>
+            <AnimSet ObjectRecordID="276">
+                <BasicSkelAnim ObjectRecordID="835">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/B1555D27-0E1A-4E87-803F-B5560239F00C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.attack00.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000755">
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_attack.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/FA63A55B-DE10-440E-A37F-7D3D77FB078F.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="836">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/AAEBF973-BD29-4C37-B836-00919C329377.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.hit.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000756">
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_hit.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/F1C66D72-B27B-4BF9-8A85-14F62E3428B9.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="837">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/366475E9-3D99-4E3A-A8A7-3F240C854B1A.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.idle00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound ObjectRecordID="1000093">
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_idle00.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/FC330C02-8288-450A-8818-6E6BE1F55DD1.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="838">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/EFD5605D-C9E5-4E82-85D3-E64BDC51AB8C.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.move.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000757">
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_move.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/D1C4CD1B-2D6D-4091-866F-80855822CAA8.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001172">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/12B7DF64-3DD8-4D22-B656-28B260A0B7E4.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.attack01.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_attack01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/E9629EAB-7BC3-4351-A915-DB2088059185.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001173">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/DDF6012E-DBE5-43F0-B386-D9EA6BD0E137.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.deathstart.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_deathstart.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/C2BFDC15-32BF-4BE3-A3E0-011022D833ED.wav"</uid>
+                <BasicSkelAnim ObjectRecordID="1001174">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/E5F49DB6-7C0E-464B-A562-604F00DB36CB.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.happy.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\ShadowDragon\ShadowDragon_happy.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/D67E0D80-AFFE-4025-A566-810FD51BA50B.wav"</uid>
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/4FACBAD5-0C29-4F7B-A0F3-7AC1924B4642.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/Dragon.stir00.ma"/>
+                    <ExpSettingsFile href=""/>
+                    <Sound>
+                        <SrcName>"Sounds\Creatures\Necropolis\ShadowDragon\ShadowDragon_idle01.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/9ECE5655-EAD2-4EE4-9340-5A5D386B6BB6.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Necropolis/BoneDragon.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip/"/>
+        <Character ObjectRecordID="193">
+            <Model ObjectRecordID="7305">
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012407">
+                    <Texture ObjectRecordID="4273">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon_add.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon_add.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Material ObjectRecordID="1012406">
+                    <Texture ObjectRecordID="4272">
+                        <SrcName href="/texture/Creatures/Necropolis/BoneDragon.tga"/>
+                        <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/auto-imported_______320/Creatures/Necropolis/BoneDragon/BoneDragon.tga.dds"/>
+                <Skeleton href="#n:inline(Skeleton)" id="item_7cd5a4be-abbe-44b8-b797-63db53a4dbee">
+                    <Skeleton ObjectRecordID="1327">
+                        <SrcName href="/models/Creatures/Necropolis/BoneDragon_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Skeletons/B3E5A380-1663-48DF-97A5-62B5C77E3A22.gr2"</uid>
+                <Geometry href="#n:inline(Geometry)" id="item_c5541272-7d16-40d5-9629-9ad633e80042">
+                    <Geometry ObjectRecordID="6504">
+                        <SrcName href="/models/Creatures/Necropolis/BoneDragon_Death.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Geometries/7FA739AC-5B28-4B0E-8D36-38E1FCB12E40"</uid>
+            <AnimSet ObjectRecordID="280">
+                <BasicSkelAnim ObjectRecordID="1000249">
+                    <SrcName href="/models/Creatures/Necropolis/BoneDragon_Death.mb"/>
+                    <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/animations/F1FF7B18-1C73-43BB-A3FC-55882B12555F.smd"</uid>
+                    <ExpSrcClip href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip_death/BoneDragon.death.ma"/>
+                    <ExpSettingsFile href="/H:/Tools/MayaExportSettings/settings_character_anim.ges"/>
+                    <Sound ObjectRecordID="1000091">
+                        <SrcName>"Sounds\Creatures\Necropolis\BoneDragon\BoneDragon_death.wav"</SrcName>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/Sounds/1796A542-1887-456E-B3E0-B2B9F5117A08.wav"</uid>
+                <ExpSrcScene href="/models/Creatures/Necropolis/BoneDragon_Death.mb"/>
+                <ExpSrcClipFolder href="/Animations/Creatures/NECROPOLIS/BoneDragon/Clip_death/"/>
+        <CreatureDamage ObjectRecordID="1000003">
+            <Effect ObjectRecordID="1000684">
+                <ParticleInstance ObjectRecordID="1001093">
+                    <Particle ObjectRecordID="1000814">
+                        <SrcName href="/Effects/Characters/CloseCombatHit04.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/effects/D7287923-7EC3-4BD9-83D0-DBF1B097FC4A"</uid>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/Spells/FlashGlow07.dds"/>
+                        <Texture ObjectRecordID="3640">
+                            <SrcName href="/Effects/Textures/Spells/Wave01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/Spells/Wave01.dds"/>
+                        <Texture ObjectRecordID="1001043">
+                            <SrcName href="/Effects/Textures/FireSequence/NoADD/Colorless/FireSic.05.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/FireSequence/NoADD/Colorless/Fire05.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="1451">
+                            <SrcName href="/Effects/Textures/Spells/Flash02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/Spells/Flash02.dds"/>
+                        <Texture ObjectRecordID="1450">
+                            <SrcName href="/Effects/Textures/Spells/Flash01.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/Spells/Flash01.dds"/>
+                        <Texture ObjectRecordID="2427">
+                            <SrcName href="/Effects/Textures/Smoke02.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/_Various/Smoke02.dds"/>
+                    <Particle ObjectRecordID="1000569">
+                        <SrcName href="/Effects/Spells/Flash.mb"/>
+                        <uid>"D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/bin/effects/DEC32C4A-E4C0-4843-A69C-19C12F93265E"</uid>
+                        <Texture ObjectRecordID="4518">
+                            <SrcName href="/Effects/Textures/Spells/FlashGlow07.tga"/>
+                            <DestName href="D:/workspace/3DMODELSHOMAM5/data-end/Bone_Dragon/Textures/Effects/Spells/FlashGlow07.dds"/>
