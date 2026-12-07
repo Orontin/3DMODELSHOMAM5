@@ -1,0 +1,176 @@
+  <!-- factions: a twelfth town type and everything the engine indexes by it.
+       Game-global like the other mod windows: no map need be open. The list
+       is what is installed; the form, opened on top, is the whole faction —
+       a shipped town filled in as the start, then edited: its building tree
+       on a grid like the game's own build screen, its creatures, its siege,
+       its exterior, its race, its named towns, its Lua. -->
+  <dialog id="facmod">
+    <div class="mp-card um-card">
+      <div class="mp-head">
+        <span class="mp-title">Factions</span>
+        <button id="fac-close" title="close (Esc)">✕</button>
+      </div>
+      <div class="mp-body on-body um-body">
+        <div class="um-note">A faction is a town type of our own: a shipped town copied and made ours, a race, named towns, a hero pool, a picker tile — and four numbers in the executable, set on install.</div>
+        <fieldset>
+          <legend>Installed</legend>
+          <div id="fac-list" class="um-mods"></div>
+        </fieldset>
+        <div class="de-foot" style="padding:0;justify-content:flex-start">
+          <button id="fac-new">New faction…</button>
+        </div>
+        <div id="fac-note" class="um-note"></div>
+        <div id="fac-err" class="on-err"></div>
+      </div>
+      <div class="de-foot">
+        <button id="fac-cancel" class="ghost">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- The form, on top of the list. -->
+  <dialog id="facedit">
+    <div class="mp-card um-card fc-card">
+      <div class="mp-head">
+        <span class="mp-title" id="facedit-title">New faction</span>
+        <button id="facedit-x" title="close (Esc)">✕</button>
+      </div>
+      <div class="mp-body on-body um-body">
+        <div id="fac-editing" class="um-editing"></div>
+        <fieldset>
+          <legend>The faction</legend>
+          <div class="on-body um-form">
+            <label class="on-row"><span>Identifier<b class="req">*</b></span><input id="fac-file" type="text" spellcheck="false" autocomplete="off" placeholder="letters and digits, e.g. BoneCourt" title="names its folder in the mod, its town type (TOWN_BONE_COURT) and every file"></label>
+            <label class="on-row"><span>Type</span><input id="fac-type" type="text" readonly title="the ETownType value the identifier gives — what maps store"></label>
+            <label class="on-row"><span>Race<b class="req">*</b></span><input id="fac-race-name" type="text" placeholder="the “Race:” line"></label>
+            <label class="on-row"><span>Tooltip</span><input id="fac-race-tooltip" type="text" placeholder="over the picker's tile; the race's name when blank"></label>
+            <label class="on-row"><span>Town<b class="req">*</b></span><input id="fac-name" type="text" placeholder="what a town of it is called on the map"></label>
+            <!-- The donor is the town's BASE: its screen, its exterior, its
+                 siege are the donor's until said otherwise below. The
+                 building tree is not: it starts empty (its own fieldset). -->
+            <label class="on-row"><span>Base</span><select id="fac-donor" title="the shipped town the faction's town is built on: its town screen, exterior and siege, until said otherwise — not its buildings, which are the tree's"></select></label>
+            <div class="on-row" id="fac-schools-row"><span>Schools</span><select id="fac-school-1"></select><select id="fac-school-2"></select></div>
+            <!-- What the engine compiled per race and the extension answers
+                 from a row: the morale, the joining and six creature bonuses
+                 read the alignment; the AI's level-up reads a skill's worth
+                 for the hero's race, which for ours is the fieldset below. -->
+            <label class="on-row"><span>Alignment</span><select id="fac-alignment" title="good or evil: a hero and a creature of opposite sides cost the army two morale, a neutral stack of the other side joins less readily, and six creature bonuses are gated on it; neutral is nobody's side">
+              <option value="">neutral</option>
+              <option value="good">good — with Haven, Sylvan, Academy, Fortress</option>
+              <option value="evil">evil — with Inferno, Necropolis, Dungeon, Stronghold</option>
+            </select></label>
+          </div>
+        </fieldset>
+
+        <!-- AIRacesValues in Skills.xdb is compiled eight wide, so a hero of
+             ours would level up blind: the extension answers a skill's worth
+             from the table below, and for a skill the table leaves blank from
+             the shipped race chosen beside it (native/faction/race-traits.c). -->
+        <fieldset>
+          <legend>The AI — what a hero of the race thinks a skill is worth</legend>
+          <div class="um-note">Three numbers per skill, by the hero's role: a commander fights, a collector/supplier gathers, a freelancer roams. A row left blank is answered by the race chosen here; without one, a blank row is worth nothing. “Fill from” copies a race's whole column so it can be edited.</div>
+          <div class="on-body um-form">
+            <label class="on-row"><span>Blank rows</span><select id="fac-ai-like" title="whose values answer for a skill the table leaves blank"></select></label>
+            <div class="on-row um-span">
+              <span>Fill from</span>
+              <select id="fac-ai-fill-from" title="the shipped race whose column is copied into every row"></select>
+              <button id="fac-ai-fill" class="ghost" title="copy the race's values into every row — they stay editable">Fill</button>
+              <button id="fac-ai-clear" class="ghost" title="blank every row">Clear</button>
+              <input id="fac-ai-filter" type="search" placeholder="find a skill" spellcheck="false" style="flex:1;min-width:0">
+              <span id="fac-ai-count" class="um-note" style="flex:0 0 auto"></span>
+            </div>
+          </div>
+          <div id="fac-ai-table" class="fc-ai"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Buildings — the grid the build screen draws</legend>
+          <div class="um-note">The tree starts empty: put a building of any of the eight towns in a cell, or load a town's whole tree and change it. One building per cell; its upgrades stack on it unless a level is given a cell of its own. A dependency is a cell above in the same column with nothing between (the arrow). Click a cell to edit it; drag it to an empty cell to move it.</div>
+          <div class="on-row um-span">
+            <span>Preset</span>
+            <select id="fac-preset" title="a shipped town whose whole tree a press puts here"></select>
+            <button id="fac-fill" class="ghost" title="put the town's whole tree on the grid, every field filled from its records — each stays yours to change">Load preset</button>
+            <span id="fac-preset-note" class="um-note" style="flex:1;min-width:0"></span>
+          </div>
+          <div class="fc-grid-wrap">
+            <div id="fac-grid" class="fc-grid"></div>
+            <div id="fac-cell" class="fc-cell-editor">
+              <div class="um-empty">no cell chosen</div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Creatures — what the dwellings hire</legend>
+          <div class="um-note">Per tier: the base creature, its upgrade, and the second upgrade the upgraded dwelling hires beside it. A tier left as “the donor's” keeps hiring the donor's creatures; a tier of yours with no second upgrade hires none. A creature no dwelling hires has no town — the hire screen shows it as a neutral. The creatures are the mod's own (Units…).</div>
+          <div id="fac-dwellings" class="fc-tiers"></div>
+          <label class="on-row um-span" style="margin-top:6px"><span>Towers</span><select id="fac-shooter" title="who mans the siege towers: a creature of the mod, or the donor's"></select></label>
+          <label class="on-row um-span" style="margin-top:6px"><span>On the map</span><select id="fac-map-dwellings" multiple size="4" title="the mod's dwellings (Dwellings…) a RANDOM dwelling of the race may become — a map's random dwelling, the generator's; without any, a random dwelling of the race never stands"></select></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Siege and exterior — whose parts</legend>
+          <div class="on-body um-form">
+            <label class="on-row"><span>Arena</span><select id="fac-siege-arena" class="fc-town"></select></label>
+            <label class="on-row"><span>Walls</span><select id="fac-siege-walls" class="fc-town"></select></label>
+            <label class="on-row"><span>Gate</span><select id="fac-siege-gate" class="fc-town"></select></label>
+            <label class="on-row"><span>Towers</span><select id="fac-siege-towers" class="fc-town"></select></label>
+            <label class="on-row"><span>Moat</span><select id="fac-siege-moat" class="fc-town"></select></label>
+            <details class="um-span he-art"><summary>Siege parts of your own — models where the donor's pieces stand</summary>
+              <div class="um-note">One whole model per piece (four walls in the donor's order; left, right and big tower; the gate; the moat), each stood where the donor's piece stands; the breached and razed models are optional and fall back to the one before. A part with any model of yours is yours whole. The gate of yours does not animate.</div>
+              <div id="fac-siege-own"></div>
+            </details>
+            <label class="on-row"><span>Exterior</span><select id="fac-exterior" class="fc-town" title="whose ten stage models the town shows on the map"></select></label>
+            <div class="on-row"><span>Gates</span><select id="fac-exterior-gates" class="fc-town" title="whose gate hull the hero walks into — an AIGeometry, not a model"></select><input id="fac-exterior-gates-file" type="text" spellcheck="false" placeholder="or an AIGeometry of yours" title="an AIGeometry document of yours (the hull the hero walks into), with its binary under bin/AIGeometries beside it"><button id="fac-exterior-gates-pick" class="ghost he-file">file…</button></div>
+            <label class="on-row"><span>Ground</span><select id="fac-exterior-ground" class="fc-town" title="whose ground plan the town stands on — the tiles it blocks, the ground cut out under its model, the tile a hero enters by. It has to be the model's: another town's leaves a black stripe before the gate and the entrance a row off"></select></label>
+            <details class="um-span he-art"><summary>Exterior, stage by stage</summary><div id="fac-stages" class="fc-tiers"></div></details>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>The race</legend>
+          <div class="on-body um-form">
+            <label class="on-row"><span>Machine</span><select id="fac-machine" title="the native war machine — what the blacksmith sells at the ordinary price"></select></label>
+            <label class="on-row"><span>Music</span><select id="fac-music" class="fc-town" title="whose music the race plays; a race without any is silent"></select></label>
+            <div class="on-row um-span"><span>Silo</span><div id="fac-silo" class="fc-resources"></div></div>
+            <label class="on-row"><span>Moat dmg</span><input id="fac-moat-damage" type="number" min="0" placeholder="donor's"></label>
+            <div class="on-row um-span"><span>Moat spells</span><div id="fac-moat-spells" class="fc-rows"></div><button id="fac-moat-add" class="ghost">+</button></div>
+            <details class="um-span he-art"><summary>Tracks and sounds of your own — over the set's</summary>
+              <div class="um-note">Tracks are .ogg, copied under the game's Music folder on install (the game plays music from loose files, not from an archive). Sounds — the town screen's ambient loop and the clicks of its buildings — are .wav (PCM) or .ogg, carried inside the mod. A slot left blank keeps the set's.</div>
+              <div id="fac-tracks" class="fc-tiers"></div>
+              <div id="fac-sounds" class="fc-tiers" style="margin-top:6px"></div>
+            </details>
+            <label class="on-row um-span"><span>Icons</span>
+              <input id="fac-icons" type="checkbox" title="draw the town's icons in a theme instead of keeping the donor's">
+              <span style="flex:0 0 auto">draw in a theme:</span>
+              <input id="fac-icon-field" type="color" value="#3a1c42" title="field"><input id="fac-icon-rim" type="color" value="#c4a046" title="rim"><input id="fac-icon-ink" type="color" value="#e8dec4" title="ink"><input id="fac-icon-accent" type="color" value="#82cdc3" title="accent">
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pictures of your own — instead of the drawn or the donor's icons</legend>
+          <div class="um-note">PNG or GIF, fitted to the icon's size. A slot left blank is drawn from the theme when there is one, kept the donor's when there is not. A building's icon is set in its cell.</div>
+          <div id="fac-pictures" class="fc-tiers"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Named towns — what a random town of the race is called</legend>
+          <div id="fac-towns" class="fc-rows"></div>
+          <div class="de-foot" style="padding:4px 0 0;justify-content:flex-start"><button id="fac-town-add" class="ghost">Add a town</button></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Lua — on every map</legend>
+          <textarea id="fac-script" class="fc-script" spellcheck="false" placeholder="function BonePit(town) H5EMessageBox(&quot;/Factions/…/texts/click.txt&quot;); end;"></textarea>
+        </fieldset>
+
+        <div id="fac-missing" class="um-note"></div>
+        <div id="fac-form-err" class="on-err"></div>
+      </div>
+      <div class="de-foot">
+        <button id="fac-form-cancel" class="ghost">Cancel</button>
+        <button id="fac-ok" disabled>Save</button>
+      </div>
+    </div>
+  </dialog>
