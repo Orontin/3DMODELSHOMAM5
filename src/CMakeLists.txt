@@ -16,6 +16,7 @@ find_package(Qt6 6.2 REQUIRED COMPONENTS Core Xml)
 # В Qt6 используется qt_add_executable
 qt_add_executable(3DMODELSHOMAM5
     main.cpp
+
 )
 
 # Линкуем библиотеки Qt6
