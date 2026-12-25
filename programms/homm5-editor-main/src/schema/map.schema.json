@@ -1,0 +1,543 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homm5-editor/map.schema.json",
+  "title": "AdvMapDesc",
+  "description": "The map header (<AdvMapDesc>) — the settings behind the original's Adventure Map Properties dialog. Engine-defined and fixed: a map carries a subset of these fields, never foreign ones. Standard JSON Schema plus x- keywords for the game-specific bits (see src/schema.ts): x-registry names a dynamic roster (src/registry.ts), x-ref marks an href/picker, x-widget the control, x-tab the dialog tab, x-mapObjects a pick from the map's own objects, x-readonly a shown-not-edited field, x-advanced a tree-only deep structure.",
+  "type": "object",
+  "x-root": "AdvMapDesc",
+  "properties": {
+    "TileX": { "type": "integer", "title": "Width (tiles)", "x-readonly": true, "description": "Map width. Read-only: resizing means regenerating the terrain grid." },
+    "TileY": { "type": "integer", "title": "Height (tiles)", "x-readonly": true, "description": "Map height. Read-only, like TileX." },
+    "Version": { "type": "integer", "title": "Format version", "x-readonly": true, "description": "Map file format version — the engine's, not the author's." },
+    "CustomGameMap": { "type": "boolean", "title": "Custom game map" },
+
+    "HasSurface": { "type": "boolean", "title": "Has surface", "x-tab": "general" },
+    "HasUnderground": { "type": "boolean", "title": "Has underground level", "x-tab": "general", "description": "A second floor. Toggling generates/removes a whole terrain floor, so the dialog treats it as read-only for now." },
+    "InitialFloor": { "type": "integer", "title": "Initial floor", "minimum": 0, "maximum": 1 },
+
+    "GroundTerrainFileName": { "type": "string", "x-ref": true, "x-readonly": true, "title": "Surface terrain file" },
+    "UndergroundTerrainFileName": { "type": "string", "x-ref": true, "x-readonly": true, "title": "Underground terrain file" },
+
+    "NameFileRef": { "type": "string", "x-ref": true, "x-file": true, "x-widget": "textfile", "x-tab": "general", "title": "Map name", "description": "The visible map name, stored in a sibling UTF-16LE text file this points at." },
+    "DescriptionFileRef": { "type": "string", "x-ref": true, "x-file": true, "x-widget": "textfile", "x-tab": "general", "title": "Map description", "description": "The map description, in a sibling text file." },
+
+    "HeroMaxLevel": { "type": "integer", "title": "Restrict hero level to", "minimum": 0, "maximum": 999, "x-tab": "general", "x-widget": "herolevel", "description": "Highest hero level allowed. 0 = unrestricted." },
+
+    "AmbientLight": { "$ref": "#/$defs/AmbientLight", "title": "Ambient light (inline override)", "x-advanced": true, "description": "An optional inline copy of the whole lighting definition, overriding the GroundAmbientLights preset. Empty on most maps." },
+    "UndergroundAmbientLight": { "$ref": "#/$defs/AmbientLight", "title": "Underground ambient light (inline override)", "x-advanced": true },
+    "GroundAmbientLights": { "type": "array", "x-registry": "ambientLights", "x-ref": true, "x-widget": "dropdown", "x-tab": "general", "title": "Ambient light", "description": "The surface lighting preset (a reference into data/Lights/_(AmbientLight)/). This is what the General-tab dropdown sets.", "items": { "type": "string", "x-registry": "ambientLights", "x-ref": true } },
+    "UndergroundAmbientLights": { "type": "array", "x-registry": "ambientLights", "x-ref": true, "x-widget": "dropdown", "x-tab": "general", "title": "Underground ambient light", "items": { "type": "string", "x-registry": "ambientLights", "x-ref": true } },
+
+    "ReflectiveWater": { "type": "boolean", "title": "Reflective water", "x-tab": "general" },
+    "RandomMoons": { "type": "boolean", "title": "Random moons", "x-tab": "general" },
+    "moons": { "type": "array", "title": "Moons", "x-advanced": true, "items": { "$ref": "#/$defs/Moon" } },
+    "weekIDs": { "type": "array", "title": "Weeks", "x-advanced": true, "description": "Which 'Week of the …' events the map may roll. 74 of the 126 shipped maps carry it; it went undeclared until the schema test stopped reading one hand-picked map. The game's own MoonWeekID enum has 126 members and matches the maps exactly; the A2 PDF's list of the same size does NOT — see docs/TYPE_SPEC.md.", "items": { "type": "string" } },
+
+    "CustomTeams": { "type": "boolean", "title": "Custom teams", "x-tab": "teams", "description": "On: the per-player Team grid is honoured. Off: the engine assigns teams." },
+    "players": { "type": "array", "title": "Players", "x-tab": "players", "minItems": 1, "maxItems": 8, "items": { "$ref": "#/$defs/Player" } },
+
+    "CustomMapGoal": { "type": "boolean", "title": "Custom map goal" },
+    "CustomGoal": { "type": "string", "x-ref": true, "x-file": true, "title": "Custom goal text", "description": "Overrides the goal taken from the first common primary objective." },
+    "ScenarioInformation": { "type": "array", "title": "Scenario information (lobby goal)", "x-advanced": true, "description": "Up to 8 entries shown on the scenario-selection screen.", "items": { "$ref": "#/$defs/Objective" } },
+    "Objectives": { "$ref": "#/$defs/Objectives", "title": "Victory / loss conditions", "x-advanced": true },
+
+    "Birds": { "type": "string", "x-ref": true, "x-registry": "birds", "x-entity": "AdvMapBirds", "x-widget": "dropdown", "title": "Birds", "description": "A bird flock — pick a shipped one, or reference a custom AdvMapBirds saved in the map folder." },
+    "BirdsAmount": { "type": "integer", "title": "Birds amount", "minimum": 0 },
+    "Weather": { "type": "array", "x-registry": "weathers", "x-ref": true, "x-widget": "checklist", "title": "Weather", "description": "Weather layers (AdvMapWeather references).", "items": { "type": "string", "x-registry": "weathers", "x-ref": true, "x-entity": "AdvMapWeather" } },
+    "Wind": { "type": "string", "x-ref": true, "x-registry": "winds", "x-entity": "Wind", "x-widget": "dropdown", "title": "Wind" },
+    "PreLight": { "type": "string", "x-ref": true, "x-registry": "ambientLights", "x-entity": "AmbientLight", "x-widget": "dropdown", "title": "Prelight", "description": "A pre-lighting AmbientLight reference." },
+
+    "MapScript": { "type": "string", "x-ref": true, "x-widget": "script", "x-tab": "script", "title": "Map script", "description": "Reference to the Lua map script. Editing is Phase 5." },
+    "NewDayTrigger": { "$ref": "#/$defs/Trigger", "title": "New-day trigger", "x-advanced": true },
+    "WarFogEnterTrigger": { "$ref": "#/$defs/Trigger", "title": "War-fog-enter trigger", "x-advanced": true },
+    "PWLTutorialHintTrigger": { "type": "string", "title": "PWL tutorial hint trigger", "x-advanced": true },
+
+    "BorderSize": { "type": "integer", "title": "Border size", "minimum": 0 },
+
+    "spellIDs": { "type": "array", "x-registry": "spells", "x-widget": "checklist", "x-tab": "spells", "title": "Enabled spells", "description": "The spells available on this map. Empty = none.", "items": { "type": "string", "x-registry": "spells" } },
+    "artifactIDs": { "type": "array", "x-registry": "artifacts", "x-widget": "checklist", "x-tab": "artifacts", "title": "Enabled artifacts", "items": { "type": "string", "x-registry": "artifacts" } },
+    "isUntransferable": { "type": "array", "x-registry": "artifacts", "x-widget": "checklist", "x-tab": "artifacts", "title": "Untransferable artifacts", "description": "Artifacts that cannot be carried between campaign missions.", "items": { "type": "string", "x-registry": "artifacts" } },
+    "disabledArtifactSets": { "type": "array", "x-tab": "artifacts", "title": "Disabled artifact sets", "description": "Artifact set bonuses turned off. Universe = the set roster (not yet a registry).", "items": { "type": "string" } },
+
+    "AvailableHeroes": { "type": "array", "x-registry": "heroes", "x-ref": true, "x-widget": "checklist", "x-tab": "heroes", "title": "Available heroes", "description": "Heroes that may appear. Empty = none checked.", "items": { "type": "string", "x-registry": "heroes", "x-ref": true } },
+    "AdditionallyRollableHeroes": { "type": "array", "x-registry": "heroes", "x-ref": true, "x-widget": "checklist", "title": "Additionally rollable heroes", "description": "Scenario heroes that should still be rollable.", "items": { "type": "string", "x-registry": "heroes", "x-ref": true } },
+
+    "MapRumours": { "type": "array", "x-tab": "rumours", "title": "Rumours", "items": { "$ref": "#/$defs/Rumour" } },
+
+    "Music": { "type": "string", "x-ref": true, "x-entity": "Music", "title": "Adventure music", "description": "Adventure-map music (not combat)." },
+    "MoonCalendar": { "type": "string", "x-ref": true, "title": "Moon calendar", "x-advanced": true },
+    "MoonCalendarModifications": { "$ref": "#/$defs/MoonCalendarModifications", "title": "Moon calendar modifications", "x-advanced": true },
+    "ImportantArtifacts": { "$ref": "#/$defs/ImportantArtifacts", "title": "Important artifacts", "x-advanced": true },
+
+    "thumbnailImages": { "type": "array", "title": "Thumbnail images", "x-advanced": true, "items": { "type": "string", "x-ref": true } },
+    "PWLPicture": { "type": "string", "x-ref": true, "x-entity": "Texture", "title": "PWL picture", "x-advanced": true },
+    "LoadingScreenSound": { "type": "string", "x-ref": true, "x-entity": "Sound", "title": "Loading-screen sound", "x-advanced": true },
+    "StartScene": { "type": "string", "x-ref": true, "title": "Start scene", "x-advanced": true },
+    "BanTransparency": { "type": "boolean", "title": "Ban transparency" },
+
+    "sRMGProps": { "$ref": "#/$defs/sRMGProps", "title": "Random-map-generator settings", "x-advanced": true },
+    "dialogs": { "type": "array", "title": "Dialogs", "x-advanced": true, "items": { "$ref": "#/$defs/Dialog" } },
+    "RacesRandomGroups": { "type": "array", "title": "Random race groups", "x-advanced": true, "description": "Groups constraining which factions a random-race player may roll — each group bans a set of races.", "items": { "$ref": "#/$defs/RacesRandomGroup" } },
+    "Resources": { "$ref": "#/$defs/Resources", "title": "Resources", "x-advanced": true },
+    "tiles": { "type": "array", "title": "Terrain tile set", "x-advanced": true, "items": { "type": "string", "x-ref": true } },
+    "regions": { "type": "array", "title": "Regions", "x-advanced": true, "items": { "$ref": "#/$defs/Region" } }
+  },
+  "$defs": {
+    "Player": {
+      "type": "object",
+      "title": "Player",
+      "properties": {
+        "Race": { "type": "string", "x-registry": "races", "x-widget": "dropdown", "x-tab": "players", "title": "Race", "default": "TOWN_NO_TYPE" },
+        "Colour": { "type": "string", "title": "Colour", "x-tab": "players", "enum": ["PCOLOR_NEUTRAL", "PCOLOR_RED", "PCOLOR_BLUE", "PCOLOR_GREEN", "PCOLOR_YELLOW", "PCOLOR_ORANGE", "PCOLOR_TEAL", "PCOLOR_PURPLE", "PCOLOR_BROWN"], "default": "PCOLOR_NEUTRAL", "description": "The player's colour, or PCOLOR_NEUTRAL for a side that is not one of the eight. The list and its order are the game's own (Types.xml, PlayerColourSchemes) — PCOLOR_YELLOW was missing here, so the editor could not offer a yellow player at all." },
+        "MainTown": { "type": "string", "x-ref": true, "x-class": "AdvMapTown", "x-tab": "players", "title": "Main town", "description": "A town ON THIS MAP — an href into it, #xpointer(id(<the object's Name>)/AdvMapTown). Every shipped map writes it that way; none names a file." },
+        "MainHero": { "type": "string", "x-ref": true, "x-class": "AdvMapHero", "x-tab": "players", "title": "Main hero", "description": "Where this player begins: a hero ON THIS MAP, as an href — #xpointer(id(<the object's Name>)/AdvMapHero). Never a file of its own, whatever it may have said here before. Written as TEXT instead it looks filled in and reads as blank to the game, and the map dies on load with \"start player does not exist\"." },
+        "StartHero": { "type": "string", "x-ref": true, "x-class": "AdvMapHero", "x-tab": "players", "title": "Start hero", "description": "A hero ON THIS MAP, as an href, the same shape as Main hero. Rare: two of the shipped maps use it." },
+        "HeroInTown": { "type": "boolean", "x-tab": "players", "title": "Generate hero in town" },
+        "CanBeHumanPlayer": { "type": "boolean", "x-tab": "players", "title": "Human playable" },
+        "CanBeComputerPlayer": { "type": "boolean", "x-tab": "players", "title": "Computer playable" },
+        "ActivePlayer": { "type": "boolean", "title": "Active player" },
+        "Team": { "type": "integer", "minimum": 0, "maximum": 8, "x-tab": "teams", "title": "Team", "description": "0 = no team; 1-8 join that team when CustomTeams is on." },
+        "Behaviour": { "type": "string", "x-tab": "players", "enum": ["PB_RANDOM", "PB_WARRIOR", "PB_BUILDER", "PB_EXPLORER", "PB_HUNTER", "PB_VICTIM"], "default": "PB_RANDOM", "title": "AI behaviour", "description": "AI behaviour preset." },
+        "CaptureAbility": { "type": "integer", "x-tab": "players", "title": "Capture ability" },
+        "DefaultBonus": { "type": "string", "x-tab": "players", "enum": ["PLAYER_BONUS_RANDOM", "PLAYER_BONUS_ARTIFACT", "PLAYER_BONUS_GOLD", "PLAYER_BONUS_RESOURCE"], "default": "PLAYER_BONUS_RANDOM", "title": "Default bonus", "description": "The player's starting-bonus type (offered when CanChangeBonus is on)." },
+        "CanChangeBonus": { "type": "boolean", "x-tab": "players", "title": "Can change bonus" },
+        "CanBeDisabled": { "type": "boolean", "x-tab": "players", "title": "Can be disabled" },
+        "ReserveHeroes": { "type": "array", "x-registry": "heroes", "x-ref": true, "x-widget": "checklist", "x-tab": "players", "title": "Reserve heroes", "items": { "type": "string", "x-registry": "heroes", "x-ref": true } },
+        "TavernFilter": { "$ref": "#/$defs/TavernFilter", "title": "Tavern filter" },
+        "VictoryMessageRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Victory message" },
+        "DefeatMessageRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Defeat message" },
+        "AddHeroTrigger": { "$ref": "#/$defs/Trigger", "title": "Add-hero trigger", "x-advanced": true },
+        "RemoveHeroTrigger": { "$ref": "#/$defs/Trigger", "title": "Remove-hero trigger", "x-advanced": true },
+        "Attractors": { "type": "array", "title": "Attractors", "x-advanced": true, "items": { "type": "object" } },
+        "DenyFogOfWarForAllies": { "type": "array", "title": "Deny fog of war for allies", "x-advanced": true, "items": { "type": "object" } }
+      }
+    },
+    "TavernFilter": {
+      "type": "object",
+      "title": "Tavern filter",
+      "properties": {
+        "BannedHeroesRaces": { "type": "array", "x-registry": "races", "x-widget": "checklist", "title": "Banned hero races", "items": { "type": "string", "x-registry": "races" } },
+        "BannedHeroes": { "type": "array", "x-registry": "heroes", "x-widget": "checklist", "title": "Banned heroes", "description": "Banned even by script name.", "items": { "type": "string", "x-registry": "heroes" } },
+        "AllowedHeroes": { "type": "array", "x-registry": "heroes", "x-ref": true, "x-widget": "checklist", "title": "Allowed heroes", "description": "Allowed even if their race is banned.", "items": { "type": "string", "x-registry": "heroes", "x-ref": true } }
+      }
+    },
+    "Rumour": {
+      "type": "object",
+      "title": "Rumour",
+      "properties": {
+        "Text": { "type": "string", "x-ref": true, "x-file": true, "title": "Text" },
+        "Weight": { "type": "integer", "title": "Weight", "minimum": 0, "default": 100, "description": "Relative frequency." },
+        "TownType": { "type": "string", "x-registry": "races", "x-widget": "dropdown", "title": "Town type", "default": "TOWN_NO_TYPE" }
+      }
+    },
+    "Moon": {
+      "type": "object",
+      "title": "Moon",
+      "properties": {
+        "State": { "type": "integer", "title": "State" },
+        "RotationRate": { "type": "number", "title": "Rotation rate" }
+      }
+    },
+    "Trigger": {
+      "type": "object",
+      "title": "Trigger",
+      "description": "A Lua hook: Action.FunctionName names the script function.",
+      "x-advanced": true,
+      "properties": {
+        "Action": { "type": "object", "properties": { "FunctionName": { "type": "string", "title": "Function name" } } }
+      }
+    },
+    "MoonCalendarModifications": {
+      "type": "object",
+      "properties": { "BlockMonstersWeeks": { "type": "boolean", "title": "Block monster weeks" } }
+    },
+    "ImportantArtifacts": {
+      "type": "object",
+      "description": "PreservingArtifacts fall from a hero on a lost battle instead of being lost, so they stay on the map.",
+      "properties": { "PreservingArtifacts": { "type": "array", "x-registry": "artifacts", "x-widget": "checklist", "title": "Preserving artifacts", "items": { "type": "string", "x-registry": "artifacts" } } }
+    },
+    "Resources": {
+      "type": "object",
+      "x-advanced": true,
+      "properties": {
+        "PointLights": { "type": "array", "title": "Point lights", "items": { "type": "object" } },
+        "SavesFilenames": { "type": "array", "title": "Save names", "items": { "$ref": "#/$defs/SaveFilename" } }
+      }
+    },
+    "SaveFilename": {
+      "type": "object", "title": "Save name",
+      "description": "A save this map makes — the campaign's autosave, or one a script asks for — and the text file holding the name the player sees for it.",
+      "properties": {
+        "Name": { "type": "string", "title": "Key", "description": "What the engine or a script calls this save by: `autosave` on the campaign missions, `scene1` on C1M1." },
+        "SaveFilenameFileRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Displayed name" }
+      }
+    },
+    "Vec3": {
+      "type": "object", "title": "Colour / vector",
+      "properties": { "x": { "type": "number", "title": "X / R" }, "y": { "type": "number", "title": "Y / G" }, "z": { "type": "number", "title": "Z / B" } }
+    },
+    "Vec2": {
+      "type": "object", "title": "Vector",
+      "properties": { "x": { "type": "number", "title": "X" }, "y": { "type": "number", "title": "Y" } }
+    },
+    "AmbientLight": {
+      "type": "object",
+      "title": "Ambient light definition",
+      "description": "The full inline lighting struct — colours, sun angles, fog, sky, sky dome. Rarely used as an override; normally the preset ref in GroundAmbientLights is used instead.",
+      "properties": {
+        "InternalName": { "type": "string", "title": "Internal name" },
+        "Name": { "type": "string", "title": "Name" },
+        "NameFileRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Name file" },
+        "LightColor": { "$ref": "#/$defs/Vec3", "title": "Light colour" },
+        "AmbientColor": { "$ref": "#/$defs/Vec3", "title": "Ambient colour" },
+        "ShadeColor": { "$ref": "#/$defs/Vec3", "title": "Shade colour" },
+        "IncidentShadowColor": { "$ref": "#/$defs/Vec3", "title": "Incident shadow colour" },
+        "ParticlesColor": { "$ref": "#/$defs/Vec3", "title": "Particles colour" },
+        "Whitening": { "type": "boolean", "title": "Whitening" },
+        "Pitch": { "type": "number", "title": "Sun pitch" },
+        "Yaw": { "type": "number", "title": "Sun yaw" },
+        "ShadowPitch": { "type": "number", "title": "Shadow pitch" },
+        "ShadowYaw": { "type": "number", "title": "Shadow yaw" },
+        "Sky": { "type": "string", "x-ref": true, "title": "Sky (cube texture)" },
+        "GlossColor": { "$ref": "#/$defs/Vec3", "title": "Gloss colour" },
+        "FogColor": { "$ref": "#/$defs/Vec3", "title": "Fog colour" },
+        "FogStartDistance": { "type": "number", "title": "Fog start distance" },
+        "FogDistance": { "type": "number", "title": "Fog distance" },
+        "VapourHeight": { "type": "number", "title": "Vapour height" },
+        "VapourDensity": { "type": "number", "title": "Vapour density" },
+        "VapourNoiseParam": { "type": "number", "title": "Vapour noise" },
+        "VapourSpeed": { "type": "number", "title": "Vapour speed" },
+        "VapourSwitchTime": { "type": "number", "title": "Vapour switch time" },
+        "VapourColor": { "$ref": "#/$defs/Vec3", "title": "Vapour colour" },
+        "ShadowColor": { "$ref": "#/$defs/Vec3", "title": "Shadow colour" },
+        "InGameUse": { "type": "boolean", "title": "In-game use" },
+        "BackColor": { "$ref": "#/$defs/Vec3", "title": "Back colour" },
+        "GForce2Light": { "type": "string", "x-ref": true, "title": "GForce2 light", "x-advanced": true },
+        "VapourStartHeight": { "type": "number", "title": "Vapour start height" },
+        "BlurStrength": { "type": "number", "title": "Blur strength" },
+        "GroundAmbientColor": { "$ref": "#/$defs/Vec3", "title": "Ground ambient colour" },
+        "MaxShadowHeight": { "type": "number", "title": "Max shadow height" },
+        "SunFlares": { "type": "string", "x-ref": true, "title": "Sun flares", "x-advanced": true },
+        "Haze": { "type": "string", "x-ref": true, "title": "Haze", "x-advanced": true },
+        "CloudTex": { "type": "string", "x-ref": true, "title": "Cloud texture", "x-advanced": true },
+        "CloudSize": { "$ref": "#/$defs/Vec2", "title": "Cloud size" },
+        "CloudDir": { "type": "number", "title": "Cloud direction" },
+        "CloudSpeed": { "type": "number", "title": "Cloud speed" },
+        "Rain": { "type": "string", "x-ref": true, "title": "Rain", "x-advanced": true },
+        "SunFlarePitch": { "type": "number", "title": "Sun flare pitch" },
+        "SunFlareYaw": { "type": "number", "title": "Sun flare yaw" },
+        "ShadowsMaxDetailLength": { "type": "number", "title": "Shadows max detail length" },
+        "HeightFog": { "type": "string", "x-ref": true, "title": "Height fog", "x-advanced": true },
+        "DepthOfField": { "type": "string", "x-ref": true, "title": "Depth of field", "x-advanced": true },
+        "DistanceFog": { "type": "string", "x-ref": true, "title": "Distance fog" },
+        "SkyDome": { "type": "string", "x-ref": true, "title": "Sky dome (model)" },
+        "DymanicLightsModifications": { "$ref": "#/$defs/Vec3", "title": "Dynamic lights modifications" }
+      }
+    },
+    "Wind": {
+      "type": "object", "title": "Wind",
+      "description": "Wind that sways foliage/particles. A shipped one (MapObjects/_(Wind)) or a custom copy in the map folder — same structure.",
+      "properties": {
+        "Angle": { "type": "number", "title": "Angle" },
+        "Mask": { "type": "string", "title": "Mask texture" },
+        "Speed": { "type": "number", "title": "Speed" },
+        "Power": { "type": "number", "title": "Power" },
+        "Scale": { "type": "number", "title": "Scale" }
+      }
+    },
+    "AdvMapBirds": {
+      "type": "object", "title": "Birds",
+      "description": "A bird flock (MapObjects/_(AdvMapBirds) or custom).",
+      "properties": {
+        "Speed": { "type": "number", "title": "Speed" },
+        "Height": { "type": "number", "title": "Height" },
+        "Model": { "type": "string", "x-ref": true, "title": "Model" },
+        "AnimSet": { "type": "string", "x-ref": true, "title": "Animation set" }
+      }
+    },
+    "AdvMapWeather": {
+      "type": "object", "title": "Weather",
+      "properties": {
+        "Effect": { "type": "string", "x-ref": true, "x-entity": "AdvMapEffect", "title": "Effect" },
+        "Height": { "type": "number", "title": "Height" }
+      }
+    },
+    "AdvMapEffect": {
+      "type": "object", "title": "Effect",
+      "properties": {
+        "Instances": { "type": "array", "title": "Instances", "x-advanced": true, "items": { "type": "object" } },
+        "Lights": { "type": "array", "title": "Lights", "x-advanced": true, "items": { "type": "object" } },
+        "Models": { "type": "array", "title": "Models", "x-advanced": true, "items": { "type": "object" } },
+        "WindAffected": { "type": "boolean", "title": "Wind affected" },
+        "WindPower": { "type": "number", "title": "Wind power" },
+        "Duration": { "type": "number", "title": "Duration (s)", "description": "Effect length in seconds (H5, entered by hand)." }
+      }
+    },
+    "Music": {
+      "type": "object", "title": "Music",
+      "description": "Adventure-map music track.",
+      "properties": {
+        "FileName": { "type": "string", "title": "File name" },
+        "FadeIn": { "type": "integer", "title": "Fade in (ms)" },
+        "FadeOut": { "type": "integer", "title": "Fade out (ms)" },
+        "MinPausedTime": { "type": "integer", "title": "Min pause (ms)" },
+        "MaxPausedTime": { "type": "integer", "title": "Max pause (ms)" }
+      }
+    },
+    "Texture": {
+      "type": "object", "title": "Texture",
+      "properties": {
+        "SrcName": { "type": "string", "title": "Source file" },
+        "Type": { "type": "string", "title": "Type", "enum": ["REGULAR", "TEXTURE_2D"] },
+        "ConversionType": { "type": "string", "title": "Conversion type" },
+        "AddrType": { "type": "string", "title": "Address type" },
+        "Format": { "type": "string", "title": "Format" },
+        "Width": { "type": "integer", "title": "Width" },
+        "Height": { "type": "integer", "title": "Height" },
+        "MappingSize": { "type": "integer", "title": "Mapping size", "x-advanced": true },
+        "NMips": { "type": "integer", "title": "Mip levels", "x-advanced": true },
+        "Gain": { "type": "number", "title": "Gain", "x-advanced": true },
+        "InstantLoad": { "type": "boolean", "title": "Instant load", "x-advanced": true },
+        "FlipY": { "type": "boolean", "title": "Flip Y", "x-advanced": true },
+        "UseS3TC": { "type": "boolean", "title": "Use S3TC", "x-advanced": true }
+      }
+    },
+    "Sound": {
+      "type": "object", "title": "Sound",
+      "properties": {
+        "SrcName": { "type": "string", "title": "Source file" },
+        "uid": { "type": "string", "title": "GUID", "x-readonly": true },
+        "Loop": { "type": "boolean", "title": "Loop" },
+        "Is3D": { "type": "boolean", "title": "3D" },
+        "MinDistance": { "type": "number", "title": "Min distance" },
+        "MaxDistance": { "type": "number", "title": "Max distance" },
+        "Priority": { "type": "integer", "title": "Priority" },
+        "EndingSamples": { "type": "integer", "title": "Ending samples", "x-advanced": true },
+        "StartSamples": { "type": "integer", "title": "Start samples", "x-advanced": true },
+        "FrequencyVar": { "type": "number", "title": "Frequency var", "x-advanced": true },
+        "VolumeBase": { "type": "number", "title": "Volume" },
+        "VolumeVar": { "type": "number", "title": "Volume var", "x-advanced": true },
+        "FinalSound": { "type": "string", "x-ref": true, "title": "Final sound", "x-advanced": true },
+        "NeedLocalization": { "type": "boolean", "title": "Need localization", "x-advanced": true }
+      }
+    },
+    "Objective": {
+      "type": "object",
+      "title": "Objective",
+      "description": "A scenario-info or victory/loss objective.",
+      "properties": {
+        "Name": { "type": "string", "title": "Name", "x-nameOf": "objective", "description": "A referenceable name — usable from scripts and from other objectives' Dependencies." },
+        "CaptionFileRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Caption" },
+        "ObscureCaptionFileRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Obscure caption", "x-advanced": true },
+        "DescriptionFileRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Description" },
+        "ProgressCommentsFileRef": { "type": "string", "x-ref": true, "x-file": true, "title": "Progress comments", "x-advanced": true },
+        "Kind": { "type": "string", "title": "Kind", "enum": ["OBJECTIVE_KIND_MANUAL", "OBJECTIVE_KIND_SCENARIO_INFO", "OBJECTIVE_KIND_DEFEAT_ALL", "OBJECTIVE_KIND_CAPTURE_OBJECT", "OBJECTIVE_KIND_OBTAIN_ARTIFACT", "OBJECTIVE_KIND_COLLECT_RESOURCES", "OBJECTIVE_KIND_ASSEMBLE_ARMY", "OBJECTIVE_KIND_BUILD_GRAAL", "OBJECTIVE_KIND_HERO_MUST_SURVIVE", "OBJECTIVE_KIND_STAY_UNDEFEATED", "OBJECTIVE_KIND_STAY_WITH_HEROES", "OBJECTIVE_KIND_OPEN_BORDER_GUARD"] },
+        "Parameters": { "type": "array", "title": "Parameters", "x-advanced": true, "description": "Arguments for the objective's Kind: the name of the object to capture, the number of creatures to assemble. What they mean depends on Kind — the shipped missions put object names (`zastava`, `Isabell`) and plain numbers here.", "items": { "type": "string" } },
+        "Timeout": { "type": "integer", "title": "Timeout", "default": -1 },
+        "Holdout": { "type": "integer", "title": "Holdout", "default": -1 },
+        "CheckDelay": { "type": "integer", "title": "Check delay", "default": -1 },
+        "Dependencies": { "type": "array", "title": "Dependencies", "description": "Other objectives that must complete first, by Name.", "items": { "type": "string", "x-nameRef": "objective" } },
+        "InstantVictory": { "type": "boolean", "title": "Instant victory" },
+        "TargetGlance": { "$ref": "#/$defs/TargetGlance", "title": "Target glance", "x-advanced": true },
+        "Award": { "$ref": "#/$defs/Award", "title": "Award" },
+        "TakeContribution": { "type": "boolean", "title": "Take contribution" },
+        "CanUncomplete": { "type": "boolean", "title": "Can uncomplete" },
+        "IsInitialyActive": { "type": "boolean", "title": "Initially active", "default": true },
+        "IsInitialyVisible": { "type": "boolean", "title": "Initially visible", "default": true },
+        "IsHidden": { "type": "boolean", "title": "Hidden" },
+        "Ignore": { "type": "boolean", "title": "Ignore" },
+        "ShowCompleted": { "type": "boolean", "title": "Show completed", "default": true },
+        "NeedComplete": { "type": "boolean", "title": "Need complete", "default": true },
+        "AllowMultipleActivations": { "type": "boolean", "title": "Allow multiple activations" },
+        "AllowMultipleCompletions": { "type": "boolean", "title": "Allow multiple completions" },
+        "StateChangeTrigger": { "$ref": "#/$defs/Trigger", "title": "State-change trigger", "x-advanced": true },
+        "SoundActivated": { "type": "string", "x-ref": true, "title": "Sound: activated", "x-advanced": true },
+        "SoundComplete": { "type": "string", "x-ref": true, "title": "Sound: complete", "x-advanced": true },
+        "SoundFailed": { "type": "string", "x-ref": true, "title": "Sound: failed", "x-advanced": true }
+      }
+    },
+    "TargetGlance": {
+      "type": "object", "title": "Target glance", "x-advanced": true,
+      "description": "Camera glance toward a target when the objective activates.",
+      "properties": {
+        "Target": { "$ref": "#/$defs/Target", "title": "Target" },
+        "Radius": { "type": "integer", "title": "Radius", "default": 10 },
+        "Duration": { "type": "integer", "title": "Duration", "default": 5000 }
+      }
+    },
+    "Target": {
+      "type": "object", "title": "Target",
+      "properties": {
+        "Type": { "type": "string", "title": "Type", "enum": ["ADV_TARGET_NONE", "ADV_TARGET_COORDS", "ADV_TARGET_OBJECT"], "default": "ADV_TARGET_NONE" },
+        "Name": { "type": "string", "title": "Object", "x-nameRef": "object", "description": "The named object this targets (when Type is by object)." },
+        "Coords": { "$ref": "#/$defs/Coords", "title": "Coordinates" }
+      }
+    },
+    "Coords": {
+      "type": "object", "title": "Coordinates",
+      "properties": {
+        "FloorID": { "type": "integer", "title": "Floor", "minimum": 0, "maximum": 1 },
+        "cell": { "type": "object", "title": "Cell", "properties": { "x": { "type": "integer", "title": "X" }, "y": { "type": "integer", "title": "Y" } } }
+      }
+    },
+    "Award": {
+      "type": "object", "title": "Award",
+      "description": "What completing the objective grants.",
+      "properties": {
+        "Type": { "type": "string", "title": "Type", "enum": ["AWARD_NONE", "AWARD_EXPERIENCE", "AWARD_RESOURCE", "AWARD_ARTIFACT"], "default": "AWARD_NONE" },
+        "Experience": { "type": "integer", "title": "Experience" },
+        "Resources": { "$ref": "#/$defs/Resources7", "title": "Resources" },
+        "Attribute": { "type": "string", "title": "Attribute", "enum": ["HERO_ATTRIB_ATTACK", "HERO_ATTRIB_DEFENCE", "HERO_ATTRIB_SPELLPOWER", "HERO_ATTRIB_KNOWLEDGE"], "default": "HERO_ATTRIB_DEFENCE", "description": "Which attribute an AWARD_EXPERIENCE-style award raises. The default is the original editor's own: 2586 of the 2593 awards across the shipped maps carry DEFENCE, whatever the award is." },
+        "AttributeAmount": { "type": "integer", "title": "Attribute amount" },
+        "ArtifactID": { "type": "string", "x-registry": "artifacts", "x-widget": "dropdown", "title": "Artifact", "default": "ARTIFACT_NONE" },
+        "SpellID": { "type": "string", "x-registry": "spells", "x-widget": "dropdown", "title": "Spell", "default": "SPELL_NONE" },
+        "ArmySlot": { "$ref": "#/$defs/ArmySlot", "title": "Army" },
+        "SpellPoints": { "type": "integer", "title": "Spell points" },
+        "Morale": { "type": "integer", "title": "Morale" },
+        "Luck": { "type": "integer", "title": "Luck" },
+        "SkillWithMastery": { "$ref": "#/$defs/SkillWithMastery", "title": "Skill" }
+      }
+    },
+    "SkillWithMastery": {
+      "type": "object", "title": "Skill with mastery",
+      "properties": {
+        "Mastery": { "$ref": "#/$defs/Mastery", "title": "Mastery" },
+        "SkillID": { "type": "string", "x-registry": "skills", "x-widget": "dropdown", "title": "Skill", "default": "HERO_SKILL_NONE" }
+      }
+    },
+    "Mastery": { "type": "string", "title": "Mastery", "enum": ["MASTERY_NONE", "MASTERY_BASIC", "MASTERY_ADVANCED", "MASTERY_EXPERT", "MASTERY_ULTIMATE"] },
+    "Resources7": {
+      "type": "object", "title": "Resources",
+      "properties": {
+        "Wood": { "type": "integer", "title": "Wood" }, "Ore": { "type": "integer", "title": "Ore" },
+        "Mercury": { "type": "integer", "title": "Mercury" }, "Crystal": { "type": "integer", "title": "Crystal" },
+        "Sulfur": { "type": "integer", "title": "Sulfur" }, "Gem": { "type": "integer", "title": "Gem" },
+        "Gold": { "type": "integer", "title": "Gold" }
+      }
+    },
+    "ArmySlot": {
+      "type": "object", "title": "Army stack",
+      "properties": {
+        "Creature": { "type": "string", "x-registry": "creatures", "x-widget": "dropdown", "title": "Creature", "default": "CREATURE_UNKNOWN" },
+        "Count": { "type": "integer", "title": "Count", "minimum": 0 }
+      }
+    },
+    "Region": {
+      "type": "object", "title": "Region",
+      "description": "A named map rectangle with enter triggers — used from scripts.",
+      "properties": {
+        "Floor": { "type": "integer", "title": "Floor", "minimum": 0, "maximum": 1 },
+        "Rect": { "$ref": "#/$defs/Rect", "title": "Rectangle" },
+        "Name": { "type": "string", "title": "Name", "x-nameOf": "region" },
+        "Color": { "$ref": "#/$defs/Vec3", "title": "Colour" },
+        "EnterAndStopTrigger": { "$ref": "#/$defs/Trigger", "title": "Enter-and-stop trigger" },
+        "EnterWithoutStopTrigger": { "$ref": "#/$defs/Trigger", "title": "Enter-without-stop trigger" }
+      }
+    },
+    "Rect": {
+      "type": "object", "title": "Rectangle",
+      "properties": {
+        "x1": { "type": "integer", "title": "X1" }, "y1": { "type": "integer", "title": "Y1" },
+        "x2": { "type": "integer", "title": "X2" }, "y2": { "type": "integer", "title": "Y2" }
+      }
+    },
+    "Dialog": {
+      "type": "object", "title": "Dialog",
+      "description": "An in-game dialogue: a camera setup and a list of spoken sentences.",
+      "properties": {
+        "Sentences": { "type": "array", "title": "Sentences", "items": { "$ref": "#/$defs/Sentence" } },
+        "Camera": { "$ref": "#/$defs/DialogCamera", "title": "Camera" },
+        "Floor": { "type": "integer", "title": "Floor", "minimum": 0, "maximum": 1 },
+        "BackgroundMusicVolume": { "type": "integer", "title": "Music volume" },
+        "BackgroundGeneralSoundVolume": { "type": "integer", "title": "Sound volume" },
+        "BackgroundAmbientVolume": { "type": "integer", "title": "Ambient volume" },
+        "SpeechVolume": { "type": "integer", "title": "Speech volume" }
+      }
+    },
+    "Sentence": {
+      "type": "object", "title": "Sentence",
+      "properties": {
+        "Text": { "type": "string", "x-ref": true, "x-file": true, "title": "Text" },
+        "Sound": { "type": "string", "x-ref": true, "title": "Sound" },
+        "Pause": { "type": "number", "title": "Pause" }
+      }
+    },
+    "DialogCamera": {
+      "type": "object", "title": "Camera",
+      "properties": {
+        "Rod": { "type": "number", "title": "Rod" }, "Pitch": { "type": "number", "title": "Pitch" },
+        "Yaw": { "type": "number", "title": "Yaw" }, "Roll": { "type": "number", "title": "Roll" },
+        "FOV": { "type": "number", "title": "FOV" },
+        "ClipDistanceMin": { "type": "number", "title": "Clip min", "x-advanced": true },
+        "ClipDistanceMax": { "type": "number", "title": "Clip max", "x-advanced": true },
+        "Anchor": { "$ref": "#/$defs/Vec3", "title": "Anchor" }
+      }
+    },
+    "Objectives": {
+      "type": "object",
+      "title": "Objectives",
+      "description": "Victory/loss conditions: Primary and Secondary, each Common plus PlayerSpecific per player.",
+      "properties": {
+        "Primary": { "$ref": "#/$defs/ObjectiveGroup", "title": "Primary" },
+        "Secondary": { "$ref": "#/$defs/ObjectiveGroup", "title": "Secondary" }
+      }
+    },
+    "ObjectiveGroup": {
+      "type": "object",
+      "properties": {
+        "Common": { "$ref": "#/$defs/ObjectiveSet", "title": "Common" },
+        "PlayerSpecific": { "type": "array", "title": "Player-specific", "items": { "$ref": "#/$defs/ObjectiveSet" } }
+      }
+    },
+    "ObjectiveSet": {
+      "type": "object",
+      "properties": {
+        "Objectives": { "type": "array", "title": "Objectives", "items": { "$ref": "#/$defs/Objective" } },
+        "DieInWeekWithoutTowns": { "type": "boolean", "title": "Die in a week without towns", "default": true }
+      }
+    },
+    "sRMGProps": {
+      "type": "object",
+      "title": "Random map generator settings",
+      "x-advanced": true,
+      "properties": {
+        "RMGmap": { "type": "boolean", "title": "Is RMG map" },
+        "RMGversion": { "type": "integer", "title": "RMG version", "x-advanced": true },
+        "RMGstartseed": { "type": "integer", "title": "Start seed" },
+        "RMGguid": { "type": "string", "title": "GUID", "x-readonly": true, "x-advanced": true },
+        "InitialParams": { "$ref": "#/$defs/RMGParams", "title": "Initial params" }
+      }
+    },
+    "RMGParams": {
+      "type": "object", "title": "RMG parameters",
+      "properties": {
+        "MapSize": { "type": "string", "title": "Map size", "description": "MAP_SIZE_*" },
+        "Players": { "type": "integer", "title": "Players" },
+        "Template": { "type": "string", "x-ref": true, "title": "Template" },
+        "WaterAmount": { "type": "string", "title": "Water amount", "description": "WATER_*" },
+        "MonsterLevel": { "type": "string", "title": "Monster level", "description": "MONSTER_LEVEL_*" },
+        "HasUnderground": { "type": "boolean", "title": "Has underground" },
+        "PlayersInfo": { "type": "array", "title": "Players info", "items": { "$ref": "#/$defs/RMGPlayer" } },
+        "MapName": { "type": "string", "title": "Map name" },
+        "RandomTowns": { "type": "boolean", "title": "Random towns" },
+        "Minimap": { "type": "boolean", "title": "Minimap" },
+        "ResourceMultiplier": { "type": "string", "title": "Resource multiplier", "description": "RESOURCE_*" },
+        "ExpMultiplier": { "type": "string", "title": "Experience multiplier", "description": "EXP_*" },
+        "Grail": { "type": "boolean", "title": "Grail" }
+      }
+    },
+    "RacesRandomGroup": {
+      "type": "object", "title": "Random race group",
+      "properties": {
+        "BannedRaces": { "type": "array", "x-registry": "races", "x-widget": "checklist", "title": "Banned races", "items": { "type": "string", "x-registry": "races" } }
+      }
+    },
+    "RMGPlayer": {
+      "type": "object", "title": "RMG player",
+      "properties": {
+        "Race": { "type": "string", "title": "Race" },
+        "StartHero": { "type": "string", "x-ref": true, "x-mapObjects": "hero", "title": "Start hero" }
+      }
+    }
+  }
+}

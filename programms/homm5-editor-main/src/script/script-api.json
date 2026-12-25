@@ -1,0 +1,1973 @@
+[
+ {
+  "name": "AddCreature",
+  "params": "side, type, number, x = -1, y = -1",
+  "group": "COMBAT"
+ },
+ {
+  "name": "AddHeroCreatures",
+  "params": "heroName, creatureID, quantity",
+  "group": "Heroes",
+  "summary": "Put creatures into a hero's army.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   },
+   {
+    "name": "creatureID",
+    "type": "CREATURE_*",
+    "desc": "Which creature to add."
+   },
+   {
+    "name": "quantity",
+    "type": "number",
+    "desc": "How many. Must be positive."
+   }
+  ],
+  "example": "AddHeroCreatures(HERO_NAME, CREATURE_ARCHER, 20);"
+ },
+ {
+  "name": "AddObjectCreatures",
+  "params": "objectName, creatureID, quantity",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "AllowHeroHiringByRaceForAI",
+  "params": "playerID, townTypeID, allow",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "AllowHeroHiringByRaceInTown",
+  "params": "townName, townTypeID, allow",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "AllowHiringOfHeroForAI",
+  "params": "playerID, heroName, allow",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "AllowHiringOfHeroInTown",
+  "params": "townName, heroName, allow",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "AllowOpenFogOfWarForAlly",
+  "params": "actingPlayer, fogSeeAllyPlayer, allow=1/0",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "AllowPlayerTavernHero",
+  "params": "playerID, heroName, allow",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "AllowPlayerTavernRace",
+  "params": "playerID, townTypeID, allow",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "BlockGame",
+  "params": "",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "BlockTownGarrisonForAI",
+  "params": "townName, isBlocked",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "CalcHeroMoveCost",
+  "params": "heroName, x, y, floorID = -1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "CanMoveHero",
+  "params": "heroName, x, y, floorID = -1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "ChangeHeroStat",
+  "params": "heroName, statID, delta",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "ControlHeroCustomAbility",
+  "params": "heroName, customAbilityID, customAbilityMode",
+  "group": "HEROES"
+ },
+ {
+  "name": "CreateCaravan",
+  "params": "caravanName, caravanPlayer, floorID, x, y, destFloorID, destX, destY",
+  "group": "TOWN"
+ },
+ {
+  "name": "CreateDwelling",
+  "params": "scriptName, townType, creaturesTier, ownerPlayer, x, y, floorID, rotation = 0",
+  "group": "OBJECTS"
+ },
+ {
+  "name": "CreateMonster",
+  "params": "monsterName, creatureType, creaturesCount, x, y, floorID, mood= MONSTER_MOOD_AGGRESSIVE, courage= MONSTER_COURAGE_CAN_FLEE_JOIN, rotation= 0",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "CreatureHired",
+  "params": "type, number",
+  "group": "TOWN"
+ },
+ {
+  "name": "DenyAIHeroesFlee",
+  "params": "PlayerID, isDenied, enemyHeroName = \"\"",
+  "group": "TOWN"
+ },
+ {
+  "name": "DenyAIHeroFlee",
+  "params": "heroName, isDenied, enemyHeroName = \"\"",
+  "group": "TOWN"
+ },
+ {
+  "name": "DenyGarrisonCreaturesTakeAway",
+  "params": "garrisonName, deny = 1/0",
+  "group": "OBJECTS"
+ },
+ {
+  "name": "DeployReserveHero",
+  "params": "heroName, x, y, floor",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "DestroyTownBuildingToLevel",
+  "params": "townName, buildingID, level, canRebuild = 1",
+  "group": "TOWNS"
+ },
+ {
+  "name": "DisableAutoEnterTown",
+  "params": "townName, disable",
+  "group": "TOWNS"
+ },
+ {
+  "name": "DoNotGiveTurnToPlayerAIIfNoTownsAndActiveHeroes",
+  "params": "playerID, enable",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "EditorHeroWearing",
+  "params": "player, members, count",
+  "group": "Ours · Artifact sets",
+  "summary": "The first hero of a player wearing at least N of these artifacts.",
+  "args": [
+   {
+    "name": "player",
+    "type": "PLAYER_*",
+    "desc": "Whose heroes to look through."
+   },
+   {
+    "name": "members",
+    "type": "table",
+    "desc": "Artifact ids — a set's `<Set>_MEMBERS` list."
+   },
+   {
+    "name": "count",
+    "type": "number",
+    "desc": "How many have to be worn."
+   }
+  ],
+  "returns": "The hero's name, or nil when none of them qualifies.",
+  "example": "local hero = EditorHeroWearing(player, H3UndeadKing_MEMBERS, 3);"
+ },
+ {
+  "name": "EditorTest",
+  "params": "",
+  "group": "Ours · Plumbing",
+  "summary": "Write one line to the extension's log — proof that the map's Lua reaches the extension.",
+  "args": [],
+  "example": "EditorTest();"
+ },
+ {
+  "name": "EditorWornCount",
+  "params": "hero, members",
+  "group": "Ours · Artifact sets",
+  "summary": "How many of these artifacts the hero is WEARING.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   },
+   {
+    "name": "members",
+    "type": "table",
+    "desc": "Artifact ids — a set's `<Set>_MEMBERS` list."
+   }
+  ],
+  "returns": "The count worn. A piece in the backpack does not count.",
+  "example": "EditorWornCount(hero, H3UndeadKing_MEMBERS)"
+ },
+ {
+  "name": "EnableAIHeroHiring",
+  "params": "playerID, townName, enable",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "EnableAutoFinish",
+  "params": "enable",
+  "group": "COMBAT"
+ },
+ {
+  "name": "EnableCinematicCamera",
+  "params": "enable",
+  "group": "COMBAT"
+ },
+ {
+  "name": "EnableHeroAI",
+  "params": "heroName, enable",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "Finish",
+  "params": "winnerSide",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GenerateMonsters",
+  "params": "monsterTypeID, countGroupsMin, countGroupsMax, countInGroupMin, countInGroupMax",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetAllNames",
+  "params": "filter = 0",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetArtifactSetItemsCount",
+  "params": "heroName, artifactSetID, onlyCombined=1",
+  "group": "HEROES"
+ },
+ {
+  "name": "GetAttackerCreatures",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetAttackerHero",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetAttackerWarMachine",
+  "params": "type",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetAttackerWarMachines",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetBuildingType",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetCreatureNumber",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetCreatureType",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetCurrentMoonWeek",
+  "params": "",
+  "group": "GAME"
+ },
+ {
+  "name": "GetCurrentPlayer",
+  "params": "",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetDate",
+  "params": "dateTypeID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetDefenderBuilding",
+  "params": "type",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetDefenderBuildings",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetDefenderCreatures",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetDefenderHero",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetDefenderWarMachine",
+  "params": "type",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetDefenderWarMachines",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetDifficulty",
+  "params": "",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetGameVar",
+  "params": "name, default",
+  "group": "Flow",
+  "summary": "Read a persistent script variable, with a default if unset.",
+  "args": [
+   {
+    "name": "name",
+    "type": "string",
+    "desc": "The variable name."
+   },
+   {
+    "name": "default",
+    "type": "any",
+    "desc": "Returned when the variable is unset."
+   }
+  ],
+  "returns": "The stored value, or the default.",
+  "example": "if GetGameVar( \"temp.C1M1.num_combat\", 0 ) == '0' then … end;"
+ },
+ {
+  "name": "GetHeroCreatures",
+  "params": "heroName, creatureID",
+  "group": "Heroes",
+  "summary": "Count how many of a creature are in a hero's army.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   },
+   {
+    "name": "creatureID",
+    "type": "CREATURE_*",
+    "desc": "Which creature, e.g. CREATURE_FOOTMAN."
+   }
+  ],
+  "returns": "The number of that creature the hero has (0 if none).",
+  "example": "nFootman = GetHeroCreatures(HERO_NAME, CREATURE_FOOTMAN);"
+ },
+ {
+  "name": "GetHeroCreaturesTypes",
+  "params": "heroName",
+  "group": "Heroes",
+  "summary": "Which creatures a hero's army holds, slot by slot.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   }
+  ],
+  "returns": "SEVEN separate numbers, not a table: the distinct creature ids in slot order, padded with zeroes. A hero with two stacks of archers and one of marksmen answers CREATURE_ARCHER, CREATURE_MARKSMAN, 0, 0, 0, 0, 0.",
+  "example": "local a, b, c, d, e, f, g = GetHeroCreaturesTypes(HERO_NAME);"
+ },
+ {
+  "name": "GetHeroLevel",
+  "params": "heroname",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetHeroName",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetHeroSkillMastery",
+  "params": "heroName, skillID",
+  "group": "TOWN"
+ },
+ {
+  "name": "GetHeroStat",
+  "params": "heroName, statID",
+  "group": "Heroes",
+  "summary": "Read one of a hero's stats.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   },
+   {
+    "name": "statID",
+    "type": "STAT_*",
+    "desc": "Which stat, e.g. STAT_MOVE_POINTS."
+   }
+  ],
+  "returns": "The stat value.",
+  "example": "local ap = GetHeroStat(\"Isabell\", STAT_MOVE_POINTS);"
+ },
+ {
+  "name": "GetObjectCreature",
+  "params": "objectName, creatureID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetObjectCreaturesTypes",
+  "params": "objectName",
+  "group": "ARMIES"
+ },
+ {
+  "name": "GetObjectiveProgress",
+  "params": "objectiveName, playerID = PLAYER_1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetObjectiveState",
+  "params": "objectiveName, playerID = PLAYER_1",
+  "group": "Objectives",
+  "summary": "Read a quest objective's current state.",
+  "args": [
+   {
+    "name": "objectiveName",
+    "type": "name",
+    "desc": "The objective's handle."
+   },
+   {
+    "name": "playerID",
+    "type": "PLAYER_*",
+    "desc": "Whose quest log to read."
+   }
+  ],
+  "returns": "The OBJECTIVE_* state, or OBJECTIVE_UNKNOWN if never set.",
+  "example": "if GetObjectiveState(\"prim2\") == OBJECTIVE_UNKNOWN then SetObjectiveState(\"prim2\", OBJECTIVE_ACTIVE); end;"
+ },
+ {
+  "name": "GetObjectOwner",
+  "params": "objectName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetObjectPosition",
+  "params": "objectName",
+  "group": "Objects",
+  "summary": "Find an object's position on the map.",
+  "args": [
+   {
+    "name": "objectName",
+    "type": "name",
+    "desc": "The object's (or hero's) Name handle."
+   }
+  ],
+  "returns": "Three values: x, y, floor.",
+  "example": "x, y, fl = GetObjectPosition('zastava');"
+ },
+ {
+  "name": "GetObjectsInRegion",
+  "params": "regionName, objectType",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetPlayerHeroes",
+  "params": "playerID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetPlayerResource",
+  "params": "player, resourceKind",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetPlayerSelectedCampaignBonusIndex",
+  "params": "playerID",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "GetSavedCombatArmyCreatureInfo",
+  "params": "combatIndex, forWinner, creatureIndex",
+  "group": "COMBATS"
+ },
+ {
+  "name": "GetSavedCombatArmyCreaturesCount",
+  "params": "combatIndex, forWinner",
+  "group": "COMBATS"
+ },
+ {
+  "name": "GetSavedCombatArmyHero",
+  "params": "combatIndex, forWinner",
+  "group": "COMBATS"
+ },
+ {
+  "name": "GetSavedCombatArmyPlayer",
+  "params": "combatIndex, forWinner",
+  "group": "COMBATS"
+ },
+ {
+  "name": "GetSavedCombatResult",
+  "params": "combatIndex",
+  "group": "COMBATS"
+ },
+ {
+  "name": "GetTownBuildingLevel",
+  "params": "townName, buildingID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetTownBuildingLimitLevel",
+  "params": "townName, buildingID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetTownBuildingMaxLevel",
+  "params": "townName, buildingID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetTownHero",
+  "params": "townName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GetUnitPosition",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GetWarMachineType",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "GiveArtefact",
+  "params": "heroname, artefactID, [bindToHero = 0]",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GiveExp",
+  "params": "heroName, amount",
+  "group": "Heroes",
+  "summary": "Grant experience points to a hero.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   },
+   {
+    "name": "amount",
+    "type": "number",
+    "desc": "Experience to add."
+   }
+  ],
+  "example": "GiveExp('Isabell', 500);"
+ },
+ {
+  "name": "GiveHeroSkill",
+  "params": "heroName, skillID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "GiveHeroWarMachine",
+  "params": "heroName, warMachineType",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "H5EAnnounceGain",
+  "params": "",
+  "group": "Ours · Plumbing",
+  "summary": "Ask for the next gain a hero receives to be announced on screen.",
+  "args": [],
+  "example": "H5EAnnounceGain(); TeachHeroSpell(hero, spell);"
+ },
+ {
+  "name": "H5EAnswer",
+  "params": "spell, verdict",
+  "group": "Ours · Heroes and spells",
+  "summary": "Say whether an adventure spell of the mod may be cast now.",
+  "args": [
+   {
+    "name": "spell",
+    "type": "SPELL_*",
+    "desc": "The spell's number."
+   },
+   {
+    "name": "verdict",
+    "type": "number",
+    "desc": "1 (or anything but 0) for yes, 0 for no."
+   }
+  ],
+  "example": "H5EAnswer(spell, now);"
+ },
+ {
+  "name": "H5EArmySlots",
+  "params": "hero",
+  "group": "Ours · Heroes and spells",
+  "summary": "How many slots of a hero's army are taken.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   }
+  ],
+  "returns": "The number of taken slots, 0 to 7; nil when there is no such hero or army.",
+  "example": "if H5EArmySlots(hero) < 7 then AddHeroCreatures(hero, c, n); end;"
+ },
+ {
+  "name": "H5EAskCount",
+  "params": "creature, becomes, most",
+  "group": "Ours · Windows",
+  "summary": "Put up the game's own count slider. Answers nothing — see ShowSliderDialog.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "What the player is counting."
+   },
+   {
+    "name": "becomes",
+    "type": "CREATURE_*",
+    "desc": "What they turn into."
+   },
+   {
+    "name": "most",
+    "type": "number",
+    "desc": "The largest number the slider will reach."
+   }
+  ],
+  "example": "H5EAskCount(CREATURE_GRAND_ELF, CREATURE_SHARP_SHOOTER, 12);"
+ },
+ {
+  "name": "H5EAskedCount",
+  "params": "",
+  "group": "Ours · Windows",
+  "summary": "What the count slider was answered with, if it has been.",
+  "args": [],
+  "returns": "Nothing while the window is open; the chosen number once OK is pressed; -1 when it was closed without an answer.",
+  "example": "local n = H5EAskedCount(); if n ~= nil then ... end;"
+ },
+ {
+  "name": "H5ECanHoldSpell",
+  "params": "hero, spell",
+  "group": "Ours · Heroes and spells",
+  "summary": "The school half of H5ECanLearnSpell on its own: whether spells of that kind are for this hero at all.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   },
+   {
+    "name": "spell",
+    "type": "SPELL_*",
+    "desc": "The spell."
+   }
+  ],
+  "returns": "1 when his kind may hold it; nothing otherwise.",
+  "example": "if H5ECanHoldSpell(hero, spell) == nil then -- refused for what he IS"
+ },
+ {
+  "name": "H5ECanLearnSpell",
+  "params": "hero, spell",
+  "group": "Ours · Heroes and spells",
+  "summary": "Whether a hero may learn a spell now — school, skill, mastery and level, as the game decides.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   },
+   {
+    "name": "spell",
+    "type": "SPELL_*",
+    "desc": "The spell."
+   }
+  ],
+  "returns": "1 when he may; nothing when he may not, or when there is no such hero or spell.",
+  "example": "if H5ECanLearnSpell(hero, SPELL_MAGIC_ARROW) ~= nil then TeachHeroSpell(hero, SPELL_MAGIC_ARROW); end;"
+ },
+ {
+  "name": "H5ECasterKnown",
+  "params": "",
+  "group": "Ours · Heroes and spells",
+  "summary": "Whether the extension holds the hero whose adventure spell this is.",
+  "args": [],
+  "returns": "1 when it does; nothing when nobody is casting.",
+  "example": "if H5ECasterKnown() ~= nil then ... end;"
+ },
+ {
+  "name": "H5ECombatTest",
+  "params": "",
+  "group": "Ours · Battle",
+  "summary": "Write one line to the extension's log — proof that a battle's script reaches the extension.",
+  "args": [],
+  "example": "H5ECombatTest();"
+ },
+ {
+  "name": "H5ECreatureAt",
+  "params": "n, minTier = 1, maxTier = 7",
+  "group": "Ours · Creatures",
+  "summary": "The id of the Nth creature within the tiers asked, in the table's own order.",
+  "args": [
+   {
+    "name": "n",
+    "type": "number",
+    "desc": "Which one — the first is 1."
+   },
+   {
+    "name": "minTier",
+    "type": "number",
+    "desc": "The lowest tier counted."
+   },
+   {
+    "name": "maxTier",
+    "type": "number",
+    "desc": "The highest tier counted."
+   }
+  ],
+  "returns": "A CREATURE_* number; nothing past the last.",
+  "example": "local c = H5ECreatureAt(random(H5ECreatureCount(3, 6)) + 1, 3, 6);"
+ },
+ {
+  "name": "H5ECreatureCost",
+  "params": "creature, resource = 6",
+  "group": "Ours · Creatures",
+  "summary": "What one of a creature costs, in one resource.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "The creature."
+   },
+   {
+    "name": "resource",
+    "type": "number",
+    "desc": "The game's resource number; gold is 6."
+   }
+  ],
+  "returns": "The price of one.",
+  "example": "local gold = H5ECreatureCost(CREATURE_ANGEL);"
+ },
+ {
+  "name": "H5ECreatureCount",
+  "params": "minTier = 1, maxTier = 7",
+  "group": "Ours · Creatures",
+  "summary": "How many creatures the game's table holds — the mod's own included — within the tiers asked.",
+  "args": [
+   {
+    "name": "minTier",
+    "type": "number",
+    "desc": "The lowest tier counted."
+   },
+   {
+    "name": "maxTier",
+    "type": "number",
+    "desc": "The highest tier counted."
+   }
+  ],
+  "returns": "The count; 0 when the filter leaves none.",
+  "example": "local n = H5ECreatureCount(3, 6);"
+ },
+ {
+  "name": "H5ECreatureGrowth",
+  "params": "creature",
+  "group": "Ours · Creatures",
+  "summary": "What a week of a creature is — the number its dwelling stocks.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "The creature."
+   }
+  ],
+  "returns": "Its weekly growth.",
+  "example": "local week = H5ECreatureGrowth(CREATURE_ARCHER);"
+ },
+ {
+  "name": "H5ECreatureTier",
+  "params": "creature",
+  "group": "Ours · Creatures",
+  "summary": "A creature's tier.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "The creature."
+   }
+  ],
+  "returns": "1 to 7; nothing for an id the table lacks.",
+  "example": "if H5ECreatureTier(c) >= 5 then ... end;"
+ },
+ {
+  "name": "H5ECreatureTown",
+  "params": "creature",
+  "group": "Ours · Creatures",
+  "summary": "The race a creature belongs to.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "The creature."
+   }
+  ],
+  "returns": "A TOWN_* number.",
+  "example": "if H5ECreatureTown(c) == TOWN_NECROMANCY then ... end;"
+ },
+ {
+  "name": "H5EHeroHasSpecialization",
+  "params": "hero, spec",
+  "group": "Ours · Heroes and spells",
+  "summary": "Whether a hero holds this specialization.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   },
+   {
+    "name": "spec",
+    "type": "number",
+    "desc": "The specialization value — the mod's own included."
+   }
+  ],
+  "returns": "1 when he holds it; nothing when he does not, or when there is no such living hero.",
+  "example": "if H5EHeroHasSpecialization(hero, 84) ~= nil then ... end;"
+ },
+ {
+  "name": "H5EHireCost",
+  "params": "creature, count, resource = GOLD",
+  "group": "Ours · Hiring",
+  "summary": "What that many cost on the open hire screen, in one resource.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "A creature of the open list."
+   },
+   {
+    "name": "count",
+    "type": "number",
+    "desc": "How many."
+   },
+   {
+    "name": "resource",
+    "type": "WOOD…GOLD",
+    "desc": "Which resource."
+   }
+  ],
+  "returns": "The amount — the number the screen showed and checked; nothing for a creature the list does not hold.",
+  "example": "local gold = H5EHireCost(creature, count);"
+ },
+ {
+  "name": "H5EHireLeft",
+  "params": "creature, count",
+  "group": "Ours · Hiring",
+  "summary": "Tell the open hire screen how many of a creature are left.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "A creature of the open list."
+   },
+   {
+    "name": "count",
+    "type": "number",
+    "desc": "What is left of it now."
+   }
+  ],
+  "example": "H5EHireLeft(creature, left);"
+ },
+ {
+  "name": "H5EHireOpen",
+  "params": "",
+  "group": "Ours · Hiring",
+  "summary": "Whether a hire screen of ours is the screen on screen.",
+  "args": [],
+  "returns": "1 while one is up, 0 otherwise.",
+  "example": "while H5EHireOpen() == 1 do sleep(1); end;"
+ },
+ {
+  "name": "H5EHirePay",
+  "params": "creature, count",
+  "group": "Ours · Hiring",
+  "summary": "Take what that many cost on the open hire screen from the buying player.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "A creature of the open list."
+   },
+   {
+    "name": "count",
+    "type": "number",
+    "desc": "How many were bought."
+   }
+  ],
+  "returns": "1 when paid (or when the line is free), 0 when the purse is short.",
+  "example": "if H5EHirePay(creature, count) == 1 then AddHeroCreatures(hero, creature, count); end;"
+ },
+ {
+  "name": "H5EHireScreen",
+  "params": "options…, creature, count, price = 100",
+  "group": "Ours · Hiring",
+  "summary": "Open the game's own hire screen over a list of the script's, at the script's prices.",
+  "args": [
+   {
+    "name": "options…",
+    "type": "string",
+    "desc": "Any argument that is a string is an option, wherever it stands: \"bought=<function>\" (required), \"tag=<text>\", \"hero=<name>\", \"object=<name>\", \"notabs\" — see the notes."
+   },
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "A line of the list: the creature on offer. 0 skips the line."
+   },
+   {
+    "name": "count",
+    "type": "number",
+    "desc": "How many of it are on offer."
+   },
+   {
+    "name": "price",
+    "type": "number",
+    "desc": "Its price in percent of the creature's own cost, every resource alike: 100 ordinary, 50 half, 0 free."
+   }
+  ],
+  "example": "H5EHireScreen(\"bought=CampBought\", \"tag=\" .. town, CREATURE_PEASANT, 20, 100, CREATURE_ARCHER, 10, 50);"
+ },
+ {
+  "name": "H5EIsBarbarian",
+  "params": "hero",
+  "group": "Ours · Heroes and spells",
+  "summary": "Whether a hero is of the Horde.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   }
+  ],
+  "returns": "1 for a barbarian; nothing for anybody else.",
+  "example": "if H5EIsBarbarian(hero) ~= nil then ... end;"
+ },
+ {
+  "name": "H5EIsCastingHero",
+  "params": "hero",
+  "group": "Ours · Heroes and spells",
+  "summary": "Whether this hero is the one casting the adventure spell being decided now.",
+  "args": [
+   {
+    "name": "hero",
+    "type": "name",
+    "desc": "The hero's script name."
+   }
+  ],
+  "returns": "1 when he is; nil when he is not, and nil when it cannot be told — read that as \"not him\".",
+  "example": "if H5EIsCastingHero(hero) ~= nil then ... end;"
+ },
+ {
+  "name": "H5ELog",
+  "params": "value",
+  "group": "Ours · Plumbing",
+  "summary": "A number from a script, into the extension's log.",
+  "args": [
+   {
+    "name": "value",
+    "type": "number",
+    "desc": "What to write down."
+   }
+  ],
+  "example": "H5ELog(GetHeroLevel(hero));"
+ },
+ {
+  "name": "H5EMapIsPlaying",
+  "params": "",
+  "group": "Ours · Plumbing",
+  "summary": "Tell the extension the map is being played, not set up.",
+  "args": [],
+  "example": "H5EMapIsPlaying();"
+ },
+ {
+  "name": "H5EMessageBox",
+  "params": "text, header",
+  "group": "Ours · Windows",
+  "summary": "A message box on whatever screen is up — a town screen included.",
+  "args": [
+   {
+    "name": "text",
+    "type": "path | table",
+    "desc": "The text, as MessageBox takes it: a path to a text file, or a table of the path and its values."
+   },
+   {
+    "name": "header",
+    "type": "path | table",
+    "desc": "A header above the text, the same way."
+   }
+  ],
+  "example": "H5EMessageBox(\"/Text/MyMod/camp_closed.txt\");"
+ },
+ {
+  "name": "H5ENoSuchFunction",
+  "params": "",
+  "group": "Ours · Plumbing",
+  "summary": "The \"else\" of a line the extension says to the map — logs that the function it named is missing.",
+  "args": [],
+  "example": "if CampBought ~= nil then CampBought(c, n, t); else H5ENoSuchFunction(); end;"
+ },
+ {
+  "name": "H5ETentCharge",
+  "params": "",
+  "group": "Ours · Battle",
+  "summary": "Give the first aid tent one more use.",
+  "args": [],
+  "example": "H5ETentCharge();"
+ },
+ {
+  "name": "H5ETownButtons",
+  "params": "",
+  "group": "Ours · Plumbing",
+  "summary": "How many town buttons the extension's file lists — and the map introduces itself.",
+  "args": [],
+  "returns": "The number of buttons in bin/homm5-editor-buildings.txt.",
+  "example": "H5ETownButtons();"
+ },
+ {
+  "name": "HasArtefact",
+  "params": "heroname, artefactID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "HasBorderguardKey",
+  "params": "player, color",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "HasHeroSkill",
+  "params": "heroName, skillID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "HasHeroWarMachine",
+  "params": "heroName, warMachineType",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "HeroHired",
+  "params": "name",
+  "group": "TOWN"
+ },
+ {
+  "name": "IsAttacker",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsBuilding",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsComputer",
+  "params": "side",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsCreature",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsDefender",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsHero",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsHeroAlive",
+  "params": "heroName",
+  "group": "Heroes",
+  "summary": "Whether a hero is still alive.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   }
+  ],
+  "returns": "Non-nil if alive, nil otherwise.",
+  "example": "if IsHeroAlive(\"Isabell\") == nil then Loose(); end;"
+ },
+ {
+  "name": "IsHeroInBoat",
+  "params": "heroName",
+  "group": "HEROES"
+ },
+ {
+  "name": "IsHeroInTown",
+  "params": "heroName, townName, checkGate=1, checkGarrison=1",
+  "group": "HEROES"
+ },
+ {
+  "name": "IsHeroLootable",
+  "params": "heroName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "IsHuman",
+  "params": "side",
+  "group": "COMBAT"
+ },
+ {
+  "name": "IsObjectEnabled",
+  "params": "objectName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "IsObjectExists",
+  "params": "objectName",
+  "group": "Objects",
+  "summary": "Whether a named object is still on the map.",
+  "args": [
+   {
+    "name": "objectName",
+    "type": "name",
+    "desc": "The object's Name handle."
+   }
+  ],
+  "returns": "Non-nil if the object exists, nil otherwise.",
+  "example": "if IsObjectExists('swordsman') then Trigger(OBJECT_TOUCH_TRIGGER, \"swordsman\", nil); end;"
+ },
+ {
+  "name": "IsObjectInRegion",
+  "params": "objectName, regionName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "IsObjectiveVisible",
+  "params": "objectiveName, playerID = PLAYER_1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "IsObjectVisible",
+  "params": "playerID, objectName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "IsRegionBlocked",
+  "params": "regionName, playerID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "IsTutorialItemEnabled",
+  "params": "name",
+  "group": "TUTORIAL"
+ },
+ {
+  "name": "IsTutorialMessageBoxOpen",
+  "params": "",
+  "group": "TUTORIAL"
+ },
+ {
+  "name": "IsWarMachine",
+  "params": "unitName",
+  "group": "COMBAT"
+ },
+ {
+  "name": "KnowHeroSpell",
+  "params": "heroName, spell",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "length",
+  "params": "array",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "LevelUpHero",
+  "params": "heroName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "Load",
+  "params": "fileName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "LockMinHeroSkillsAndAttributes",
+  "params": "heroName",
+  "group": "HEROES"
+ },
+ {
+  "name": "Loose",
+  "params": "",
+  "group": "Flow",
+  "summary": "End the mission as a defeat for the human player.",
+  "args": [],
+  "example": "Loose();"
+ },
+ {
+  "name": "MakeHeroInteractWithObject",
+  "params": "heroName, objectName",
+  "group": "HEROES"
+ },
+ {
+  "name": "MakeHeroNecromancer",
+  "params": "heroName, necromancyLevel",
+  "group": "HEROES"
+ },
+ {
+  "name": "MakeHeroReturnToTavernAfterDeath",
+  "params": "heroName, enable, heroShouldStayAtTavernUntilHired = 0",
+  "group": "HEROES"
+ },
+ {
+  "name": "MakeTownMovable",
+  "params": "townName",
+  "group": "TOWNS"
+ },
+ {
+  "name": "MarkObjectAsVisited",
+  "params": "objectName, heroName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "MessageBox",
+  "params": "textRef",
+  "group": "Flow",
+  "summary": "Show a text popup to the player.",
+  "args": [
+   {
+    "name": "textRef",
+    "type": "ref",
+    "desc": "A text file reference, e.g. \"/Maps/…/notready.txt\"."
+   }
+  ],
+  "example": "MessageBox('/Maps/Scenario/C1M1/notready.txt');"
+ },
+ {
+  "name": "mod",
+  "params": "x, y",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "MoveCamera",
+  "params": "x, y, floorID, zoom = 50, pitch = pi/2, yaw = 0, noZoom = 0, noRotate = 0",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "MoveHero",
+  "params": "heroName, x, y, floorID = -1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "MoveHeroRealTime",
+  "params": "heroName, x, y, floorID = -1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "onLand",
+  "params": "1/0",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "onSea",
+  "params": "1/0",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "OpenCircleFog",
+  "params": "x, y, floorID, range, playerID",
+  "group": "Fog of war",
+  "summary": "Reveal the fog of war within a circle for a player.",
+  "args": [
+   {
+    "name": "x",
+    "type": "number",
+    "desc": "Centre tile x."
+   },
+   {
+    "name": "y",
+    "type": "number",
+    "desc": "Centre tile y."
+   },
+   {
+    "name": "floorID",
+    "type": "number",
+    "desc": "Floor (0 surface, 1 underground)."
+   },
+   {
+    "name": "range",
+    "type": "number",
+    "desc": "Radius in tiles."
+   },
+   {
+    "name": "playerID",
+    "type": "PLAYER_*",
+    "desc": "Whose fog to lift."
+   }
+  ],
+  "example": "OpenCircleFog(x, y, fl, 4, PLAYER_1);"
+ },
+ {
+  "name": "OpenPuzzleMap",
+  "params": "player, numObelisks",
+  "group": "TOWN"
+ },
+ {
+  "name": "OpenRegionFog",
+  "params": "player, regionName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "OverrideObjectTooltipNameAndDescription",
+  "params": "objectName, name, desc",
+  "group": "OBJECTS"
+ },
+ {
+  "name": "Play2DSound",
+  "params": "soundName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "Play3DSound",
+  "params": "soundName, x, y, floor",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "PlayObjectAnimation",
+  "params": "objectName, animName, action",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "PlayVisualEffect",
+  "params": "effectName, objectName=\"\", tagName=\"\", x=0, y=0, z=0, rot=0, floor=0",
+  "group": "TOWN"
+ },
+ {
+  "name": "Prepare",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "print",
+  "params": "...",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "QuestionBox",
+  "params": "messageName, callbackYes = \"\", callbackNo = \"\"",
+  "group": "TOWN"
+ },
+ {
+  "name": "random",
+  "params": "top",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "RazeBuilding",
+  "params": "objectName",
+  "group": "TOWN"
+ },
+ {
+  "name": "RazeTown",
+  "params": "townName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "RegionToPoint",
+  "params": "regionName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "RemoveArtefact",
+  "params": "heroname, artefactID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "RemoveHeroCreatures",
+  "params": "heroName, creatureID, quantity",
+  "group": "Heroes",
+  "summary": "Take creatures out of a hero's army.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   },
+   {
+    "name": "creatureID",
+    "type": "CREATURE_*",
+    "desc": "Which creature to take."
+   },
+   {
+    "name": "quantity",
+    "type": "number",
+    "desc": "How many. Asking for more than he has takes all he has."
+   }
+  ],
+  "example": "RemoveHeroCreatures(HERO_NAME, CREATURE_ARCHER, 20);"
+ },
+ {
+  "name": "RemoveHeroWarMachine",
+  "params": "heroName, warMachineType",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "RemoveObject",
+  "params": "objectName",
+  "group": "Objects",
+  "summary": "Remove a placed object from the map for good.",
+  "args": [
+   {
+    "name": "objectName",
+    "type": "name",
+    "desc": "The object's Name handle."
+   }
+  ],
+  "example": "RemoveObject(\"enemy1\");"
+ },
+ {
+  "name": "RemoveObjectCreatures",
+  "params": "objectName, creatureID, quantity",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "ReplaceDwelling",
+  "params": "name, newTownType, [creatureId1, [creatureId2, [creatureId3, [creatureId4] ] ] ]",
+  "group": "OBJECTS"
+ },
+ {
+  "name": "ResetHeroCombatScript",
+  "params": "heroName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "ResetObjectFlashlight",
+  "params": "objectName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "RestoreDarkEnergy",
+  "params": "player",
+  "group": "Ours · Heroes and spells",
+  "summary": "Fill a player's dark energy back up to its ceiling.",
+  "args": [
+   {
+    "name": "player",
+    "type": "PLAYER_*",
+    "desc": "Whose pool to fill — 1 through 8."
+   }
+  ],
+  "example": "RestoreDarkEnergy(PLAYER_1);"
+ },
+ {
+  "name": "Save",
+  "params": "fileName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetAIHeroAttractor",
+  "params": "objectName, heroName, priority",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetAIHeroFleeControl",
+  "params": "heroName, isUnique",
+  "group": "TOWN"
+ },
+ {
+  "name": "SetAIPlayerAttractor",
+  "params": "objectName, playerID, priority",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetAmbientLight",
+  "params": "floorID, lightName, fade = false, time = 1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetCombatLight",
+  "params": "lightName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetControlMode",
+  "params": "side, mode",
+  "group": "Combat",
+  "summary": "Set a combat side's control to manual or automatic.",
+  "args": [
+   {
+    "name": "side",
+    "type": "ATTACKER | DEFENDER",
+    "desc": "Which side."
+   },
+   {
+    "name": "mode",
+    "type": "MODE_*",
+    "desc": "MODE_MANUAL or MODE_AUTO."
+   }
+  ],
+  "example": "SetControlMode(ATTACKER, MODE_MANUAL);"
+ },
+ {
+  "name": "SetDisabledObjectMode",
+  "params": "objectName, disabledMode",
+  "group": "OBJECTS"
+ },
+ {
+  "name": "SetGameVar",
+  "params": "name, value",
+  "group": "Flow",
+  "summary": "Store a persistent script variable (survives save/load).",
+  "args": [
+   {
+    "name": "name",
+    "type": "string",
+    "desc": "The variable name, e.g. \"temp.tutorial\"."
+   },
+   {
+    "name": "value",
+    "type": "any",
+    "desc": "The value to store."
+   }
+  ],
+  "example": "SetGameVar(\"temp.tutorial\", 1);"
+ },
+ {
+  "name": "SetHeroBiography",
+  "params": "heroName, newBioTextFileRef",
+  "group": "HEROES"
+ },
+ {
+  "name": "SetHeroCombatScript",
+  "params": "heroName, scriptName",
+  "group": "Heroes",
+  "summary": "Attach a combat script to a hero, run when that hero fights.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The hero's Name handle."
+   },
+   {
+    "name": "scriptName",
+    "type": "ref",
+    "desc": "The combat script wrapper's xpointer, e.g. \"/Maps/…/IsabellScript.xdb#xpointer(/Script)\"."
+   }
+  ],
+  "example": "SetHeroCombatScript('Isabell', '/Maps/Scenario/C1M1/IsabellScript.xdb#xpointer(/Script)');"
+ },
+ {
+  "name": "SetHeroesExpCoef",
+  "params": "fCoef",
+  "group": "HEROES"
+ },
+ {
+  "name": "SetHeroLootable",
+  "params": "heroName, enable",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetHeroRoleMode",
+  "params": "heroName, roleMode",
+  "group": "HEROES"
+ },
+ {
+  "name": "SetMonsterCourageAndMood",
+  "params": "monsterName, playerID, courage, mood",
+  "group": "MONSTERS"
+ },
+ {
+  "name": "SetMonsterNames",
+  "params": "monsterName, monsterNamesFilter, nameFileRef",
+  "group": "MONSTERS"
+ },
+ {
+  "name": "SetMonsterSelectionType",
+  "params": "monsterName, selectionType",
+  "group": "MONSTERS"
+ },
+ {
+  "name": "SetObjectEnabled",
+  "params": "objectName, enable",
+  "group": "Objects",
+  "summary": "Turn an interactive object's OWN behaviour on or off. Disabled, a hero who comes to it gets nothing but the OBJECT_TOUCH_TRIGGER handler, if one is set — the way to make any visitable object do what the script says. It stays on the map either way (to remove it, RemoveObject).",
+  "args": [
+   {
+    "name": "objectName",
+    "type": "name",
+    "desc": "The object's Name handle."
+   },
+   {
+    "name": "enable",
+    "type": "number | nil",
+    "desc": "1 for the object's standard behaviour, nil to leave only the touch trigger."
+   }
+  ],
+  "example": "SetObjectEnabled(\"camp\", nil);\nTrigger(OBJECT_TOUCH_TRIGGER, \"camp\", \"OnCampTouched\");"
+ },
+ {
+  "name": "SetObjectFlashlight",
+  "params": "objectName, lightName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetObjectiveProgress",
+  "params": "objectiveName, step, playerID = PLAYER_1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetObjectiveState",
+  "params": "objectiveName, state, playerID = PLAYER_1",
+  "group": "Objectives",
+  "summary": "Change a quest objective's state (active, completed, failed).",
+  "args": [
+   {
+    "name": "objectiveName",
+    "type": "name",
+    "desc": "The objective's handle, as named in the map tree under Objectives (e.g. \"prim1\")."
+   },
+   {
+    "name": "state",
+    "type": "OBJECTIVE_*",
+    "desc": "OBJECTIVE_ACTIVE, OBJECTIVE_COMPLETED, OBJECTIVE_FAILED, or OBJECTIVE_UNKNOWN (hidden)."
+   },
+   {
+    "name": "playerID",
+    "type": "PLAYER_*",
+    "desc": "Whose quest log to change."
+   }
+  ],
+  "example": "SetObjectiveState(\"prim1\", OBJECTIVE_ACTIVE);"
+ },
+ {
+  "name": "SetObjectiveVisible",
+  "params": "objectiveName, enable, playerID = PLAYER_1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetObjectOwner",
+  "params": "objectName, playerID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetObjectPosition",
+  "params": "objectName, x, y, floor = -1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetObjectRotation",
+  "params": "objectName, rotation",
+  "group": "TOWN"
+ },
+ {
+  "name": "SetPlayerResource",
+  "params": "player, resourceKind, quantity",
+  "group": "Players",
+  "summary": "Set the amount of one of a player's resources.",
+  "args": [
+   {
+    "name": "player",
+    "type": "PLAYER_*",
+    "desc": "Which player."
+   },
+   {
+    "name": "resourceKind",
+    "type": "resource",
+    "desc": "WOOD, ORE, MERCURY, CRYSTAL, SULFUR, GEM, or GOLD."
+   },
+   {
+    "name": "quantity",
+    "type": "number",
+    "desc": "The new amount (absolute, not a delta)."
+   }
+  ],
+  "example": "SetPlayerResource(PLAYER_1, GOLD, 0);"
+ },
+ {
+  "name": "SetPlayerStartResources",
+  "params": "player, wood, ore, mercury, crystal, sulfur, gem, gold",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetPlayerTeam",
+  "params": "player, team",
+  "group": "PLAYERS"
+ },
+ {
+  "name": "SetRegionAutoObjectEnable",
+  "params": "regionName, autoMode, heroTownType, heroPlayerID, heroName, objectName, enableType",
+  "group": "OBJECTS"
+ },
+ {
+  "name": "SetRegionBlocked",
+  "params": "regionName, status, playerID = -1",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetTownBuildingLimitLevel",
+  "params": "townName, buildingID, limit",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SetWarfogBehaviour",
+  "params": "onLand, onSea",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "ShowFlyingSign",
+  "params": "messageName, objectName, targetPlayerID = -1, time = 1.0",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "ShowSliderDialog",
+  "params": "creature, becomes, most",
+  "group": "Ours · Windows",
+  "summary": "Ask the player how many creatures to turn into another kind, and wait.",
+  "args": [
+   {
+    "name": "creature",
+    "type": "CREATURE_*",
+    "desc": "What the player is counting."
+   },
+   {
+    "name": "becomes",
+    "type": "CREATURE_*",
+    "desc": "What they turn into."
+   },
+   {
+    "name": "most",
+    "type": "number",
+    "desc": "The largest number the slider will reach."
+   }
+  ],
+  "returns": "The number the player chose, from 1 to `most`, or -1 if they closed it.",
+  "example": "local n = ShowSliderDialog(CREATURE_GRAND_ELF, CREATURE_SHARP_SHOOTER, 12);"
+ },
+ {
+  "name": "SiegeTown",
+  "params": "heroName, townName, arenaName = \"\"",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "SinkHero",
+  "params": "heroName",
+  "group": "HEROES"
+ },
+ {
+  "name": "sleep",
+  "params": "segments",
+  "group": "Flow",
+  "summary": "Pause the current thread for a number of turn segments.",
+  "args": [
+   {
+    "name": "segments",
+    "type": "number",
+    "desc": "How long to wait."
+   }
+  ],
+  "example": "sleep(5);"
+ },
+ {
+  "name": "sqrt",
+  "params": "x",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "Start",
+  "params": "",
+  "group": "COMBAT"
+ },
+ {
+  "name": "StartAdvMapDialog",
+  "params": "dialogIndex, callback",
+  "group": "TOWN"
+ },
+ {
+  "name": "StartCombat",
+  "params": "heroName, enemyHeroName, creaturesCount, creatureType/Amount…, combatScriptName, combatFinishTrigger, arenaName = \"\", allowQuickCombat",
+  "group": "Combat",
+  "summary": "Start a scripted battle against a hero or a stack of creatures.",
+  "args": [
+   {
+    "name": "heroName",
+    "type": "name",
+    "desc": "The attacking hero."
+   },
+   {
+    "name": "enemyHeroName",
+    "type": "name | nil",
+    "desc": "The defending hero, or nil to fight creatures only."
+   },
+   {
+    "name": "creaturesCount",
+    "type": "number",
+    "desc": "How many creature stacks follow."
+   },
+   {
+    "name": "creatureType/Amount…",
+    "type": "CREATURE_*, number",
+    "desc": "A creatureType, creatureAmount pair per stack, repeated creaturesCount times."
+   },
+   {
+    "name": "combatScriptName",
+    "type": "ref",
+    "desc": "The combat script's xpointer, or nil."
+   },
+   {
+    "name": "combatFinishTrigger",
+    "type": "string",
+    "desc": "Name of a function to call when the battle ends."
+   },
+   {
+    "name": "arenaName",
+    "type": "ref",
+    "desc": "The arena to fight on (\"\" for the default)."
+   },
+   {
+    "name": "allowQuickCombat",
+    "type": "boolean",
+    "desc": "Whether quick combat is allowed."
+   }
+  ],
+  "example": "StartCombat(\"Isabell\", nil, 1, CREATURE_PEASANT, 13, '/Maps/…/C1M1-CombatScript.xdb#xpointer(/Script)', 'AfterCombat');"
+ },
+ {
+  "name": "StartDialogScene",
+  "params": "dialogSceneName, callback = \"\", saveName = \"\"",
+  "group": "Dialog",
+  "summary": "Play a dialogue cutscene, optionally calling back when it ends.",
+  "args": [
+   {
+    "name": "dialogSceneName",
+    "type": "ref",
+    "desc": "The scene's xpointer, \"/DialogScenes/…/DialogScene.xdb#xpointer(/DialogScene)\"."
+   },
+   {
+    "name": "callback",
+    "type": "string",
+    "desc": "Name of a function to call when the scene finishes."
+   },
+   {
+    "name": "saveName",
+    "type": "string",
+    "desc": "Autosave name to make before the scene."
+   }
+  ],
+  "example": "StartDialogScene(\"/DialogScenes/C1/M1/D1/DialogScene.xdb#xpointer(/DialogScene)\");"
+ },
+ {
+  "name": "startThread",
+  "params": "func",
+  "group": "Flow",
+  "summary": "Run a function concurrently, as its own thread.",
+  "args": [
+   {
+    "name": "func",
+    "type": "function",
+    "desc": "The function to run (passed by value, not by name)."
+   }
+  ],
+  "example": "startThread(PObjective1);"
+ },
+ {
+  "name": "StopPlaySound",
+  "params": "loopingSoundID",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "StopVisualEffects",
+  "params": "tagName=\"\"",
+  "group": "TOWN"
+ },
+ {
+  "name": "TakeAwayHeroExp",
+  "params": "heroName, exp",
+  "group": "HEROES"
+ },
+ {
+  "name": "TeachHeroSpell",
+  "params": "heroName, spell",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "TransformTown",
+  "params": "townName, type",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "Trigger",
+  "params": "triggerType, target, functionName",
+  "group": "Triggers",
+  "summary": "Bind (or clear) a handler for a world event. Pass nil as the function to unbind.",
+  "args": [
+   {
+    "name": "triggerType",
+    "type": "*_TRIGGER",
+    "desc": "Which event: REGION_ENTER_AND_STOP_TRIGGER, OBJECT_TOUCH_TRIGGER, OBJECT_CAPTURE_TRIGGER, HERO_LEVELUP_TRIGGER, PLAYER_REMOVE_HERO_TRIGGER, …"
+   },
+   {
+    "name": "target",
+    "type": "name | enum",
+    "desc": "What to watch — a region or object name, or a player id, depending on the trigger type."
+   },
+   {
+    "name": "functionName",
+    "type": "string | nil",
+    "desc": "Name of the Lua function to call, as a string; nil removes the handler."
+   }
+  ],
+  "example": "Trigger(REGION_ENTER_AND_STOP_TRIGGER, \"d2\", \"Dialog2\");"
+ },
+ {
+  "name": "TutorialActivateHint",
+  "params": "stringID",
+  "group": "TUTORIAL"
+ },
+ {
+  "name": "TutorialMessageBox",
+  "params": "stringID",
+  "group": "TUTORIAL"
+ },
+ {
+  "name": "TutorialSetBlink",
+  "params": "stringID, turnOn",
+  "group": "TUTORIAL"
+ },
+ {
+  "name": "UnblockGame",
+  "params": "",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "UnreserveHero",
+  "params": "heroName",
+  "group": "ADVMAP"
+ },
+ {
+  "name": "Win",
+  "params": "",
+  "group": "Flow",
+  "summary": "End the mission as a victory for the human player.",
+  "args": [],
+  "example": "Win();"
+ }
+]
