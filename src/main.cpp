@@ -28,6 +28,7 @@ static const QString C_DIR_UNPACKED  = QStringLiteral("data-unpacked");
 static const QString C_DIR_END_DATA  = QStringLiteral("data-struct");
 
 static const QString C_PATH_CREATURES_XDB = QStringLiteral("/GameMechanics/RefTables/Creatures.xdb");
+static const QString C_PATH_CREATURES_DIR = QStringLiteral("/GameMechanics/Creature/Creatures");
 
 static const QString C_EXT_XDB_TXT = QStringLiteral(".xdb.txt");
 
@@ -46,6 +47,7 @@ static const QString C_CLEAR_FILE_SUFFIX      = QStringLiteral("_clear");
 
 static const QString C_DIR_CLEAN_OUT        = QStringLiteral("data-clean");
 static const QString C_DIR_BLEND_OUT        = QStringLiteral("data-blend");
+static const QString C_DIR_DATA_MODELS      = QStringLiteral("data-models");
 
 static const QString C_FILE_CLEAN_SUFFIX    = QStringLiteral("_clean.xdb.txt");
 static const QString C_FILE_BLEND_SUFFIX    = QStringLiteral("_blend.xdb.txt");
@@ -117,6 +119,7 @@ static QString g_outputRootDir;
 static QString g_currentCreaturePath;
 static QString g_dataTreeRootDir;
 static QString g_dataConvertationRootDir;
+static QString g_modelsRootDir;
 
 static const QStringList C_CLEAR_LINE_PATTERNS = {
     R"(<Kind[ >].*</Kind>)",
@@ -295,6 +298,7 @@ static bool initGlobalPaths()
     g_outputRootDir   = g_rootDir + QLatin1Char('/') + C_DIR_END_DATA;
     g_dataTreeRootDir = g_rootDir + QLatin1Char('/') + C_DIR_DATA_TREE;
     g_dataConvertationRootDir = g_rootDir + QLatin1Char('/') + C_DIR_DATA_CONVERTATION;
+    g_modelsRootDir = g_rootDir + QLatin1Char('/') + C_DIR_DATA_MODELS;
     return true;
 }
 
@@ -7619,6 +7623,101 @@ static bool stageDataFinal()
     return failedCount == 0;
 }
 
+// ===== Этап data-models: раскладка итогов data-final по каталогам из Creatures.xdb =====
+// Для существ относительный путь берётся из href в Creatures.xdb:
+// /GameMechanics/Creature/Creatures/Orcs/3rd/WyvernPaokai.xdb -> data-models/Orcs/3rd/WyvernPaokai.
+
+static QString creatureModelsSubDirPath(const QString &creatureXdbPath)
+{
+    const QString creaturesRootDirPath =
+        QDir::cleanPath(g_unpackedRootDir + C_PATH_CREATURES_DIR);
+    const QString relativeDirPath =
+        QDir(creaturesRootDirPath).relativeFilePath(QFileInfo(creatureXdbPath).absolutePath());
+    if (relativeDirPath.isEmpty()
+        || relativeDirPath == QStringLiteral(".")
+        || relativeDirPath.startsWith(C_RELATIVE_ESCAPE_PREFIX + QLatin1Char('/'))) {
+        return {};
+    }
+    return QDir::fromNativeSeparators(relativeDirPath);
+}
+
+static bool stageDataModels()
+{
+    const QString dataFinalRootDirPath = g_rootDir + QLatin1Char('/') + C_DIR_DATA_FINAL;
+    const QString dataModelsRootDirPath = g_modelsRootDir;
+
+    const QDir dataFinalRoot(dataFinalRootDirPath);
+    if (!dataFinalRoot.exists()) {
+        qCritical() << "Ошибка: исходная папка не найдена:" << dataFinalRootDirPath;
+        return false;
+    }
+
+    QDir(dataModelsRootDirPath).removeRecursively();
+
+    // Отображение: имя итоговой папки существа -> каталог из Creatures.xdb.
+    QHash<QString, QString> creatureModelDirs;
+    const QStringList creaturePaths = collectCreatureXdbPaths();
+    for (const QString &creaturePath : creaturePaths) {
+        const QString dirName = QFileInfo(creaturePath).completeBaseName();
+        const QString relativeDirPath = creatureModelsSubDirPath(creaturePath);
+        if (relativeDirPath.isEmpty()) {
+            qCritical() << "Предупреждение: не удалось определить каталог существа из"
+                        << "Creatures.xdb, результат будет скопирован в корень:"
+                        << creaturePath;
+            continue;
+        }
+        if (creatureModelDirs.contains(dirName)
+            && creatureModelDirs.value(dirName) != relativeDirPath) {
+            qCritical() << "Предупреждение: существа с одинаковым именем в разных каталогах,"
+                        << "используется первый путь:" << dirName
+                        << "|" << creatureModelDirs.value(dirName)
+                        << "| пропущен:" << relativeDirPath;
+            continue;
+        }
+        creatureModelDirs.insert(dirName, relativeDirPath);
+    }
+    qCritical() << "Creatures.xdb: путей существ найдено:" << creaturePaths.size();
+
+    int copiedCount = 0;
+    int failedCount = 0;
+    const QFileInfoList modelDirs = dataFinalRoot.entryInfoList(
+        QDir::Dirs | QDir::NoDotAndDotDot, QDir::Name);
+    for (const QFileInfo &entry : modelDirs) {
+        const QString dirName = entry.fileName();
+        const QString blendFilePath = entry.absoluteFilePath() + QLatin1Char('/')
+                                      + dirName + C_EXT_BLEND;
+        const QString treeFilePath = entry.absoluteFilePath() + QLatin1Char('/')
+                                     + dirName + C_FILE_FINAL_SUFFIX;
+        if (!QFileInfo::exists(blendFilePath)
+            && !QFileInfo::exists(treeFilePath)) {
+            continue;
+        }
+
+        const QString relativeDirPath = creatureModelDirs.value(dirName);
+        if (relativeDirPath.isEmpty()) {
+            qCritical() << "Предупреждение: объект не найден в Creatures.xdb,"
+                        << "скопирован в корень:" << dirName;
+        }
+
+        const QString targetBaseDirPath = relativeDirPath.isEmpty()
+            ? dataModelsRootDirPath
+            : dataModelsRootDirPath + QLatin1Char('/') + relativeDirPath;
+        const QString targetDirPath = targetBaseDirPath + QLatin1Char('/') + dirName;
+
+        qCritical() << "[data-models]" << dirName << "->" << targetDirPath;
+        if (!copyDirRecursively(entry.absoluteFilePath(), targetDirPath)) {
+            qCritical() << "Ошибка: копирование в data-models не удалось:" << dirName;
+            ++failedCount;
+            continue;
+        }
+        ++copiedCount;
+    }
+
+    qCritical() << "=== stageDataModels завершён | скопировано:" << copiedCount
+                << "| ошибок:" << failedCount << "===";
+    return failedCount == 0;
+}
+
 int main(int argc, char *argv[])
 {
     QCoreApplication app(argc, argv);
@@ -7627,40 +7726,46 @@ int main(int argc, char *argv[])
         return 1;
     }
 
-    // buildUidIndex();
+    buildUidIndex();
 
-    // const QStringList creaturePaths = collectCreatureXdbPaths();
-    // qCritical() << "Существ найдено:" << creaturePaths.size();
+    const QStringList creaturePaths = collectCreatureXdbPaths();
+    qCritical() << "Существ найдено:" << creaturePaths.size();
 
-    // int okCount   = 0;
-    // int failCount = 0;
-    // for (const QString &creaturePath : creaturePaths) {
-    //     g_currentCreaturePath = creaturePath;
-    //     if (processCreature(creaturePath)) {
-    //         ++okCount;
-    //     } else {
-    //         ++failCount;
-    //     }
-    // }
-    // qCritical() << "Обработано существ:" << okCount << "| ошибок:" << failCount;
+    int okCount   = 0;
+    int failCount = 0;
+    for (const QString &creaturePath : creaturePaths) {
+        g_currentCreaturePath = creaturePath;
+        if (processCreature(creaturePath)) {
+            ++okCount;
+        } else {
+            ++failCount;
+        }
+    }
+    qCritical() << "Обработано существ:" << okCount << "| ошибок:" << failCount;
 
-    // if (!postProcessClean()) {
-    //     qCritical() << "Ошибка postProcessClean";
-    //     return 1;
-    // }
-    // qCritical() << "=== postProcessClean завершён ===";
+    if (!postProcessClean()) {
+        qCritical() << "Ошибка postProcessClean";
+        return 1;
+    }
+    qCritical() << "=== postProcessClean завершён ===";
 
-    // if (!stageCopyToBlend()) {
-    //     qCritical() << "Ошибка stageCopyToBlend";
-    //     return 1;
-    // }
-    // qCritical() << "=== stageCopyToBlend завершён ===";
+    if (!stageCopyToBlend()) {
+        qCritical() << "Ошибка stageCopyToBlend";
+        return 1;
+    }
+    qCritical() << "=== stageCopyToBlend завершён ===";
 
     if (!stageDataFinal()) {
         qCritical() << "Ошибка stageDataFinal";
         return 1;
     }
     qCritical() << "=== stageDataFinal завершён ===";
+
+    if (!stageDataModels()) {
+        qCritical() << "Ошибка stageDataModels";
+        return 1;
+    }
+    qCritical() << "=== stageDataModels завершён ===";
 
     return 0;
 }
