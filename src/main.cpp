@@ -5149,9 +5149,48 @@ static QString textureCopyPrefix(const QVector<ModelGroupEntry> &textures, int t
     return prefix;
 }
 
-static void exportCreatureModelGroups(const QString &creatureDirPath,
+static QString firstGroupResourceName(const QVector<ModelGroupEntry> &entries)
+{
+    for (const ModelGroupEntry &entry : entries) {
+        if (!entry.content.trimmed().isEmpty()) {
+            return entry.content;
+        }
+    }
+    return QString();
+}
+
+// Короткое имя модели по её ресурсу: у Obsidian_Golem_Death+GUID.Geometries
+// остаётся Obsidian_Golem_Death — используется в имени персонального .blend.
+static QString sanitizedModelBlendSuffix(const QString &resourceName)
+{
+    QString resource = resourceName;
+    const int xpointerPos = resource.indexOf(C_XPOINTER_MARK);
+    if (xpointerPos >= 0) {
+        resource = resource.left(xpointerPos).trimmed();
+    }
+    resource = QFileInfo(resource).completeBaseName();
+
+    static const QRegularExpression guidTailRe(
+        QStringLiteral("\\+[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$"),
+        QRegularExpression::CaseInsensitiveOption);
+    resource.remove(guidTailRe);
+
+    QString sanitized;
+    for (const QChar &character : resource) {
+        const char latin = character.toLatin1();
+        if (character.isLetterOrNumber() || latin == '_' || latin == '-') {
+            sanitized.append(character);
+        } else {
+            sanitized.append(QLatin1Char('_'));
+        }
+    }
+    return sanitized;
+}
+
+static QHash<QString, QString> exportCreatureModelGroups(const QString &creatureDirPath,
                                       const QVector<ModelGroup> &allGroups)
 {
+    QHash<QString, QString> blendSuffixByModelDir;
     QVector<ModelGroup> filledGroups;
     filledGroups.reserve(allGroups.size());
     for (const ModelGroup &group : allGroups) {
@@ -5163,7 +5202,7 @@ static void exportCreatureModelGroups(const QString &creatureDirPath,
     if (filledGroups.isEmpty()) {
         qCritical() << "Модели: группы не найдены для"
                     << QFileInfo(creatureDirPath).fileName();
-        return;
+        return blendSuffixByModelDir;
     }
 
     const QHash<QString, QString> creatureFileIndex = buildCreatureFileIndex(creatureDirPath);
@@ -5176,6 +5215,22 @@ static void exportCreatureModelGroups(const QString &creatureDirPath,
                                      + QStringLiteral("%1").arg(modelNumber,
                                                                 C_OBJECT_RECORD_ID_DIGITS,
                                                                 10, QLatin1Char('0'));
+        // Имя модели для персонального .blend: по скелету группы, иначе по геометрии.
+        const QString modelDirName = QFileInfo(modelDirPath).fileName();
+        {
+            const QString blendSuffix =
+                sanitizedModelBlendSuffix(firstGroupResourceName(group.skeletons));
+            if (!blendSuffix.isEmpty()) {
+                blendSuffixByModelDir.insert(modelDirName, blendSuffix);
+            } else {
+                const QString geometrySuffix =
+                    sanitizedModelBlendSuffix(firstGroupResourceName(group.geometries));
+                if (!geometrySuffix.isEmpty()) {
+                    blendSuffixByModelDir.insert(modelDirName, geometrySuffix);
+                }
+            }
+        }
+
         QDir(modelDirPath).removeRecursively();
         if (!QDir().mkpath(modelDirPath)) {
             qCritical() << "Ошибка: не удалось создать каталог:" << modelDirPath;
@@ -5248,6 +5303,8 @@ static void exportCreatureModelGroups(const QString &creatureDirPath,
 
     qCritical() << "Модели:" << filledGroups.size()
                 << "для" << QFileInfo(creatureDirPath).fileName();
+
+    return blendSuffixByModelDir;
 }
 
 static bool readSmdNodesSection(const QString &filePath, QByteArray &outBlock)
@@ -5327,6 +5384,138 @@ static void readSmdSkeletonFrames(const QString &filePath, QVector<QByteArrayLis
     }
 }
 
+struct SmdNodesInfo
+{
+    QVector<QString> names;             // имя кости по индексу из секции nodes
+    QHash<QString, int> indexByName;    // имя кости -> её индекс в файле
+    bool valid = false;
+};
+
+static bool parseSmdNodesBlock(const QByteArray &block, SmdNodesInfo &out)
+{
+    const QList<QByteArray> lines = block.split('\n');
+    bool inNodes = false;
+    int maxIndex = -1;
+    QHash<int, QString> nameById;
+    for (const QByteArray &rawLine : lines) {
+        const QByteArray trimmed = rawLine.trimmed();
+        if (trimmed.isEmpty()) {
+            continue;
+        }
+        if (trimmed == "nodes") {
+            inNodes = true;
+            continue;
+        }
+        if (trimmed == "end") {
+            break;
+        }
+        if (!inNodes) {
+            continue;
+        }
+        int pos = 0;
+        while (pos < trimmed.size() && trimmed.at(pos) != ' ' && trimmed.at(pos) != '\t') {
+            ++pos;
+        }
+        if (pos == 0) {
+            continue;
+        }
+        bool indexOk = false;
+        const int boneIndex = trimmed.left(pos).toInt(&indexOk);
+        if (!indexOk || boneIndex < 0) {
+            continue;
+        }
+        const int nameStart = trimmed.indexOf('"', pos);
+        const int nameEnd = trimmed.lastIndexOf('"');
+        if (nameStart < 0 || nameEnd <= nameStart) {
+            continue;
+        }
+        const QString boneName = QString::fromUtf8(trimmed.mid(nameStart + 1, nameEnd - nameStart - 1));
+        if (boneName.isEmpty()) {
+            continue;
+        }
+        if (!nameById.contains(boneIndex)) {
+            nameById.insert(boneIndex, boneName);
+        }
+        if (boneIndex > maxIndex) {
+            maxIndex = boneIndex;
+        }
+    }
+    if (maxIndex < 0) {
+        return false;
+    }
+    out.names.resize(maxIndex + 1);
+    for (int i = 0; i < out.names.size(); ++i) {
+        out.names[i] = nameById.value(i, QString());
+    }
+    for (int i = 0; i < out.names.size(); ++i) {
+        const QString &boneName = out.names.at(i);
+        if (!boneName.isEmpty() && !out.indexByName.contains(boneName)) {
+            out.indexByName.insert(boneName, i);
+        }
+    }
+    out.valid = true;
+    return true;
+}
+
+// Перепривязка одного кадра: индексы костей источника переводятся в индексы базового списка по именам
+static void rewriteSmdFrameBones(const QByteArrayList &frameLines,
+                                 const SmdNodesInfo &sourceNodes,
+                                 const SmdNodesInfo &targetNodes,
+                                 const QString &sourceLabel,
+                                 QByteArrayList &outLines,
+                                 QSet<int> &warnedBones)
+{
+    QVector<QPair<int, QByteArray>> mappedLines;
+    for (const QByteArray &rawLine : frameLines) {
+        const QByteArray trimmed = rawLine.trimmed();
+        if (trimmed.isEmpty()) {
+            continue;
+        }
+        int pos = 0;
+        while (pos < trimmed.size() && trimmed.at(pos) != ' ' && trimmed.at(pos) != '\t') {
+            ++pos;
+        }
+        if (pos == 0) {
+            outLines.append(rawLine);
+            continue;
+        }
+        bool indexOk = false;
+        const int sourceIndex = trimmed.left(pos).toInt(&indexOk);
+        if (!indexOk) {
+            outLines.append(rawLine);
+            continue;
+        }
+        const QString boneName = (sourceIndex >= 0 && sourceIndex < sourceNodes.names.size())
+                                     ? sourceNodes.names.at(sourceIndex)
+                                     : QString();
+        int targetIndex = -1;
+        if (!boneName.isEmpty()) {
+            targetIndex = targetNodes.indexByName.value(boneName, -1);
+        }
+        if (targetIndex < 0) {
+            if (!warnedBones.contains(sourceIndex)) {
+                warnedBones.insert(sourceIndex);
+                qCritical() << "Сшивка анимаций: кость" << sourceIndex
+                            << (boneName.isEmpty() ? QStringLiteral("(имя неизвестно)")
+                                                   : QStringLiteral("(%1)").arg(boneName))
+                            << "из" << sourceLabel
+                            << "отсутствует в базовом списке узлов — её кадры пропущены";
+            }
+            continue;
+        }
+        mappedLines.append(qMakePair(targetIndex,
+                                     QByteArray::number(targetIndex) + trimmed.mid(pos)
+                                         + QByteArrayLiteral("\n")));
+    }
+    std::sort(mappedLines.begin(), mappedLines.end(),
+              [](const QPair<int, QByteArray> &left, const QPair<int, QByteArray> &right) {
+                  return left.first < right.first;
+              });
+    for (const QPair<int, QByteArray> &entry : mappedLines) {
+        outLines.append(entry.second);
+    }
+}
+
 static bool mergeSmdAnimationFiles(const QStringList &inputFilePaths,
                                    const QString &outputFilePath)
 {
@@ -5340,9 +5529,73 @@ static bool mergeSmdAnimationFiles(const QStringList &inputFilePaths,
         return false;
     }
 
-    QVector<QByteArrayList> allFrames;
+    SmdNodesInfo baseNodes;
+    if (!parseSmdNodesBlock(nodesBlock, baseNodes)) {
+        qCritical() << "Сшивка анимаций: не удалось разобрать узлы базового файла"
+                    << inputFilePaths.first() << "— перепривязка костей недоступна";
+    }
+
+    struct SmdAnimationSource
+    {
+        QString filePath;
+        QVector<QByteArrayList> frames;
+        SmdNodesInfo nodes;
+        bool remap = false;
+    };
+
+    QVector<SmdAnimationSource> sources;
+    sources.reserve(inputFilePaths.size());
     for (const QString &filePath : inputFilePaths) {
-        readSmdSkeletonFrames(filePath, allFrames);
+        SmdAnimationSource source;
+        source.filePath = filePath;
+        readSmdSkeletonFrames(filePath, source.frames);
+        if (source.frames.isEmpty()) {
+            continue;
+        }
+        if (baseNodes.valid) {
+            QByteArray fileNodesBlock;
+            SmdNodesInfo fileNodes;
+            if (readSmdNodesSection(filePath, fileNodesBlock)
+                && parseSmdNodesBlock(fileNodesBlock, fileNodes)
+                && fileNodes.valid
+                && fileNodes.names != baseNodes.names) {
+                source.nodes = fileNodes;
+                source.remap = true;
+                qCritical() << "Сшивка анимаций: список узлов" << QFileInfo(filePath).fileName()
+                            << "отличается от базового — кости перепривязаны по именам";
+            }
+        }
+        sources.append(source);
+    }
+
+    QVector<QByteArrayList> allFrames;
+    for (const SmdAnimationSource &source : sources) {
+        if (!source.remap) {
+            for (const QByteArrayList &frameLines : source.frames) {
+                allFrames.append(frameLines);
+            }
+            continue;
+        }
+        // кости базового списка, которых нет в узлах этого файла
+        QStringList missingNames;
+        for (auto it = baseNodes.indexByName.constBegin(); it != baseNodes.indexByName.constEnd(); ++it) {
+            if (!source.nodes.indexByName.contains(it.key())) {
+                missingNames.append(it.key());
+            }
+        }
+        if (!missingNames.isEmpty()) {
+            qCritical() << "Сшивка анимаций:" << QFileInfo(source.filePath).fileName()
+                        << "| костей нет в узлах файла:" << missingNames.join(QStringLiteral(", "))
+                        << "— эти кости останутся в привязочной позе";
+        }
+        QSet<int> warnedBones;
+        const QString sourceLabel = QFileInfo(source.filePath).fileName();
+        for (const QByteArrayList &frameLines : source.frames) {
+            QByteArrayList rewrittenLines;
+            rewriteSmdFrameBones(frameLines, source.nodes, baseNodes,
+                                 sourceLabel, rewrittenLines, warnedBones);
+            allFrames.append(rewrittenLines);
+        }
     }
 
     if (allFrames.isEmpty()) {
@@ -7351,53 +7604,19 @@ static QString findBlenderExecutable()
     return QString();
 }
 
-static bool buildUnifiedBlendForCreature(const QString &creatureDirPath,
-                                         const QString &blenderExecutablePath)
+static bool runBlenderBuild(const QString &blenderExecutablePath,
+                            const QString &scriptPath,
+                            const QString &outBlendPath,
+                            const QString &modelDirPath)
 {
-    QDir creatureDir(creatureDirPath);
-    const QString creatureName = creatureDir.dirName();
-
-    QStringList groupDirs;
-    const QStringList modelDirNames =
-        creatureDir.entryList(QStringList() << C_MODEL_FILE_PREFIX + QStringLiteral("*"),
-                              QDir::Dirs, QDir::Name);
-    for (const QString &modelDirName : modelDirNames) {
-        const QString modelDirPath = creatureDir.filePath(modelDirName);
-        QDir modelDir(modelDirPath);
-        const QStringList modelSmdNames =
-            modelDir.entryList(QStringList() << C_PREFIX_MODEL_SMD + QStringLiteral("*") + C_EXT_SMD,
-                               QDir::Files, QDir::Name);
-        if (!modelSmdNames.isEmpty()) {
-            groupDirs.append(modelDirPath);
-        }
-    }
-
-    if (groupDirs.isEmpty()) {
-        qCritical() << "Blend: ни в одной группе нет MODEL*.smd:" << creatureDirPath;
-        return false;
-    }
-
-    const QString outBlendPath = creatureDirPath + QLatin1Char('/') + creatureName + C_EXT_BLEND;
-    QFile::remove(outBlendPath);
-
-    const QString scriptPath = creatureDirPath + QLatin1Char('/') + C_FILE_BLEND_SCRIPT;
-    {
-        QFile scriptFile(scriptPath);
-        if (!scriptFile.open(QIODevice::WriteOnly | QIODevice::Text | QIODevice::Truncate)) {
-            qCritical() << "Ошибка: не удалось записать скрипт:" << scriptPath;
-            return false;
-        }
-        scriptFile.write(C_PY_BLEND_SCRIPT_FINAL);
-    }
-
-    qCritical() << "[blender]" << creatureDirPath << "| групп:" << groupDirs.size();
+    qCritical() << "[blender]" << modelDirPath << "->" << outBlendPath;
 
     QStringList arguments;
     arguments << QStringLiteral("--background")
               << QStringLiteral("--python") << scriptPath
               << QStringLiteral("--")
               << outBlendPath
-              << groupDirs;
+              << modelDirPath;
 
     QProcess blenderProcess;
     blenderProcess.setProcessChannelMode(QProcess::MergedChannels);
@@ -7406,7 +7625,7 @@ static bool buildUnifiedBlendForCreature(const QString &creatureDirPath,
     blenderProcess.start();
 
     if (!blenderProcess.waitForStarted(10000)) {
-        qCritical() << "Blend: не удалось запустить Blender для:" << creatureDirPath;
+        qCritical() << "Blend: не удалось запустить Blender для:" << modelDirPath;
         return false;
     }
 
@@ -7437,7 +7656,7 @@ static bool buildUnifiedBlendForCreature(const QString &creatureDirPath,
     }
 
     if (!QFile::exists(outBlendPath)) {
-        qCritical() << "Blend: единый .blend не создан:" << creatureDirPath;
+        qCritical() << "Blend: .blend не создан:" << outBlendPath;
         return false;
     }
 
@@ -7445,12 +7664,83 @@ static bool buildUnifiedBlendForCreature(const QString &creatureDirPath,
     return true;
 }
 
-static void cleanupCreatureFinalDir(const QString &creatureDirPath)
+// Каждая модель существа собирается в собственный .blend. Если модель одна —
+// имя прежнее (ИмяСущества.blend); если несколько — у каждой своё имя
+// ИмяМодели.blend, чтобы файлы не затирали друг друга.
+static int buildModelBlendsForCreature(const QString &creatureDirPath,
+                                       const QString &blenderExecutablePath,
+                                       const QHash<QString, QString> &blendSuffixByModelDir)
 {
     QDir creatureDir(creatureDirPath);
     const QString creatureName = creatureDir.dirName();
-    const QString blendFileName = creatureName + C_EXT_BLEND;
-    const QString blendFilePath = creatureDir.filePath(blendFileName);
+
+    QStringList groupDirs;
+    const QStringList modelDirNames =
+        creatureDir.entryList(QStringList() << C_MODEL_FILE_PREFIX + QStringLiteral("*"),
+                              QDir::Dirs, QDir::Name);
+    for (const QString &modelDirName : modelDirNames) {
+        const QString modelDirPath = creatureDir.filePath(modelDirName);
+        QDir modelDir(modelDirPath);
+        const QStringList modelSmdNames =
+            modelDir.entryList(QStringList() << C_PREFIX_MODEL_SMD + QStringLiteral("*") + C_EXT_SMD,
+                               QDir::Files, QDir::Name);
+        if (!modelSmdNames.isEmpty()) {
+            groupDirs.append(modelDirPath);
+        }
+    }
+
+    if (groupDirs.isEmpty()) {
+        qCritical() << "Blend: ни в одной группе нет MODEL*.smd:" << creatureDirPath;
+        return 1;
+    }
+
+    const QString scriptPath = creatureDirPath + QLatin1Char('/') + C_FILE_BLEND_SCRIPT;
+    {
+        QFile scriptFile(scriptPath);
+        if (!scriptFile.open(QIODevice::WriteOnly | QIODevice::Text | QIODevice::Truncate)) {
+            qCritical() << "Ошибка: не удалось записать скрипт:" << scriptPath;
+            return 1;
+        }
+        scriptFile.write(C_PY_BLEND_SCRIPT_FINAL);
+    }
+
+    const bool singleModel = groupDirs.size() == 1;
+    QSet<QString> usedBlendNames;
+
+    int failures = 0;
+    for (const QString &modelDirPath : groupDirs) {
+        const QString modelDirName = QDir(modelDirPath).dirName();
+
+        QString blendFileName;
+        if (singleModel) {
+            blendFileName = creatureName + C_EXT_BLEND;
+        } else {
+            QString suffix = blendSuffixByModelDir.value(modelDirName);
+            if (suffix.isEmpty()) {
+                suffix = modelDirName;
+            }
+            blendFileName = suffix + C_EXT_BLEND;
+            int copyIndex = 1;
+            while (usedBlendNames.contains(blendFileName.toLower())) {
+                ++copyIndex;
+                blendFileName = suffix + QStringLiteral("_%1").arg(copyIndex) + C_EXT_BLEND;
+            }
+        }
+        usedBlendNames.insert(blendFileName.toLower());
+
+        const QString outBlendPath = creatureDir.filePath(blendFileName);
+        QFile::remove(outBlendPath);
+        if (!runBlenderBuild(blenderExecutablePath, scriptPath, outBlendPath, modelDirPath)) {
+            ++failures;
+        }
+    }
+
+    return failures;
+}
+
+static void cleanupCreatureFinalDir(const QString &creatureDirPath)
+{
+    QDir creatureDir(creatureDirPath);
 
     int removedCount = 0;
     const QFileInfoList entries =
@@ -7468,8 +7758,7 @@ static void cleanupCreatureFinalDir(const QString &creatureDirPath)
             }
             continue;
         }
-        if (entry.fileName().compare(blendFileName, Qt::CaseInsensitive) == 0
-            && entry.absoluteFilePath() == blendFilePath) {
+        if (entry.fileName().endsWith(C_EXT_BLEND, Qt::CaseInsensitive)) {
             continue;
         }
         if (entry.fileName().compare(C_FILE_INFORMATION, Qt::CaseInsensitive) == 0) {
@@ -7513,7 +7802,8 @@ static bool processCreatureFinal(const QString &creatureDirPath)
         return false;
     }
 
-    exportCreatureModelGroups(creatureDirPath, allGroups);
+    const QHash<QString, QString> blendSuffixByModelDir =
+        exportCreatureModelGroups(creatureDirPath, allGroups);
     copySoundsInCreatureFinalDir(creatureDirPath, allGroups);
 
     mergeAnimationsInCreatureFinalDir(creatureDirPath);
@@ -7531,9 +7821,10 @@ static bool processCreatureFinal(const QString &creatureDirPath)
         g_blendFailures += 1;
         return false;
     }
-    const bool blendOk = buildUnifiedBlendForCreature(creatureDirPath, blenderExecutablePath);
-    if (!blendOk) {
-        g_blendFailures += 1;
+    const int blendFailures =
+        buildModelBlendsForCreature(creatureDirPath, blenderExecutablePath, blendSuffixByModelDir);
+    g_blendFailures += blendFailures;
+    if (blendFailures > 0) {
         return false;
     }
 
@@ -7684,11 +7975,14 @@ static bool stageDataModels()
         QDir::Dirs | QDir::NoDotAndDotDot, QDir::Name);
     for (const QFileInfo &entry : modelDirs) {
         const QString dirName = entry.fileName();
-        const QString blendFilePath = entry.absoluteFilePath() + QLatin1Char('/')
-                                      + dirName + C_EXT_BLEND;
+        // Существо может иметь несколько моделей — значит, и несколько .blend.
+        const QDir creatureDir(entry.absoluteFilePath());
+        const bool hasBlendFile = !creatureDir.entryList(
+            QStringList() << QStringLiteral("*") + C_EXT_BLEND,
+            QDir::Files, QDir::Name).isEmpty();
         const QString treeFilePath = entry.absoluteFilePath() + QLatin1Char('/')
                                      + dirName + C_FILE_FINAL_SUFFIX;
-        if (!QFileInfo::exists(blendFilePath)
+        if (!hasBlendFile
             && !QFileInfo::exists(treeFilePath)) {
             continue;
         }
@@ -7726,40 +8020,40 @@ int main(int argc, char *argv[])
         return 1;
     }
 
-    buildUidIndex();
+    // buildUidIndex();
 
-    const QStringList creaturePaths = collectCreatureXdbPaths();
-    qCritical() << "Существ найдено:" << creaturePaths.size();
+    // const QStringList creaturePaths = collectCreatureXdbPaths();
+    // qCritical() << "Существ найдено:" << creaturePaths.size();
 
-    int okCount   = 0;
-    int failCount = 0;
-    for (const QString &creaturePath : creaturePaths) {
-        g_currentCreaturePath = creaturePath;
-        if (processCreature(creaturePath)) {
-            ++okCount;
-        } else {
-            ++failCount;
-        }
-    }
-    qCritical() << "Обработано существ:" << okCount << "| ошибок:" << failCount;
+    // int okCount   = 0;
+    // int failCount = 0;
+    // for (const QString &creaturePath : creaturePaths) {
+    //     g_currentCreaturePath = creaturePath;
+    //     if (processCreature(creaturePath)) {
+    //         ++okCount;
+    //     } else {
+    //         ++failCount;
+    //     }
+    // }
+    // qCritical() << "Обработано существ:" << okCount << "| ошибок:" << failCount;
 
-    if (!postProcessClean()) {
-        qCritical() << "Ошибка postProcessClean";
-        return 1;
-    }
-    qCritical() << "=== postProcessClean завершён ===";
+    // if (!postProcessClean()) {
+    //     qCritical() << "Ошибка postProcessClean";
+    //     return 1;
+    // }
+    // qCritical() << "=== postProcessClean завершён ===";
 
-    if (!stageCopyToBlend()) {
-        qCritical() << "Ошибка stageCopyToBlend";
-        return 1;
-    }
-    qCritical() << "=== stageCopyToBlend завершён ===";
+    // if (!stageCopyToBlend()) {
+    //     qCritical() << "Ошибка stageCopyToBlend";
+    //     return 1;
+    // }
+    // qCritical() << "=== stageCopyToBlend завершён ===";
 
-    if (!stageDataFinal()) {
-        qCritical() << "Ошибка stageDataFinal";
-        return 1;
-    }
-    qCritical() << "=== stageDataFinal завершён ===";
+    // if (!stageDataFinal()) {
+    //     qCritical() << "Ошибка stageDataFinal";
+    //     return 1;
+    // }
+    // qCritical() << "=== stageDataFinal завершён ===";
 
     if (!stageDataModels()) {
         qCritical() << "Ошибка stageDataModels";
